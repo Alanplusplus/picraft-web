@@ -1,14 +1,18 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 
 import { trackEvent } from "@/lib/analytics";
+import { api } from "@/lib/api-client";
+import { usePacks } from "@/lib/checkout";
 import { isEditTask, versionLabel } from "@/lib/edits";
 import { type PinShare, pinterestSaveUrl } from "@/lib/pinterest-save";
 import type { TaskView } from "@/lib/types";
 
 import { CompareSlider } from "./compare-slider";
 import { ImageActions } from "./image-actions";
+import { useSession } from "./session-provider";
+import { WatermarkDialog } from "./watermark-dialog";
 
 function formatBytes(bytes: number) {
   if (bytes >= 1024 * 1024) return `${(bytes / 1024 / 1024).toFixed(1)} MB`;
@@ -56,7 +60,37 @@ export function ResultFiles({
   const [versions, setVersions] = useState<TaskView[]>([first]);
   const [chosen, setChosen] = useState<string | null>(null);
   const [editing, setEditing] = useState(false);
+  const [unlocking, setUnlocking] = useState(false);
   const task = versions.find((item) => item.task_id === chosen) ?? versions[versions.length - 1];
+  const { account } = useSession();
+  const catalog = usePacks();
+  const paid = account?.tools?.buyer === true;
+  // A design made without paying carries the watermark (the files are marked by the server, not by this page).
+  const watermarked = task.watermarked === true;
+  const canBuy = !catalog.loaded || catalog.enabled;
+  useEffect(() => {
+    if (!watermarked) return;
+    trackEvent("watermark_cta_view", { scene: task.scene, source, can_buy: canBuy });
+    // Once per design shown, not again when the packs finish loading.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [watermarked, task.task_id]);
+
+  // The account has paid while a watermarked design is on screen (the packs window brought the credits in without leaving
+  // the page): the server now answers with the clean files, so the design is loaded again.
+  useEffect(() => {
+    if (!paid || !first.watermarked) return;
+    let live = true;
+    void api.task(first.task_id).then((res) => {
+      if (!live || res.code !== 200 || !res.data || res.data.status !== "done") return;
+      const fresh = res.data;
+      setVersions((prev) => prev.map((item) => (item.task_id === fresh.task_id ? fresh : item)));
+      setBroken(false);
+      setUnlocking(false);
+    });
+    return () => {
+      live = false;
+    };
+  }, [paid, first.task_id, first.watermarked]);
   const transparent = task.files.some((f) => f.format === "png");
   const canCompare = Boolean(before && versions[0] === task && task.preview_url && task.files[0]);
   const comparing = canCompare && view === "compare";
@@ -145,6 +179,29 @@ export function ResultFiles({
         </div>
       )}
 
+      {watermarked && (
+        <div className="rounded-xl border border-brand-200 bg-brand-50 p-3 text-sm text-ink-800" role="status">
+          <p className="font-medium text-ink-950">This design carries the picraft.ai watermark.</p>
+          <p className="mt-0.5 text-ink-700">
+            {canBuy
+              ? "Buy credits or a plan and it comes without, along with everything you make next."
+              : "Designs made with free credits carry it. Buying credits and plans opens very soon."}
+          </p>
+          {canBuy && (
+            <button
+              type="button"
+              onClick={() => {
+                trackEvent("watermark_cta_click", { scene: task.scene, source });
+                setUnlocking(true);
+              }}
+              className="btn-primary mt-2.5 w-full sm:w-auto"
+            >
+              Remove watermark
+            </button>
+          )}
+        </div>
+      )}
+
       <ul className="divide-y divide-ink-100 rounded-xl border border-ink-200">
         {task.files.map((file, index) => (
           <li key={`${file.id}-${file.format}`} className="flex items-center justify-between gap-3 px-3 py-2">
@@ -158,7 +215,13 @@ export function ResultFiles({
               href={file.url}
               download
               onClick={() =>
-                trackEvent("result_download", { scene: task.scene, file: file.id, format: file.format, source })
+                trackEvent("result_download", {
+                  scene: task.scene,
+                  file: file.id,
+                  format: file.format,
+                  source,
+                  watermarked: watermarked ? "yes" : "no",
+                })
               }
               className={`shrink-0 rounded-lg px-3.5 py-1.5 text-sm font-semibold transition ${
                 index === 0
@@ -176,6 +239,7 @@ export function ResultFiles({
         key={task.task_id}
         task={task}
         source={source}
+        locked={watermarked}
         onBusyChange={setEditing}
         onResult={(next) => {
           setVersions((prev) => [...prev, next]);
@@ -202,6 +266,16 @@ export function ResultFiles({
           </a>
         )}
       </p>
+
+      {watermarked && (
+        <WatermarkDialog
+          open={unlocking}
+          onClose={() => setUnlocking(false)}
+          task={task}
+          sceneName={share?.sceneName ?? "Your design"}
+          source={source === "history" ? "history" : "generator"}
+        />
+      )}
     </div>
   );
 }

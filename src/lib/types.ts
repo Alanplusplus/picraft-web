@@ -86,6 +86,12 @@ export interface TaskView {
   /** A small picture for lists such as My files. Missing on tasks from an older server. */
   thumb_url?: string | null;
   files: TaskFile[];
+  /**
+   * True while the files carry the picraft.ai watermark, which is the case for a maker's design made by an account that
+   * has not paid. The clean files replace them as soon as the account has bought credits or a plan. Missing on tasks from
+   * an older server and on the results of the enlarge, cut out and enhance tools.
+   */
+  watermarked?: boolean;
   error: string | null;
   /** Why a failed task failed, in a word: blocked, busy, timeout, bad_image, no_image, render, failed, ... */
   error_code?: string | null;

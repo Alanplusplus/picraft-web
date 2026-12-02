@@ -1,5 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
+import { Fragment } from "react";
 
 import { getScene } from "@/lib/scenes";
 import { getRelatedGuides, GUIDE_BASE, sectionId, type Guide } from "@/lib/guides";
@@ -8,6 +9,7 @@ import { formatDate, SITE_NAME } from "@/lib/site";
 
 import { Breadcrumb } from "./breadcrumb";
 import { FaqList } from "./faq-list";
+import { GuideTools } from "./free-tools";
 import { GuideCard } from "./guide-card";
 import { RichText } from "./rich-text";
 import { SceneCard } from "./scene-card";
@@ -95,74 +97,77 @@ export function GuideArticle({ guide, crumbs }: { guide: Guide; crumbs: Crumb[] 
         </nav>
       )}
 
-      {guide.sections.map((section) => (
-        <section key={section.heading} id={sectionId(section.heading)} className="mt-12 scroll-mt-20">
-          <h2 className={H2}>{section.heading}</h2>
-          <div className="mt-4 space-y-4 text-base leading-relaxed text-ink-700">
-            {section.paragraphs?.map((paragraph) => (
-              <p key={paragraph}>
-                <RichText text={paragraph} />
-              </p>
-            ))}
-
-            {section.items &&
-              (section.ordered ? (
-                <ol className="list-decimal space-y-2 pl-5">
-                  {section.items.map((item) => (
-                    <li key={item}>
-                      <RichText text={item} />
-                    </li>
-                  ))}
-                </ol>
-              ) : (
-                <ul className="list-disc space-y-2 pl-5">
-                  {section.items.map((item) => (
-                    <li key={item}>
-                      <RichText text={item} />
-                    </li>
-                  ))}
-                </ul>
+      {guide.sections.map((section, sectionIndex) => (
+        <Fragment key={section.heading}>
+          <section id={sectionId(section.heading)} className="mt-12 scroll-mt-20">
+            <h2 className={H2}>{section.heading}</h2>
+            <div className="mt-4 space-y-4 text-base leading-relaxed text-ink-700">
+              {section.paragraphs?.map((paragraph) => (
+                <p key={paragraph}>
+                  <RichText text={paragraph} />
+                </p>
               ))}
 
-            {section.table && (
-              <div className="overflow-x-auto rounded-xl border border-ink-200">
-                <table className="w-full min-w-[480px] text-left text-sm">
-                  {section.table.caption && (
-                    <caption className="border-b border-ink-200 bg-white px-4 py-3 text-left text-sm font-medium text-ink-900">
-                      {section.table.caption}
-                    </caption>
-                  )}
-                  <thead className="bg-ink-50 text-ink-700">
-                    <tr>
-                      {section.table.columns.map((column) => (
-                        <th key={column} scope="col" className="px-4 py-3 font-semibold">
-                          {column}
-                        </th>
-                      ))}
-                    </tr>
-                  </thead>
-                  <tbody className="divide-y divide-ink-100">
-                    {section.table.rows.map((row) => (
-                      <tr key={row.join("|")}>
-                        {row.map((cell, index) => (
-                          <td key={index} className={`px-4 py-3 ${index === 0 ? "font-medium text-ink-900" : "text-ink-700"}`}>
-                            <RichText text={cell} />
-                          </td>
+              {section.items &&
+                (section.ordered ? (
+                  <ol className="list-decimal space-y-2 pl-5">
+                    {section.items.map((item) => (
+                      <li key={item}>
+                        <RichText text={item} />
+                      </li>
+                    ))}
+                  </ol>
+                ) : (
+                  <ul className="list-disc space-y-2 pl-5">
+                    {section.items.map((item) => (
+                      <li key={item}>
+                        <RichText text={item} />
+                      </li>
+                    ))}
+                  </ul>
+                ))}
+
+              {section.table && (
+                <div className="overflow-x-auto rounded-xl border border-ink-200">
+                  <table className="w-full min-w-[480px] text-left text-sm">
+                    {section.table.caption && (
+                      <caption className="border-b border-ink-200 bg-white px-4 py-3 text-left text-sm font-medium text-ink-900">
+                        {section.table.caption}
+                      </caption>
+                    )}
+                    <thead className="bg-ink-50 text-ink-700">
+                      <tr>
+                        {section.table.columns.map((column) => (
+                          <th key={column} scope="col" className="px-4 py-3 font-semibold">
+                            {column}
+                          </th>
                         ))}
                       </tr>
-                    ))}
-                  </tbody>
-                </table>
-              </div>
-            )}
+                    </thead>
+                    <tbody className="divide-y divide-ink-100">
+                      {section.table.rows.map((row) => (
+                        <tr key={row.join("|")}>
+                          {row.map((cell, index) => (
+                            <td key={index} className={`px-4 py-3 ${index === 0 ? "font-medium text-ink-900" : "text-ink-700"}`}>
+                              <RichText text={cell} />
+                            </td>
+                          ))}
+                        </tr>
+                      ))}
+                    </tbody>
+                  </table>
+                </div>
+              )}
 
-            {section.after?.map((paragraph) => (
-              <p key={paragraph}>
-                <RichText text={paragraph} />
-              </p>
-            ))}
-          </div>
-        </section>
+              {section.after?.map((paragraph) => (
+                <p key={paragraph}>
+                  <RichText text={paragraph} />
+                </p>
+              ))}
+            </div>
+          </section>
+          {sectionIndex === Math.min(1, guide.sections.length - 1) && <GuideTools guide={guide} />}
+        </Fragment>
       ))}
 
       {guide.faq && guide.faq.length > 0 && (

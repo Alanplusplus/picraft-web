@@ -3,6 +3,7 @@
   "title": "Free Image Upscaler: Enlarge Photos 2× or 4× Online",
   "h1": "AI image upscaler",
   "description": "Enlarge a JPG, PNG or WebP to 2× or 4× its width and height with AI. Free, no sign-up, no watermark. You get a JPG, plus a lossless PNG up to 12 megapixels.",
+  "blurb": "Enlarge a picture 2× or 4× with AI",
   "summary": "The AI image upscaler is a free tool that enlarges a picture to 2× or 4× its width and height. An AI model redraws the missing detail instead of stretching pixels, so edges stay cleaner than with a normal resize. It needs no sign-up and adds no watermark.",
   "prompt": "Drop in the picture to enlarge",
   "ops": [

@@ -26,7 +26,7 @@ function factLines(makerCosts: number[], tools: ToolFile[]): string[] {
   return [
     "## Facts",
     "",
-    `- Start: every visitor gets free credits and needs no account. More credits are bought on ${absoluteUrl("/pricing")}.`,
+    `- Start: every visitor gets free credits and needs no account. More credits are bought on ${absoluteUrl("/pricing")}. Designs from the makers made before anything is bought carry a picraft.ai watermark, which is removed once a credit pack or subscription has been bought; the free tools add none.`,
     `- Price: ${CREDIT_PACKS.map((pack) => `${pack.name} ${pack.credits} credits for ${formatPrice(pack.priceCents)} (one payment, never expire)`).join("; ")}. Subscriptions: ${SUBSCRIPTION_PLANS.map((plan) => `${plan.name} ${plan.credits} credits, ${planPriceLabel(plan)}`).join("; ")}.`,
     `- Credits: one design from a maker costs ${makerCosts.join(" or ")} ${makerCosts.at(-1) === 1 ? "credit" : "credits"}. The tools under a finished picture (Enhance, Enlarge 2× or 4×, Remove background) cost no credits, and the same three work on any picture you upload on the free tool pages: ${TOOL_ALLOWANCE.free} a day are free and ${TOOL_ALLOWANCE.buyer} a day once a credit pack or subscription has been bought. The free editor (crop, rotate, resize, adjust, convert) and the free tools that run in the browser (${inBrowser.join(", ")}) upload nothing, cost no credits and have no limit.`,
     `- A generation that fails is refunded automatically. Prompts are checked by an automated safety check first; a request it stops makes no image and uses no credit.`,

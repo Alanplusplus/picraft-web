@@ -3,6 +3,7 @@
   "title": "Free AI Photo Enhancer: Sharpen and Denoise Pictures",
   "h1": "AI photo enhancer",
   "description": "Sharpen a soft photo and clean up noise and compression damage with AI. Upload a JPG, PNG or WebP and get the same size back. Free, no sign-up, no watermark.",
+  "blurb": "Sharpen a soft photo and clean up noise",
   "summary": "The AI photo enhancer is a free tool that sharpens a soft JPG, PNG or WebP of up to 12 MB and removes noise and compression damage, returning it at the same size. It runs on our servers, needs no sign-up and adds no watermark.",
   "prompt": "Drop in the picture to enhance",
   "ops": [

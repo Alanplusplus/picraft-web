@@ -3,6 +3,7 @@
   "title": "Free Background Remover: Transparent PNG in Seconds",
   "h1": "Remove background from image",
   "description": "Upload a JPG, PNG or WebP and get the subject back as a transparent PNG at the original size. Free, no sign-up and no watermark. Uploads are deleted after.",
+  "blurb": "Cut the subject out as a transparent PNG",
   "summary": "Remove background from image is a free tool that cuts the main subject out of a photo and returns it as a transparent PNG at the same width and height as your original. It needs no sign-up and adds no watermark, and your upload is deleted as soon as it has been processed.",
   "prompt": "Drop in the picture to cut out",
   "ops": [

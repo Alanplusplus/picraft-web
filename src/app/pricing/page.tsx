@@ -31,6 +31,10 @@ const TOOLS = [
 
 const FAQ = [
   {
+    q: "Do designs made with free credits have a watermark?",
+    a: "Yes. A design from a maker that you make before buying anything carries a tiled picraft.ai watermark, on the picture and in every file you download. As soon as you have bought a credit pack or a subscription, the same design comes without it, and so does every design you make from then on. If a payment is refunded, designs made before it show the watermark again. The free tools (remove background, enlarge, enhance, the free editor and the others under Free tools) never add one.",
+  },
+  {
     q: "What does a credit buy?",
     a: "One credit makes one design with any of the makers (a sticker, a thumbnail, an invitation, a product photo), with every file of that design: the JPG, the print PDF or the transparent PNG that the maker returns. The cost is always shown on the button before you create anything. The tools under a finished picture do not use credits, see the next question.",
   },
@@ -81,8 +85,9 @@ export default function PricingPage() {
     <div className="mx-auto max-w-4xl px-4 pt-12 sm:px-6">
       <h1 className="text-3xl font-bold tracking-tight text-ink-950">Pricing</h1>
       <p className="mt-3 max-w-2xl text-sm leading-relaxed text-ink-700">
-        Everyone starts with free credits and needs no account. After that, buy a credit pack or subscribe weekly or
-        monthly. Prices are in US dollars, and a generation that fails is refunded automatically.
+        Everyone starts with free credits and needs no account. Designs made with free credits carry a watermark that
+        goes away, on every design, once you buy a credit pack or subscribe weekly or monthly. Prices are in US dollars,
+        and a generation that fails is refunded automatically.
       </p>
 
       <div className="mt-8">

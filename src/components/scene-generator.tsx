@@ -406,7 +406,8 @@ export function SceneGenerator({ scene, styleLinks }: { scene: ClientScene; styl
           phase === "done" && task ? (
             <>
               <ResultFiles key={task.task_id} task={task} source="generator" share={share} />
-              {outOfCredits && (
+              {/* A watermarked design has its own offer (the same packs, one step from the picture), so only one is shown. */}
+              {outOfCredits && !task.watermarked && (
                 <div className="mt-4">
                   <CreditsNudge
                     placement="result"

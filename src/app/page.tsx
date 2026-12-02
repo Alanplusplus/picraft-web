@@ -1,5 +1,6 @@
 import Link from "next/link";
 
+import { ToolPills, ToolStrip } from "@/components/free-tools";
 import { GuideCard } from "@/components/guide-card";
 import { JsonLd } from "@/components/json-ld";
 import { SceneCard } from "@/components/scene-card";
@@ -39,7 +40,7 @@ const PROMISES = [
 const FAQ = [
   {
     q: "Is PiCraft free?",
-    a: "You can try it free: new visitors get a few free credits, and each design uses one. After that you can buy a credit pack (a one-time payment, and the credits never expire) or subscribe weekly or monthly and cancel at any time.",
+    a: "You can try it free: new visitors get a few free credits, and each design uses one. Designs made with free credits carry a small picraft.ai watermark, which goes away once you buy credits. You can buy a credit pack (a one-time payment, and the credits never expire) or subscribe weekly or monthly and cancel at any time.",
   },
   {
     q: "Do I need to create an account?",
@@ -215,6 +216,10 @@ export default function HomePage() {
                   ))}
                 </ul>
               </div>
+              <div className="mt-5">
+                <p className="text-sm text-ink-500">Or fix a picture you already have, free:</p>
+                <ToolPills location="home_hero_tool" />
+              </div>
             </div>
 
             <div className="hidden grid-cols-3 gap-3 pr-2 lg:grid xl:gap-4" aria-hidden>
@@ -283,6 +288,8 @@ export default function HomePage() {
             </ul>
           </section>
         )}
+
+        <ToolStrip location="home_tools" />
 
         {categories.map((category) => (
           <CategorySection key={category.id} category={category} />

@@ -28,11 +28,14 @@ const button =
 export function ImageActions({
   task,
   source,
+  locked = false,
   onResult,
   onBusyChange,
 }: {
   task: TaskView;
   source: "generator" | "history" | "tool";
+  /** The design still has the watermark: the server refuses to enhance, enlarge or cut it out until the account has paid. */
+  locked?: boolean;
   onResult: (task: TaskView) => void;
   onBusyChange: (busy: boolean) => void;
 }) {
@@ -106,7 +109,7 @@ export function ImageActions({
     <div className="rounded-xl border border-ink-200 bg-ink-50/70 p-3">
       <div className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-0.5">
         <p className="text-xs font-semibold uppercase tracking-[0.1em] text-ink-500">Edit this image</p>
-        {quota && (
+        {quota && !locked && (
           <p className={`text-xs ${usedUp ? "font-medium text-brand-700" : "text-ink-500"}`}>
             {quota.remaining} of {quota.limit} {quota.buyer ? "" : "free "}edits left today
             {!quota.buyer && canBuy && (
@@ -120,8 +123,11 @@ export function ImageActions({
           </p>
         )}
       </div>
+      {locked && (
+        <p className="mt-1 text-xs text-ink-500">Enhance, enlarge and remove background work once the watermark is removed.</p>
+      )}
       <div className="mt-2 flex flex-wrap gap-2">
-        {OPS.map((op) => {
+        {(locked ? [] : OPS).map((op) => {
           const reason = whyNot(op, file) ?? (usedUp ? "You have used today's edits. They come back within 24 hours." : null);
           return (
             <button

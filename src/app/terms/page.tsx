@@ -28,7 +28,7 @@ const CREDITS_SECTION: ProseSection = {
   id: "purchases",
   heading: "Credits, purchases and refunds",
   items: [
-    "New visitors receive a limited number of free credits. They have no cash value, cannot be transferred and are limited per device.",
+    "New visitors receive a limited number of free credits. They have no cash value, cannot be transferred and are limited per device. Designs made by an account that has not bought a credit pack or a subscription carry a PiCraft watermark, which is removed from all of that account's designs once it has paid, and comes back if the payment is refunded.",
     `You can buy credits in two ways. Credit packs: ${PACK_LIST}. Subscriptions: ${PLAN_LIST}. Prices are in US dollars and are shown on the pricing page before you pay. Credits are added once the payment is confirmed, usually within a minute.`,
     "A credit pack is a one-time payment. It is not a subscription: nothing renews by itself and nothing is charged again, so there is nothing to cancel.",
     "A subscription renews automatically at the end of every billing period (every week for the Weekly plan, every month for the Monthly plan) and charges the same price again, using the payment method you gave, until you cancel. You can cancel at any time with the Manage subscription button on the pricing page, which opens Waffo's customer portal where you can also change your card and see receipts. A cancellation takes effect at the end of the period you have already paid for: nothing more is charged and you keep that period's credits until it ends. You can also ask us to cancel by email.",

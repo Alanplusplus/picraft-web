@@ -2,6 +2,7 @@
   "title": "Image Size Checker: Pixels, Ratio, File Size & Bleed",
   "h1": "Image size checker",
   "description": "Drop in an image and check its pixels, aspect ratio, file size and type against YouTube, LinkedIn, Amazon, MLS and print specs. It runs in your browser.",
+  "blurb": "Check pixels, ratio and file size against a platform's spec",
   "summary": "The image size checker is a free tool that tells you in a second whether a picture meets a platform's pixel size, aspect ratio, file size and file type. Pick where it is going, drop in the image and read the result. The check runs in your browser, so nothing is uploaded.",
   "published": "2026-10-22",
   "updated": "2026-10-22",

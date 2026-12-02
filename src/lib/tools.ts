@@ -25,6 +25,8 @@ interface ToolBase {
   h1: string;
   description: string;
   summary: string;
+  /** What it does in a few words, for the small links to the tool on the home page and in articles. */
+  blurb: string;
   published: string;
   updated: string;
   /** Where the tool comes in lists (lowest first); tools without one follow, by name. */
