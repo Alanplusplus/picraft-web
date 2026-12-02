@@ -1,10 +1,10 @@
-import Image from "next/image";
 import Link from "next/link";
 
 import { Breadcrumb } from "@/components/breadcrumb";
 import { FaqList } from "@/components/faq-list";
 import { JsonLd } from "@/components/json-ld";
 import { RichText } from "@/components/rich-text";
+import { SiteImage } from "@/components/site-image";
 import { UploadNotice } from "@/components/upload-notice";
 import hub from "@/data/hubs/ai-photoshoot.json";
 import { getExamples, getScene, isIndexable } from "@/lib/scenes";
@@ -92,7 +92,7 @@ function BeforeAfter({ card }: { card: Card }) {
         { image: card.after, tag: "After" },
       ].map(({ image, tag }) => (
         <div key={tag} className="relative aspect-[3/4] overflow-hidden rounded-lg border border-ink-200 bg-ink-100">
-          <Image src={image.src} alt={image.alt} fill sizes="(min-width: 1024px) 12vw, (min-width: 640px) 22vw, 42vw" className="object-cover" />
+          <SiteImage src={image.src} alt={image.alt} fill sizes="(min-width: 1024px) 12vw, (min-width: 640px) 22vw, 42vw" className="object-cover" />
           <span className="absolute left-1.5 top-1.5 rounded bg-white/90 px-1.5 py-0.5 text-[10px] font-semibold uppercase tracking-wide text-ink-700">
             {tag}
           </span>

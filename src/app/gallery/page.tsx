@@ -1,8 +1,8 @@
-import Image from "next/image";
 import Link from "next/link";
 
 import { Breadcrumb } from "@/components/breadcrumb";
 import { JsonLd } from "@/components/json-ld";
+import { SiteImage } from "@/components/site-image";
 import { getExamples, getScenes, isIndexable, type Example } from "@/lib/scenes";
 import { breadcrumbLd, collectionLd } from "@/lib/schema";
 import { pageMetadata } from "@/lib/seo";
@@ -97,7 +97,7 @@ export default function GalleryPage() {
                   return (
                     <li key={example.url}>
                       <figure>
-                        <Image
+                        <SiteImage
                           src={example.url}
                           alt={example.alt}
                           width={example.width}

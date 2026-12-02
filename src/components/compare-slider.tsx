@@ -1,8 +1,8 @@
 "use client";
 
-import Image from "next/image";
 import { useRef, useState, type KeyboardEvent, type PointerEvent } from "react";
 
+import { SiteImage } from "@/components/site-image";
 import { trackEvent } from "@/lib/analytics";
 
 interface CompareSliderProps {
@@ -85,9 +85,9 @@ export function CompareSlider({ before, beforeAlt, after, afterAlt, width, heigh
       className="relative w-full cursor-ew-resize select-none overflow-hidden bg-ink-100 outline-none focus-visible:ring-2 focus-visible:ring-brand-500"
       style={{ aspectRatio: `${width} / ${height}`, touchAction: "pan-y" }}
     >
-      <Image src={after} alt={afterAlt} fill sizes={sizes} draggable={false} unoptimized={unoptimized} className="object-cover" />
+      <SiteImage src={after} alt={afterAlt} fill sizes={sizes} draggable={false} unoptimized={unoptimized} className="object-cover" />
       <div className="absolute inset-0" style={{ clipPath: `inset(0 ${100 - position}% 0 0)` }}>
-        <Image src={before} alt={beforeAlt} fill sizes={sizes} draggable={false} unoptimized={unoptimized} className="object-cover" />
+        <SiteImage src={before} alt={beforeAlt} fill sizes={sizes} draggable={false} unoptimized={unoptimized} className="object-cover" />
       </div>
 
       <span className="pointer-events-none absolute left-2 top-2 rounded bg-ink-900/80 px-1.5 py-0.5 text-[10px] font-medium text-white">

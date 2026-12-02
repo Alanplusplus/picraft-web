@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 
@@ -12,6 +11,7 @@ import { RichText } from "@/components/rich-text";
 import { SceneCard } from "@/components/scene-card";
 import { SceneGenerator } from "@/components/scene-generator";
 import { SceneGuide, SceneOverview } from "@/components/scene-sections";
+import { SiteImage } from "@/components/site-image";
 import { getGuidesForScene } from "@/lib/guides";
 import { validateInternalLinks } from "@/lib/links";
 import { getContent, getExamples, getScene, getScenes, isIndexable, logIndexability, toClientScene } from "@/lib/scenes";
@@ -180,7 +180,7 @@ export default async function ScenePage({ params }: PageProps<"/create/[scene]">
                         <li key={example.url} className={tileClass}>
                           <Link href={href} className="group flex h-full flex-col">
                             <div className="relative w-full overflow-hidden bg-ink-100" style={{ aspectRatio: `${example.width} / ${example.height}` }}>
-                              <Image
+                              <SiteImage
                                 src={example.url}
                                 alt={example.alt}
                                 fill
@@ -191,7 +191,7 @@ export default async function ScenePage({ params }: PageProps<"/create/[scene]">
                                 className="absolute bottom-1.5 left-1.5 block w-[30%] overflow-hidden rounded-md border-2 border-white bg-ink-100 shadow-md"
                                 style={{ aspectRatio: `${example.width} / ${example.height}` }}
                               >
-                                <Image src={beforeSrc} alt={beforeAlt} fill sizes="10vw" className="object-cover" />
+                                <SiteImage src={beforeSrc} alt={beforeAlt} fill sizes="10vw" className="object-cover" />
                               </span>
                             </div>
                             <span className={captionClass}>{caption}</span>
@@ -227,7 +227,7 @@ export default async function ScenePage({ params }: PageProps<"/create/[scene]">
             ) : (
               <div className={`mt-6 gap-4 ${landscape ? "columns-1 sm:columns-2 lg:columns-3" : "columns-2 sm:columns-3 lg:columns-4"}`}>
                 {examples.map((example) => (
-                  <Image
+                  <SiteImage
                     key={example.url}
                     src={example.url}
                     alt={example.alt}
@@ -313,7 +313,7 @@ export default async function ScenePage({ params }: PageProps<"/create/[scene]">
                     <li key={entry.slug}>
                       <Link href={stylePath(scene.slug, entry)} className="group block">
                         {cover && (
-                          <Image
+                          <SiteImage
                             src={cover.url}
                             alt={cover.alt}
                             width={cover.width}

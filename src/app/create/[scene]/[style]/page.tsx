@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 
@@ -10,6 +9,7 @@ import { JsonLd } from "@/components/json-ld";
 import { MakerLayout } from "@/components/maker-layout";
 import { RichText } from "@/components/rich-text";
 import { SceneGenerator } from "@/components/scene-generator";
+import { SiteImage } from "@/components/site-image";
 import { getGuidesForScene } from "@/lib/guides";
 import { getScene, toClientScene } from "@/lib/scenes";
 import { breadcrumbLd, faqLd } from "@/lib/schema";
@@ -119,7 +119,7 @@ export default async function StylePage({ params }: PageProps<"/create/[scene]/[
           </h2>
           <div className={`mt-6 grid gap-4 ${landscape ? "sm:grid-cols-2" : "grid-cols-2 sm:grid-cols-3 lg:grid-cols-4"}`}>
             {examples.map((example) => (
-              <Image
+              <SiteImage
                 key={example.url}
                 src={example.url}
                 alt={example.alt}
@@ -235,7 +235,7 @@ export default async function StylePage({ params }: PageProps<"/create/[scene]/[
                 <li key={entry.slug}>
                   <Link href={stylePath(scene.slug, entry)} className="group block">
                     {cover && (
-                      <Image
+                      <SiteImage
                         src={cover.url}
                         alt={cover.alt}
                         width={cover.width}

@@ -1,9 +1,9 @@
-import Image from "next/image";
 import Link from "next/link";
 
 import { GuideCard } from "@/components/guide-card";
 import { JsonLd } from "@/components/json-ld";
 import { SceneCard } from "@/components/scene-card";
+import { SiteImage } from "@/components/site-image";
 import { TrackedLink } from "@/components/tracked-link";
 import { getGuides, isGuideIndexable } from "@/lib/guides";
 import { getScene, getScenesByCategory } from "@/lib/scenes";
@@ -226,7 +226,7 @@ export default function HomePage() {
                     ["-rotate-2", "translate-y-5 rotate-1", "translate-y-2 rotate-2", "rotate-1", "translate-y-5 -rotate-1", "translate-y-2 rotate-2"][i]
                   }`}
                 >
-                  <Image
+                  <SiteImage
                     src={item.src}
                     alt={item.name}
                     width={300}
@@ -263,7 +263,7 @@ export default function HomePage() {
               {trends.map((card) => (
                 <li key={card.href}>
                   <Link href={card.href} className="group block">
-                    <Image
+                    <SiteImage
                       src={card.cover.url}
                       alt={card.cover.alt}
                       width={card.cover.width}

@@ -2,6 +2,7 @@ import type { MetadataRoute } from "next";
 
 import hub from "@/data/hubs/ai-photoshoot.json";
 import { getCategoryPage } from "@/lib/categories";
+import { cdn } from "@/lib/cdn";
 import { getGuides, guidePath, isGuideIndexable } from "@/lib/guides";
 import { getContent, getExamples, getScenes, isIndexable } from "@/lib/scenes";
 import { absoluteUrl, CATEGORIES, categoryPath, LEGAL_UPDATED_ISO } from "@/lib/site";
@@ -28,7 +29,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const latestGuide = newest([...sizeGuides, ...posts].map((guide) => guide.updated));
   const latest = newest([latestScene, latestGuide]);
 
-  const exampleImages = (slug: string) => getExamples(slug).map((example) => absoluteUrl(example.url));
+  // The pictures are served from the image CDN (static.picraft.ai), so the image entries carry those addresses.
+  const exampleImages = (slug: string) => getExamples(slug).map((example) => cdn(example.url));
 
   const entries: Entry[] = [
     { url: absoluteUrl("/"), lastModified: latest, changeFrequency: "weekly", priority: 1 },
@@ -51,7 +53,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       lastModified: file.updated,
       changeFrequency: "monthly" as const,
       priority: 0.7,
-      images: styleExamples(file.scene, style).map((example) => absoluteUrl(example.url)),
+      images: styleExamples(file.scene, style).map((example) => cdn(example.url)),
     })),
     { url: absoluteUrl("/ai-photoshoot"), lastModified: hub.updated, changeFrequency: "weekly", priority: 0.8 },
     {

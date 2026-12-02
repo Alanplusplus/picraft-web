@@ -1,5 +1,7 @@
 import type { NextConfig } from "next";
 
+import { EXAMPLES_CDN_BASE, IMAGE_CDN_HOST, IMAGE_CDN_PATH_PREFIX } from "./src/lib/cdn";
+
 const assetHost = process.env.NEXT_PUBLIC_ASSET_HOST ?? "assets.picraft.ai";
 const isProduction = process.env.NODE_ENV === "production";
 
@@ -17,10 +19,22 @@ const securityHeaders = [
 const nextConfig: NextConfig = {
   poweredByHeader: false,
   images: {
-    remotePatterns: [{ protocol: "https", hostname: assetHost }],
+    // Fewer width steps than the defaults: the pictures are at most about 1100 px wide (1670 for the widest banners), and on
+    // the image CDN every step is its own cached object (components/site-image turns a step into an OSS resize parameter).
+    deviceSizes: [640, 828, 1080, 1200, 1600],
+    remotePatterns: [
+      { protocol: "https", hostname: assetHost },
+      // Fallback only: example pictures are drawn by components/site-image, straight from the CDN. If a page uses plain
+      // next/image on one, it still shows (through /_next/image). Only the public example folder is allowed: the rest of
+      // the bucket, on the same host, holds visitors' files behind signatures.
+      { protocol: "https", hostname: IMAGE_CDN_HOST, pathname: `${IMAGE_CDN_PATH_PREFIX}examples/**` },
+    ],
   },
   async redirects() {
     return [
+      // The example pictures moved to the image CDN (lib/cdn.ts). Addresses already published (Google Images, Pinterest, the
+      // old image sitemap, other sites) go to the same file there; this answer comes from Vercel's edge, no function runs.
+      { source: "/examples/:path*", destination: `${EXAMPLES_CDN_BASE}/:path*`, permanent: true },
       // The free-form generators (text to image, image to image) were removed on 2026-12-01: PiCraft sells makers for
       // jobs with a spec. Their old addresses, and everything under them, go to the makers' page.
       { source: "/text-to-image/:path*", destination: "/create", permanent: true },
@@ -35,11 +49,6 @@ const nextConfig: NextConfig = {
       { source: "/:path*", headers: securityHeaders },
       // Generated API responses are per visitor and must never be stored by a shared cache.
       { source: "/api/:path*", headers: [{ key: "Cache-Control", value: "no-store" }] },
-      // Example files have a timestamp in their name, so a changed file always gets a new URL.
-      {
-        source: "/examples/:path*",
-        headers: [{ key: "Cache-Control", value: "public, max-age=31536000, immutable" }],
-      },
       // Logos and maker covers keep their file names, so they get a shorter cache with background refresh.
       {
         source: "/images/:path*",
