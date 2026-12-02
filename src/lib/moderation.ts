@@ -13,8 +13,7 @@ import { getClient, siftConfigured } from "./waffo";
 /**
  * Prompt check before a generation: Waffo Prompt Sift (`contentSafety.scanPrompt` of the official SDK).
  *
- * Every piece of text a visitor writes (a maker's text fields, the prompt of the text to image and image to image
- * generators) is sent to Prompt Sift before the request goes to the backend. Only `allow` lets it through:
+ * Every piece of text a visitor writes (a maker's text fields) is sent to Prompt Sift before the request goes to the backend. Only `allow` lets it through:
  *
  * - `block`   nothing is generated, no credit is used, the visitor is asked to change the wording;
  * - `review`  Waffo could not clear it; treated like a block for this request (and, since 2026-11-23, counted like a
@@ -84,7 +83,7 @@ async function scanOnce(text: string) {
   ]);
 }
 
-/** The most of a refused request that is stored; the generators' own limit is 4000 characters. */
+/** The most of a refused request that is stored. */
 const MAX_STORED_TEXT = 4000;
 
 /** Tells the backend what Prompt Sift decided, after the response has gone out: verdict, ids and the refused text. */

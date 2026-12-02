@@ -2,21 +2,21 @@
   "slug": "photo-trend-maker",
   "name": "Photo Trend Maker",
   "category": "trends",
-  "summary": "Turn one photo into an 80s snapshot, a claymation world, a photo booth strip and 32 more trending looks.",
-  "badge": "35 looks · 9:16",
+  "summary": "Turn one photo into an 80s snapshot, a claymation world, a photo booth strip and 35 more trending looks.",
+  "badge": "38 looks · 9:16",
   "indexable": true,
   "seo": {
     "title": "AI Photo Trend Maker – 80s, Y2K, Claymation & More",
     "description": "Upload one photo and pick a trending look: 80s flashback, Y2K digicam, claymation, photo booth strip and more. Download it as a 9:16, 2:3, 3:4 or square JPG.",
     "h1": "Photo Trend Maker",
     "intro": [
-      "Upload a photo of yourself, a friend or a pet, pick one of 35 looks and choose a size. PiCraft redraws the photo as a faded 80s snapshot, a handmade clay figure, a black-and-white photo booth strip, a glossy toy head, a chibi character, a caricature, a tarot card, a black-and-white sweater portrait, a travel postcard collage, a collectible figure in its box, a pop-up paper card, a scrapbook page or a seasonal portrait for Halloween, Thanksgiving, Christmas and New Year's Eve, and keeps the subject recognizable.",
+      "Upload a photo of yourself, a friend or a pet, pick one of 38 looks and choose a size. PiCraft redraws the photo as a faded 80s snapshot, a handmade clay figure, a black-and-white photo booth strip, a glossy toy head, a chibi character, a caricature, a tarot card, a black-and-white sweater portrait, a travel postcard collage, a collectible figure in its box, a pop-up paper card, a scrapbook page or a seasonal portrait for Halloween, Thanksgiving, Christmas, Valentine's Day and New Year's Eve, and keeps the subject recognizable.",
       "There is no prompt to write. The default size is a full-screen 9:16 vertical image, and you can switch to 2:3 for Pinterest, 3:4 for feed posts or a 1:1 square before you create."
     ]
   },
   "cost": 1,
   "engine": {
-    "model": "gpt-image-2.5-flare",
+    "model": "gpt-image-2.6",
     "aspectRatio": "9:16",
     "resolution": "1K"
   },
@@ -208,6 +208,21 @@
           "value": "underwater_portrait",
           "label": "Underwater Portrait",
           "prompt": "a close underwater portrait of the subject just after diving into a clear blue pool. Calm and weightless: hair and clothes floating slowly, a thin stream of tiny bubbles rising, shafts of sunlight rippling across the face and shoulders in bright caustic patterns, the glowing surface above. Eyes open or gently closed with a peaceful expression, natural skin texture, cool aqua tones, shallow depth of field and a crisp, realistic photographic finish. Keep the face and hairstyle exactly as in the photo and dress the subject in everyday clothes. For a pet, show the same animal swimming happily in clear water, relaxed and playful, never in distress. Do not add any person or pet that is not in the photo. No text and no logos."
+        },
+        {
+          "value": "vintage_valentine_card",
+          "label": "Vintage Valentine Card",
+          "prompt": "a mid-century illustrated Valentine's Day card in flat, softly painted gouache. Redraw the people or the pet as friendly painted characters with rosy cheeks and simple shapes, and keep their faces, hair or fur color and expressions recognizable. Use a limited, slightly faded palette of cherry red, blush pink, cream and a little teal, a lace-edged paper border, scattered hearts, small flowers and a ribbon bow. Add a faint paper texture and slightly off-register color, like an old printed card. Compose it as a card with calm empty space near the bottom. Do not add any person or pet that is not in the photo. Add no text, no lettering and no readable signs."
+        },
+        {
+          "value": "red_valentine_photoshoot",
+          "label": "Red Valentine Photoshoot",
+          "prompt": "a monochrome red Valentine's Day studio photoshoot. Dress the subject in red or deep burgundy clothes in front of a seamless red backdrop with a few red roses, a red velvet drape or a red satin ribbon, all in rich, saturated red tones. Soft, glamorous studio light with gentle highlights on the skin, a shallow depth of field and a clean editorial composition. A natural, relaxed expression and crisp professional photography. If the photo shows a pet, give it a small red bow. Do not add any person or pet that is not in the photo. Add no text, no lettering and no readable signs."
+        },
+        {
+          "value": "heart_bokeh_portrait",
+          "label": "Heart Bokeh Portrait",
+          "prompt": "a warm golden-hour portrait with heart-shaped bokeh. The subject is gently backlit by low sun outdoors, among trees or city lights, and the out-of-focus lights behind them form soft, glowing heart shapes of different sizes. Warm amber and rose tones, a light haze, a shallow depth of field and a flattering rim light on the hair, with the face evenly exposed. A natural, candid expression and crisp professional photography. If the photo shows a pet, it sits in the same warm light. Do not add any person or pet that is not in the photo. Add no text, no lettering and no readable signs."
         }
       ]
     },
@@ -331,7 +346,7 @@
     },
     {
       "title": "Pick a look and a size",
-      "description": "Choose from 35 looks, such as [80s Flashback](/create/photo-trend-maker/80s-flashback), [Claymation World](/create/photo-trend-maker/claymation) or the [Christmas Card Portrait](/create/photo-trend-maker/christmas-card)."
+      "description": "Choose from 38 looks, such as [80s Flashback](/create/photo-trend-maker/80s-flashback), [Claymation World](/create/photo-trend-maker/claymation) or the [Christmas Card Portrait](/create/photo-trend-maker/christmas-card)."
     },
     {
       "title": "Download the JPG",
@@ -381,8 +396,8 @@
     }
   ],
   "related": [
-    "sticker-maker",
-    "t-shirt-design-maker",
-    "youtube-thumbnail-maker"
+    "hairstyle-try-on-maker",
+    "photo-to-sketch-maker",
+    "sticker-maker"
   ]
 }

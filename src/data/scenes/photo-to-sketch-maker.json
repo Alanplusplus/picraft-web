@@ -1,0 +1,222 @@
+{
+  "slug": "photo-to-sketch-maker",
+  "name": "Photo to Sketch Maker",
+  "category": "trends",
+  "summary": "Turn a photo into a pencil sketch, charcoal drawing, ink line art, colored pencil drawing or pen and watercolor sketch.",
+  "badge": "5 styles · 3 sizes",
+  "indexable": true,
+  "seo": {
+    "title": "Photo to Sketch Maker – Turn a Picture into a Drawing",
+    "description": "Turn a photo into a pencil sketch, charcoal drawing, ink line art or colored pencil drawing with AI. Faces and pets stay recognizable. Download a JPG.",
+    "h1": "Photo to Sketch Maker",
+    "intro": [
+      "Upload a photo of yourself, a couple, a pet, a building or a landscape, pick one of five drawing styles and choose a size. PiCraft redraws the picture as a pencil sketch, a charcoal drawing, a clean ink line drawing, a colored pencil drawing or a pen and watercolor sketch, and keeps the subject recognizable.",
+      "The drawing is made by an AI image model, not by a photo filter, so it simplifies and chooses lines the way a hand-drawn sketch does. There is no prompt to write. Pick the size before you create: 3:4 portrait, a 1:1 square or a 4:3 landscape."
+    ]
+  },
+  "cost": 1,
+  "engine": {
+    "model": "gpt-image-2.6",
+    "aspectRatio": "3:4",
+    "resolution": "1K"
+  },
+  "fields": [
+    {
+      "key": "photo",
+      "label": "Your photo",
+      "type": "image",
+      "required": true,
+      "help": "One clear, well-lit photo of a person, a couple, a pet, a building or a landscape. Only upload photos you own or have permission to use."
+    },
+    {
+      "key": "style",
+      "label": "Drawing style",
+      "type": "select",
+      "default": "pencil_sketch",
+      "options": [
+        {
+          "value": "pencil_sketch",
+          "label": "Pencil sketch",
+          "prompt": "a hand-drawn graphite pencil sketch on off-white drawing paper: visible hatching and cross-hatching, soft smudged shading, crisper darker lines on the main features and a few loose guide lines left near the edges. Grey tones only, with no color"
+        },
+        {
+          "value": "charcoal",
+          "label": "Charcoal drawing",
+          "prompt": "a charcoal drawing on toned, textured paper: deep soft blacks, smudged mid-tones, lifted white highlights and bold, gestural strokes. Black, grey and paper white only, with no color"
+        },
+        {
+          "value": "ink_line",
+          "label": "Ink line art",
+          "prompt": "a clean black ink line drawing on white paper: confident outlines of even weight and a little cross-hatching for shadow, with no filled grey areas and no gradients. Black lines on white only, with no color"
+        },
+        {
+          "value": "colored_pencil",
+          "label": "Colored pencil drawing",
+          "prompt": "a colored pencil drawing on cream paper: visible directional pencil strokes, layered soft color, slightly muted tones and bare paper showing at the edges"
+        },
+        {
+          "value": "pen_wash",
+          "label": "Pen and watercolor wash",
+          "prompt": "a pen and watercolor wash sketch: visible, loose black ink outlines and hatching drawn with a dip pen, filled with light, transparent watercolor washes that do not quite reach the lines, on textured watercolor paper with the white of the paper left bare in places"
+        }
+      ]
+    },
+    {
+      "key": "format",
+      "label": "Size",
+      "type": "select",
+      "default": "3x4",
+      "options": [
+        {
+          "value": "3x4",
+          "label": "Portrait 3:4 (1080×1440)",
+          "aspectRatio": "3:4",
+          "prompt": "a 3:4 portrait frame"
+        },
+        {
+          "value": "1x1",
+          "label": "Square 1:1 (1080×1080)",
+          "aspectRatio": "1:1",
+          "prompt": "a square frame"
+        },
+        {
+          "value": "4x3",
+          "label": "Landscape 4:3 (1440×1080)",
+          "aspectRatio": "4:3",
+          "prompt": "a 4:3 landscape frame"
+        }
+      ]
+    }
+  ],
+  "prompt": "Redraw {{photo}} as {{style}}\nIt must look like a real drawing made by hand, not a filtered photograph: no photographic detail, no glossy or digital look.\nKeep the composition, the pose and the proportions of the photo. People and pets must stay recognizable: the same face shape, features, hairstyle, expression and age, and the same markings on a pet. Buildings and landscapes must stay recognizable too. Do not add anything that is not in the photo, and add no text, signature, frame or watermark.\nCompose it for {{format}}, with the whole subject visible and the drawing filling the frame.",
+  "outputs": [
+    {
+      "id": "portrait",
+      "label": "Portrait 1080×1440 JPG (3:4)",
+      "width": 1080,
+      "height": 1440,
+      "format": "jpg",
+      "when": {
+        "format": "3x4"
+      }
+    },
+    {
+      "id": "square",
+      "label": "Square 1080×1080 JPG (1:1)",
+      "width": 1080,
+      "height": 1080,
+      "format": "jpg",
+      "when": {
+        "format": "1x1"
+      }
+    },
+    {
+      "id": "landscape",
+      "label": "Landscape 1440×1080 JPG (4:3)",
+      "width": 1440,
+      "height": 1080,
+      "format": "jpg",
+      "when": {
+        "format": "4x3"
+      }
+    }
+  ],
+  "specs": {
+    "heading": "Photo to Sketch file specs",
+    "columns": [
+      "Item",
+      "Spec"
+    ],
+    "rows": [
+      [
+        "Format",
+        "JPG, one file per drawing"
+      ],
+      [
+        "Portrait 3:4",
+        "1080×1440 px, the default; suits one person, a couple or a pet"
+      ],
+      [
+        "Square 1:1",
+        "1080×1080 px, for profile pictures and square posts"
+      ],
+      [
+        "Landscape 4:3",
+        "1440×1080 px, for buildings, streets and landscapes"
+      ],
+      [
+        "Source photo",
+        "JPG, PNG or WebP, up to 12 MB"
+      ]
+    ],
+    "notes": [
+      "The drawing is made at the shape you pick and then cut to the exact pixel size, so a landscape photo is redrawn for a wide frame rather than squeezed into a portrait one.",
+      "At 300 dpi a 1080×1440 px file prints at about 3.6 × 4.8 inches. For a bigger print, enlarge the file first with the free [image upscaler](/tools/image-upscaler)."
+    ]
+  },
+  "steps": [
+    {
+      "title": "Upload a photo",
+      "description": "A clear, well-lit photo of a person, a couple, a pet, a building or a landscape."
+    },
+    {
+      "title": "Pick a drawing style and a size",
+      "description": "Choose a pencil sketch, charcoal, ink line art, colored pencil or pen and watercolor, then a portrait, square or landscape frame."
+    },
+    {
+      "title": "Download the JPG",
+      "description": "A finished drawing at the exact pixel size, ready to post or print."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is the photo to sketch maker free?",
+      "a": "You can try it free. New visitors get free credits and no account is needed. One credit makes one drawing, whichever style and size you choose, and a failed run returns the credit. If you only need a quick edit of a photo, such as removing the background or enlarging it, the [free tools](/tools) do not use credits."
+    },
+    {
+      "q": "Is this an AI drawing or a photo filter?",
+      "a": "It is an AI drawing. A filter changes the colors and edges of your photo, so every detail of the photo stays. Here an AI image model redraws the picture, so it leaves out detail and picks which lines to keep, the way a person with a pencil would. That also means small details can differ from the photo, so compare the two."
+    },
+    {
+      "q": "Will the sketch still look like me or my pet?",
+      "a": "The maker is told to keep the face shape, features, hairstyle, expression and age, and a pet's markings. AI likeness is never exact, and simple styles such as ink line art drop a lot of detail. If a result is off, generate again. A close, front-facing photo keeps the likeness best."
+    },
+    {
+      "q": "Which photos work best?",
+      "a": "A sharp, evenly lit photo where the subject is large and clearly separated from the background. Portraits, couple photos, pet photos, buildings and landscapes all work. Blurry, very dark, heavily filtered or crowded photos give the AI less to follow."
+    },
+    {
+      "q": "Which drawing style should I choose?",
+      "a": "Choose pencil sketch for a classic grey drawing, charcoal for deep shadows and drama, ink line art for clean outlines that print well, colored pencil for a soft, warm drawing with color, and pen and watercolor wash for a loose travel-sketch look. The styles change the whole drawing, so trying the same photo in two styles is the quickest way to choose."
+    },
+    {
+      "q": "Which size should I choose?",
+      "a": "Use 3:4 portrait for one person, a couple or a pet, 1:1 for a profile picture or a square post and 4:3 landscape for buildings, streets and scenery. The size changes how the drawing is composed, so pick it before you create instead of cropping afterwards."
+    },
+    {
+      "q": "Can I upload a photo of someone else?",
+      "a": "Only upload photos you own or have permission to use, and ask before you redraw someone who can be recognized. Do not upload photos of children. This includes photos of your own child and group photos in which a child appears."
+    },
+    {
+      "q": "What happens to the photo I upload?",
+      "a": "Your photo is sent to our AI provider to create the drawing and is not shown to other visitors. The Privacy Policy lists the providers we use and how long data is kept."
+    },
+    {
+      "q": "Can I print the drawing?",
+      "a": "Yes, as a small print. A 1080×1440 px file prints at about 3.6 × 4.8 inches at 300 dpi. For a larger print, enlarge the JPG first with the free [image upscaler](/tools/image-upscaler), which makes it 2× or 4× bigger without using credits."
+    },
+    {
+      "q": "Can I use the drawing commercially?",
+      "a": "Yes, for personal and commercial projects, as long as your photo does not infringe anyone else's rights. Get permission from any person who can be recognized in the picture before you publish the drawing."
+    },
+    {
+      "q": "What if I don't like the result?",
+      "a": "Generate again. Each attempt is a new drawing, so the same photo and style can give different line weight, shading and paper. If a generation fails, the credit is returned automatically."
+    }
+  ],
+  "related": [
+    "photo-trend-maker",
+    "t-shirt-design-maker",
+    "sticker-maker"
+  ]
+}

@@ -2,44 +2,41 @@ import Link from "next/link";
 
 import { FaqList } from "@/components/faq-list";
 import { PurchasePanel } from "@/components/purchase-panel";
-import { SUBSCRIPTION_PLANS, planPriceLabel } from "@/lib/pricing";
+import { CREDIT_PACKS, formatPrice, SUBSCRIPTION_PLANS, planPriceLabel, TOOL_ALLOWANCE } from "@/lib/pricing";
 import { pageMetadata } from "@/lib/seo";
 import { SITE_NAME, SUPPORT_EMAIL } from "@/lib/site";
 
 export const metadata = pageMetadata({
   title: "Pricing – Buy AI Image Credits",
-  description: `${SITE_NAME} credits from $2.99 for 30 designs: packs that never expire, or a weekly or monthly plan you can cancel any time. A failed generation is refunded automatically.`,
+  description: `${SITE_NAME} credits from ${formatPrice(CREDIT_PACKS[0].priceCents)} for ${CREDIT_PACKS[0].credits} designs: packs that never expire, or a weekly or monthly plan you can cancel any time. A failed generation is refunded automatically.`,
   path: "/pricing",
 });
 
 /** What every credit includes. The same list for all packs and plans: they only differ in how many credits they hold and how long they last. */
 const INCLUDED = [
-  "Every maker (photo trends, invitations, thumbnails, stickers, product photos and more) and both AI image generators, text to image and image to image",
-  "Nano Banana 2.1 by Google and GPT Image 2.5 and 2.6 by OpenAI, up to 4K with Nano Banana, plus transparent PNGs and animated GIFs with GPT Image",
+  "Every maker: photo trends, invitations, thumbnails, stickers, product photos and more",
+  "Artwork from Nano Banana 2.1 by Google and GPT Image 2.6 by OpenAI, with the model chosen for each maker",
   "Finished files at the right size: JPG, transparent PNG and print PDF, ready to download",
-  "Edit tools under every finished picture: AI edit, enlarge 2× or 4×, remove the background, and a free editor for crop, resize, adjust and convert",
   "Files kept for 90 days in My files, with a link back to every design",
   "Automatic refund of the credits when a generation fails or the AI model declines it",
 ];
 
-const COSTS = [
-  ["A design from a maker", "1 credit"],
-  ["An image at 1K (text to image or image to image)", "1 credit"],
-  ["An image at 2K", "2 credits"],
-  ["An image at 4K", "3 credits"],
-  ["A transparent-background PNG (GPT Image), at the price of an image of the same resolution", "1 or 2 credits"],
-  ["An animated GIF with 6 frames (GPT Image 2.6)", "2 credits"],
-  ["An animated GIF with 9 or 12 frames (GPT Image 2.6)", "3 credits"],
-  ["Enlarge a picture 2× with AI", "1 credit"],
-  ["Enlarge a picture 4× with AI", "2 credits"],
-  ["Remove the background of a picture", "1 credit"],
-  ["Crop, rotate, resize, adjust and convert in the free editor", "Free"],
+const COSTS = [["A design from a maker", "1 credit"]];
+
+/** The tools under a finished picture. They cost no credits: the server ones have a daily allowance, the browser ones none. */
+const TOOLS = [
+  ["Enhance, enlarge 2× or 4×, and remove the background", `${TOOL_ALLOWANCE.free} a day free, ${TOOL_ALLOWANCE.buyer} a day with credits or a plan`],
+  ["Crop, rotate, resize, adjust and convert in the free editor", "Free, no limit"],
 ];
 
 const FAQ = [
   {
     q: "What does a credit buy?",
-    a: "One credit makes one design with any of the makers (a sticker, a thumbnail, an invitation, a product photo), or one 1K image in the text to image and image to image generators. A 2K image uses 2 credits and a 4K image 3, and an animated GIF uses 2 (6 frames) or 3 (9 or 12 frames). Enlarging a picture 2× or removing its background costs 1 credit and enlarging it 4× costs 2, while the free editor (crop, rotate, resize, adjust, convert) never costs anything. The cost is always shown on the button before you create anything.",
+    a: "One credit makes one design with any of the makers (a sticker, a thumbnail, an invitation, a product photo), with every file of that design: the JPG, the print PDF or the transparent PNG that the maker returns. The cost is always shown on the button before you create anything. The tools under a finished picture do not use credits, see the next question.",
+  },
+  {
+    q: "Do the picture tools use credits?",
+    a: `No. Under every finished picture you can enhance it (sharpen and clean it up), enlarge it 2× or 4×, or remove its background without spending a credit. Everybody can do ${TOOL_ALLOWANCE.free} of these a day for free, and an account that has bought a credit pack or a subscription can do ${TOOL_ALLOWANCE.buyer} a day. The count covers the last 24 hours, and one that fails does not count. The free editor in your browser (crop, rotate, resize, adjust, convert) has no limit at all.`,
   },
   {
     q: "Packs or a subscription: which should I pick?",
@@ -112,6 +109,15 @@ export default function PricingPage() {
             ))}
           </dl>
           <p className="mt-3 text-xs text-ink-500">The cost is always shown on the button before you create anything.</p>
+          <h2 className="mt-8 text-xl font-semibold text-ink-950">Tools that cost no credits</h2>
+          <dl className="mt-3 divide-y divide-ink-100 rounded-lg border border-ink-200 text-sm">
+            {TOOLS.map(([what, limit]) => (
+              <div key={what} className="flex justify-between gap-4 px-3 py-2">
+                <dt className="text-ink-700">{what}</dt>
+                <dd className="max-w-[45%] shrink-0 text-right font-medium text-ink-950">{limit}</dd>
+              </div>
+            ))}
+          </dl>
         </div>
       </section>
 

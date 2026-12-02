@@ -11,8 +11,8 @@ export const TAGLINE = "AI image tools for real jobs.";
 export const COPYRIGHT_YEAR = 2026;
 
 /** Shown on the legal pages and used as `dateModified`. Update it whenever the wording changes. */
-export const LEGAL_UPDATED = "November 11, 2026";
-export const LEGAL_UPDATED_ISO = "2026-11-11";
+export const LEGAL_UPDATED = "November 30, 2026";
+export const LEGAL_UPDATED_ISO = "2026-11-30";
 
 /** Generated files are deleted after this many days (enforced by `backend/scripts/set_oss_lifecycle.py`). */
 export const FILE_RETENTION_DAYS = 90;
@@ -25,9 +25,9 @@ export const MIN_AGE = 18;
 
 /**
  * The models that make the images, named as the Acceptable Use Policy, the Terms and the About page must name them.
- * Keep in step with backend/generators/models.json and backend/app/services/engines.py.
+ * Keep in step with backend/app/services/engines.py.
  */
-export const MODEL_DISCLOSURE = "Nano Banana 2.1 (Google) and GPT Image 2.5 and 2.6 (OpenAI)";
+export const MODEL_DISCLOSURE = "Nano Banana 2.1 (Google) and GPT Image 2.6 (OpenAI)";
 
 /** How long records of Prompt Sift verdicts are kept (the backend's MODERATION_LOG_RETENTION_DAYS). */
 export const SAFETY_LOG_RETENTION_DAYS = 90;

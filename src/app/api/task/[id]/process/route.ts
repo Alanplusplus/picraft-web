@@ -3,7 +3,7 @@ import { NextResponse } from "next/server";
 import { proxy } from "@/lib/backend";
 import { sanitizeGaIds } from "@/lib/ga-ids";
 
-/** An edit of a finished design that costs credits: upscale 2x or 4x, or cut out the subject. */
+/** An edit of a finished design that runs on the server: enhance, enlarge 2x or 4x, or cut out the subject. It uses the daily allowance, not credits. */
 export async function POST(request: Request, ctx: RouteContext<"/api/task/[id]/process">) {
   const { id } = await ctx.params;
   const body = (await request.json().catch(() => null)) as { op?: unknown; file?: unknown; ga?: unknown } | null;

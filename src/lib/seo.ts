@@ -4,7 +4,7 @@ import { SITE_NAME, TAGLINE } from "./site";
 
 export const DEFAULT_TITLE = `${SITE_NAME} – AI Image Generator for Photos, Invites & Stickers`;
 export const DEFAULT_DESCRIPTION =
-  "Text to image, image to image and ready-made AI makers for photo trends, invitations, YouTube thumbnails, stickers and more. Free to try, no account needed.";
+  "Ready-made AI makers for photo trends, invitations, YouTube thumbnails, stickers, product photos and more, each with the right size and file format. Free to try, no account needed.";
 
 /**
  * Fallback share image for pages without an `opengraph-image` file of their own.

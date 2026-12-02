@@ -54,7 +54,7 @@ export async function POST(request: NextRequest) {
   // A second subscription on top of a running one would replace the credits of the first, so it is not sold.
   const running = me.data.subscription;
   if (plan && running && (running.status === "active" || running.status === "past_due")) {
-    return reply(409, "You already have a subscription. Manage it from your account menu.");
+    return reply(409, "You already have a subscription. Manage it on the Pricing page.");
   }
 
   const returnPath = safeReturnPath(body.returnPath);

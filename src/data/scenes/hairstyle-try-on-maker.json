@@ -1,0 +1,303 @@
+{
+  "slug": "hairstyle-try-on-maker",
+  "name": "Hairstyle Try-On Maker",
+  "category": "trends",
+  "summary": "Try a new haircut or hair color on your own photo: bob, pixie, curtain bangs, wolf cut, waves, braid, updo, fade and more.",
+  "badge": "12 cuts · 10 colors",
+  "indexable": true,
+  "seo": {
+    "title": "Hairstyle Try-On Maker – Try a New Haircut on Your Photo",
+    "description": "Try on a hairstyle with your own photo: bob, pixie cut, curtain bangs, wolf cut, waves, fade and more, with an optional hair color. Your face stays the same.",
+    "h1": "Hairstyle Try-On Maker",
+    "intro": [
+      "Upload a clear photo of your face, pick one of 12 haircuts and, if you like, a new hair color. PiCraft changes only the hair and keeps your face, your expression, your clothes and the background as they are.",
+      "There is no prompt to write. It is a preview to help you decide, not a promise of what a salon can do with your hair type, so show a stylist the picture as an idea."
+    ]
+  },
+  "cost": 1,
+  "engine": {
+    "model": "gpt-image-2.6",
+    "aspectRatio": "3:4",
+    "resolution": "1K"
+  },
+  "fields": [
+    {
+      "key": "photo",
+      "label": "Your photo",
+      "type": "image",
+      "required": true,
+      "help": "One clear photo of one adult, facing the camera, with the hair visible and no hat. Only upload photos you own or have permission to use."
+    },
+    {
+      "key": "hairstyle",
+      "label": "Haircut",
+      "type": "select",
+      "default": "bob_cut",
+      "options": [
+        {
+          "value": "bob_cut",
+          "label": "Bob cut",
+          "prompt": "a chin-length bob cut with a clean, blunt edge"
+        },
+        {
+          "value": "pixie_cut",
+          "label": "Pixie cut",
+          "prompt": "a short pixie cut with soft, textured layers on top and tapered sides"
+        },
+        {
+          "value": "curtain_bangs",
+          "label": "Curtain bangs",
+          "prompt": "long layered hair with face-framing curtain bangs parted in the middle"
+        },
+        {
+          "value": "wolf_cut",
+          "label": "Wolf cut",
+          "prompt": "a shaggy wolf cut with many choppy layers and a voluminous crown"
+        },
+        {
+          "value": "long_layers",
+          "label": "Long layers",
+          "prompt": "long, soft layers past the shoulders with bounce through the ends"
+        },
+        {
+          "value": "beach_waves",
+          "label": "Beach waves",
+          "prompt": "loose, tousled beach waves at shoulder length"
+        },
+        {
+          "value": "sleek_straight",
+          "label": "Sleek straight hair",
+          "prompt": "sleek, straight, glossy hair past the shoulders, parted in the middle"
+        },
+        {
+          "value": "long_braid",
+          "label": "Long braid",
+          "prompt": "one long loose braid over one shoulder, with a few strands left out around the face"
+        },
+        {
+          "value": "messy_updo",
+          "label": "Messy updo",
+          "prompt": "a soft, messy updo with a loose bun and strands falling around the face"
+        },
+        {
+          "value": "textured_crop",
+          "label": "Textured crop",
+          "prompt": "a short textured crop with a slightly longer fringe on top and short sides"
+        },
+        {
+          "value": "taper_fade",
+          "label": "Taper fade",
+          "prompt": "a taper fade with the sides cut close and neatly blended, and more length left on top, styled upward"
+        },
+        {
+          "value": "buzz_cut",
+          "label": "Buzz cut",
+          "prompt": "an even, closely clipped buzz cut"
+        }
+      ]
+    },
+    {
+      "key": "haircolor",
+      "label": "Hair color (optional)",
+      "type": "select",
+      "default": "keep",
+      "options": [
+        {
+          "value": "keep",
+          "label": "Keep my color",
+          "prompt": ""
+        },
+        {
+          "value": "black",
+          "label": "Natural black",
+          "prompt": "natural black"
+        },
+        {
+          "value": "dark_brown",
+          "label": "Dark brown",
+          "prompt": "dark brown"
+        },
+        {
+          "value": "chestnut",
+          "label": "Chestnut brown",
+          "prompt": "warm chestnut brown"
+        },
+        {
+          "value": "honey_blonde",
+          "label": "Honey blonde",
+          "prompt": "honey blonde"
+        },
+        {
+          "value": "platinum",
+          "label": "Platinum blonde",
+          "prompt": "light platinum blonde"
+        },
+        {
+          "value": "copper",
+          "label": "Copper red",
+          "prompt": "copper red"
+        },
+        {
+          "value": "burgundy",
+          "label": "Burgundy",
+          "prompt": "deep burgundy red"
+        },
+        {
+          "value": "silver",
+          "label": "Silver gray",
+          "prompt": "silver gray"
+        },
+        {
+          "value": "pastel_pink",
+          "label": "Pastel pink",
+          "prompt": "soft pastel pink"
+        }
+      ]
+    },
+    {
+      "key": "format",
+      "label": "Size",
+      "type": "select",
+      "default": "3x4",
+      "options": [
+        {
+          "value": "3x4",
+          "label": "Portrait 3:4 (1080×1440)",
+          "aspectRatio": "3:4",
+          "prompt": "a 3:4 portrait frame"
+        },
+        {
+          "value": "1x1",
+          "label": "Square 1:1 (1080×1080)",
+          "aspectRatio": "1:1",
+          "prompt": "a square frame"
+        }
+      ]
+    }
+  ],
+  "prompt": "Change only the hairstyle of the person in {{photo}} to {{hairstyle}}.\nKeep the hair color the same unless a color is given here.\n[[Hair color: {{haircolor}}.]]\nKeep everything else exactly as it is in the photo: the same face, facial features, expression, skin tone, age, clothing, pose, background and lighting. The new hair must look natural and photorealistic, with believable strands and hairline, and it must fit the shape of the person's head and face. Do not change the face, add makeup, glasses or accessories, or add text or a watermark.\nCompose it for {{format}}, with the head and shoulders fully visible.",
+  "outputs": [
+    {
+      "id": "portrait",
+      "label": "Portrait 1080×1440 JPG (3:4)",
+      "width": 1080,
+      "height": 1440,
+      "format": "jpg",
+      "when": {
+        "format": "3x4"
+      }
+    },
+    {
+      "id": "square",
+      "label": "Square 1080×1080 JPG (1:1)",
+      "width": 1080,
+      "height": 1080,
+      "format": "jpg",
+      "when": {
+        "format": "1x1"
+      }
+    }
+  ],
+  "specs": {
+    "heading": "Hairstyle Try-On file specs",
+    "columns": [
+      "Item",
+      "Spec"
+    ],
+    "rows": [
+      [
+        "Format",
+        "JPG, one file per preview"
+      ],
+      [
+        "Portrait 3:4",
+        "1080×1440 px, the default; suits a head-and-shoulders photo"
+      ],
+      [
+        "Square 1:1",
+        "1080×1080 px, for profile pictures and posts"
+      ],
+      [
+        "Haircuts",
+        "12: bob, pixie, curtain bangs, wolf cut, long layers, beach waves, sleek straight, long braid, messy updo, textured crop, taper fade, buzz cut"
+      ],
+      [
+        "Hair colors",
+        "10, including Keep my color: natural black, dark brown, chestnut, honey blonde, platinum, copper, burgundy, silver gray and pastel pink"
+      ],
+      [
+        "Source photo",
+        "JPG, PNG or WebP, up to 12 MB"
+      ]
+    ],
+    "notes": [
+      "The preview is made at the shape you pick and then cut to the exact pixel size, so a portrait is composed for a tall frame rather than cropped from a square.",
+      "Pick one haircut and one color per try. A color change on top of a new cut is one picture and costs one credit."
+    ]
+  },
+  "steps": [
+    {
+      "title": "Upload a clear photo",
+      "description": "One adult, facing the camera, hair visible and no hat or hood."
+    },
+    {
+      "title": "Pick a haircut and, if you like, a color",
+      "description": "Choose one of 12 cuts, and leave the color on Keep my color or choose a new one."
+    },
+    {
+      "title": "Download the preview",
+      "description": "A JPG at the exact size, with your face and background left as they were."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is the hairstyle try-on free?",
+      "a": "You can try it free. New visitors get free credits and no account is needed. One credit makes one preview, whichever haircut, color and size you choose, and a failed run returns the credit. If you only want to enlarge or clean up a photo first, the [free tools](/tools) do not use credits."
+    },
+    {
+      "q": "Will it keep my face the same?",
+      "a": "The maker is told to change only the hair and keep your face, expression, skin tone, age, clothes, background and lighting. AI is never exact, so compare the preview with your photo, and generate again if your face or the background changed."
+    },
+    {
+      "q": "Which photo works best?",
+      "a": "One adult looking at the camera, in even light, with the whole hairstyle and both ears or the neck line visible. Hats, hoods, big sunglasses, a hand in front of the face and heavy filters make the result worse. A head-and-shoulders photo works better than a full-length one."
+    },
+    {
+      "q": "Can I try a hair color too?",
+      "a": "Yes. The color list is optional and sits next to the cut. Leave it on Keep my color to try only the cut, or pick a natural shade or a bolder one such as burgundy or pastel pink. The cut and the color are made together in one picture."
+    },
+    {
+      "q": "Is the result what my haircut will look like?",
+      "a": "No. It is a preview made by an AI, and it cannot know your hair type, thickness, growth patterns or how a stylist would cut it. Use the picture as an idea to show a stylist, and ask them whether the cut suits your hair."
+    },
+    {
+      "q": "Why does a big change look less natural?",
+      "a": "Going from very long to very short means the AI has to invent the back and the neck line, and it cannot see them in a front photo. Changes that keep a similar length, such as long layers, waves or curtain bangs, tend to look more natural than a pixie cut or a buzz cut."
+    },
+    {
+      "q": "Does it work for curly and coily hair?",
+      "a": "It can, but hair texture is the hardest thing for an AI to get right. A request for straight hair may smooth curls or coils more than a real straightening would. Compare the texture with your own, and prefer cuts that keep your natural pattern, such as the textured crop or beach waves."
+    },
+    {
+      "q": "Can I try a celebrity's hairstyle?",
+      "a": "The maker has a fixed list of 12 cuts and no way to copy the look of a named person. Pick the cut that is closest to the style you have in mind."
+    },
+    {
+      "q": "Can I upload a photo of someone else?",
+      "a": "Only upload photos you own or have permission to use, and ask before you change the hair of someone who can be recognized. Do not upload photos of children. This includes photos of your own child and group photos in which a child appears."
+    },
+    {
+      "q": "What happens to the photo I upload?",
+      "a": "Your photo is sent to our AI provider to create the preview and is not shown to other visitors. The Privacy Policy lists the providers we use and how long data is kept."
+    },
+    {
+      "q": "What if I don't like the result?",
+      "a": "Generate again. Each attempt is a new picture, so the same photo and haircut can give a different parting, length or volume. If a generation fails, the credit is returned automatically."
+    }
+  ],
+  "related": [
+    "photo-trend-maker",
+    "photo-to-sketch-maker",
+    "linkedin-banner-maker"
+  ]
+}

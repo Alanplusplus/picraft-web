@@ -1,0 +1,163 @@
+{
+  "updated": "2026-12-02",
+  "overview": {
+    "heading": "How the Hairstyle Try-On Maker works",
+    "paragraphs": [
+      "You upload one photo of your face, choose one of 12 haircuts and, if you want, a hair color. PiCraft sends the photo and a written description of the cut to an AI image model, which redraws the hair and leaves the rest of the picture alone. The instructions tell the model to keep your face, your expression, your skin tone, your clothes, the background and the lighting, and to make the new hair look like real hair that fits your head.",
+      "It is a preview, not a salon booking. The AI sees your photo from one angle, so it has to guess how the hair falls behind your ears and at the back of your neck, and it cannot know how thick your hair is or which way it grows. Use the picture to decide whether you like the idea of a bob, a fade or curtain bangs, then show it to a stylist who can tell you whether it suits your hair.",
+      "The cut and the color are made together, in one picture, so a try with a new color costs the same as a try without one. The size is chosen before the picture is made: 3:4 for a head-and-shoulders portrait and 1:1 for a profile picture. Each try costs one credit and gives one JPG."
+    ]
+  },
+  "whatYouGet": [
+    {
+      "title": "A finished JPG at the exact size",
+      "description": "1080×1440 for a 3:4 portrait or 1080×1080 for a square. The picture is made for that shape first and then cut to the exact pixel size."
+    },
+    {
+      "title": "12 haircuts in one form",
+      "description": "Bob, pixie, curtain bangs, wolf cut, long layers, beach waves, sleek straight, long braid and messy updo, plus textured crop, taper fade and buzz cut. There is no prompt to write."
+    },
+    {
+      "title": "An optional hair color",
+      "description": "Keep your own color to judge only the cut, or choose natural black, dark brown, chestnut, honey blonde, platinum, copper, burgundy, silver gray or pastel pink."
+    },
+    {
+      "title": "A face that stays yours",
+      "description": "The instructions ask the AI to change only the hair and keep your face, expression, skin tone, age, clothes and background as they are."
+    },
+    {
+      "title": "A picture to show a stylist",
+      "description": "A preview in a few seconds is easier to talk about than a description of a cut. Bring it as an idea, and ask what your hair type allows."
+    }
+  ],
+  "useCases": [
+    {
+      "title": "Deciding on a big change",
+      "description": "Before you cut off ten inches or go from brunette to blonde, a preview shows whether you like the shape and the color on your own face."
+    },
+    {
+      "title": "Choosing between two cuts",
+      "description": "Run the same photo through a bob and through curtain bangs, and compare them side by side. Each try is a new picture, so you can compare as many as you like."
+    },
+    {
+      "title": "Preparing for a salon visit",
+      "description": "Save the preview and show it to your stylist next to the words you would use for the cut. It makes it easier to say what you mean by layers or a fade."
+    },
+    {
+      "title": "Testing a hair color",
+      "description": "Leave the cut you have in mind and change only the color list. The colors run from natural shades to bold ones such as burgundy and pastel pink."
+    },
+    {
+      "title": "A new profile picture",
+      "description": "Choose the square size, and a tidy updo or a textured crop makes a profile picture for a new job or a new account, with your own face unchanged."
+    },
+    {
+      "title": "Planning a look for an event",
+      "description": "A wedding, a graduation or a party often means a new hairstyle. Try an updo or sleek straight hair on your own photo first, and book the stylist with a picture in hand."
+    }
+  ],
+  "tips": [
+    {
+      "title": "Use one adult face, facing the camera",
+      "description": "A head-and-shoulders photo, taken straight on in even light, gives the AI the whole face and the whole outline of your hair. Group photos and side views give weaker results."
+    },
+    {
+      "title": "Show the hair you have now",
+      "description": "Hats, hoods, scarves and a hand in front of the face hide the head shape, and the preview gets less accurate. Pull hair back from your face only if you want a style that is worn that way."
+    },
+    {
+      "title": "Start with cuts near your current length",
+      "description": "Long layers, waves and curtain bangs keep the same length, so the AI has little to invent. Very short cuts need it to guess the neck line, so compare them with care."
+    },
+    {
+      "title": "Try the cut first, then the color",
+      "description": "One change at a time is easier to judge. Leave the color on Keep my color, pick the cut you like, then run it again with a color."
+    },
+    {
+      "title": "Match the cut to your hair texture",
+      "description": "Straight, wavy, curly and coily hair behave differently. If your hair is curly, a cut that works with curls, such as beach waves or a textured crop, looks more believable than sleek straight hair."
+    },
+    {
+      "title": "Use even light, without a filter",
+      "description": "Window light or daylight works best. Strong shadows across the face, a beauty filter or a heavy color cast make the face drift from the original."
+    },
+    {
+      "title": "Compare the face, not just the hair",
+      "description": "Put the preview next to your original and check that the eyes, nose, jaw and expression are the same. If they changed, generate again."
+    }
+  ],
+  "styleGuide": {
+    "heading": "Choosing a haircut",
+    "intro": "Each cut changes the length, the shape and the amount of volume. Use this as a quick guide to what each one does, and keep in mind that a preview cannot show how it falls on your own hair.",
+    "items": [
+      {
+        "title": "Bob cut",
+        "description": "Chin-length with a clean, blunt edge. A sharp, tidy shape that frames the jaw."
+      },
+      {
+        "title": "Pixie cut",
+        "description": "Short and textured on top with tapered sides. The biggest change from long hair, and the one that shows the face most."
+      },
+      {
+        "title": "Curtain bangs",
+        "description": "Long layers with a middle part and bangs that sweep to both sides of the face. A soft change that keeps most of the length."
+      },
+      {
+        "title": "Wolf cut",
+        "description": "Shaggy and choppy with a lot of volume at the crown. A busy, textured shape that suits wavy hair."
+      },
+      {
+        "title": "Long layers",
+        "description": "Soft layers past the shoulders with bounce through the ends. A gentle refresh for hair you want to keep long."
+      },
+      {
+        "title": "Beach waves",
+        "description": "Loose, tousled waves at shoulder length. A relaxed shape that works on straight and wavy hair."
+      },
+      {
+        "title": "Sleek straight hair",
+        "description": "Glossy, straight and parted in the middle, past the shoulders. A polished look that real hair needs heat or a treatment to copy."
+      },
+      {
+        "title": "Long braid",
+        "description": "One loose braid over a shoulder, with a few strands left around the face. A good choice for events and for long hair."
+      },
+      {
+        "title": "Messy updo",
+        "description": "A soft bun with loose strands around the face. A practical shape for weddings, work and warm days."
+      },
+      {
+        "title": "Textured crop",
+        "description": "Short sides and a slightly longer, textured fringe on top. An easy, modern cut that works with natural texture."
+      },
+      {
+        "title": "Taper fade",
+        "description": "Sides cut close and blended, with more length left on top. A neat cut that grows out gradually."
+      },
+      {
+        "title": "Buzz cut",
+        "description": "An even, close clip all over. The simplest cut, and the one that shows the shape of the head."
+      }
+    ]
+  },
+  "checklist": {
+    "heading": "Before you book a cut or share the picture",
+    "items": [
+      "Compare the preview with your original photo. If your face, skin tone or background changed, generate again.",
+      "Check the hairline, the parting and the area around the ears. These are the places where AI hair most often looks wrong.",
+      "Ask yourself whether the length and the volume are realistic for your hair type and thickness, not just whether you like the look.",
+      "If you want a color, remember that a big change, such as dark brown to platinum, usually takes several salon visits and a lot of care.",
+      "Show the picture to your stylist as an idea, and ask what is possible with your hair and what it needs to look after.",
+      "Look at the background for personal details before you share the picture, such as a house number or a document.",
+      "Get permission from anyone who can be recognized in the picture before you publish it."
+    ]
+  },
+  "limits": [
+    "The preview is not a promise. The AI cannot know your hair type, thickness, growth patterns or how a stylist would cut it, so the result on your own head can look different.",
+    "It only sees the front of your head. The back of the head, the neck line and the length behind the shoulders are guesses, and big changes in length look less natural.",
+    "Hair texture is hard for an AI to match. Curls and coils can come out smoother or looser than they would be in real life, especially when you ask for a straight style.",
+    "Your face can drift a little, especially with side-facing photos, strong shadows or small faces. AI likeness is never exact, so compare the preview with your original.",
+    "The maker changes one haircut and one color per try. It has no way to copy the hair of a named person, and it does not make beards, makeup or other changes.",
+    "The size is fixed before the picture is made. Switching from portrait to square means generating a new preview, which uses another credit."
+  ]
+}

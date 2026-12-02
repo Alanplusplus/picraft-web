@@ -1,11 +1,11 @@
 {
-  "updated": "2026-11-25",
+  "updated": "2026-12-02",
   "overview": {
     "heading": "How the Photo Trend Maker works",
     "paragraphs": [
-      "You upload one photo, choose one of 35 looks and pick a size. PiCraft sends the photo and a written description of the look to an AI image model, which redraws the whole picture in that style while keeping the subject recognizable. The result comes back as a JPG at the exact pixel size of the shape you chose.",
-      "Each look is a different kind of change. The film and camera looks, such as the [80s flashback](/create/photo-trend-maker/80s-flashback) and the [Y2K digital camera](/create/photo-trend-maker/y2k-digicam), change the clothes, the surroundings and the flaws of the picture. The handmade looks, such as the [claymation world](/create/photo-trend-maker/claymation) and the [felt miniature](/create/photo-trend-maker/felt-miniature), rebuild the scene from physical materials. The seasonal looks, such as the [Halloween costume portrait](/create/photo-trend-maker/halloween-portrait), the [Thanksgiving harvest portrait](/create/photo-trend-maker/thanksgiving-harvest), the [Christmas card portrait](/create/photo-trend-maker/christmas-card), the [snow globe](/create/photo-trend-maker/snow-globe), the [snow triptych](/create/photo-trend-maker/snow-triptych) and the [New Year's Eve party flash](/create/photo-trend-maker/new-years-eve-party), dress the subject for a holiday and rebuild the room around them. The craft and illusion looks, such as the [collectible figure box](/create/photo-trend-maker/collectible-figure-box), the [pop-up paper card](/create/photo-trend-maker/pop-up-paper-card), the [scrapbook journal page](/create/photo-trend-maker/scrapbook-journal), the [mini doodle twin](/create/photo-trend-maker/mini-doodle-twin), the [instant photo pop-out](/create/photo-trend-maker/instant-photo-pop-out) and the [photo sticker sheet](/create/photo-trend-maker/photo-sticker-sheet), turn the photo into a made object or a picture trick. The portrait and character looks, the [chibi character](/create/photo-trend-maker/chibi-character), the [caricature portrait](/create/photo-trend-maker/caricature-portrait), the [tarot card portrait](/create/photo-trend-maker/tarot-card-portrait), the [mouse-drawn scribble](/create/photo-trend-maker/mouse-drawn-scribble), the [neon city game poster](/create/photo-trend-maker/neon-city-game-poster) and the [color-pop sweater portrait](/create/photo-trend-maker/color-pop-sweater), redraw the person as a cartoon, a hand-drawn character, a painted poster or a black-and-white studio portrait with a single color. The travel and story looks, the [wanderlust postcard collage](/create/photo-trend-maker/wanderlust-postcard), the [cinematic film stills](/create/photo-trend-maker/cinematic-film-stills) and the [underwater portrait](/create/photo-trend-maker/underwater-portrait), place the person in a place or a scene. The rest turn the photo into a toy head, a game screen, a blueprint, a newspaper page or a statue.",
-      "The size is chosen before the image is made, not after. A 9:16 image is composed for a tall frame, so the subject is not cut off the way it would be if you cropped a square. Each generation costs one credit and gives a new result, so you can run the same photo through several looks and keep the best one. For the looks that are going around right now and where each one was reported, see [AI photo trends right now](/blog/ai-photo-trends-right-now)."
+      "You upload one photo, choose one of 38 looks and pick a size. PiCraft sends the photo and a written description of the look to an AI image model, which redraws the whole picture in that style while keeping the subject recognizable. The result comes back as a JPG at the exact pixel size of the shape you chose.",
+      "Each look is a different kind of change. The film and camera looks, such as the [80s flashback](/create/photo-trend-maker/80s-flashback) and the [Y2K digital camera](/create/photo-trend-maker/y2k-digicam), change the clothes, the surroundings and the flaws of the picture. The handmade looks, such as the [claymation world](/create/photo-trend-maker/claymation) and the [felt miniature](/create/photo-trend-maker/felt-miniature), rebuild the scene from physical materials. The seasonal looks, such as the [Halloween costume portrait](/create/photo-trend-maker/halloween-portrait), the [Thanksgiving harvest portrait](/create/photo-trend-maker/thanksgiving-harvest), the [Christmas card portrait](/create/photo-trend-maker/christmas-card), the [snow globe](/create/photo-trend-maker/snow-globe), the [snow triptych](/create/photo-trend-maker/snow-triptych) and the [New Year's Eve party flash](/create/photo-trend-maker/new-years-eve-party), the [vintage Valentine card](/create/photo-trend-maker/vintage-valentine-card), the [red Valentine photoshoot](/create/photo-trend-maker/red-valentine-photoshoot) and the [heart bokeh portrait](/create/photo-trend-maker/heart-bokeh-portrait), dress the subject for a holiday and rebuild the room around them. The craft and illusion looks, such as the [collectible figure box](/create/photo-trend-maker/collectible-figure-box), the [pop-up paper card](/create/photo-trend-maker/pop-up-paper-card), the [scrapbook journal page](/create/photo-trend-maker/scrapbook-journal), the [mini doodle twin](/create/photo-trend-maker/mini-doodle-twin), the [instant photo pop-out](/create/photo-trend-maker/instant-photo-pop-out) and the [photo sticker sheet](/create/photo-trend-maker/photo-sticker-sheet), turn the photo into a made object or a picture trick. The portrait and character looks, the [chibi character](/create/photo-trend-maker/chibi-character), the [caricature portrait](/create/photo-trend-maker/caricature-portrait), the [tarot card portrait](/create/photo-trend-maker/tarot-card-portrait), the [mouse-drawn scribble](/create/photo-trend-maker/mouse-drawn-scribble), the [neon city game poster](/create/photo-trend-maker/neon-city-game-poster) and the [color-pop sweater portrait](/create/photo-trend-maker/color-pop-sweater), redraw the person as a cartoon, a hand-drawn character, a painted poster or a black-and-white studio portrait with a single color. The travel and story looks, the [wanderlust postcard collage](/create/photo-trend-maker/wanderlust-postcard), the [cinematic film stills](/create/photo-trend-maker/cinematic-film-stills) and the [underwater portrait](/create/photo-trend-maker/underwater-portrait), place the person in a place or a scene. The rest turn the photo into a toy head, a game screen, a blueprint, a newspaper page or a statue.",
+      "The size is chosen before the image is made, not after. A 9:16 image is composed for a tall frame, so the subject is not cut off the way it would be if you cropped a square. Each generation costs one credit and gives a new result, so you can run the same photo through several looks and keep the best one. For the looks that are going around right now and where each one was reported, see [AI photo trends right now](/blog/ai-photo-trends-right-now). The [AI photoshoot](/ai-photoshoot) page groups the looks by purpose, with a real before and after for each."
     ]
   },
   "whatYouGet": [
@@ -14,8 +14,8 @@
       "description": "1080×1920 for 9:16, 1000×1500 for 2:3, 1080×1440 for 3:4 or 1080×1080 for 1:1. The image is generated for that shape first and then cut to the exact pixel size."
     },
     {
-      "title": "35 distinct looks",
-      "description": "Camera looks, handmade looks, craft and illusion looks, game, print and art looks, portrait and character looks, travel and story looks, and seven holiday and winter looks in one form. The [photo trends category](/categories/photo-trends) shows how they group together."
+      "title": "38 distinct looks",
+      "description": "Camera looks, handmade looks, craft and illusion looks, game, print and art looks, portrait and character looks, travel and story looks, and ten holiday, winter and Valentine looks in one form. The [photo trends category](/categories/photo-trends) shows how they group together."
     },
     {
       "title": "A subject that stays recognizable",
@@ -48,8 +48,8 @@
       "description": "A [marble statue](/create/photo-trend-maker/marble-statue) or a felt miniature of a dog or a cat makes a funny card, a mug design or a message for a friend who loves their pet."
     },
     {
-      "title": "Holiday cards and seasonal posts",
-      "description": "The [Christmas card portrait](/create/photo-trend-maker/christmas-card), the [vintage Christmas snapshot](/create/photo-trend-maker/vintage-christmas), the [Thanksgiving harvest portrait](/create/photo-trend-maker/thanksgiving-harvest) and the [Halloween costume portrait](/create/photo-trend-maker/halloween-portrait) turn one photo, with or without a pet, into a seasonal picture for a card, a family chat or a holiday Pinterest board."
+      "title": "Holiday cards, Valentine posts and seasonal pictures",
+      "description": "The [Christmas card portrait](/create/photo-trend-maker/christmas-card), the [vintage Christmas snapshot](/create/photo-trend-maker/vintage-christmas), the [Thanksgiving harvest portrait](/create/photo-trend-maker/thanksgiving-harvest) the [Halloween costume portrait](/create/photo-trend-maker/halloween-portrait), the [vintage Valentine card](/create/photo-trend-maker/vintage-valentine-card) and the [red Valentine photoshoot](/create/photo-trend-maker/red-valentine-photoshoot) turn one photo, with or without a pet, into a seasonal picture for a card, a family chat or a holiday Pinterest board."
     },
     {
       "title": "Gifts, journals and craft boards",
@@ -64,7 +64,7 @@
     {
       "title": "Start with a sharp, evenly lit photo",
       "description": "Window light and daylight work best. Blurry, very dark or heavily filtered photos give the AI little to hold on to, and the result drifts further from the original. The guide to the [best source photos, look by look](/blog/best-source-photos-for-ai-photo-trends) has the details."
-  },
+    },
     {
       "title": "Make the face or the pet large",
       "description": "Close crops and waist-up shots keep the likeness better than a wide scene where the subject is small. Crop the photo first if you need to."
@@ -94,41 +94,158 @@
     "heading": "Choosing a look",
     "intro": "Each look changes the materials, the color and the mood of the picture. Use this as a quick guide to which one fits your photo and where you plan to post it.",
     "items": [
-      { "title": "80s Flashback", "description": "Faded warm film, flash glare, period clothes and an orange date stamp. Best for [casual selfies and group photos](/create/photo-trend-maker/80s-flashback)." },
-      { "title": "70s Slide Portrait", "description": "Sun-faded color, soft grain and a vignette, like an old family slide. Best for [relaxed, outdoor portraits](/create/photo-trend-maker/70s-slide)." },
-      { "title": "Y2K Digital Camera", "description": "Harsh flash, slightly blown highlights and early-2000s outfits. Best for [friends, parties and mirror-style snapshots](/create/photo-trend-maker/y2k-digicam)." },
-      { "title": "Night Out Flash", "description": "Bright on-camera flash against a dim city background. Best for [dressed-up portraits and night-out photos](/create/photo-trend-maker/night-flash)." },
-      { "title": "Photo Booth Strip", "description": "Black-and-white strips with playful poses and heavy contrast. Best for [couples, friends and funny group photos](/create/photo-trend-maker/photo-booth)." },
-      { "title": "Claymation World", "description": "Matte modelling clay with fingerprints and tool marks. Best for [portraits, pets and anything with a clear outline](/create/photo-trend-maker/claymation)." },
-      { "title": "Felt Miniature", "description": "Needle-felted wool figures in a small diorama. Best for [pets, couples and cozy scenes](/create/photo-trend-maker/felt-miniature)." },
-      { "title": "Bobblehead", "description": "A plastic figure with an oversized head on a black base. Best for [selfies and gifts](/create/photo-trend-maker/bobblehead)." },
-      { "title": "3D Toy Avatar", "description": "A glossy designer-toy head with sunglasses against a blue sky. Best for [profile pictures](/create/photo-trend-maker/toy-avatar)." },
-      { "title": "16-bit Arcade Fighter", "description": "A pixel-art fighter on a side-view stage with a health bar. Best for [gamers and humorous posts](/create/photo-trend-maker/arcade-16bit)." },
-      { "title": "Blueprint Poster", "description": "White technical lines on cobalt blue with detail views. Best for [a single clear subject such as a pet or a person](/create/photo-trend-maker/blueprint-poster)." },
-      { "title": "Fantasy Newspaper", "description": "An engraved portrait on a vintage front page with headlines. Best for [birthday jokes and invitations](/create/photo-trend-maker/fantasy-newspaper)." },
-      { "title": "Marble Statue", "description": "A neoclassical figure carved in white marble in a museum hall. Best for [dramatic portraits and pets](/create/photo-trend-maker/marble-statue)." },
-      { "title": "Halloween Costume Portrait", "description": "A generic witch, vampire, skeleton or scarecrow costume among carved pumpkins and fog. Best for [pets and playful portraits](/create/photo-trend-maker/halloween-portrait)." },
-      { "title": "Thanksgiving Harvest Portrait", "description": "A hand-painted autumn table with candles, pumpkins and knitwear. Best for [couples, friends and thank-you pictures](/create/photo-trend-maker/thanksgiving-harvest)." },
-      { "title": "Christmas Card Portrait", "description": "A warm living room with a tree, lights and a fireplace. Best for [couples, friends and pets on a holiday card](/create/photo-trend-maker/christmas-card)." },
-      { "title": "Vintage Christmas Snapshot", "description": "A flash-lit Christmas morning from the late 1970s or early 1980s, with a tinsel tree and wrapping paper. Best for [relaxed selfies, couples and throwback posts](/create/photo-trend-maker/vintage-christmas)." },
-      { "title": "Snow Globe", "description": "A small figure of you or your pet inside a glass globe with drifting snow and a tiny village. Best for [pets and clear portraits](/create/photo-trend-maker/snow-globe)." },
-      { "title": "Snow Triptych", "description": "Three stacked frames of the same face in falling snow: an eye close-up, an umbrella shot and a portrait. Best for [winter posts, Stories and Pinterest boards](/create/photo-trend-maker/snow-triptych)." },
-      { "title": "New Year's Eve Party Flash", "description": "Black and gold party clothes, confetti, sparklers and a mirror ball under bright flash. Best for [selfies, couples and party posts](/create/photo-trend-maker/new-years-eve-party)." },
-      { "title": "Collectible Figure Box", "description": "A plastic figure of you in a blister pack on a printed card, with two or three accessories. Best for [gifts, pets and job jokes](/create/photo-trend-maker/collectible-figure-box)." },
-      { "title": "Pop-up Paper Card", "description": "A half-open card with you or your pet cut from layered cardstock in front of paper scenery. Best for [pets and greeting card pictures](/create/photo-trend-maker/pop-up-paper-card)." },
-      { "title": "Scrapbook Journal Page", "description": "Your photo taped onto a journal page with washi tape, torn paper, pressed flowers and stickers. Best for [trips, couples and journaling boards](/create/photo-trend-maker/scrapbook-journal)." },
-      { "title": "Mini Doodle Twin", "description": "A real photo with one tiny ink-drawn twin sitting on your shoulder. Best for [selfies, pets and profile pictures](/create/photo-trend-maker/mini-doodle-twin)." },
-      { "title": "Instant Photo Pop-Out", "description": "An instant print held in a hand, with your arm reaching out of the frame into the room. Best for [selfies, pets and eye-catching posts](/create/photo-trend-maker/instant-photo-pop-out)." },
-      { "title": "Photo Sticker Sheet", "description": "Nine die-cut style stickers of the same face in different poses on one sheet. Best for [pets, chat reactions and journal pages](/create/photo-trend-maker/photo-sticker-sheet)." },
-      { "title": "Chibi Character", "description": "You, a couple or a pet as a two-heads-tall cartoon character on a pastel background. Best for [couples, profile pictures and pets](/create/photo-trend-maker/chibi-character)." },
-      { "title": "Color-Pop Sweater Portrait", "description": "A black-and-white portrait where only a chunky knit sweater has color and its sleeves cover your mouth. Best for [profile pictures, holiday cards and pets](/create/photo-trend-maker/color-pop-sweater)." },
-      { "title": "Neon City Game Poster", "description": "A painted loading-screen poster with you as the lead, a neon sunset, palm trees and a sports car. Best for [Stories, friends and pets](/create/photo-trend-maker/neon-city-game-poster)." },
-      { "title": "Wanderlust Postcard Collage", "description": "An instant photo of you in a harbor town beside a handwritten postcard, a map and small souvenirs. Best for [trip posts, gifts and travel boards](/create/photo-trend-maker/wanderlust-postcard)." },
-      { "title": "Caricature Portrait", "description": "A street-artist caricature with a big head, exaggerated features and watercolor shading. Best for [birthday cards, gifts and pets](/create/photo-trend-maker/caricature-portrait)." },
-      { "title": "Tarot Card Portrait", "description": "You as the figure on a hand-inked card with a border, symbols and a short title. Best for [profile pictures, gifts and pets](/create/photo-trend-maker/tarot-card-portrait)." },
-      { "title": "Cinematic Film Stills", "description": "Three stacked movie frames of you in your own setting, from a wide shot to a close-up. Best for [Story covers, profiles and pets](/create/photo-trend-maker/cinematic-film-stills)." },
-      { "title": "Mouse-Drawn Scribble", "description": "A deliberately crude doodle on a white canvas with wobbly outlines and flat colors. Best for [chat replies, jokes and pets](/create/photo-trend-maker/mouse-drawn-scribble)." },
-      { "title": "Underwater Portrait", "description": "A calm close portrait under clear blue water with floating hair, bubbles and rippling sunlight. Best for [profile pictures, Stories and dogs](/create/photo-trend-maker/underwater-portrait)." }
+      {
+        "title": "80s Flashback",
+        "description": "Faded warm film, flash glare, period clothes and an orange date stamp. Best for [casual selfies and group photos](/create/photo-trend-maker/80s-flashback)."
+      },
+      {
+        "title": "70s Slide Portrait",
+        "description": "Sun-faded color, soft grain and a vignette, like an old family slide. Best for [relaxed, outdoor portraits](/create/photo-trend-maker/70s-slide)."
+      },
+      {
+        "title": "Y2K Digital Camera",
+        "description": "Harsh flash, slightly blown highlights and early-2000s outfits. Best for [friends, parties and mirror-style snapshots](/create/photo-trend-maker/y2k-digicam)."
+      },
+      {
+        "title": "Night Out Flash",
+        "description": "Bright on-camera flash against a dim city background. Best for [dressed-up portraits and night-out photos](/create/photo-trend-maker/night-flash)."
+      },
+      {
+        "title": "Photo Booth Strip",
+        "description": "Black-and-white strips with playful poses and heavy contrast. Best for [couples, friends and funny group photos](/create/photo-trend-maker/photo-booth)."
+      },
+      {
+        "title": "Claymation World",
+        "description": "Matte modelling clay with fingerprints and tool marks. Best for [portraits, pets and anything with a clear outline](/create/photo-trend-maker/claymation)."
+      },
+      {
+        "title": "Felt Miniature",
+        "description": "Needle-felted wool figures in a small diorama. Best for [pets, couples and cozy scenes](/create/photo-trend-maker/felt-miniature)."
+      },
+      {
+        "title": "Bobblehead",
+        "description": "A plastic figure with an oversized head on a black base. Best for [selfies and gifts](/create/photo-trend-maker/bobblehead)."
+      },
+      {
+        "title": "3D Toy Avatar",
+        "description": "A glossy designer-toy head with sunglasses against a blue sky. Best for [profile pictures](/create/photo-trend-maker/toy-avatar)."
+      },
+      {
+        "title": "16-bit Arcade Fighter",
+        "description": "A pixel-art fighter on a side-view stage with a health bar. Best for [gamers and humorous posts](/create/photo-trend-maker/arcade-16bit)."
+      },
+      {
+        "title": "Blueprint Poster",
+        "description": "White technical lines on cobalt blue with detail views. Best for [a single clear subject such as a pet or a person](/create/photo-trend-maker/blueprint-poster)."
+      },
+      {
+        "title": "Fantasy Newspaper",
+        "description": "An engraved portrait on a vintage front page with headlines. Best for [birthday jokes and invitations](/create/photo-trend-maker/fantasy-newspaper)."
+      },
+      {
+        "title": "Marble Statue",
+        "description": "A neoclassical figure carved in white marble in a museum hall. Best for [dramatic portraits and pets](/create/photo-trend-maker/marble-statue)."
+      },
+      {
+        "title": "Halloween Costume Portrait",
+        "description": "A generic witch, vampire, skeleton or scarecrow costume among carved pumpkins and fog. Best for [pets and playful portraits](/create/photo-trend-maker/halloween-portrait)."
+      },
+      {
+        "title": "Thanksgiving Harvest Portrait",
+        "description": "A hand-painted autumn table with candles, pumpkins and knitwear. Best for [couples, friends and thank-you pictures](/create/photo-trend-maker/thanksgiving-harvest)."
+      },
+      {
+        "title": "Christmas Card Portrait",
+        "description": "A warm living room with a tree, lights and a fireplace. Best for [couples, friends and pets on a holiday card](/create/photo-trend-maker/christmas-card)."
+      },
+      {
+        "title": "Vintage Christmas Snapshot",
+        "description": "A flash-lit Christmas morning from the late 1970s or early 1980s, with a tinsel tree and wrapping paper. Best for [relaxed selfies, couples and throwback posts](/create/photo-trend-maker/vintage-christmas)."
+      },
+      {
+        "title": "Snow Globe",
+        "description": "A small figure of you or your pet inside a glass globe with drifting snow and a tiny village. Best for [pets and clear portraits](/create/photo-trend-maker/snow-globe)."
+      },
+      {
+        "title": "Snow Triptych",
+        "description": "Three stacked frames of the same face in falling snow: an eye close-up, an umbrella shot and a portrait. Best for [winter posts, Stories and Pinterest boards](/create/photo-trend-maker/snow-triptych)."
+      },
+      {
+        "title": "New Year's Eve Party Flash",
+        "description": "Black and gold party clothes, confetti, sparklers and a mirror ball under bright flash. Best for [selfies, couples and party posts](/create/photo-trend-maker/new-years-eve-party)."
+      },
+      {
+        "title": "Collectible Figure Box",
+        "description": "A plastic figure of you in a blister pack on a printed card, with two or three accessories. Best for [gifts, pets and job jokes](/create/photo-trend-maker/collectible-figure-box)."
+      },
+      {
+        "title": "Pop-up Paper Card",
+        "description": "A half-open card with you or your pet cut from layered cardstock in front of paper scenery. Best for [pets and greeting card pictures](/create/photo-trend-maker/pop-up-paper-card)."
+      },
+      {
+        "title": "Scrapbook Journal Page",
+        "description": "Your photo taped onto a journal page with washi tape, torn paper, pressed flowers and stickers. Best for [trips, couples and journaling boards](/create/photo-trend-maker/scrapbook-journal)."
+      },
+      {
+        "title": "Mini Doodle Twin",
+        "description": "A real photo with one tiny ink-drawn twin sitting on your shoulder. Best for [selfies, pets and profile pictures](/create/photo-trend-maker/mini-doodle-twin)."
+      },
+      {
+        "title": "Instant Photo Pop-Out",
+        "description": "An instant print held in a hand, with your arm reaching out of the frame into the room. Best for [selfies, pets and eye-catching posts](/create/photo-trend-maker/instant-photo-pop-out)."
+      },
+      {
+        "title": "Photo Sticker Sheet",
+        "description": "Nine die-cut style stickers of the same face in different poses on one sheet. Best for [pets, chat reactions and journal pages](/create/photo-trend-maker/photo-sticker-sheet)."
+      },
+      {
+        "title": "Chibi Character",
+        "description": "You, a couple or a pet as a two-heads-tall cartoon character on a pastel background. Best for [couples, profile pictures and pets](/create/photo-trend-maker/chibi-character)."
+      },
+      {
+        "title": "Color-Pop Sweater Portrait",
+        "description": "A black-and-white portrait where only a chunky knit sweater has color and its sleeves cover your mouth. Best for [profile pictures, holiday cards and pets](/create/photo-trend-maker/color-pop-sweater)."
+      },
+      {
+        "title": "Neon City Game Poster",
+        "description": "A painted loading-screen poster with you as the lead, a neon sunset, palm trees and a sports car. Best for [Stories, friends and pets](/create/photo-trend-maker/neon-city-game-poster)."
+      },
+      {
+        "title": "Wanderlust Postcard Collage",
+        "description": "An instant photo of you in a harbor town beside a handwritten postcard, a map and small souvenirs. Best for [trip posts, gifts and travel boards](/create/photo-trend-maker/wanderlust-postcard)."
+      },
+      {
+        "title": "Caricature Portrait",
+        "description": "A street-artist caricature with a big head, exaggerated features and watercolor shading. Best for [birthday cards, gifts and pets](/create/photo-trend-maker/caricature-portrait)."
+      },
+      {
+        "title": "Tarot Card Portrait",
+        "description": "You as the figure on a hand-inked card with a border, symbols and a short title. Best for [profile pictures, gifts and pets](/create/photo-trend-maker/tarot-card-portrait)."
+      },
+      {
+        "title": "Cinematic Film Stills",
+        "description": "Three stacked movie frames of you in your own setting, from a wide shot to a close-up. Best for [Story covers, profiles and pets](/create/photo-trend-maker/cinematic-film-stills)."
+      },
+      {
+        "title": "Mouse-Drawn Scribble",
+        "description": "A deliberately crude doodle on a white canvas with wobbly outlines and flat colors. Best for [chat replies, jokes and pets](/create/photo-trend-maker/mouse-drawn-scribble)."
+      },
+      {
+        "title": "Underwater Portrait",
+        "description": "A calm close portrait under clear blue water with floating hair, bubbles and rippling sunlight. Best for [profile pictures, Stories and dogs](/create/photo-trend-maker/underwater-portrait)."
+      },
+      {
+        "title": "Vintage Valentine Card",
+        "description": "You, a couple or a pet as softly painted characters on a mid-century card with a lace border, hearts and a ribbon. Best for [couples, pets and Valentine messages](/create/photo-trend-maker/vintage-valentine-card)."
+      },
+      {
+        "title": "Red Valentine Photoshoot",
+        "description": "A monochrome red studio portrait with red clothes, a red backdrop, roses and soft light. Best for [couples, friends and bold profile pictures](/create/photo-trend-maker/red-valentine-photoshoot)."
+      },
+      {
+        "title": "Heart Bokeh Portrait",
+        "description": "A warm golden-hour portrait, backlit, with glowing heart-shaped lights in the background. Best for [couples outdoors, soft portraits and pets](/create/photo-trend-maker/heart-bokeh-portrait)."
+      }
     ]
   },
   "checklist": {

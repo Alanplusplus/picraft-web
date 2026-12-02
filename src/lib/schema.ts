@@ -59,8 +59,8 @@ export function articleLd(article: {
   };
 }
 
-/** A free tool that runs in the browser. It deliberately has no `offers` or ratings: PiCraft has no paid plan and no reviews to report. */
-export function webApplicationLd(tool: { name: string; description: string; path: string }): JsonObject {
+/** A free tool on a page of its own (in the browser, or on our servers with a daily limit). It deliberately has no `offers`, ratings or reviews: there is nothing to report there. */
+export function webApplicationLd(tool: { name: string; description: string; path: string; published?: string; updated?: string }): JsonObject {
   return {
     "@context": "https://schema.org",
     "@type": "WebApplication",
@@ -71,6 +71,8 @@ export function webApplicationLd(tool: { name: string; description: string; path
     operatingSystem: "Any",
     browserRequirements: "Requires JavaScript",
     isAccessibleForFree: true,
+    ...(tool.published ? { datePublished: tool.published } : {}),
+    ...(tool.updated ? { dateModified: tool.updated } : {}),
     publisher: { "@type": "Organization", name: SITE_NAME, url: absoluteUrl("/") },
   };
 }

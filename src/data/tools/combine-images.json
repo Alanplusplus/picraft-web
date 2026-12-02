@@ -1,0 +1,95 @@
+{
+  "kind": "browser",
+  "engine": "combine",
+  "title": "Combine Images: Merge Photos Side by Side or in a Grid",
+  "h1": "Combine images",
+  "description": "Combine two to nine pictures into one: side by side, stacked or in a grid, with the gap and background you choose. Free, no sign-up, no upload.",
+  "summary": "Combine images is a free tool that merges two to nine photos into one picture, side by side, stacked or in a grid. It runs in your browser, so your photos are never uploaded, and it has no sign-up, no watermark and no limit.",
+  "prompt": "Drop in two or more pictures to combine",
+  "related": [
+    "image-upscaler",
+    "remove-background",
+    "photo-enhancer"
+  ],
+  "published": "2026-12-01",
+  "updated": "2026-12-01",
+  "order": 6,
+  "featuredMakers": [
+    "photo-trend-maker",
+    "youtube-thumbnail-maker",
+    "real-estate-listing-photo",
+    "amazon-product-photo"
+  ],
+  "sections": [
+    {
+      "heading": "How to combine images",
+      "ordered": true,
+      "items": [
+        "Drop two or more JPG, PNG or WebP pictures of up to 12 MB each into the box above, or click it to choose them. You can add up to 9, all at once or one by one.",
+        "Use the arrows under each thumbnail to change the order, and Remove to take one out.",
+        "Choose a layout: Side by side, Stacked or Grid. Set the gap between pictures and the background.",
+        "Check the preview, then download the combined picture as a PNG or a JPG."
+      ]
+    },
+    {
+      "heading": "The three layouts",
+      "items": [
+        "Side by side puts the pictures in one row, in the order you set. Every picture is scaled to the height of the shortest one, so they line up.",
+        "Stacked puts them in one column, scaled to the width of the narrowest one.",
+        "Grid arranges them in rows and columns. The number of columns is picked for you, or you can choose 2, 3 or 4. A picture can be cropped to fill its cell or fitted inside it, and a last row with fewer pictures is centered."
+      ]
+    },
+    {
+      "heading": "Gap and background",
+      "paragraphs": [
+        "The gap is the space between pictures, from none to 20 percent of the picture size. The background shows through that gap and around pictures that are fitted inside their cell: white, black, any color you pick, or transparent. A transparent background needs a PNG, because a JPG cannot hold transparency, so a JPG is filled with white."
+      ]
+    },
+    {
+      "heading": "Tips for a clean result",
+      "items": [
+        "Use pictures with the same shape. Side by side works best when all of them are landscape or all portrait; in a grid, Crop to fill gives a tidy block, while Fit inside keeps every edge of every picture.",
+        "To compare two versions, such as before and after or an edited photo next to the original, put them side by side with a small gap.",
+        "The result is built at the size of the smallest picture, so nothing is enlarged and nothing turns blurry. If one picture is much smaller than the rest, the others are scaled down to match it, so replace or crop that one first for a sharper result."
+      ]
+    },
+    {
+      "heading": "Size limits and file formats",
+      "paragraphs": [
+        "The combined picture is made at the size of the smallest picture in the set, and it is shrunk if it would be more than 4096 px on its longest side or more than 16 megapixels, which is the most a browser can reliably draw. If you need a larger file, run the result through the [image upscaler](/tools/image-upscaler). The [image size checker](/tools/image-size-checker) tells you whether the final file meets a platform's size and format rules."
+      ]
+    },
+    {
+      "heading": "Privacy",
+      "paragraphs": [
+        "Your pictures stay on your device. They are put together on a canvas by your browser, nothing is sent to our servers, and there is no limit on how many you make. Only use pictures you own or may use."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is the combine images tool free?",
+      "a": "Yes. It is free, needs no account, adds no watermark and has no daily limit, because it runs in your browser and costs us nothing per picture. You can combine up to 9 pictures and download the result as a PNG or a JPG."
+    },
+    {
+      "q": "How do I merge two photos into one?",
+      "a": "Drop both photos into the box, choose Side by side to put them in a row or Stacked to put one above the other, then download the result. Use the arrows under each thumbnail to swap their order."
+    },
+    {
+      "q": "Are my pictures uploaded?",
+      "a": "No. The pictures are read and put together by your browser, and nothing is sent to our servers."
+    },
+    {
+      "q": "How many pictures can I combine?",
+      "a": "Up to 9 at once, in a row, a column or a grid. Each can be a JPG, PNG or WebP of up to 12 MB."
+    },
+    {
+      "q": "Can I combine pictures of different sizes?",
+      "a": "Yes. Side by side matches their heights, Stacked matches their widths, and a Grid gives every picture a cell the size of the smallest one, either cropping each to fill it or fitting it inside. The result is never enlarged."
+    },
+    {
+      "q": "Can I keep a transparent background?",
+      "a": "Yes. Choose Transparent as the background and download a PNG. The gaps and any empty space stay transparent. A JPG cannot hold transparency, so it is filled with white."
+    }
+  ]
+}

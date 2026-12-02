@@ -14,13 +14,13 @@ import { breadcrumbLd, faqLd, webApplicationLd, type Crumb } from "@/lib/schema"
 import { pageMetadata } from "@/lib/seo";
 import { formatDate } from "@/lib/site";
 import { presetRules, presetTargetLabel } from "@/lib/size-presets";
-import { getTool, isToolIndexable, logToolIndexability, toolPath, toolSources } from "@/lib/tools";
+import { getCheckerTool, isToolIndexable, logToolIndexability, toolPath, toolSources } from "@/lib/tools";
 
 const SLUG = "image-size-checker";
 const H2 = "text-2xl font-bold tracking-tight text-ink-950 sm:text-3xl";
 
 export function generateMetadata() {
-  const tool = getTool(SLUG);
+  const tool = getCheckerTool(SLUG);
   if (!tool) return {};
   return pageMetadata({
     absoluteTitle: tool.title,
@@ -31,7 +31,7 @@ export function generateMetadata() {
 }
 
 export default function ImageSizeCheckerPage() {
-  const tool = getTool(SLUG);
+  const tool = getCheckerTool(SLUG);
   if (!tool) notFound();
   logToolIndexability();
   validateInternalLinks();
@@ -59,7 +59,7 @@ export default function ImageSizeCheckerPage() {
       <JsonLd
         data={[
           breadcrumbLd(crumbs),
-          webApplicationLd({ name: `PiCraft ${tool.h1}`, description: tool.description, path }),
+          webApplicationLd({ name: `PiCraft ${tool.h1}`, description: tool.description, path, published: tool.published, updated: tool.updated }),
           faqLd(tool.faq),
         ]}
       />

@@ -5,42 +5,25 @@ import { useEffect, useRef, useState } from "react";
 
 import { api } from "@/lib/api-client";
 import { trackEvent } from "@/lib/analytics";
+import { usePacks } from "@/lib/checkout";
 import { EDITS, type EditOp, primaryImage, whyNot } from "@/lib/edits";
+import { pollTask } from "@/lib/poll-task";
+import { TOOL_ALLOWANCE } from "@/lib/pricing";
 import type { TaskView } from "@/lib/types";
 
-import { CreditsDialog, type PendingTask } from "./credits-dialog";
 import { ImageEditor } from "./image-editor";
 import { useSession } from "./session-provider";
 
-const POLL_INTERVAL_MS = 2000;
-const POLL_TIMEOUT_MS = 6 * 60 * 1000;
-
-const OPS: EditOp[] = ["upscale2", "upscale4", "cutout"];
-
-function creditsLabel(count: number): string {
-  return `${count} ${count === 1 ? "credit" : "credits"}`;
-}
-
-/** Waits for an edit to finish: the finished task, or the reason it did not. */
-async function pollTask(taskId: string, stopped: () => boolean): Promise<{ task: TaskView } | { error: string }> {
-  const deadline = Date.now() + POLL_TIMEOUT_MS;
-  while (!stopped() && Date.now() < deadline) {
-    await new Promise((resolve) => setTimeout(resolve, POLL_INTERVAL_MS));
-    const res = await api.task(taskId);
-    if (res.code !== 200 || !res.data) continue;
-    if (res.data.status === "done") return { task: res.data };
-    if (res.data.status === "failed") return { error: res.data.error ?? "That didn't work. Please try again." };
-  }
-  return { error: "This is taking longer than usual. The result will appear in My files when it's ready." };
-}
+const OPS: EditOp[] = ["enhance", "upscale2", "upscale4", "cutout"];
 
 const button =
   "inline-flex items-center gap-1.5 rounded-lg border border-ink-300 bg-white px-3 py-1.5 text-sm font-medium text-ink-900 shadow-sm transition hover:border-ink-400 hover:bg-ink-50 disabled:cursor-not-allowed disabled:opacity-50 disabled:hover:border-ink-300 disabled:hover:bg-white";
 
 /**
- * What can be done with a finished picture: edit it with AI (image to image), enlarge it, cut the subject out, or open
- * the free editor. Enlarging and cutting out run on the server and come back as a new design of their own, which is
- * handed to `onResult` and also appears in My files; the free editor never leaves the browser.
+ * What can be done with a finished picture: enhance it, enlarge it, cut the subject out, or open the free editor. The
+ * first three run on the server, cost no credits and use one of the day's allowance (a small one for everybody, a larger
+ * one once the account has bought credits or a plan); each comes back as a new design of its own, which is handed to
+ * `onResult` and also appears in My files. The free editor never leaves the browser and has no limit.
  */
 export function ImageActions({
   task,
@@ -49,16 +32,15 @@ export function ImageActions({
   onBusyChange,
 }: {
   task: TaskView;
-  source: "generator" | "history";
+  source: "generator" | "history" | "tool";
   onResult: (task: TaskView) => void;
   onBusyChange: (busy: boolean) => void;
 }) {
   const { account, ready, setAccount, refresh } = useSession();
+  const { enabled: canBuy } = usePacks();
   const [job, setJob] = useState<{ op: EditOp; phase: "submitting" | "processing" } | null>(null);
   const [elapsed, setElapsed] = useState(0);
   const [error, setError] = useState<string | null>(null);
-  // The edit that waits for credits, while the window that sells them is open.
-  const [payOp, setPayOp] = useState<EditOp | null>(null);
   const [editing, setEditing] = useState(false);
   const cancelled = useRef(false);
 
@@ -81,21 +63,24 @@ export function ImageActions({
   if (!picture) return null;
   const file = picture;
 
+  const quota = account?.tools;
+  const usedUp = quota !== undefined && quota.remaining <= 0;
+
   async function run(op: EditOp) {
     setError(null);
     setElapsed(0);
     setJob({ op, phase: "submitting" });
     onBusyChange(true);
     const params = { op, scene: task.scene, source };
-    trackEvent("edit_submit", { ...params, cost: EDITS[op].cost });
+    trackEvent("edit_submit", params);
 
     const res = await api.processTask(task.task_id, op, file.id);
     if (res.code !== 200 || !res.data) {
       setJob(null);
       onBusyChange(false);
       setError(res.message);
-      trackEvent("edit_fail", { ...params, reason: res.code === 402 ? "no_credits" : "rejected" });
-      if (res.code === 402) await refresh();
+      trackEvent("edit_fail", { ...params, reason: res.code === 429 ? "quota" : "rejected" });
+      if (res.code === 429) await refresh();
       return;
     }
     setAccount(res.data.account);
@@ -108,57 +93,46 @@ export function ImageActions({
     if (!("task" in outcome)) {
       setError(outcome.error);
       trackEvent("edit_fail", { ...params, reason: "failed" });
-      await refresh();
+      await refresh(); // a failed edit does not count toward the allowance
       return;
     }
     trackEvent("edit_success", params);
     onResult(outcome.task);
   }
 
-  function choose(op: EditOp) {
-    if (account && account.credits < EDITS[op].cost) {
-      setPayOp(op);
-      trackEvent("edit_needs_credits", { op, scene: task.scene, source });
-      return;
-    }
-    void run(op);
-  }
-
-  const shownOp = payOp ?? "cutout";
-  const pending: PendingTask = {
-    title: EDITS[shownOp].doing,
-    image: task.preview_url,
-    details: [`${file.width}×${file.height} px`],
-    downloads: [EDITS[shownOp].result],
-    cost: EDITS[shownOp].cost,
-    action: EDITS[shownOp].label,
-  };
   const busy = job !== null;
 
   return (
     <div className="rounded-xl border border-ink-200 bg-ink-50/70 p-3">
-      <p className="text-xs font-semibold uppercase tracking-[0.1em] text-ink-500">Edit this image</p>
+      <div className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-0.5">
+        <p className="text-xs font-semibold uppercase tracking-[0.1em] text-ink-500">Edit this image</p>
+        {quota && (
+          <p className={`text-xs ${usedUp ? "font-medium text-brand-700" : "text-ink-500"}`}>
+            {quota.remaining} of {quota.limit} {quota.buyer ? "" : "free "}edits left today
+            {!quota.buyer && canBuy && (
+              <>
+                {" · "}
+                <Link href="/pricing" className="underline underline-offset-2 hover:text-ink-900">
+                  {TOOL_ALLOWANCE.buyer} a day with credits or a plan
+                </Link>
+              </>
+            )}
+          </p>
+        )}
+      </div>
       <div className="mt-2 flex flex-wrap gap-2">
-        <Link
-          href={`/image-to-image?from=${encodeURIComponent(task.task_id)}&file=${encodeURIComponent(file.id)}`}
-          onClick={() => trackEvent("edit_with_ai", { scene: task.scene, source })}
-          className={button}
-        >
-          Edit with AI
-        </Link>
         {OPS.map((op) => {
-          const reason = whyNot(op, file);
+          const reason = whyNot(op, file) ?? (usedUp ? "You have used today's edits. They come back within 24 hours." : null);
           return (
             <button
               key={op}
               type="button"
               disabled={!ready || busy || reason !== null}
-              title={reason ?? undefined}
-              onClick={() => choose(op)}
+              title={reason ?? EDITS[op].hint}
+              onClick={() => void run(op)}
               className={button}
             >
               {EDITS[op].label}
-              <span className="text-xs font-normal text-ink-500">{creditsLabel(EDITS[op].cost)}</span>
             </button>
           );
         })}
@@ -198,17 +172,6 @@ export function ImageActions({
           onClose={() => setEditing(false)}
         />
       )}
-      <CreditsDialog
-        open={payOp !== null}
-        onClose={() => setPayOp(null)}
-        source={`edit_${source}`}
-        task={pending}
-        enough={account !== null && account.credits >= EDITS[shownOp].cost}
-        onCreate={() => {
-          setPayOp(null);
-          void run(shownOp);
-        }}
-      />
     </div>
   );
 }

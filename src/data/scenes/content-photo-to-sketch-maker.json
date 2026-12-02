@@ -1,0 +1,135 @@
+{
+  "updated": "2026-12-02",
+  "overview": {
+    "heading": "How the Photo to Sketch Maker works",
+    "paragraphs": [
+      "You upload one photo, choose one of five drawing styles and pick a size. PiCraft sends the photo and a written description of the drawing to an AI image model, which redraws the whole picture on paper with hatching, smudged shading or ink lines instead of photographic detail. The instructions also tell the model to keep the composition, the pose and the proportions, and to keep faces and pets recognizable.",
+      "The difference from a photo filter matters for the result. A filter keeps every pixel's detail and only changes its tone, so a busy photo becomes a busy sketch. An AI drawing decides what to leave out, so a cluttered background can become a few loose lines and the face gets the most careful work. It can also drift from the photo in small ways, such as the number of buttons or the shape of a window, so compare the two before you share it.",
+      "The size is chosen before the drawing is made. A 3:4 portrait is composed for a tall frame, a square for a profile picture and a 4:3 landscape for a street or a view, so the subject is not cut off the way it can be when you crop afterwards. Each drawing costs one credit and gives one JPG."
+    ]
+  },
+  "whatYouGet": [
+    {
+      "title": "A finished JPG at the exact size",
+      "description": "1080×1440 for a 3:4 portrait, 1080×1080 for a square or 1440×1080 for a 4:3 landscape. The drawing is made for that shape first and then cut to the exact pixel size."
+    },
+    {
+      "title": "Five drawing styles",
+      "description": "Pencil sketch, charcoal drawing, ink line art, colored pencil drawing and pen and watercolor wash. Each one changes the paper, the line and the tone of the whole picture, not just a color tint."
+    },
+    {
+      "title": "A subject that stays recognizable",
+      "description": "The instructions ask the AI to keep the face shape, features, hairstyle, expression and age of a person, the markings of a pet and the main shapes of a building or a landscape."
+    },
+    {
+      "title": "No prompt to write",
+      "description": "Upload, choose and download. The wording behind each style is already written, so you never have to describe hatching, paper or pencil strokes yourself."
+    },
+    {
+      "title": "A drawing, not a filter",
+      "description": "The picture is redrawn by an AI image model, so it simplifies the way a hand drawing does. For a plain photo edit with no AI redrawing, such as a cutout or an enlargement, use the free [remove background](/tools/remove-background) or [image upscaler](/tools/image-upscaler) tools."
+    }
+  ],
+  "useCases": [
+    {
+      "title": "Gifts and cards",
+      "description": "A pencil sketch of a couple, a house or a pet makes a personal card or a small framed print. The 3:4 portrait fits a standard portrait frame and prints cleanly at small sizes."
+    },
+    {
+      "title": "Profile pictures and avatars",
+      "description": "Choose the square size and the ink line art or the colored pencil style for a profile picture that does not look like every other photo avatar."
+    },
+    {
+      "title": "Pet portraits",
+      "description": "A charcoal or colored pencil drawing of a dog or a cat suits a memorial card, a birthday message or a mug design. Choose a photo where the pet's face fills a good part of the frame."
+    },
+    {
+      "title": "Travel and street sketches",
+      "description": "The pen and watercolor wash style in the 4:3 landscape size turns a photo of a street, a harbor or a view into something that looks like a page from a travel sketchbook."
+    },
+    {
+      "title": "Wedding, anniversary and house-warming art",
+      "description": "A line drawing of the venue, the first home or a couple's photo works as a keepsake, an invitation header or a thank-you card. For the card itself, try the [wedding invitation maker](/create/wedding-invitation-maker)."
+    },
+    {
+      "title": "Reference for your own drawing",
+      "description": "A simple ink line drawing shows the main shapes of a photo, which some artists use as a starting point to trace or study before they draw by hand."
+    }
+  ],
+  "tips": [
+    {
+      "title": "Start with a sharp, evenly lit photo",
+      "description": "Window light and daylight work best. Blurry, very dark or heavily filtered photos give the AI little to follow, and the drawing drifts further from the original."
+    },
+    {
+      "title": "Make the subject large and clear",
+      "description": "A face or a pet that fills a good part of the frame keeps its likeness. A small figure in a wide scene gets only a few lines, so crop the photo first if the subject is small."
+    },
+    {
+      "title": "Match the style to the photo",
+      "description": "Pencil sketch and charcoal suit portraits and pets. Ink line art suits buildings, streets and anything with strong outlines. Colored pencil suits warm, soft subjects. Pen and watercolor wash suits scenery."
+    },
+    {
+      "title": "Choose the size first",
+      "description": "The size changes how the drawing is composed. Pick 3:4, 1:1 or 4:3 before you create instead of cropping a finished drawing, which can cut off hands, ears or the top of a building."
+    },
+    {
+      "title": "Try one photo in two styles",
+      "description": "Every generation is new, so running the same photo through two different styles is the fastest way to find the one that suits the person, the pet or the place."
+    },
+    {
+      "title": "Use ink line art for print and tracing",
+      "description": "Black lines on white paper copy cleanly on a home printer and leave room for hand coloring. Pencil and charcoal drawings have soft grey areas that look best on screen or on good paper."
+    },
+    {
+      "title": "Simplify a busy photo before you upload",
+      "description": "Crowds, patterned walls and cluttered shelves turn into noisy lines. A plain background gives the drawing a calmer, more finished look."
+    }
+  ],
+  "styleGuide": {
+    "heading": "Choosing a drawing style",
+    "intro": "Each style changes the paper, the kind of line and how the shadows are built. Use this as a quick guide to which one fits your photo and where you plan to use it.",
+    "items": [
+      {
+        "title": "Pencil sketch",
+        "description": "Grey graphite hatching on off-white paper with soft shading and a few loose guide lines. The classic choice for portraits, couples and pets."
+      },
+      {
+        "title": "Charcoal drawing",
+        "description": "Deep soft blacks, smudged mid-tones and bright highlights on toned paper. It makes the most dramatic picture, and suits faces with strong light and shadow."
+      },
+      {
+        "title": "Ink line art",
+        "description": "Clean black outlines of even weight, with no grey fill. Best for buildings, streets, pets with clear shapes and anything you want to print or color in by hand."
+      },
+      {
+        "title": "Colored pencil drawing",
+        "description": "Visible pencil strokes, layered soft color and bare cream paper at the edges. A warm, gentle look for portraits, flowers and pets."
+      },
+      {
+        "title": "Pen and watercolor wash",
+        "description": "Loose ink lines with light watercolor that does not quite reach the outlines. The most travel-journal style, and the one that works best for landscapes and street scenes."
+      }
+    ]
+  },
+  "checklist": {
+    "heading": "Before you post, print or give it away",
+    "items": [
+      "Compare the drawing with your photo. If a face, a hairstyle or a pet's markings changed in a way you do not like, generate again.",
+      "Zoom in on eyes, hands and small details such as jewelry, buttons and windows. These are the places where an AI drawing most often goes wrong.",
+      "Check that the drawing contains no text, a signature or a frame you did not ask for, and crop it out if it does.",
+      "Check that the size matches where you will use it: 3:4 for portraits and prints, 1:1 for profile pictures and 4:3 for landscapes.",
+      "For a print, work out the size you need first. A 1080×1440 px file is about 3.6 × 4.8 inches at 300 dpi, so enlarge it before printing anything bigger.",
+      "Look at the background of the original for personal details such as house numbers or license plates before you share a drawing of your home.",
+      "Get permission from anyone who can be recognized in the drawing before you publish it."
+    ]
+  },
+  "limits": [
+    "AI likeness is never exact. Fine details such as freckles, jewelry, teeth and the pattern of a pet's coat can change, and groups of people drift more than a single face does.",
+    "The result is a flat JPG on paper, not layers or a transparent PNG. To change something, pick the style and size again and generate a new drawing.",
+    "Simple styles such as ink line art drop a lot of detail by design, so a face can look more different from the photo than it does in a shaded pencil drawing.",
+    "Hands, fingers, small text and signs can come out wrong or blurred, and the maker adds no text of its own, so lettering in the photo may not carry over.",
+    "Crowded scenes and tiny subjects give weaker results than a close portrait or a single building, so crop first if the subject is small.",
+    "The size is fixed before the drawing is made. Switching from portrait to landscape means generating a new drawing, which uses another credit."
+  ]
+}

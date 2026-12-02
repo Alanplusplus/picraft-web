@@ -1,0 +1,85 @@
+{
+  "items": [
+    {
+      "url": "/examples/hairstyle-try-on-maker_bob_cut_A_keep_1796200000000.webp",
+      "before": "/examples/photo-trend-maker_before_A_1791953427614.webp",
+      "alt": "Chin-length bob cut on a smiling woman, with her own auburn color, green t-shirt and the same face",
+      "width": 1000,
+      "height": 1333,
+      "approved": true,
+      "beforeAlt": "Original photo: a woman with wavy auburn hair taking a smiling selfie by a window"
+    },
+    {
+      "url": "/examples/hairstyle-try-on-maker_long_braid_A_keep_1796200000000.webp",
+      "before": "/examples/photo-trend-maker_before_A_1791953427614.webp",
+      "alt": "One long loose braid over the shoulder of a smiling woman in a green t-shirt, with her own auburn color",
+      "width": 1000,
+      "height": 1333,
+      "approved": true,
+      "beforeAlt": "Original photo: a woman with wavy auburn hair taking a smiling selfie by a window"
+    },
+    {
+      "url": "/examples/hairstyle-try-on-maker_taper_fade_B_keep_1796200000000.webp",
+      "before": "/examples/photo-trend-maker_before_B_1791953427614.webp",
+      "alt": "Taper fade with a textured top on a laughing bearded man in a grey hoodie in a sunny park",
+      "width": 1000,
+      "height": 1333,
+      "approved": true,
+      "beforeAlt": "Original photo: a bearded man in a grey hoodie laughing in a sunny park"
+    },
+    {
+      "url": "/examples/hairstyle-try-on-maker_beach_waves_E_keep_1796200000000.webp",
+      "before": "/examples/photo-trend-maker_before_E_1791953427614.webp",
+      "alt": "Loose shoulder-length beach waves on a silver-haired woman in round glasses at a kitchen table",
+      "width": 1000,
+      "height": 1333,
+      "approved": true,
+      "beforeAlt": "Original photo: a silver-haired woman in round glasses smiling at a kitchen table"
+    },
+    {
+      "url": "/examples/hairstyle-try-on-maker_wolf_cut_G_keep_1796200000000.webp",
+      "before": "/examples/hairstyle-try-on-maker_before_G_1796000000000.webp",
+      "alt": "Shaggy wolf cut with choppy layers on a woman with dark hair in a cream sweater",
+      "width": 1000,
+      "height": 1333,
+      "approved": true,
+      "beforeAlt": "Original photo: a woman with long straight black hair in a cream sweater taking a selfie in a bright hallway"
+    },
+    {
+      "url": "/examples/hairstyle-try-on-maker_bob_cut_G_burgundy_1796200000000.webp",
+      "before": "/examples/hairstyle-try-on-maker_before_G_1796000000000.webp",
+      "alt": "Chin-length bob dyed deep burgundy on a woman in a cream sweater in a bright hallway",
+      "width": 1000,
+      "height": 1333,
+      "approved": true,
+      "beforeAlt": "Original photo: a woman with long straight black hair in a cream sweater taking a selfie in a bright hallway"
+    },
+    {
+      "url": "/examples/hairstyle-try-on-maker_buzz_cut_H_keep_1796200000000.webp",
+      "before": "/examples/hairstyle-try-on-maker_before_H_1796000000000.webp",
+      "alt": "Closely clipped buzz cut on a smiling man with round glasses in a sunny cafe",
+      "width": 1000,
+      "height": 1333,
+      "approved": true,
+      "beforeAlt": "Original photo: a man with short curly dark hair and round glasses smiling in a sunny cafe"
+    },
+    {
+      "url": "/examples/hairstyle-try-on-maker_messy_updo_J_keep_1796200000000.webp",
+      "before": "/examples/hairstyle-try-on-maker_before_J_1796000000000.webp",
+      "alt": "Soft messy updo with loose curls falling around the face of a woman in a mustard sweater",
+      "width": 1000,
+      "height": 1333,
+      "approved": true,
+      "beforeAlt": "Original photo: a woman with voluminous curly dark hair in a mustard sweater in front of a light wall"
+    },
+    {
+      "url": "/examples/hairstyle-try-on-maker_pixie_cut_A_platinum_1796200000000.webp",
+      "before": "/examples/photo-trend-maker_before_A_1791953427614.webp",
+      "alt": "Short pixie cut dyed light platinum blonde on a smiling woman in a green t-shirt",
+      "width": 1000,
+      "height": 1333,
+      "approved": true,
+      "beforeAlt": "Original photo: a woman with wavy auburn hair taking a smiling selfie by a window"
+    }
+  ]
+}

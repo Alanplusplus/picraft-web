@@ -1,0 +1,102 @@
+{
+  "kind": "picture",
+  "title": "Free Image Upscaler: Enlarge Photos 2× or 4× Online",
+  "h1": "AI image upscaler",
+  "description": "Enlarge a JPG, PNG or WebP to 2× or 4× its width and height with AI. Free, no sign-up, no watermark. You get a JPG, plus a lossless PNG up to 12 megapixels.",
+  "summary": "The AI image upscaler is a free tool that enlarges a picture to 2× or 4× its width and height. An AI model redraws the missing detail instead of stretching pixels, so edges stay cleaner than with a normal resize. It needs no sign-up and adds no watermark.",
+  "prompt": "Drop in the picture to enlarge",
+  "ops": [
+    "upscale2",
+    "upscale4"
+  ],
+  "related": [
+    "photo-enhancer",
+    "remove-background",
+    "combine-images"
+  ],
+  "published": "2026-12-01",
+  "updated": "2026-12-01",
+  "order": 2,
+  "featuredMakers": [
+    "t-shirt-design-maker",
+    "sticker-maker",
+    "youtube-thumbnail-maker",
+    "book-cover-maker"
+  ],
+  "sections": [
+    {
+      "heading": "How to enlarge an image",
+      "ordered": true,
+      "items": [
+        "Drop a JPG, PNG or WebP of up to 12 MB into the box above, or click it to choose a file.",
+        "Pick Enlarge 2× or Enlarge 4×. A button is greyed out when the enlarged picture would be too big; hover over it to see why.",
+        "Press the button and wait. A 2× job usually takes under half a minute and a 4× job can take up to a minute.",
+        "Compare the result with your original, then download the JPG or the PNG."
+      ]
+    },
+    {
+      "heading": "2× or 4×: which one to pick",
+      "paragraphs": [
+        "The factor multiplies the width and the height, so the pixel count grows by 4 times at 2× and by 16 times at 4×. A 1200 × 1200 px picture becomes 2400 × 2400 px at 2× and 4800 × 4800 px at 4×. At 300 DPI, 4800 px is 16 inches.",
+        "Pick 2× when the picture only needs to clear a minimum, such as a thumbnail or a banner. Pick 4× for print or for a design that must reach a fixed pixel size, and only when the source is small enough for it. Each step is a separate pass of the model, so 4× takes longer."
+      ]
+    },
+    {
+      "heading": "What upscaling can and cannot do",
+      "paragraphs": [
+        "A model cannot know what a small picture left out. It draws detail that looks right for the kind of picture it sees, which makes edges, hair and textures look cleaner at a larger size. It does not recover the real detail of a photo that was taken at low resolution, and it can change small text, thin lines and faces slightly. Always look at the result at full size before you use it."
+      ],
+      "items": [
+        "It works best on photos and artwork that are soft or small but not damaged.",
+        "If the picture is noisy or full of blocky JPEG compression, run it through the [photo enhancer](/tools/photo-enhancer) first and enlarge the cleaner version.",
+        "A logo or a page of text is better redrawn as a vector file than enlarged."
+      ]
+    },
+    {
+      "heading": "Size limits",
+      "paragraphs": [
+        "The shorter side of the picture must be at least 256 px, and the enlarged copy can be at most 36 megapixels. A 3000 × 2000 px photo is 6 megapixels, so it can be enlarged 2× (24 megapixels) but not 4× (96 megapixels). To use 4×, the original has to be about 2.25 megapixels or less, for example 1500 × 1500 px.",
+        "You get a high-quality JPG. When the result is 12 megapixels or less you also get a lossless PNG. Larger results are offered as a JPG only, because a PNG of that size is very large and slow to make."
+      ]
+    },
+    {
+      "heading": "Where an enlarged picture helps",
+      "paragraphs": [
+        "Many files have a pixel size they must reach. A print-on-demand shirt graphic is asked for at 4500 × 5400 px; the [t-shirt print file guide](/sizes/t-shirt-design-size) explains the placement, and a 2250 × 2700 px design enlarged 2× reaches it. A [YouTube thumbnail](/sizes/youtube-thumbnail-size) should be at least 1280 × 720 px. The [image size checker](/tools/image-size-checker) tells you in a second whether a file meets a spec before and after you enlarge it."
+      ]
+    },
+    {
+      "heading": "Limits, cost and privacy",
+      "paragraphs": [
+        "The upscaler is free and never spends credits. Each visitor gets 5 uses in any 24 hours without signing up, and an account that has bought a credit pack or a plan gets 50 a day; see [pricing](/pricing). A run that fails is not counted.",
+        "Your picture is sent to an image-processing provider to be enlarged, and our copy of the upload is deleted when the job ends. The result stays in My files for a while; the [privacy policy](/privacy) says how long. Only upload pictures you own or may use."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is the image upscaler free?",
+      "a": "Yes. It costs no credits, needs no account and adds no watermark. The limit is the number of uses per day: 5 for everyone, and 50 for accounts that have bought credits or a plan."
+    },
+    {
+      "q": "Does the AI add real detail to my picture?",
+      "a": "It adds plausible detail, not the detail that was in the scene. The result usually looks sharper and cleaner than a normal resize, but a face or a line of small text can differ slightly from the original. Check it at full size before you print or publish it."
+    },
+    {
+      "q": "How much can I enlarge a picture?",
+      "a": "2× or 4× the width and height. The shorter side of the original must be at least 256 px, and the enlarged copy can be at most 36 megapixels, so a large photo may only allow 2× or neither."
+    },
+    {
+      "q": "Why is the 4× button greyed out?",
+      "a": "Because the enlarged picture would be more than 36 megapixels. Hover over the button for the reason. Try 2× instead, or start from a smaller copy of the picture."
+    },
+    {
+      "q": "What is the difference between upscaling and enhancing?",
+      "a": "Upscaling makes the picture larger. The photo enhancer keeps the size and cleans the picture: it sharpens a soft photo and reduces noise and compression damage. For a small, noisy photo, enhance it first and then enlarge it."
+    },
+    {
+      "q": "Do you keep my picture?",
+      "a": "Not the upload. It is deleted as soon as the job has finished, whether it worked or not. The enlarged result stays in your My files for a limited time so you can download it again."
+    }
+  ]
+}

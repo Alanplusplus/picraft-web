@@ -2291,6 +2291,420 @@
           "1000×1500 px JPG"
         ]
       }
+    },
+    {
+      "id": "color-pop-sweater-selfie-before-after",
+      "kind": "beforeafter",
+      "category": "trends",
+      "release": "2026-11-26",
+      "title": "Black-and-white sweater portrait: the AI trend with one chunky red knit, made from a selfie",
+      "description": "A selfie turned into a black-and-white portrait where only a chunky knit sweater has color and its sleeves cover the mouth. Upload one chest-up photo, pick a size and download a JPG. PiCraft picks one saturated sweater color on each run, such as deep red or emerald.",
+      "link": "/create/photo-trend-maker/color-pop-sweater",
+      "beforeafter": {
+        "heading": "Selfie to black-and-white sweater portrait",
+        "scene": "photo-trend-maker",
+        "example": "/examples/photo-trend-maker_color_pop_sweater_0_1795573483000.webp",
+        "chips": [
+          "Pets work too",
+          "9:16, 2:3, 3:4 or 1:1",
+          "1000×1500 px JPG"
+        ]
+      }
+    },
+    {
+      "id": "christmas-card-dog-before-after",
+      "kind": "beforeafter",
+      "category": "trends",
+      "release": "2026-11-27",
+      "title": "Christmas card photo idea: turn your dog photo into a cozy holiday portrait",
+      "description": "A golden retriever photo turned into a Christmas card portrait with a red knit sweater, a decorated tree and a lit fireplace. Upload a photo of your pet, a friend or a couple, pick a size and download a JPG. The look draws no text, so you add your own greeting.",
+      "link": "/create/photo-trend-maker/christmas-card",
+      "beforeafter": {
+        "heading": "Dog photo to Christmas card portrait",
+        "scene": "photo-trend-maker",
+        "example": "/examples/photo-trend-maker_christmas_card_0_1792077141174.webp",
+        "chips": [
+          "Pets welcome",
+          "9:16, 2:3, 3:4 or 1:1",
+          "1000×1500 px JPG"
+        ]
+      }
+    },
+    {
+      "id": "snow-triptych-selfie-before-after",
+      "kind": "beforeafter",
+      "category": "trends",
+      "release": "2026-11-28",
+      "title": "AI snow photo trend: turn one selfie into three stacked frames in falling snow",
+      "description": "One selfie turned into a tall picture of three stacked frames: an eye close-up with snowflakes on the lashes, a shot under a clear umbrella and a calm portrait, in cool white and blue. Upload one photo, pick a size and download a JPG.",
+      "link": "/create/photo-trend-maker/snow-triptych",
+      "beforeafter": {
+        "heading": "Selfie to snow triptych",
+        "scene": "photo-trend-maker",
+        "example": "/examples/photo-trend-maker_snow_triptych_0_1795573483000.webp",
+        "chips": [
+          "3 frames in 1 picture",
+          "9:16, 2:3, 3:4 or 1:1",
+          "1000×1500 px JPG"
+        ]
+      }
+    },
+    {
+      "id": "vintage-christmas-morning-before-after",
+      "kind": "beforeafter",
+      "category": "trends",
+      "release": "2026-11-29",
+      "title": "Vintage Christmas photo idea: turn a selfie into a 1970s Christmas morning snapshot",
+      "description": "A selfie turned into a Christmas morning snapshot from the late 1970s or early 1980s: a wool sweater, a tinsel tree, torn wrapping paper, flash glare and film grain. Upload one photo, pick a size and download a JPG. The look draws no date stamp.",
+      "link": "/create/photo-trend-maker/vintage-christmas",
+      "beforeafter": {
+        "heading": "Selfie to vintage Christmas morning",
+        "scene": "photo-trend-maker",
+        "example": "/examples/photo-trend-maker_vintage_christmas_0_1792077818845.webp",
+        "chips": [
+          "Flash and film grain",
+          "9:16, 2:3, 3:4 or 1:1",
+          "1000×1500 px JPG"
+        ]
+      }
+    },
+    {
+      "id": "snow-globe-dog-before-after",
+      "kind": "beforeafter",
+      "category": "trends",
+      "release": "2026-11-30",
+      "title": "Dog snow globe photo idea: a golden retriever in a red scarf inside a tiny snowy village",
+      "description": "A golden retriever photo turned into a small figure inside a snow globe, with drifting flakes, a snowy cottage, pine trees and warm Christmas lights behind the glass. Upload a photo of your pet or yourself, pick a size and download a JPG.",
+      "link": "/create/photo-trend-maker/snow-globe",
+      "beforeafter": {
+        "heading": "Dog photo to snow globe",
+        "scene": "photo-trend-maker",
+        "example": "/examples/photo-trend-maker_snow_globe_0_1792077818845.webp",
+        "chips": [
+          "Pets work too",
+          "9:16, 2:3, 3:4 or 1:1",
+          "1000×1500 px JPG"
+        ]
+      }
+    },
+    {
+      "id": "winter-photo-looks-from-one-photo",
+      "kind": "collage",
+      "category": "trends",
+      "release": "2026-12-01",
+      "title": "4 winter photo ideas from one photo: snow triptych, color-pop sweater, snow globe, Christmas card",
+      "description": "Four winter photo looks you can make from a single photo: three stacked frames in falling snow, a black-and-white portrait with one chunky sweater, a snow globe and a Christmas card portrait. Upload one photo, pick a look and download a JPG sized for Pinterest, stories or a square post.",
+      "link": "/create/photo-trend-maker",
+      "collage": {
+        "heading": "4 winter photo looks from one photo",
+        "items": [
+          {
+            "scene": "photo-trend-maker",
+            "style": "snow_triptych",
+            "label": "Snow triptych"
+          },
+          {
+            "scene": "photo-trend-maker",
+            "style": "color_pop_sweater",
+            "label": "Color-pop sweater"
+          },
+          {
+            "scene": "photo-trend-maker",
+            "style": "snow_globe",
+            "label": "Snow globe"
+          },
+          {
+            "scene": "photo-trend-maker",
+            "style": "christmas_card",
+            "label": "Christmas card"
+          }
+        ]
+      }
+    },
+    {
+      "id": "new-years-eve-sparkler-before-after",
+      "kind": "beforeafter",
+      "category": "trends",
+      "release": "2026-12-02",
+      "title": "New Year's Eve photo idea: turn a selfie into a gold sequin party portrait with a sparkler",
+      "description": "A selfie turned into a New Year's Eve party portrait in sparkling black and gold, with confetti, a sparkler and bright flash. Upload one photo, pick a size and download a JPG. One or two people work best, and pets can join in party accessories.",
+      "link": "/create/photo-trend-maker/new-years-eve-party",
+      "beforeafter": {
+        "heading": "Selfie to New Year's Eve party portrait",
+        "scene": "photo-trend-maker",
+        "example": "/examples/photo-trend-maker_nye_party_0_1792077818845.webp",
+        "chips": [
+          "Black and gold sparkle",
+          "9:16, 2:3, 3:4 or 1:1",
+          "1000×1500 px JPG"
+        ]
+      }
+    },
+    {
+      "id": "snow-triptych-umbrella-before-after",
+      "kind": "beforeafter",
+      "category": "trends",
+      "release": "2026-12-03",
+      "title": "AI snow portrait: turn a laughing photo into three stacked frames under a clear umbrella",
+      "description": "A laughing portrait turned into three stacked frames in falling snow, with a close-up of the eyes, a shot under a clear umbrella and a calm chest-up portrait. Use a photo with a large, sharp face, pick a size and download a JPG.",
+      "link": "/create/photo-trend-maker/snow-triptych",
+      "beforeafter": {
+        "heading": "Portrait to snow triptych",
+        "scene": "photo-trend-maker",
+        "example": "/examples/photo-trend-maker_snow_triptych_1_1795573483000.webp",
+        "chips": [
+          "One person or one pet",
+          "9:16, 2:3, 3:4 or 1:1",
+          "1000×1500 px JPG"
+        ]
+      }
+    },
+    {
+      "id": "color-pop-sweater-dog-before-after",
+      "kind": "beforeafter",
+      "category": "trends",
+      "release": "2026-12-04",
+      "title": "Dog in a black-and-white sweater portrait: one chunky red knit pulled up like a cowl",
+      "description": "A golden retriever photo turned into a black-and-white portrait with its chin tucked into a chunky red sweater. A dog or a cat wears the sweater like a thick cowl around its neck and chin, while the fur and the eyes stay black and white. Upload a photo, pick a size and download a JPG.",
+      "link": "/create/photo-trend-maker/color-pop-sweater",
+      "beforeafter": {
+        "heading": "Dog photo to sweater portrait",
+        "scene": "photo-trend-maker",
+        "example": "/examples/photo-trend-maker_color_pop_sweater_1_1795573483000.webp",
+        "chips": [
+          "Pets work too",
+          "9:16, 2:3, 3:4 or 1:1",
+          "1000×1500 px JPG"
+        ]
+      }
+    },
+    {
+      "id": "chibi-dog-before-after",
+      "kind": "beforeafter",
+      "category": "trends",
+      "release": "2026-12-05",
+      "title": "Chibi pet idea: turn a dog photo into a round, big-eyed cartoon character",
+      "description": "A golden retriever photo redrawn as a chibi character with a big head, glossy eyes and clean outlines. Upload a photo of a pet, a friend or a couple, pick a size and download a JPG. It works as a profile picture or a chat avatar.",
+      "link": "/create/photo-trend-maker/chibi-character",
+      "beforeafter": {
+        "heading": "Pet photo to chibi character",
+        "scene": "photo-trend-maker",
+        "example": "/examples/photo-trend-maker_chibi_character_1_1795573483000.webp",
+        "chips": [
+          "Profile and chat avatars",
+          "9:16, 2:3, 3:4 or 1:1",
+          "1000×1500 px JPG"
+        ]
+      }
+    },
+    {
+      "id": "underwater-portrait-before-after",
+      "kind": "beforeafter",
+      "category": "trends",
+      "release": "2026-12-06",
+      "title": "Underwater portrait idea: turn a selfie into a calm pool shot with floating hair and bubbles",
+      "description": "A selfie turned into a calm underwater portrait: floating hair, a thin stream of bubbles and sunlight rippling across the face in a clear blue pool. Upload one photo of yourself, a friend or a dog, pick a size and download a JPG.",
+      "link": "/create/photo-trend-maker/underwater-portrait",
+      "beforeafter": {
+        "heading": "Selfie to underwater portrait",
+        "scene": "photo-trend-maker",
+        "example": "/examples/photo-trend-maker_underwater_portrait_0_1795577300000.webp",
+        "chips": [
+          "Dogs work too",
+          "9:16, 2:3, 3:4 or 1:1",
+          "JPG in four sizes"
+        ]
+      }
+    },
+    {
+      "id": "caricature-portrait-before-after",
+      "kind": "beforeafter",
+      "category": "trends",
+      "release": "2026-12-07",
+      "title": "Caricature portrait idea: turn a smiling photo into a street-artist drawing in ink and watercolor",
+      "description": "A smiling selfie drawn as a street-artist caricature: ink lines, watercolor-marker shading, a big head and the features that define you pushed further. Upload one photo of yourself, a couple or a pet, pick a size and download a JPG.",
+      "link": "/create/photo-trend-maker/caricature-portrait",
+      "beforeafter": {
+        "heading": "Selfie to caricature portrait",
+        "scene": "photo-trend-maker",
+        "example": "/examples/photo-trend-maker_street_caricature_1_1795577300000.webp",
+        "chips": [
+          "Pets work too",
+          "9:16, 2:3, 3:4 or 1:1",
+          "JPG in four sizes"
+        ]
+      }
+    },
+    {
+      "id": "photo-booth-couple-before-after",
+      "kind": "beforeafter",
+      "category": "trends",
+      "release": "2026-12-08",
+      "title": "Photo booth strip idea: turn one couple photo into black-and-white strips with playful poses",
+      "description": "One photo of a couple turned into vintage black-and-white photo booth strips with playful poses, harsh flash, thick borders and heavy grain. Free to try with no account. Pick a size and download a JPG.",
+      "link": "/create/photo-trend-maker/photo-booth",
+      "beforeafter": {
+        "heading": "Couple photo to photo booth strips",
+        "scene": "photo-trend-maker",
+        "example": "/examples/photo-trend-maker_photo_booth_0_1791953427614.webp",
+        "chips": [
+          "Black and white strips",
+          "9:16, 2:3, 3:4 or 1:1",
+          "JPG in four sizes"
+        ]
+      }
+    },
+    {
+      "id": "portrait-styles-to-try-with-one-photo",
+      "kind": "collage",
+      "category": "trends",
+      "release": "2026-12-09",
+      "title": "4 portrait styles to try with one photo: chibi, tarot card, caricature and photo booth strip",
+      "description": "Four portrait looks you can make from a single photo: a chibi character, a hand-inked tarot card, a street-artist caricature and black-and-white photo booth strips. Upload one photo, pick a look and download a JPG sized for Pinterest, stories or a square post.",
+      "link": "/create/photo-trend-maker",
+      "collage": {
+        "heading": "4 portrait looks from one photo",
+        "items": [
+          {
+            "scene": "photo-trend-maker",
+            "style": "chibi_character",
+            "label": "Chibi"
+          },
+          {
+            "scene": "photo-trend-maker",
+            "style": "inked_tarot_card",
+            "label": "Tarot card"
+          },
+          {
+            "scene": "photo-trend-maker",
+            "style": "street_caricature",
+            "label": "Caricature"
+          },
+          {
+            "scene": "photo-trend-maker",
+            "style": "photo_booth",
+            "label": "Photo booth"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pop-up-paper-card-dog-before-after",
+      "kind": "beforeafter",
+      "category": "trends",
+      "release": "2026-12-10",
+      "title": "Pop-up paper card idea: turn a dog photo into layered cardstock art with paper pine trees",
+      "description": "A golden retriever photo rebuilt as a layered paper craft: a half-open card with a paper-cut dog rising in front of stacked cardstock hills, pine trees and clouds, with soft shadows and fold creases. Upload a photo, pick a size and download a JPG.",
+      "link": "/create/photo-trend-maker/pop-up-paper-card",
+      "beforeafter": {
+        "heading": "Dog photo to pop-up paper card",
+        "scene": "photo-trend-maker",
+        "example": "/examples/photo-trend-maker_pop_up_paper_card_1_1792339400000.webp",
+        "chips": [
+          "Greeting card pictures",
+          "9:16, 2:3, 3:4 or 1:1",
+          "1000×1500 px JPG"
+        ]
+      }
+    },
+    {
+      "id": "christmas-t-shirt-graphic-ideas",
+      "kind": "image",
+      "category": "merch",
+      "release": "2026-11-26",
+      "title": "6 Christmas T-shirt graphic ideas: snowy pine, reindeer, gingerbread house, cocoa mug and more",
+      "description": "Six Christmas graphic ideas for print-on-demand shirts: a snowy pine, a reindeer under stars, a gingerbread house, a cocoa mug, a candy cane wreath and sleigh bells. Describe one idea and a slogan in PiCraft's T-shirt design maker, pick a shirt color and download a 4500x5400 px transparent PNG (15x18 in at 300 DPI).",
+      "link": "/create/t-shirt-design-maker",
+      "width": 1024,
+      "height": 1536
+    },
+    {
+      "id": "christmas-party-invitation-ideas",
+      "kind": "image",
+      "category": "print",
+      "release": "2026-11-27",
+      "title": "Christmas party invitation ideas: blank card, velvet ribbon, pine and gold lights",
+      "description": "A Christmas party idea with a blank cream card, a red velvet ribbon, pine sprigs, holly berries and warm gold lights. Type your own party name, date, place and details into PiCraft's event flyer maker and download a print PDF or an Instagram-size image.",
+      "link": "/create/event-flyer-maker",
+      "width": 1024,
+      "height": 1536
+    },
+    {
+      "id": "christmas-ornament-product-photo-ideas",
+      "kind": "image",
+      "category": "photos",
+      "release": "2026-11-28",
+      "title": "Christmas ornament product photo ideas for Etsy listings: ceramic star on a pine branch",
+      "description": "A holiday product photo idea for a handmade ornament: a matte white ceramic star hanging from a pine branch with warm lights behind it. Upload your own product photo to PiCraft and choose Lifestyle scene to get a listing-size 2000x2000 px JPG.",
+      "link": "/create/amazon-product-photo",
+      "width": 1024,
+      "height": 1536
+    },
+    {
+      "id": "kawaii-christmas-sticker-ideas",
+      "kind": "image",
+      "category": "merch",
+      "release": "2026-11-29",
+      "title": "9 kawaii Christmas sticker ideas: gingerbread, reindeer, snowman, cocoa mug, penguin and more",
+      "description": "Nine kawaii Christmas sticker ideas: a gingerbread cookie, a baby reindeer, a snowman in a scarf, a cocoa mug, a penguin in a knit hat, a tree, a gift, a candy cane and mittens. Describe one idea in PiCraft's sticker maker, pick Kawaii and download a transparent PNG with a white die-cut border.",
+      "link": "/create/sticker-maker/kawaii",
+      "width": 1024,
+      "height": 1536
+    },
+    {
+      "id": "holiday-dinner-menu-ideas",
+      "kind": "image",
+      "category": "print",
+      "release": "2026-11-30",
+      "title": "Holiday menu ideas for a restaurant or café: blank menu card, candles and cranberries",
+      "description": "A holiday dinner table idea with a blank cream menu card, taper candles, pine sprigs, cranberries and dried orange slices. In PiCraft's restaurant menu maker, type your restaurant name, tagline and menu items and download a US Letter print PDF with 0.125 in bleed or a web image. Check prices before printing.",
+      "link": "/create/restaurant-menu-maker",
+      "width": 1024,
+      "height": 1536
+    },
+    {
+      "id": "christmas-romance-book-cover-art-ideas",
+      "kind": "image",
+      "category": "creators",
+      "release": "2026-12-01",
+      "title": "Christmas romance book cover art ideas: snowy cabin, string lights and a twilight sky",
+      "description": "A Christmas romance cover art idea: a snowy cabin with glowing windows, pine trees in string lights and a couple on a snowy path under a twilight sky. PiCraft's book cover maker typesets your title and author over your cover idea and returns a 1600x2560 px eBook JPG.",
+      "link": "/create/book-cover-maker/romance",
+      "width": 1024,
+      "height": 1536
+    },
+    {
+      "id": "handmade-soap-gift-set-photo-ideas",
+      "kind": "image",
+      "category": "photos",
+      "release": "2026-12-02",
+      "title": "Handmade soap gift set photo ideas: kraft paper, cinnamon and dried orange on linen",
+      "description": "A gift set photo idea for handmade soap: kraft-wrapped bars, an amber jar, cinnamon sticks, dried orange slices and a pine sprig on natural linen. Upload your own product photo to PiCraft and choose Lifestyle scene to get a listing-size 2000x2000 px JPG.",
+      "link": "/create/amazon-product-photo",
+      "width": 1024,
+      "height": 1536
+    },
+    {
+      "id": "winter-watercolor-sticker-ideas",
+      "kind": "image",
+      "category": "merch",
+      "release": "2026-12-03",
+      "title": "9 winter watercolor sticker ideas: cardinal, mittens, snowy owl, pine branch and more",
+      "description": "Nine winter sticker ideas in watercolor: a pine branch with berries, a red cardinal, knitted mittens, a snowy owl, a mug of tea, a pinecone, a holly wreath, an ice skate and a snowy cottage. Describe one idea in PiCraft's sticker maker and download a transparent PNG with a white die-cut border.",
+      "link": "/create/sticker-maker/watercolor",
+      "width": 1024,
+      "height": 1536
+    },
+    {
+      "id": "new-years-eve-party-invitation-ideas",
+      "kind": "image",
+      "category": "print",
+      "release": "2026-12-04",
+      "title": "New Year's Eve party invitation ideas: black and gold card, sparkler and confetti",
+      "description": "A New Year's Eve party idea with a blank black card edged in gold, a sparkler, gold confetti and champagne flutes. Type your own party name, date, place and details into PiCraft's event flyer maker and download a print PDF or an Instagram-size image.",
+      "link": "/create/event-flyer-maker",
+      "width": 1024,
+      "height": 1536
     }
   ]
 }

@@ -1,0 +1,103 @@
+{
+  "kind": "picture",
+  "title": "Free AI Photo Enhancer: Sharpen and Denoise Pictures",
+  "h1": "AI photo enhancer",
+  "description": "Sharpen a soft photo and clean up noise and compression damage with AI. Upload a JPG, PNG or WebP and get the same size back. Free, no sign-up, no watermark.",
+  "summary": "The AI photo enhancer is a free tool that sharpens a soft JPG, PNG or WebP of up to 12 MB and removes noise and compression damage, returning it at the same size. It runs on our servers, needs no sign-up and adds no watermark.",
+  "prompt": "Drop in the picture to enhance",
+  "ops": [
+    "enhance"
+  ],
+  "related": [
+    "image-upscaler",
+    "remove-background",
+    "combine-images"
+  ],
+  "published": "2026-12-01",
+  "updated": "2026-12-01",
+  "order": 3,
+  "featuredMakers": [
+    "photo-trend-maker",
+    "real-estate-listing-photo",
+    "amazon-product-photo",
+    "youtube-thumbnail-maker"
+  ],
+  "sections": [
+    {
+      "heading": "How to enhance a photo",
+      "ordered": true,
+      "items": [
+        "Drop a JPG, PNG or WebP of up to 12 MB into the box above, or click it to choose a file.",
+        "Press Enhance. The page shows a timer while it works; most pictures take under half a minute.",
+        "Use the Compare switch to see what changed, then download the JPG or the lossless PNG."
+      ]
+    },
+    {
+      "heading": "What the enhancer fixes",
+      "items": [
+        "Slight softness, from a lens that missed focus by a little or a photo that was shrunk and stretched.",
+        "Noise: the speckled grain of a phone photo taken in low light.",
+        "Compression damage: the blocks and smeared edges of a JPG that was saved many times or sent through a chat app.",
+        "Dull, flat detail in an old scan or a photo of a printed picture."
+      ],
+      "after": [
+        "The picture comes back at the same width and height. If you also need a bigger file, use the [image upscaler](/tools/image-upscaler) afterwards."
+      ]
+    },
+    {
+      "heading": "What it cannot fix",
+      "paragraphs": [
+        "A model redraws detail that looks right, and that has limits. Heavy motion blur, a face that is badly out of focus and text that was never readable stay out of reach, and an enhanced face can look a little different from the original. Look closely at faces, small text and logos before you use the result, and keep your original."
+      ],
+      "items": [
+        "It is not made to change colours, crop the picture or remove objects.",
+        "It does not make a very small picture bigger; use the upscaler for that."
+      ]
+    },
+    {
+      "heading": "Size limits",
+      "paragraphs": [
+        "The enhancer takes pictures from 256 px on the shorter side up to 2128 px on the shorter side and 4046 px on the longer side. A 2000 × 3000 px portrait photo fits; a 4000 × 3000 px photo does not, so shrink it first. The result has the size of the picture you sent, as a JPG and a lossless PNG."
+      ]
+    },
+    {
+      "heading": "When to enhance a picture",
+      "paragraphs": [
+        "Enhance a product photo before you put it in a [marketplace listing](/blog/product-photo-checklist-for-online-stores), a low-quality portrait before it goes on a profile, or a soft frame from a video before it becomes a thumbnail. For property pictures, check your MLS rules about edited photos first; the [virtual staging disclosure guide](/blog/virtual-staging-disclosure-for-listing-photos) explains what to label. The [image size checker](/tools/image-size-checker) confirms the final file meets a platform's size and format rules."
+      ]
+    },
+    {
+      "heading": "Limits, cost and privacy",
+      "paragraphs": [
+        "The enhancer is free and never spends credits. Each visitor gets 5 uses in any 24 hours without signing up, and an account that has bought a credit pack or a plan gets 50 a day; see [pricing](/pricing). A run that fails is not counted.",
+        "Your picture is sent to an image-processing provider to be enhanced, and our copy of the upload is deleted when the job ends. The result stays in My files for a while; the [privacy policy](/privacy) says how long. Only upload pictures you own or may use, and read the [acceptable use policy](/aup) before you upload a photo of another person."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is the photo enhancer free?",
+      "a": "Yes. It costs no credits, needs no account and adds no watermark. The limit is the number of uses per day: 5 for everyone, and 50 for accounts that have bought credits or a plan."
+    },
+    {
+      "q": "What does the photo enhancer actually do?",
+      "a": "It sharpens a soft picture and reduces noise and compression damage, and it returns the result at the same size as the original. It is meant as a clean-up, not a restyle: it should not change colours, composition or content."
+    },
+    {
+      "q": "Will it change the faces in my photo?",
+      "a": "It can. The model redraws fine detail, so a face may look slightly different from the original. Compare the two at full size, and keep the original file if the person's likeness matters."
+    },
+    {
+      "q": "What is the difference between enhancing and upscaling?",
+      "a": "Enhancing keeps the size and cleans the picture. Upscaling makes it 2× or 4× larger. For a small and noisy photo, enhance it first and then enlarge the cleaner version with the image upscaler."
+    },
+    {
+      "q": "Why was my picture refused as too large?",
+      "a": "The enhancer accepts at most 2128 px on the shorter side and 4046 px on the longer side. Shrink the picture to fit, or use the image upscaler or a photo editor for larger files."
+    },
+    {
+      "q": "Do you keep my photo?",
+      "a": "Not the upload. It is deleted as soon as the job has finished, whether it worked or not. The enhanced result stays in your My files for a limited time so you can download it again."
+    }
+  ]
+}

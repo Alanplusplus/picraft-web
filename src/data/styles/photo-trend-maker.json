@@ -3,7 +3,7 @@
   "field": "style",
   "noun": "style",
   "collection": "Photo trend looks",
-  "updated": "2026-11-25",
+  "updated": "2026-12-02",
   "styles": [
     {
       "value": "80s_flashback",
@@ -268,7 +268,7 @@
         },
         {
           "q": "Is this Y2K digicam filter free?",
-          "a": "Yes, to try. No account is needed, and new visitors start with free credits. Every picture costs one credit, the same for all 35 looks and all four sizes, and a failed run is refunded. A casual, slightly off-center selfie gives the look the most to work with."
+          "a": "Yes, to try. No account is needed, and new visitors start with free credits. Every picture costs one credit, the same for all 38 looks and all four sizes, and a failed run is refunded. A casual, slightly off-center selfie gives the look the most to work with."
         },
         {
           "q": "Can I do the Y2K digicam trend in ChatGPT or Gemini?",
@@ -539,7 +539,7 @@
         },
         {
           "q": "Can I turn a photo into claymation for free?",
-          "a": "Yes, to try. No account is needed, and new visitors start with free credits. Every picture costs one credit, the same for all 35 looks and all four sizes, and a failed run is refunded. Every run builds a different set from the same photo, so a second credit is the quickest way to find a version you like."
+          "a": "Yes, to try. No account is needed, and new visitors start with free credits. Every picture costs one credit, the same for all 38 looks and all four sizes, and a failed run is refunded. Every run builds a different set from the same photo, so a second credit is the quickest way to find a version you like."
         },
         {
           "q": "Can I make the claymation photo trend in ChatGPT or Gemini?",
@@ -806,7 +806,7 @@
         },
         {
           "q": "Can I make a 3D toy avatar for free?",
-          "a": "Yes, to try. No account is needed, and new visitors start with free credits. Every picture costs one credit, the same for all 35 looks and all four sizes, and a failed run is refunded. A close selfie with the face large in the frame works best for the single glossy head."
+          "a": "Yes, to try. No account is needed, and new visitors start with free credits. Every picture costs one credit, the same for all 38 looks and all four sizes, and a failed run is refunded. A close selfie with the face large in the frame works best for the single glossy head."
         },
         {
           "q": "Can I get the 3D toy avatar look in ChatGPT or Gemini?",
@@ -1073,7 +1073,7 @@
         },
         {
           "q": "Is the newspaper front page generator free to use?",
-          "a": "Yes, to try. No account is needed, and new visitors start with free credits. Every picture costs one credit, the same for all 35 looks and all four sizes, and a failed run is refunded. The headlines are generated, so plan on a second run if a letter comes out wrong."
+          "a": "Yes, to try. No account is needed, and new visitors start with free credits. Every picture costs one credit, the same for all 38 looks and all four sizes, and a failed run is refunded. The headlines are generated, so plan on a second run if a letter comes out wrong."
         },
         {
           "q": "Can I make a fantasy newspaper front page in ChatGPT or Gemini?",
@@ -1336,7 +1336,7 @@
         },
         {
           "q": "Is the Thanksgiving portrait maker free?",
-          "a": "Yes, to try. No account is needed, and new visitors start with free credits. Every picture costs one credit, the same for all 35 looks and all four sizes, and a failed run is refunded. At 3:4 or square it makes a picture for a family group chat or a card."
+          "a": "Yes, to try. No account is needed, and new visitors start with free credits. Every picture costs one credit, the same for all 38 looks and all four sizes, and a failed run is refunded. At 3:4 or square it makes a picture for a family group chat or a card."
         },
         {
           "q": "Can I make a Thanksgiving portrait in ChatGPT or Gemini?",
@@ -1354,7 +1354,7 @@
       },
       "intro": [
         "The Christmas card portrait puts the people or pets in your photo into a cozy living room set up for the holidays. They wear chunky knit sweaters or soft winter clothes in festive reds, creams and forest greens, with a decorated tree, string lights, wrapped gifts, pine garland and a glowing fireplace behind them.",
-        "The picture is composed like a professional family card, with warm window and firelight and a shallow depth of field. Upload one photo, pick a size and create. The faces stay recognizable, and the look asks for no text, so you can add your own greeting in another app."
+        "The picture is composed like a professional holiday card, with warm window and firelight and a shallow depth of field. Upload one photo, pick a size and create. The faces stay recognizable, and the look asks for no text, so you can add your own greeting in another app."
       ],
       "bestFor": [
         {
@@ -1367,7 +1367,7 @@
         },
         {
           "title": "Pins, stories and group chats",
-          "description": "Choose 2:3 for a Pinterest Pin, 9:16 for a story and 3:4 for a portrait post. The warm, tidy composition also works as a greeting in a family chat."
+          "description": "Choose 2:3 for a Pinterest Pin, 9:16 for a story and 3:4 for a portrait post. The warm, tidy composition also works as a greeting in a group chat."
         }
       ],
       "designNotes": [
@@ -1418,6 +1418,10 @@
         {
           "q": "How is it different from the 80s flashback?",
           "a": "The [80s flashback](/create/photo-trend-maker/80s-flashback) is a faded, grainy snapshot with period clothes. The Christmas card is a clean, warm and polished portrait in a decorated room."
+        },
+        {
+          "q": "Which Christmas look should I choose?",
+          "a": "Choose the Christmas card for a clean, warm portrait of one to three people or a pet in a decorated living room. The [vintage Christmas](/create/photo-trend-maker/vintage-christmas) look gives a faded 1970s–80s snapshot with flash, the [snow globe](/create/photo-trend-maker/snow-globe) turns a person or pet into a small figure inside a glass globe, and the [color-pop sweater](/create/photo-trend-maker/color-pop-sweater) makes a black-and-white portrait with one red or green sweater. Each picture costs one credit."
         },
         {
           "q": "Can I make a Christmas card photo with AI for free?",
@@ -1591,7 +1595,7 @@
         },
         {
           "q": "Can I make a snow globe photo for free?",
-          "a": "Yes, to try. No account is needed, and new visitors start with free credits. Every picture costs one credit, the same for all 35 looks and all four sizes, and a failed run is refunded. A close, clear photo of a person or a pet keeps the likeness once it is shrunk into the globe."
+          "a": "Yes, to try. No account is needed, and new visitors start with free credits. Every picture costs one credit, the same for all 38 looks and all four sizes, and a failed run is refunded. A close, clear photo of a person or a pet keeps the likeness once it is shrunk into the globe."
         },
         {
           "q": "Can I turn a photo into a snow globe in ChatGPT or Gemini?",
@@ -1854,7 +1858,7 @@
         },
         {
           "q": "Is the pop-up card photo maker free?",
-          "a": "Yes, to try. No account is needed, and new visitors start with free credits. Every picture costs one credit, the same for all 35 looks and all four sizes, and a failed run is refunded. A single person or pet against a plain background makes the cleanest paper cutout."
+          "a": "Yes, to try. No account is needed, and new visitors start with free credits. Every picture costs one credit, the same for all 38 looks and all four sizes, and a failed run is refunded. A single person or pet against a plain background makes the cleanest paper cutout."
         },
         {
           "q": "Can I make a pop-up paper card from a photo in ChatGPT or Gemini?",
@@ -2121,7 +2125,7 @@
         },
         {
           "q": "Is the instant photo pop-out effect free?",
-          "a": "Yes, to try. No account is needed, and new visitors start with free credits. Every picture costs one credit, the same for all 35 looks and all four sizes, and a failed run is refunded. Check the fingers on the result; if a hand is wrong, a second credit gives a new one."
+          "a": "Yes, to try. No account is needed, and new visitors start with free credits. Every picture costs one credit, the same for all 38 looks and all four sizes, and a failed run is refunded. Check the fingers on the result; if a hand is wrong, a second credit gives a new one."
         },
         {
           "q": "Can I make the instant photo pop-out trick in ChatGPT or Gemini?",
@@ -2303,7 +2307,7 @@
         },
         {
           "q": "Is there a free AI chibi generator?",
-          "a": "Yes, to try. No account is needed, and new visitors start with free credits. Every picture costs one credit, the same for all 35 looks and all four sizes, and a failed run is refunded. The same photo gives a different pose and expression each time, so a second credit is the quickest way to find a version you like."
+          "a": "Yes, to try. No account is needed, and new visitors start with free credits. Every picture costs one credit, the same for all 38 looks and all four sizes, and a failed run is refunded. The same photo gives a different pose and expression each time, so a second credit is the quickest way to find a version you like."
         },
         {
           "q": "Can I make a chibi from a photo in ChatGPT or Gemini?",
@@ -2321,7 +2325,7 @@
       },
       "intro": [
         "The color-pop sweater portrait is a black-and-white studio picture with exactly one color in it: an oversized chunky knit sweater whose long sleeves are pulled up over the hands and the lower face. Skin, hair, lips and background stay in rich greys, so the eyes looking over the knit and one block of color are all the picture needs.",
-        "Upload one chest-up photo, pick a size and create. The look copies the format that people pasted into ChatGPT in November 2026, without any prompt to write. PiCraft picks one saturated color for the sweater on each run, such as deep red, emerald, violet or cobalt. If you need a specific color, write it in [Image to Image](/image-to-image)."
+        "Upload one chest-up photo, pick a size and create. The look copies the format that people pasted into ChatGPT in November 2026, without any prompt to write. PiCraft picks one saturated color for the sweater on each run, such as deep red, emerald, violet or cobalt. Generate again to get a different color."
       ],
       "bestFor": [
         {
@@ -2376,7 +2380,7 @@
       "faq": [
         {
           "q": "Can I choose the sweater color?",
-          "a": "Not in the form. PiCraft picks one saturated color for each run, so generating again usually gives another color. To choose it yourself, open [Image to Image](/image-to-image), add your photo and write the color you want in your own words."
+          "a": "Not in the form. PiCraft picks one saturated color for each run, so generating again usually gives another color. To choose it yourself, use a chat image tool such as ChatGPT or Gemini and write the color you want."
         },
         {
           "q": "Will it look like me if my mouth is covered?",
@@ -2396,7 +2400,7 @@
         },
         {
           "q": "Is the sweater portrait free to make?",
-          "a": "Yes, to try. No account is needed, and new visitors start with free credits. Every picture costs one credit, the same for all 35 looks and all four sizes, and a failed run is refunded. Because the sweater color changes on every run, a second credit shows you another color."
+          "a": "Yes, to try. No account is needed, and new visitors start with free credits. Every picture costs one credit, the same for all 38 looks and all four sizes, and a failed run is refunded. Because the sweater color changes on every run, a second credit shows you another color."
         },
         {
           "q": "Can I make the sweater portrait in ChatGPT or Gemini?",
@@ -2489,7 +2493,7 @@
         },
         {
           "q": "Is the snow triptych free to make?",
-          "a": "Yes, to try. No account is needed, and new visitors start with free credits. Every picture costs one credit, the same for all 35 looks and all four sizes, and a failed run is refunded. Each run gives a new set of three frames, so a second credit is the quickest way to find a close-up you like."
+          "a": "Yes, to try. No account is needed, and new visitors start with free credits. Every picture costs one credit, the same for all 38 looks and all four sizes, and a failed run is refunded. Each run gives a new set of three frames, so a second credit is the quickest way to find a close-up you like."
         },
         {
           "q": "Can I make a snow triptych in ChatGPT or Gemini?",
@@ -2538,7 +2542,7 @@
         },
         {
           "title": "Do not expect a game screenshot",
-          "description": "The result is a painted poster of you, with no title, interface or characters from any game. If you want a different art direction, describe it in [Image to Image](/image-to-image)."
+          "description": "The result is a painted poster of you, with no title, interface or characters from any game. Generate again for another take."
         },
         {
           "title": "Check the hands and the car",
@@ -2582,7 +2586,7 @@
         },
         {
           "q": "Is the neon city game poster free to make?",
-          "a": "Yes, to try. No account is needed, and new visitors start with free credits. Every picture costs one credit, the same for all 35 looks and all four sizes, and a failed run is refunded. Each run paints a different street, sky and car, so a second credit is the quickest way to find a version you like."
+          "a": "Yes, to try. No account is needed, and new visitors start with free credits. Every picture costs one credit, the same for all 38 looks and all four sizes, and a failed run is refunded. Each run paints a different street, sky and car, so a second credit is the quickest way to find a version you like."
         },
         {
           "q": "Can I make this picture in ChatGPT or Gemini?",
@@ -2623,7 +2627,7 @@
         },
         {
           "title": "The destination is chosen for you",
-          "description": "Each run picks its own harbor town and postcard view. If you need a particular city or landmark, describe it in [Image to Image](/image-to-image)."
+          "description": "Each run picks its own harbor town and postcard view. Generating again gives another one."
         },
         {
           "title": "Read the postcard before you post",
@@ -2655,7 +2659,7 @@
       "faq": [
         {
           "q": "Can I choose the destination?",
-          "a": "Not on this form: each run picks a harbor town and a postcard view by itself, and the look is built around a feeling of going somewhere new rather than a specific place. For a named city, write the scene yourself in [Image to Image](/image-to-image)."
+          "a": "Not on this form: each run picks a harbor town and a postcard view by itself, and the look is built around a feeling of going somewhere new rather than a specific place. For a named city, use a chat image tool such as ChatGPT or Gemini and write the scene yourself."
         },
         {
           "q": "Is the postcard text real?",
@@ -2675,7 +2679,7 @@
         },
         {
           "q": "Is the wanderlust postcard collage free to make?",
-          "a": "Yes, to try. No account is needed, and new visitors start with free credits. Every picture costs one credit, the same for all 35 looks and all four sizes, and a failed run is refunded. The same photo gives a different town, postcard and set of souvenirs each time, so a second credit is the quickest way to find a collage you like."
+          "a": "Yes, to try. No account is needed, and new visitors start with free credits. Every picture costs one credit, the same for all 38 looks and all four sizes, and a failed run is refunded. The same photo gives a different town, postcard and set of souvenirs each time, so a second credit is the quickest way to find a collage you like."
         },
         {
           "q": "Can I make a travel collage in ChatGPT or Gemini?",
@@ -2716,7 +2720,7 @@
         },
         {
           "title": "The props come from the photo",
-          "description": "A mug, a bag or a park bench in your photo can return as a prop. Nothing is invented about your job or hobbies, so for a specific prop describe it in [Image to Image](/image-to-image)."
+          "description": "A mug, a bag or a park bench in your photo can return as a prop. Nothing is invented about your job or hobbies."
         },
         {
           "title": "It is exaggerated on purpose",
@@ -2748,7 +2752,7 @@
       "faq": [
         {
           "q": "Does it need to know my job?",
-          "a": "No. The look works from the photo alone. If your photo shows a laptop, a camera or a guitar, a prop like that can appear, but PiCraft does not ask for or guess your job. To add a specific prop, write the scene in [Image to Image](/image-to-image)."
+          "a": "No. The look works from the photo alone. If your photo shows a laptop, a camera or a guitar, a prop like that can appear, but PiCraft does not ask for or guess your job, and the form has no field for a prop."
         },
         {
           "q": "What is the AI caricature trend?",
@@ -2768,7 +2772,7 @@
         },
         {
           "q": "Is the caricature maker free to try?",
-          "a": "Yes, to try. No account is needed, and new visitors start with free credits. Every picture costs one credit, the same for all 35 looks and all four sizes, and a failed run is refunded. Each run exaggerates different features, so a second credit is the quickest way to find a version you like."
+          "a": "Yes, to try. No account is needed, and new visitors start with free credits. Every picture costs one credit, the same for all 38 looks and all four sizes, and a failed run is refunded. Each run exaggerates different features, so a second credit is the quickest way to find a version you like."
         },
         {
           "q": "Can I make a caricature in ChatGPT or Gemini?",
@@ -2845,7 +2849,7 @@
         },
         {
           "q": "Can I choose the card name?",
-          "a": "Not on this form: the look puts a short title in capitals on the banner, and the AI picks it, for example THE DREAMER. To name a card yourself, write the scene in [Image to Image](/image-to-image) and give the exact words."
+          "a": "Not on this form: the look puts a short title in capitals on the banner, and the AI picks it, for example THE DREAMER. To name a card yourself, use a chat image tool such as ChatGPT or Gemini and give the exact words."
         },
         {
           "q": "Is it copied from an existing tarot deck?",
@@ -2861,7 +2865,7 @@
         },
         {
           "q": "Is the tarot card portrait free to make?",
-          "a": "Yes, to try. No account is needed, and new visitors start with free credits. Every picture costs one credit, the same for all 35 looks and all four sizes, and a failed run is refunded. Each run draws a different pose, robe and title, so a second credit is the quickest way to find a card you like."
+          "a": "Yes, to try. No account is needed, and new visitors start with free credits. Every picture costs one credit, the same for all 38 looks and all four sizes, and a failed run is refunded. Each run draws a different pose, robe and title, so a second credit is the quickest way to find a card you like."
         },
         {
           "q": "Can I make a tarot card portrait in ChatGPT or Gemini?",
@@ -2914,7 +2918,7 @@
         },
         {
           "title": "Want a different mood?",
-          "description": "The grade is cool teal and warm amber. For a different story, such as a snowy walk or a night street, describe it in [Image to Image](/image-to-image)."
+          "description": "The grade is cool teal and warm amber. Generate again for another take."
         }
       ],
       "tryThese": [
@@ -2954,7 +2958,7 @@
         },
         {
           "q": "Are the film stills free to make?",
-          "a": "Yes, to try. No account is needed, and new visitors start with free credits. Every picture costs one credit, the same for all 35 looks and all four sizes, and a failed run is refunded. Each run tells a slightly different story, so a second credit is the quickest way to find a close-up you like."
+          "a": "Yes, to try. No account is needed, and new visitors start with free credits. Every picture costs one credit, the same for all 38 looks and all four sizes, and a failed run is refunded. Each run tells a slightly different story, so a second credit is the quickest way to find a close-up you like."
         },
         {
           "q": "Can I make film stills in ChatGPT or Gemini?",
@@ -3047,7 +3051,7 @@
         },
         {
           "q": "Is the scribble maker free to try?",
-          "a": "Yes, to try. No account is needed, and new visitors start with free credits. Every picture costs one credit, the same for all 35 looks and all four sizes, and a failed run is refunded. Each run draws a different doodle, so a second credit is the quickest way to find the funniest one."
+          "a": "Yes, to try. No account is needed, and new visitors start with free credits. Every picture costs one credit, the same for all 38 looks and all four sizes, and a failed run is refunded. Each run draws a different doodle, so a second credit is the quickest way to find the funniest one."
         },
         {
           "q": "Can I make a scribble in ChatGPT or Gemini?",
@@ -3140,11 +3144,266 @@
         },
         {
           "q": "Is the underwater portrait free to make?",
-          "a": "Yes, to try. No account is needed, and new visitors start with free credits. Every picture costs one credit, the same for all 35 looks and all four sizes, and a failed run is refunded. Each run gives a different pose, bubble pattern and light, so a second credit is the quickest way to find a portrait you like."
+          "a": "Yes, to try. No account is needed, and new visitors start with free credits. Every picture costs one credit, the same for all 38 looks and all four sizes, and a failed run is refunded. Each run gives a different pose, bubble pattern and light, so a second credit is the quickest way to find a portrait you like."
         },
         {
           "q": "Can I make an underwater portrait in ChatGPT or Gemini?",
           "a": "Yes. Upload your photo and paste the prompt above. The parts to spell out are the calm mood, the light, the face to keep and the clothes, because a short request such as \"put me underwater\" leaves them to the model. The form on this page has that wording built in and returns a JPG at exactly 1080×1920, 1000×1500, 1080×1440 or 1080×1080."
+        }
+      ]
+    },
+    {
+      "value": "vintage_valentine_card",
+      "slug": "vintage-valentine-card",
+      "seo": {
+        "title": "Vintage Valentine Card Maker – Retro Photo Card with AI",
+        "description": "Turn a photo into a vintage Valentine card with rosy painted faces, hearts, flowers and a lace border. Couples and pets welcome. Download a JPG in four sizes.",
+        "h1": "Vintage Valentine Card Maker"
+      },
+      "intro": [
+        "The vintage Valentine card look redraws the people or pets in your photo as softly painted characters on a mid-century greeting card. Cheeks turn rosy, the palette narrows to cherry red, blush pink, cream and a little teal, and a lace-edged paper border, scattered hearts, small flowers and a ribbon bow frame the picture.",
+        "It borrows the flat, gouache look of old printed cards, with a faint paper texture and slightly off-register color, and keeps the faces recognizable under the painting style. Upload one photo, pick a size and create. The look draws no words, so the card is left open for your own message, which you can add in any editor."
+      ],
+      "bestFor": [
+        {
+          "title": "Couples on a Valentine's card",
+          "description": "Two people close together fill the card best. Keep both faces large in the original photo so each one stays recognizable after the painting style."
+        },
+        {
+          "title": "Pets as the Valentine",
+          "description": "A dog or a cat becomes a rosy-cheeked painted character in the same palette. The look is told not to add a person or an animal that is not in your photo."
+        },
+        {
+          "title": "Friends and group chats",
+          "description": "A portrait of you and a friend works as a sweet or funny card to send in a message, with calm space left at the bottom for your own words."
+        }
+      ],
+      "designNotes": [
+        {
+          "title": "Expect a painted style, not a photo",
+          "description": "Faces are simplified into flat color shapes with soft shading, so freckles, stubble and fine lines disappear. To keep the photographic detail, choose the [red Valentine photoshoot](/create/photo-trend-maker/red-valentine-photoshoot) instead."
+        },
+        {
+          "title": "Leave the words for later",
+          "description": "The look asks for no text, because AI often misspells words on an image. Add your message in a card or messaging app, over the calm space the look leaves near the bottom."
+        },
+        {
+          "title": "Pick a photo with a clear outline",
+          "description": "People or a pet that stand out from the background give a cleaner painted shape. The background is replaced by the card's border, hearts and flowers anyway."
+        },
+        {
+          "title": "Check the size for printing",
+          "description": "The 2:3 shape matches a 4×6 inch print, but the file is 1000×1500 px, so it suits screens and small prints better than a large card."
+        }
+      ],
+      "tryThese": [
+        "Photo: a couple leaning their heads together, size 2:3",
+        "Photo: a cat looking at the camera, size 3:4",
+        "Photo: two friends laughing side by side, size 1:1",
+        "Photo: a dog in a sweater, size 9:16"
+      ],
+      "promptTry": {
+        "prompt": "Use the photo I upload as the reference and keep me, or my pet, recognizable: same face, hair or fur color and a natural expression.\nRedraw it as a mid-century illustrated Valentine's Day card in flat, softly painted gouache: rosy cheeks, a limited palette of cherry red, blush pink, cream and a little teal, a lace-edged paper border, scattered hearts, small flowers and a ribbon bow. Add a faint paper texture and slightly off-register color. Leave calm empty space near the bottom. No text or lettering.",
+        "notes": [
+          "Name the palette. Without it the AI often reaches for bright, glossy pink instead of the muted cherry and cream of old printed cards.",
+          "Say \"no text\" and add your message afterwards, because AI tools misspell words on the image.",
+          "Ask for calm empty space near the bottom. It is where a message goes, and without it the border and hearts can fill the frame."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Can I use it as a Valentine's Day card?",
+          "a": "Yes. Download the JPG and send it in a message, a digital card or a small print. The look draws no text, so you add your own message in another app. For print, remember that a 2:3 file is 1000×1500 px."
+        },
+        {
+          "q": "Will it write a message such as \"Be Mine\"?",
+          "a": "No. The look is told to draw no words, because AI often misspells text on an image. Add your own words afterwards in any editor, over the empty space near the bottom."
+        },
+        {
+          "q": "Will my pet keep its markings?",
+          "a": "The look asks the AI to keep the fur color and the expression, but painting simplifies the details, so small markings can change. Compare the card with your photo and generate again if the pet looks different."
+        },
+        {
+          "q": "How is it different from the other Valentine looks?",
+          "a": "The vintage card turns the photo into a painted, illustrated card with a border and hearts. The [red Valentine photoshoot](/create/photo-trend-maker/red-valentine-photoshoot) keeps a photographic look and puts you in red clothes against a red backdrop. The [heart bokeh portrait](/create/photo-trend-maker/heart-bokeh-portrait) is a warm sunset photo with glowing hearts in the background."
+        },
+        {
+          "q": "Can I make a vintage Valentine card with AI for free?",
+          "a": "Yes, to try. New visitors get free credits and no account is needed. One credit makes one picture, whichever look and size you choose, and a failed run returns the credit."
+        },
+        {
+          "q": "Can I get this look in ChatGPT or Gemini?",
+          "a": "Yes. Upload your photo and paste the prompt above. Name the palette, ask for the lace border, the hearts and the ribbon, and add \"no text\". PiCraft has that description built in, so you pick the look and a size from menus and download a finished JPG at the exact pixel size."
+        }
+      ]
+    },
+    {
+      "value": "red_valentine_photoshoot",
+      "slug": "red-valentine-photoshoot",
+      "seo": {
+        "title": "Red Valentine Photoshoot Maker – AI Couple & Pet Photos",
+        "description": "Turn a photo into a red Valentine photoshoot: red outfits, a red backdrop, roses and soft studio light. Couples, friends and pets welcome. Download a JPG.",
+        "h1": "Red Valentine Photoshoot Maker"
+      },
+      "intro": [
+        "The red Valentine photoshoot dresses the people or pets in your photo in red or deep burgundy and sets them against a seamless red backdrop with a few red roses, a velvet drape or a satin ribbon. Everything in the frame stays in rich, saturated reds, so the picture reads as one color from corner to corner.",
+        "The lighting is soft and glamorous, with gentle highlights on the skin and a shallow depth of field, in a clean editorial composition. Upload one photo, pick a size and create. The faces stay recognizable, a pet gets a small red bow, and the look draws no text."
+      ],
+      "bestFor": [
+        {
+          "title": "Couples and friends",
+          "description": "One to three people close together suit the look best. The shared red outfits and backdrop pull a couple or a small group into one picture, which works for a Valentine's post or a matching profile picture."
+        },
+        {
+          "title": "Solo portraits",
+          "description": "One person in red makes a bold profile picture or a gift-ready portrait. Keep the face large and well lit in the original photo."
+        },
+        {
+          "title": "Pets with a red bow",
+          "description": "A dog or a cat gets a small red bow and the same red backdrop. The look is told not to add a person or an animal that is not in your photo."
+        }
+      ],
+      "designNotes": [
+        {
+          "title": "Expect new clothes and a new backdrop",
+          "description": "Your outfit and the background are replaced with reds. To keep your own clothes, choose another look, such as the [heart bokeh portrait](/create/photo-trend-maker/heart-bokeh-portrait)."
+        },
+        {
+          "title": "Start with a bright, close photo",
+          "description": "Window light and a face that fills a good part of the frame keep the likeness best. A dark photo gives the AI less to hold on to."
+        },
+        {
+          "title": "Watch skin tones against red",
+          "description": "A strong red backdrop can push skin toward orange or pink. If the skin tone in the result looks off, compare it with your original and generate again."
+        },
+        {
+          "title": "Leave the greeting for later",
+          "description": "The look draws no text, so add your own words in a card or messaging app, in a calm part of the picture."
+        }
+      ],
+      "tryThese": [
+        "Photo: a couple close together, size 2:3",
+        "Photo: a dog looking at the camera, size 9:16",
+        "Photo: a selfie in window light, size 3:4",
+        "Photo: two friends side by side, size 1:1"
+      ],
+      "promptTry": {
+        "prompt": "Use the photo I upload as the reference and keep me, or my pet, recognizable: same face, hair or fur color and a natural expression.\nMake a monochrome red Valentine's Day studio photoshoot. Dress me in red or deep burgundy clothes in front of a seamless red backdrop, with a few red roses, a red velvet drape or a red satin ribbon, all in rich, saturated red tones. Soft, glamorous studio light with gentle highlights on the skin, shallow depth of field and a clean editorial composition. If the photo shows a pet, give it a small red bow. No text or lettering.",
+        "notes": [
+          "Say \"monochrome red\" and name the props. Without it the AI mixes in pink and white and loses the single-color effect.",
+          "Ask for soft studio light. Harsh light against a red backdrop turns skin orange.",
+          "Add the shape at the end: \"vertical 2:3\" for a Pinterest pin, \"3:4\" or \"square\" for a feed post."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Can I use it for a couple's Valentine photo?",
+          "a": "Yes. Upload a photo of the two of you close together and choose a size. Both of you are dressed in red against the same backdrop. Faces can drift a little when two people are in one picture, so use a close photo where both faces are large."
+        },
+        {
+          "q": "Does it keep my face and skin tone?",
+          "a": "The look asks the AI to keep the face, the age and a natural expression. AI likeness is never exact, and a strong red backdrop can warm the skin. Compare the result with your photo and generate again if it is off."
+        },
+        {
+          "q": "Will it add a person or a pet that is not in my photo?",
+          "a": "No. The look is told not to add anyone or anything that is not in the photo. If your photo shows a pet, it gets a small red bow."
+        },
+        {
+          "q": "How is it different from the vintage Valentine card?",
+          "a": "The red photoshoot keeps a photographic look and changes the clothes and the backdrop. The [vintage Valentine card](/create/photo-trend-maker/vintage-valentine-card) turns the photo into a painted, illustrated card with a border and hearts."
+        },
+        {
+          "q": "Can I make a Valentine photoshoot with AI for free?",
+          "a": "Yes, to try. New visitors get free credits and no account is needed. One credit makes one picture, whichever look and size you choose, and a failed run returns the credit. To see how a whole photoshoot idea is done with PiCraft, read about the [AI photoshoot](/ai-photoshoot) approach."
+        },
+        {
+          "q": "Can I get this look in ChatGPT or Gemini?",
+          "a": "Yes. Upload your photo and paste the prompt above. Name the single color, the props and the soft studio light, and add \"no text\". PiCraft has that description built in, so you pick the look and a size from menus and download a finished JPG at the exact pixel size."
+        }
+      ]
+    },
+    {
+      "value": "heart_bokeh_portrait",
+      "slug": "heart-bokeh-portrait",
+      "seo": {
+        "title": "Heart Bokeh Portrait Maker – Golden Hour Valentine Photo",
+        "description": "Turn a photo into a warm golden hour portrait with glowing heart-shaped lights in the background. Couples, friends and pets welcome. Download a JPG in 4 sizes.",
+        "h1": "Heart Bokeh Portrait Maker"
+      },
+      "intro": [
+        "The heart bokeh portrait places the people or pets in your photo in warm, low sun, gently backlit, with the out-of-focus lights behind them forming soft, glowing hearts of different sizes. The tones are amber and rose, with a light haze and a flattering rim light on the hair while the face stays evenly lit.",
+        "Heart-shaped bokeh is a photography effect in which the blurred lights behind a subject take the shape of hearts. This look recreates it from your photo. Upload one photo, pick a size and create. The faces stay recognizable, and the look draws no text."
+      ],
+      "bestFor": [
+        {
+          "title": "Couples outdoors",
+          "description": "Two people close together suit the warm backlight best. Keep both faces large in the original photo, because backlight and haze soften fine detail."
+        },
+        {
+          "title": "Portraits and profile pictures",
+          "description": "A single person in warm light makes a soft profile picture or a Valentine's post. A sharp, evenly lit face in the original gives the best likeness."
+        },
+        {
+          "title": "Pets in the same warm light",
+          "description": "A dog or a cat sits in the same glow with hearts behind it. The look is told not to add a person or an animal that is not in your photo."
+        }
+      ],
+      "designNotes": [
+        {
+          "title": "Expect a new setting",
+          "description": "The background becomes an outdoor scene of trees or city lights at sunset. If you want to keep your own surroundings, choose another look, such as the [vintage Valentine card](/create/photo-trend-maker/vintage-valentine-card)."
+        },
+        {
+          "title": "The AI draws the hearts",
+          "description": "The hearts are painted by the model, so some can look uneven or rounded. Generate again for cleaner shapes if the hearts are hard to read."
+        },
+        {
+          "title": "Pick a photo with a clear subject",
+          "description": "A person or a pet that stands out from the background keeps its shape in the backlight. A busy, crowded photo gets less of the warm glow."
+        },
+        {
+          "title": "Leave the words for later",
+          "description": "The look draws no text, so add your own message in a card or messaging app, over the soft glow at the top of the picture."
+        }
+      ],
+      "tryThese": [
+        "Photo: a couple standing close together, size 2:3",
+        "Photo: a portrait in window light, size 3:4",
+        "Photo: a dog sitting outdoors, size 9:16",
+        "Photo: two friends laughing, size 1:1"
+      ],
+      "promptTry": {
+        "prompt": "Use the photo I upload as the reference and keep me, or my pet, recognizable: same face, hair or fur color and a natural expression.\nMake a warm golden-hour portrait with heart-shaped bokeh. Backlight me gently with low sun outdoors, and let the out-of-focus lights behind me form soft, glowing heart shapes of different sizes. Warm amber and rose tones, a light haze, shallow depth of field and a flattering rim light on my hair, with my face evenly exposed. If the photo shows a pet, it sits in the same warm light. No text or lettering.",
+        "notes": [
+          "Ask for the face to be evenly exposed. Without it, backlight can turn the face into a dark shape.",
+          "Say \"heart-shaped bokeh\" and \"different sizes\". A single large heart looks like a sticker, not a blur.",
+          "Add the shape at the end: \"vertical 2:3\" for a Pinterest pin, \"3:4\" or \"square\" for a feed post."
+        ]
+      },
+      "faq": [
+        {
+          "q": "What is heart bokeh?",
+          "a": "Bokeh is the blur of lights that are out of focus in a photo. In heart bokeh, those blurred lights take the shape of hearts. This look draws the effect behind your subject, so it does not need a special lens or setup."
+        },
+        {
+          "q": "Will the hearts look perfect?",
+          "a": "Not always. The AI paints the hearts, so some can be uneven or hard to read, especially the small ones. If the shapes are not clear, generate again."
+        },
+        {
+          "q": "Does it keep my face?",
+          "a": "The look asks the AI to keep the face, the age and a natural expression, and to keep the face evenly lit. AI likeness is never exact, and warm haze softens detail, so compare the result with your photo."
+        },
+        {
+          "q": "How is it different from the red Valentine photoshoot?",
+          "a": "The heart bokeh portrait is an outdoor, warm-lit photo with glowing hearts in the background. The [red Valentine photoshoot](/create/photo-trend-maker/red-valentine-photoshoot) is a studio picture in which clothes and backdrop are all red."
+        },
+        {
+          "q": "Can I make a Valentine portrait with AI for free?",
+          "a": "Yes, to try. New visitors get free credits and no account is needed. One credit makes one picture, whichever look and size you choose, and a failed run returns the credit."
+        },
+        {
+          "q": "Can I get this look in ChatGPT or Gemini?",
+          "a": "Yes. Upload your photo and paste the prompt above. Ask for the low backlight, the heart-shaped bokeh in different sizes and the evenly exposed face, and add \"no text\". PiCraft has that description built in, so you pick the look and a size from menus and download a finished JPG at the exact pixel size."
         }
       ]
     }

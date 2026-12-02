@@ -2,9 +2,7 @@ import Link from "next/link";
 
 import { Breadcrumb } from "@/components/breadcrumb";
 import { JsonLd } from "@/components/json-ld";
-import { GeneratorCard } from "@/components/generator-card";
 import { SceneCard } from "@/components/scene-card";
-import { generatorPath, getGenerators } from "@/lib/generators";
 import { getScenes, getScenesByCategory, isIndexable } from "@/lib/scenes";
 import { breadcrumbLd, collectionLd } from "@/lib/schema";
 import { pageMetadata } from "@/lib/seo";
@@ -12,7 +10,7 @@ import { CATEGORIES, categoryPath } from "@/lib/site";
 
 const TITLE = "All PiCraft AI Image Tools – Photos, Invitations & More";
 const DESCRIPTION =
-  "All PiCraft AI image tools: text to image, image to image, photo trends, product photos, invitations, menus, thumbnails, book covers, stickers and t-shirt designs.";
+  "All PiCraft AI image tools: photo trends, product photos, invitations, menus, thumbnails, book covers, stickers and t-shirt designs.";
 
 export const metadata = pageMetadata({ absoluteTitle: TITLE, description: DESCRIPTION, path: "/create" });
 
@@ -23,6 +21,8 @@ const CRUMBS = [
 
 const GUIDE = [
   { need: "Restyle a photo of yourself or a pet", slug: "photo-trend-maker", name: "Photo Trend Maker" },
+  { need: "Try a new haircut or hair color", slug: "hairstyle-try-on-maker", name: "Hairstyle Try-On Maker" },
+  { need: "Turn a photo into a drawing", slug: "photo-to-sketch-maker", name: "Photo to Sketch Maker" },
   { need: "Sell a product online", slug: "amazon-product-photo", name: "Amazon Product Photo Maker" },
   { need: "List a property", slug: "real-estate-listing-photo", name: "Real Estate Listing Photo Editor" },
   { need: "Invite people to a wedding", slug: "wedding-invitation-maker", name: "Wedding Invitation Maker" },
@@ -39,7 +39,6 @@ const GUIDE = [
 
 export default function CreatePage() {
   const makers = getScenes().filter(isIndexable);
-  const generators = getGenerators();
 
   return (
     <div className="mx-auto max-w-6xl px-4 pt-8 sm:px-6">
@@ -51,7 +50,6 @@ export default function CreatePage() {
             description: DESCRIPTION,
             path: "/create",
             items: [
-              ...generators.map((generator) => ({ name: generator.name, path: generatorPath(generator) })),
               ...makers.map((scene) => ({ name: scene.name, path: `/create/${scene.slug}` })),
             ],
           }),
@@ -61,16 +59,9 @@ export default function CreatePage() {
       <h1 className="mt-6 text-3xl font-bold tracking-tight text-ink-950 sm:text-4xl">What do you need to make?</h1>
       <p className="mt-3 max-w-3xl text-ink-700">
         Pick the job you have, and the maker gives you files at the size and format you need, with no prompt to write.
-        If no maker fits, the two generators take your own description or photos.
       </p>
 
       <nav aria-label="Categories" className="mt-6 flex flex-wrap gap-2">
-        <a
-          href="#generators"
-          className="rounded-full border border-ink-300 px-4 py-1.5 text-sm font-medium text-ink-800 hover:border-ink-500"
-        >
-          AI image generators
-        </a>
         {CATEGORIES.map((category) => (
           <a
             key={category.id}
@@ -83,15 +74,6 @@ export default function CreatePage() {
       </nav>
 
       <div className="mt-12 space-y-14">
-        <section id="generators" className="scroll-mt-20">
-          <h2 className="text-xl font-bold text-ink-950">AI image generators</h2>
-          <div className="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-            {generators.map((generator) => (
-              <GeneratorCard key={generator.slug} generator={generator} />
-            ))}
-          </div>
-        </section>
-
         {CATEGORIES.map((category) => (
           <section key={category.id} id={category.id} className="scroll-mt-20">
             <h2 className="text-xl font-bold text-ink-950">

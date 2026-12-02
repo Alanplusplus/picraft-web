@@ -1,0 +1,230 @@
+{
+  "published": "2026-12-02",
+  "updated": "2026-12-02",
+  "seo": {
+    "title": "AI Photoshoot: Turn One Photo into a Styled Photoshoot",
+    "description": "Turn one photo into a styled AI photoshoot: studio portraits, retro camera looks, holiday cards and pets. See real before and afters. Free to try, no sign-up.",
+    "h1": "AI Photoshoot: One Photo, Any Look"
+  },
+  "definition": "An AI photoshoot turns a photo you already have into a styled picture, as if it had been shot in a studio, with a retro camera or on a holiday set. On PiCraft you upload one photo, choose a look and a size, and download a finished JPG. It needs one photo, not a folder of selfies.",
+  "groups": [
+    {
+      "id": "studio",
+      "heading": "Studio and editorial portraits",
+      "intro": "These looks style the picture like a planned shoot: one color, one kind of light, one mood. They replace your clothes and your background, so choose them when you want a new setting rather than a touch-up.",
+      "items": [
+        {
+          "scene": "photo-trend-maker",
+          "style": "red_valentine_photoshoot",
+          "before": "A",
+          "note": "Red clothes, a red backdrop and soft studio light."
+        },
+        {
+          "scene": "photo-trend-maker",
+          "style": "color_pop_sweater",
+          "before": "E",
+          "note": "A black-and-white portrait where only the sweater has color."
+        },
+        {
+          "scene": "photo-trend-maker",
+          "style": "cinematic_stills",
+          "before": "B",
+          "note": "Three stacked movie frames, from a wide shot to a close-up."
+        },
+        {
+          "scene": "photo-trend-maker",
+          "style": "underwater_portrait",
+          "before": "A",
+          "note": "A calm close portrait under clear blue water."
+        }
+      ]
+    },
+    {
+      "id": "retro",
+      "heading": "Retro camera looks",
+      "intro": "These looks copy what old cameras did wrong: grain, flash glare and faded color. They suit casual photos, because the result is meant to look like a snapshot rather than a studio picture.",
+      "items": [
+        {
+          "scene": "photo-trend-maker",
+          "style": "80s_flashback",
+          "before": "A",
+          "note": "Faded warm film, period clothes and an orange date stamp."
+        },
+        {
+          "scene": "photo-trend-maker",
+          "style": "70s_slide",
+          "before": "B",
+          "note": "Sun-faded color and soft grain, like an old slide."
+        },
+        {
+          "scene": "photo-trend-maker",
+          "style": "y2k_digicam",
+          "before": "A",
+          "note": "Harsh flash and early-2000s outfits."
+        },
+        {
+          "scene": "photo-trend-maker",
+          "style": "night_flash",
+          "before": "C",
+          "note": "Bright on-camera flash against a dim city background."
+        }
+      ]
+    },
+    {
+      "id": "holiday",
+      "heading": "Holiday and seasonal sets",
+      "intro": "These looks build a whole scene around you, such as a living room with a tree or a painted Valentine card. They work for cards, group chats and boards that come back every year.",
+      "items": [
+        {
+          "scene": "photo-trend-maker",
+          "style": "christmas_card",
+          "before": "C",
+          "note": "A knit sweater, a tree with soft lights and a warm fireplace."
+        },
+        {
+          "scene": "photo-trend-maker",
+          "style": "vintage_christmas",
+          "before": "A",
+          "note": "A flash-lit Christmas morning from the late 1970s or early 1980s."
+        },
+        {
+          "scene": "photo-trend-maker",
+          "style": "vintage_valentine_card",
+          "before": "C",
+          "note": "A softly painted mid-century card with hearts and a lace border."
+        },
+        {
+          "scene": "photo-trend-maker",
+          "style": "heart_bokeh_portrait",
+          "before": "E",
+          "note": "A warm golden-hour portrait with glowing hearts behind you."
+        }
+      ]
+    },
+    {
+      "id": "pets",
+      "heading": "Pets as the subject",
+      "intro": "A dog or a cat can be the whole picture. These looks rebuild a pet as a handmade or sculpted object, and the maker is told to keep the coat and the markings recognizable.",
+      "items": [
+        {
+          "scene": "photo-trend-maker",
+          "style": "claymation",
+          "before": "D",
+          "note": "A matte clay figure with fingerprints and tool marks."
+        },
+        {
+          "scene": "photo-trend-maker",
+          "style": "felt_miniature",
+          "before": "F",
+          "note": "A needle-felted wool figure in a small scene."
+        },
+        {
+          "scene": "photo-trend-maker",
+          "style": "marble_statue",
+          "before": "D",
+          "note": "A neoclassical figure carved in white marble."
+        },
+        {
+          "scene": "photo-trend-maker",
+          "style": "pop_up_paper_card",
+          "before": "F",
+          "note": "A pet cut from layered cardstock in a half-open card."
+        }
+      ]
+    },
+    {
+      "id": "sketch",
+      "heading": "Drawn instead of photographed",
+      "intro": "Some photoshoots end as a drawing. The photo to sketch maker redraws one photo as a pencil sketch, a charcoal drawing, ink line art, a colored pencil drawing or a pen and watercolor wash.",
+      "items": [
+        {
+          "scene": "photo-to-sketch-maker",
+          "style": "pencil_sketch",
+          "before": "A",
+          "note": "Graphite hatching on off-white paper."
+        },
+        {
+          "scene": "photo-to-sketch-maker",
+          "style": "charcoal",
+          "before": "B",
+          "note": "Deep soft blacks and bright highlights."
+        }
+      ]
+    },
+    {
+      "id": "product",
+      "heading": "Product photos",
+      "intro": "For something you sell rather than someone you photograph, the product photo maker gives a pure white main image, a lifestyle picture or a detail close-up from your own photo. It is a separate maker with its own sizes, so it is listed here rather than as a look.",
+      "items": [
+        {
+          "scene": "amazon-product-photo",
+          "example": 0,
+          "note": "A white-background main image from a phone photo."
+        },
+        {
+          "scene": "amazon-product-photo",
+          "example": 3,
+          "note": "A lifestyle picture with the product as the hero."
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Upload one photo",
+      "description": "A sharp, evenly lit photo of you, a couple, friends or a pet, with the subject large in the frame."
+    },
+    {
+      "title": "Pick a look and a size",
+      "description": "Choose one of the looks above, then 9:16, 2:3, 3:4 or a square."
+    },
+    {
+      "title": "Download the JPG",
+      "description": "A finished picture at the exact pixel size. If it is not right, generate again; each try is a new picture."
+    }
+  ],
+  "limits": [
+    "An AI photoshoot restyles one photo. It cannot know what you look like from the side or from behind, so it invents anything the photo does not show.",
+    "Likeness is never exact. Freckles, jewelry, teeth and the pattern of a pet's coat can change, and a group of people drifts more than a single face does.",
+    "Hands, fingers and small accessories can come out wrong, and words drawn into a picture can be misspelled, so zoom in before you post.",
+    "It is a picture for posts, profile pictures, cards and ideas. It does not replace a photographer for work where exact likeness, exact color or a large print matters, such as a headshot with strict rules."
+  ],
+  "faq": [
+    {
+      "q": "Is an AI photoshoot free?",
+      "a": "You can try it free. New visitors get free credits and no account is needed. One credit makes one picture, whichever look and size you choose, and a failed run returns the credit. After the free credits you can buy credits or a plan, and the free [image tools](/tools) for removing a background, enlarging or enhancing a picture do not use credits."
+    },
+    {
+      "q": "How is this different from tools that ask for many selfies?",
+      "a": "Some AI photoshoot tools ask for a set of photos of you first, so they can learn your face before they make new pictures. PiCraft does not. It uses the one photo you upload, which is quicker, and the result is closer to a restyle of that photo than a new shoot with new poses."
+    },
+    {
+      "q": "Which photo should I upload?",
+      "a": "A sharp, evenly lit photo where the face or the pet is large and clearly visible. Window-light selfies, portraits and pet photos work well. Blurry, very dark, heavily filtered or tiny-subject photos give weaker results."
+    },
+    {
+      "q": "Will the pictures still look like me?",
+      "a": "The looks are written to keep your face shape, skin tone, age and hair color, but AI likeness is never exact. Looks that turn you into an object, such as clay or a toy, keep the spirit more than the exact face. Compare each result with your photo and generate again if it is off."
+    },
+    {
+      "q": "Can I do a photoshoot of my pet or of a couple?",
+      "a": "Yes. The examples on this page include a dog, a cat and a couple. Keep the faces large in the original photo, because pictures with two people drift more than a single face does. Do not upload photos of children. This includes photos of your own child and group photos in which a child appears."
+    },
+    {
+      "q": "Can I use it for product photos?",
+      "a": "Use the [Amazon Product Photo Maker](/create/amazon-product-photo). It takes a photo of the product and returns a pure white main image, a lifestyle picture or a detail close-up at the sizes marketplaces ask for, and it keeps the product's shape, color and labels."
+    },
+    {
+      "q": "What sizes can I get?",
+      "a": "The looks come as a 9:16 vertical image (1080×1920), a 2:3 Pinterest Pin (1000×1500), a 3:4 portrait post (1080×1440) or a 1:1 square (1080×1080). Pick the size before you create, because it changes how the picture is composed."
+    },
+    {
+      "q": "What happens to the photo I upload?",
+      "a": "Your photo is sent to our AI provider to create the picture and is not shown to other visitors. The Privacy Policy lists the providers we use and how long data is kept."
+    },
+    {
+      "q": "Can I use the pictures commercially?",
+      "a": "Yes, for personal and commercial projects, as long as your photo does not infringe anyone else's rights. Get permission from any person who can be recognized in the picture before you publish it."
+    }
+  ]
+}

@@ -1,13 +1,17 @@
 import Image from "next/image";
 import Link from "next/link";
 
-import { generatorPath, getGenerators } from "@/lib/generators";
 import { getScenesByCategory } from "@/lib/scenes";
 import { CATEGORIES, categoryPath, COPYRIGHT_YEAR, SITE_NAME, SOCIAL_PROFILES, TAGLINE } from "@/lib/site";
 
 const RESOURCES = [
   { href: "/sizes", label: "Size guides" },
+  { href: "/ai-photoshoot", label: "AI photoshoot" },
   { href: "/tools", label: "Free tools" },
+  { href: "/tools/remove-background", label: "Remove background" },
+  { href: "/tools/image-upscaler", label: "Image upscaler" },
+  { href: "/tools/photo-enhancer", label: "Photo enhancer" },
+  { href: "/tools/combine-images", label: "Combine images" },
   { href: "/tools/image-size-checker", label: "Image size checker" },
   { href: "/blog", label: "Blog" },
   { href: "/gallery", label: "Design gallery" },
@@ -61,18 +65,6 @@ export function SiteFooter() {
               ))}
             </ul>
           )}
-        </div>
-        <div>
-          <p className="text-sm font-semibold text-ink-900">AI image generators</p>
-          <ul className="mt-3 space-y-2">
-            {getGenerators().map((generator) => (
-              <li key={generator.slug}>
-                <Link href={generatorPath(generator)} className="text-sm text-ink-500 transition hover:text-brand-700">
-                  {generator.name}
-                </Link>
-              </li>
-            ))}
-          </ul>
         </div>
         {CATEGORIES.map((category) => (
           <div key={category.id}>

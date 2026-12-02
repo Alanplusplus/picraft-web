@@ -199,11 +199,7 @@ export default async function StylePage({ params }: PageProps<"/create/[scene]/[
             ))}
           </ul>
           <p className="mt-4 text-base leading-relaxed text-ink-700">
-            To change the wording or add reference photos, use{" "}
-            <Link href="/image-to-image" className="font-medium text-brand-700 hover:underline">
-              Image to Image
-            </Link>
-            . To skip the prompt, use the form at the top of this page and download a finished JPG at the size you pick.
+            To skip the prompt, use the form at the top of this page and download a finished JPG at the size you pick.
           </p>
         </section>
       )}

@@ -1,0 +1,104 @@
+{
+  "items": [
+    {
+      "url": "/examples/photo-to-sketch-maker_pencil_sketch_A_1796000000000.webp",
+      "before": "/examples/photo-trend-maker_before_A_1791953427614.webp",
+      "alt": "Pencil sketch of a woman with wavy hair smiling in a selfie, drawn in graphite with fine hatching on cream paper",
+      "width": 1000,
+      "height": 1333,
+      "approved": true,
+      "style": "pencil_sketch",
+      "beforeAlt": "Original photo: a woman with wavy auburn hair taking a smiling selfie by a window"
+    },
+    {
+      "url": "/examples/photo-to-sketch-maker_pencil_sketch_E_1796000000000.webp",
+      "before": "/examples/photo-trend-maker_before_E_1791953427614.webp",
+      "alt": "Pencil sketch of a silver-haired woman in round glasses resting her chin on her hand at a kitchen table",
+      "width": 1000,
+      "height": 1333,
+      "approved": true,
+      "style": "pencil_sketch",
+      "beforeAlt": "Original photo: a silver-haired woman in round glasses smiling at a kitchen table"
+    },
+    {
+      "url": "/examples/photo-to-sketch-maker_charcoal_B_1796000000000.webp",
+      "before": "/examples/photo-trend-maker_before_B_1791953427614.webp",
+      "alt": "Charcoal drawing of a bearded man laughing in a hoodie, with smudged shading and a park behind him",
+      "width": 1000,
+      "height": 1333,
+      "approved": true,
+      "style": "charcoal",
+      "beforeAlt": "Original photo: a bearded man in a grey hoodie laughing in a sunny park"
+    },
+    {
+      "url": "/examples/photo-to-sketch-maker_charcoal_D_1796000000000.webp",
+      "before": "/examples/photo-trend-maker_before_D_1791953427614.webp",
+      "alt": "Charcoal drawing of a golden retriever sitting on a living room rug, with soft smudged tones and dark shadows",
+      "width": 1000,
+      "height": 1333,
+      "approved": true,
+      "style": "charcoal",
+      "beforeAlt": "Original photo: a golden retriever sitting on a living room rug"
+    },
+    {
+      "url": "/examples/photo-to-sketch-maker_ink_line_C_1796000000000.webp",
+      "before": "/examples/photo-trend-maker_before_C_1791953427614.webp",
+      "alt": "Black ink line drawing of a couple smiling together on a city street, drawn with crisp pen hatching",
+      "width": 1000,
+      "height": 1333,
+      "approved": true,
+      "style": "ink_line",
+      "beforeAlt": "Original photo: a couple smiling together on a city sidewalk"
+    },
+    {
+      "url": "/examples/photo-to-sketch-maker_ink_line_street_1796000000000.webp",
+      "before": "/examples/image-to-image_before_1792902745247_street.webp",
+      "alt": "Ink line drawing of a bakery on a street corner with a woman walking by, drawn with fine pen hatching",
+      "width": 1000,
+      "height": 1333,
+      "approved": true,
+      "style": "ink_line",
+      "beforeAlt": "Original photo: a street corner with a bakery and a woman walking along the sidewalk"
+    },
+    {
+      "url": "/examples/photo-to-sketch-maker_colored_pencil_F_1796000000000.webp",
+      "before": "/examples/photo-trend-maker_before_F_1791953427614.webp",
+      "alt": "Colored pencil drawing of a tabby cat with green eyes sitting on a window sill beside a small plant",
+      "width": 1000,
+      "height": 1333,
+      "approved": true,
+      "style": "colored_pencil",
+      "beforeAlt": "Original photo: a tabby cat with green eyes sitting on a windowsill"
+    },
+    {
+      "url": "/examples/photo-to-sketch-maker_colored_pencil_A_1796000000000.webp",
+      "before": "/examples/photo-trend-maker_before_A_1791953427614.webp",
+      "alt": "Colored pencil drawing of a smiling woman with wavy auburn hair in a green t-shirt, with visible pencil strokes",
+      "width": 1000,
+      "height": 1333,
+      "approved": true,
+      "style": "colored_pencil",
+      "beforeAlt": "Original photo: a woman with wavy auburn hair taking a smiling selfie by a window"
+    },
+    {
+      "url": "/examples/photo-to-sketch-maker_pen_wash_lake_1796000000000.webp",
+      "before": "/examples/image-to-image_before_1792902745247_lake.webp",
+      "alt": "Pen and wash drawing of a mountain lake with pine trees and clear blue water, with ink outlines under soft watercolor",
+      "width": 1000,
+      "height": 750,
+      "approved": true,
+      "style": "pen_wash",
+      "beforeAlt": "Original photo: a calm mountain lake with pine trees along the shore"
+    },
+    {
+      "url": "/examples/photo-to-sketch-maker_pen_wash_street_1796000000000.webp",
+      "before": "/examples/image-to-image_before_1792902745247_street.webp",
+      "alt": "Pen and wash drawing of a bakery on a street corner, with ink outlines and soft watercolor on a woman walking by",
+      "width": 1000,
+      "height": 1333,
+      "approved": true,
+      "style": "pen_wash",
+      "beforeAlt": "Original photo: a street corner with a bakery and a woman walking along the sidewalk"
+    }
+  ]
+}

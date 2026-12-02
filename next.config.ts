@@ -21,9 +21,12 @@ const nextConfig: NextConfig = {
   },
   async redirects() {
     return [
-      // The two free-form generators used to be makers; they have their own pages now.
-      { source: "/create/text-to-image", destination: "/text-to-image", permanent: true },
-      { source: "/create/image-to-image", destination: "/image-to-image", permanent: true },
+      // The free-form generators (text to image, image to image) were removed on 2026-12-01: PiCraft sells makers for
+      // jobs with a spec. Their old addresses, and everything under them, go to the makers' page.
+      { source: "/text-to-image/:path*", destination: "/create", permanent: true },
+      { source: "/image-to-image/:path*", destination: "/create", permanent: true },
+      { source: "/create/text-to-image", destination: "/create", permanent: true },
+      { source: "/create/image-to-image", destination: "/create", permanent: true },
       { source: "/categories/ai-image-generator", destination: "/create", permanent: true },
     ];
   },

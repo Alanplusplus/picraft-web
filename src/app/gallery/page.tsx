@@ -62,11 +62,6 @@ export default function GalleryPage() {
           people and pets in the photo trend examples are AI-generated. Proofread your own text before you print or
           publish.
         </p>
-        <p>
-          For open-ended images, see the <Link href="/text-to-image" className="font-medium text-brand-700 hover:underline">text to image</Link> and{" "}
-          <Link href="/image-to-image" className="font-medium text-brand-700 hover:underline">image to image</Link> examples,
-          shown with the exact words that made them.
-        </p>
       </div>
 
       <div className="mt-12 space-y-16">

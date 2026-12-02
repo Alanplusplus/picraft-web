@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 
 import { HistoryList, HistoryNotice } from "@/components/history-list";
-import { generatorPath, getGenerators } from "@/lib/generators";
 import { getScenes } from "@/lib/scenes";
 import { FILE_RETENTION_DAYS } from "@/lib/site";
 
@@ -13,17 +12,17 @@ export const metadata: Metadata = {
 
 export default function HistoryPage() {
   const scenes = Object.fromEntries([
-    ...getGenerators().map((generator) => [
-      generator.slug,
-      { name: generator.name, summary: generator.summary, path: generatorPath(generator) },
-    ]),
+    // The two free-form generators were removed on 2026-12-01; files made with them stay for their retention days.
+    ["text-to-image", { name: "Text to image", summary: "An image made from a description.", path: "/create" }],
+    ["image-to-image", { name: "Image to image", summary: "An image made from your photos and a description.", path: "/create" }],
     ...getScenes().map((scene) => [
       scene.slug,
       { name: scene.name, summary: scene.summary, path: `/create/${scene.slug}` },
     ]),
     // The edits of a finished design are designs of their own, made by the buttons under a picture.
-    ["upscale", { name: "Enlarged image", summary: "A picture enlarged 2× or 4× with AI super-resolution.", path: "/image-to-image" }],
-    ["cutout", { name: "Background removed", summary: "A picture cut out on a transparent background.", path: "/image-to-image" }],
+    ["upscale", { name: "Enlarged image", summary: "A picture enlarged 2× or 4× with AI super-resolution.", path: "/create" }],
+    ["cutout", { name: "Background removed", summary: "A picture cut out on a transparent background.", path: "/create" }],
+    ["enhance", { name: "Enhanced image", summary: "A picture sharpened and cleaned up with AI, at the same size.", path: "/create" }],
   ]);
   return (
     <div className="mx-auto max-w-6xl px-4 pt-12 sm:px-6">

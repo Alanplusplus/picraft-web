@@ -1,0 +1,359 @@
+"use client";
+
+import { useEffect, useRef, useState } from "react";
+
+import { trackEvent } from "@/lib/analytics";
+import { canvasFromFile, saveBlob } from "@/lib/browser-picture";
+import { autoColumns, DEFAULT_COMBINE, MAX_COMBINE_PICTURES, renderCombine, type CombineLayout, type CombineOptions } from "@/lib/combine";
+import { encode } from "@/lib/image-edit";
+
+import { PhotoDrop } from "./photo-drop";
+import { UploadNotice } from "./upload-notice";
+
+const PREVIEW_SIDE = 1000;
+
+interface Item {
+  id: number;
+  name: string;
+  canvas: HTMLCanvasElement;
+  /** An address of the picture on this device, for its thumbnail. Revoked when the picture is removed. */
+  url: string;
+}
+
+const LAYOUTS: { id: CombineLayout; label: string }[] = [
+  { id: "row", label: "Side by side" },
+  { id: "column", label: "Stacked" },
+  { id: "grid", label: "Grid" },
+];
+
+const BACKGROUNDS: { value: string; label: string }[] = [
+  { value: "#ffffff", label: "White" },
+  { value: "#000000", label: "Black" },
+  { value: "transparent", label: "Transparent" },
+];
+
+let nextId = 1;
+
+/**
+ * Combine images: two to nine pictures side by side, stacked or in a grid, put together on a canvas on the visitor's
+ * device (lib/combine.ts). Nothing is uploaded and nothing is limited.
+ */
+export function CombineTool({ slug, prompt }: { slug: string; prompt: string }) {
+  const [items, setItems] = useState<Item[]>([]);
+  const [options, setOptions] = useState<CombineOptions>(DEFAULT_COMBINE);
+  const [reading, setReading] = useState(false);
+  const [saving, setSaving] = useState<"png" | "jpg" | null>(null);
+  const [error, setError] = useState<string | null>(null);
+  const display = useRef<HTMLCanvasElement>(null);
+  const urls = useRef<string[]>([]);
+
+  useEffect(() => {
+    const held = urls.current;
+    return () => held.forEach((url) => URL.revokeObjectURL(url));
+  }, []);
+
+  async function add(files: File[]) {
+    if (reading) return;
+    const room = MAX_COMBINE_PICTURES - items.length;
+    if (room <= 0) {
+      setError(`You can combine up to ${MAX_COMBINE_PICTURES} pictures. Remove one to add another.`);
+      return;
+    }
+    setError(null);
+    setReading(true);
+    const added: Item[] = [];
+    let problem: string | null = files.length > room ? `Only the first ${room} picture${room === 1 ? "" : "s"} were added: the limit is ${MAX_COMBINE_PICTURES}.` : null;
+    for (const file of files.slice(0, room)) {
+      try {
+        const canvas = await canvasFromFile(file);
+        const url = URL.createObjectURL(file);
+        urls.current.push(url);
+        added.push({ id: nextId++, name: file.name, canvas, url });
+      } catch (e) {
+        problem = `${file.name}: ${e instanceof Error ? e.message : "This image could not be read."}`;
+      }
+    }
+    setItems((current) => [...current, ...added]);
+    setError(problem);
+    setReading(false);
+    if (added.length > 0) trackEvent("tool_pick", { tool: slug, count: added.length });
+  }
+
+  function remove(id: number) {
+    setItems((current) => {
+      const gone = current.find((item) => item.id === id);
+      if (gone) {
+        URL.revokeObjectURL(gone.url);
+        urls.current = urls.current.filter((url) => url !== gone.url);
+      }
+      return current.filter((item) => item.id !== id);
+    });
+  }
+
+  function move(id: number, by: -1 | 1) {
+    setItems((current) => {
+      const from = current.findIndex((item) => item.id === id);
+      const to = from + by;
+      if (from < 0 || to < 0 || to >= current.length) return current;
+      const next = [...current];
+      [next[from], next[to]] = [next[to], next[from]];
+      return next;
+    });
+  }
+
+  useEffect(() => {
+    const canvas = display.current;
+    if (!canvas || items.length === 0) return;
+    const timer = setTimeout(() => {
+      try {
+        const shown = renderCombine(
+          items.map((item) => item.canvas),
+          options,
+          PREVIEW_SIDE,
+        );
+        canvas.width = shown.width;
+        canvas.height = shown.height;
+        canvas.getContext("2d")?.clearRect(0, 0, canvas.width, canvas.height);
+        canvas.getContext("2d")?.drawImage(shown, 0, 0);
+      } catch (e) {
+        setError(e instanceof Error ? e.message : "Your browser couldn't process these pictures.");
+      }
+    }, 40);
+    return () => clearTimeout(timer);
+  }, [items, options]);
+
+  async function download(format: "png" | "jpg") {
+    if (items.length < 2 || saving) return;
+    setSaving(format);
+    setError(null);
+    try {
+      await new Promise((resolve) => setTimeout(resolve, 30));
+      const whole = renderCombine(
+        items.map((item) => item.canvas),
+        options,
+      );
+      const blob = await encode(whole, format, 0.92);
+      saveBlob(blob, `combined-images.${format}`);
+      trackEvent("tool_success", { tool: slug, op: format, count: items.length });
+    } catch (e) {
+      setError(e instanceof Error ? e.message : "Your browser couldn't save this image.");
+      trackEvent("tool_fail", { tool: slug, op: format });
+    } finally {
+      setSaving(null);
+    }
+  }
+
+  const set = (patch: Partial<CombineOptions>) => setOptions((current) => ({ ...current, ...patch }));
+  const customColor = !BACKGROUNDS.some((item) => item.value === options.background);
+  const columns = options.columns > 0 ? options.columns : autoColumns(items.length);
+
+  return (
+    <section aria-label="Tool" className="panel mt-8 p-4 sm:p-6">
+      {items.length === 0 ? (
+        <PhotoDrop
+          prompt={prompt}
+          hint={`Choose two or more pictures at once, or add them one by one. Up to ${MAX_COMBINE_PICTURES}. JPG, PNG or WebP, up to 12 MB each.`}
+          multiple
+          busy={reading}
+          onFiles={(files) => void add(files)}
+        />
+      ) : (
+        <div className="grid gap-6 lg:grid-cols-[minmax(0,1fr)_19rem] lg:items-start">
+          <div className="min-w-0">
+            <div className="checkerboard mx-auto w-fit max-w-full overflow-hidden rounded-xl border border-ink-200">
+              <canvas ref={display} role="img" aria-label="The combined picture" className="block max-h-[32rem] w-auto max-w-full" />
+            </div>
+            {items.length < 2 && <p className="mt-2 text-center text-sm text-brand-700">Add at least one more picture to combine.</p>}
+
+            <ul className="mt-4 flex flex-wrap gap-3" aria-label="Your pictures, in order">
+              {items.map((item, index) => (
+                <li key={item.id} className="w-24">
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <img src={item.url} alt={`Picture ${index + 1}: ${item.name}`} className="h-24 w-24 rounded-lg border border-ink-200 object-cover" />
+                  <div className="mt-1 flex items-center justify-between text-xs">
+                    <button
+                      type="button"
+                      onClick={() => move(item.id, -1)}
+                      disabled={index === 0}
+                      aria-label={`Move picture ${index + 1} earlier`}
+                      className="rounded px-1.5 py-0.5 font-medium text-ink-700 hover:bg-ink-100 disabled:opacity-30"
+                    >
+                      ←
+                    </button>
+                    <button
+                      type="button"
+                      onClick={() => remove(item.id)}
+                      aria-label={`Remove picture ${index + 1}`}
+                      className="rounded px-1.5 py-0.5 font-medium text-brand-700 hover:bg-ink-100"
+                    >
+                      Remove
+                    </button>
+                    <button
+                      type="button"
+                      onClick={() => move(item.id, 1)}
+                      disabled={index === items.length - 1}
+                      aria-label={`Move picture ${index + 1} later`}
+                      className="rounded px-1.5 py-0.5 font-medium text-ink-700 hover:bg-ink-100 disabled:opacity-30"
+                    >
+                      →
+                    </button>
+                  </div>
+                </li>
+              ))}
+              {items.length < MAX_COMBINE_PICTURES && (
+                <li className="w-40">
+                  <PhotoDrop
+                    prompt="Add pictures"
+                    hint="or drop them here"
+                    multiple
+                    compact
+                    busy={reading}
+                    onFiles={(files) => void add(files)}
+                  />
+                </li>
+              )}
+            </ul>
+          </div>
+
+          <div className="min-w-0 space-y-5">
+            <div>
+              <p className="text-sm font-semibold text-ink-950">Layout</p>
+              <div role="radiogroup" aria-label="Layout" className="mt-2 flex flex-wrap gap-2">
+                {LAYOUTS.map((item) => (
+                  <button
+                    key={item.id}
+                    type="button"
+                    role="radio"
+                    aria-checked={options.layout === item.id}
+                    onClick={() => set({ layout: item.id })}
+                    className={`rounded-lg border px-3.5 py-2 text-sm font-medium transition ${
+                      options.layout === item.id
+                        ? "border-ink-950 bg-ink-950 text-white"
+                        : "border-ink-300 bg-white text-ink-900 hover:border-ink-500"
+                    }`}
+                  >
+                    {item.label}
+                  </button>
+                ))}
+              </div>
+            </div>
+
+            {options.layout === "grid" && (
+              <>
+                <label className="block">
+                  <span className="text-sm font-semibold text-ink-950">Columns</span>
+                  <select
+                    value={options.columns}
+                    onChange={(event) => set({ columns: Number(event.target.value) })}
+                    className="mt-2 block w-full rounded-lg border border-ink-300 bg-white px-3 py-2 text-sm text-ink-900"
+                  >
+                    <option value={0}>Automatic ({columns})</option>
+                    {[2, 3, 4].map((n) => (
+                      <option key={n} value={n}>
+                        {n}
+                      </option>
+                    ))}
+                  </select>
+                </label>
+                <div>
+                  <p className="text-sm font-semibold text-ink-950">Each picture</p>
+                  <div role="radiogroup" aria-label="How a picture fills its cell" className="mt-2 flex flex-wrap gap-2">
+                    {(
+                      [
+                        { id: "fill", label: "Crop to fill" },
+                        { id: "fit", label: "Fit inside" },
+                      ] as const
+                    ).map((item) => (
+                      <button
+                        key={item.id}
+                        type="button"
+                        role="radio"
+                        aria-checked={options.fit === item.id}
+                        onClick={() => set({ fit: item.id })}
+                        className={`rounded-lg border px-3.5 py-2 text-sm font-medium transition ${
+                          options.fit === item.id
+                            ? "border-ink-950 bg-ink-950 text-white"
+                            : "border-ink-300 bg-white text-ink-900 hover:border-ink-500"
+                        }`}
+                      >
+                        {item.label}
+                      </button>
+                    ))}
+                  </div>
+                </div>
+              </>
+            )}
+
+            <label className="block">
+              <span className="flex justify-between text-sm font-semibold text-ink-950">
+                Gap <span className="font-normal text-ink-500">{options.gap}%</span>
+              </span>
+              <input
+                type="range"
+                min={0}
+                max={20}
+                value={options.gap}
+                onChange={(event) => set({ gap: Number(event.target.value) })}
+                className="mt-2 w-full accent-brand-600"
+              />
+            </label>
+
+            <div>
+              <p className="text-sm font-semibold text-ink-950">Background</p>
+              <div role="radiogroup" aria-label="Background" className="mt-2 flex flex-wrap items-center gap-2">
+                {BACKGROUNDS.map((item) => (
+                  <button
+                    key={item.value}
+                    type="button"
+                    role="radio"
+                    aria-checked={options.background === item.value}
+                    onClick={() => set({ background: item.value })}
+                    className={`rounded-lg border px-3 py-1.5 text-sm font-medium transition ${
+                      options.background === item.value
+                        ? "border-ink-950 bg-ink-950 text-white"
+                        : "border-ink-300 bg-white text-ink-900 hover:border-ink-500"
+                    }`}
+                  >
+                    {item.label}
+                  </button>
+                ))}
+                <label className={`flex items-center gap-2 rounded-lg border px-3 py-1.5 text-sm font-medium ${customColor ? "border-ink-950" : "border-ink-300"}`}>
+                  Color
+                  <input
+                    type="color"
+                    value={customColor ? options.background : "#f3e8d8"}
+                    onChange={(event) => set({ background: event.target.value })}
+                    className="h-6 w-8 cursor-pointer border-0 bg-transparent p-0"
+                  />
+                </label>
+              </div>
+              {options.background === "transparent" && <p className="mt-2 text-xs text-ink-500">Transparent needs PNG; a JPG fills it with white.</p>}
+            </div>
+
+            <div className="flex flex-wrap gap-2">
+              <button type="button" disabled={items.length < 2 || saving !== null} onClick={() => void download("png")} className="btn-primary">
+                {saving === "png" ? "Preparing…" : "Download PNG"}
+              </button>
+              <button
+                type="button"
+                disabled={items.length < 2 || saving !== null}
+                onClick={() => void download("jpg")}
+                className="btn-secondary !px-4 !py-2"
+              >
+                {saving === "jpg" ? "Preparing…" : "Download JPG"}
+              </button>
+            </div>
+          </div>
+        </div>
+      )}
+
+      {error && (
+        <div role="alert" className="mt-5 rounded-lg border border-red-200 bg-red-50 p-3 text-sm text-red-800">
+          {error}
+        </div>
+      )}
+      <UploadNotice />
+      <p className="mt-4 text-xs text-ink-500">Runs in your browser: the pictures are not uploaded, and there is no limit and no sign-up.</p>
+    </section>
+  );
+}

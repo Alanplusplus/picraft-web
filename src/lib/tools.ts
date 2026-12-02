@@ -3,16 +3,23 @@ import "server-only";
 import fs from "node:fs";
 import path from "node:path";
 
+import { isBrowserEngine, type BrowserEngine } from "./browser-tools";
+import { EDITS, type EditOp } from "./edits";
 import { getGuide, type GuideSection } from "./guides";
 import { stripInline } from "./inline";
 import { getScene } from "./scenes";
 import type { SizePreset } from "./size-presets";
 
 /**
- * A free tool that runs in the browser. Its page text and presets live as JSON under
- * `src/data/tools/<slug>.json`; the file name is the slug and the page is `/tools/<slug>`.
+ * A free tool. Its page text lives as JSON under `src/data/tools/<slug>.json`; the file name is the slug and the page
+ * is `/tools/<slug>`. There are three kinds:
+ *  - "checker": runs in the browser and never uploads the file (the image size checker); it carries size presets
+ *  - "picture": the visitor uploads a picture, the server enlarges, enhances or cuts out it, and no credits are spent;
+ *    each use counts against the daily allowance (backend/app/services/tool_quota.py). `ops` are the edits it offers.
+ *  - "browser": a tool that does its work on the visitor's device (combine images): no
+ *    upload, no credits, no daily limit. `engine` names the component that runs it (lib/browser-tools.ts).
  */
-export interface ToolFile {
+interface ToolBase {
   slug: string;
   title: string;
   h1: string;
@@ -20,12 +27,40 @@ export interface ToolFile {
   summary: string;
   published: string;
   updated: string;
+  /** Where the tool comes in lists (lowest first); tools without one follow, by name. */
+  order?: number;
   /** Makers shown as cards under the tool. */
   featuredMakers: string[];
   sections: GuideSection[];
   faq: { q: string; a: string }[];
+}
+
+export interface CheckerTool extends ToolBase {
+  kind: "checker";
   presets: SizePreset[];
 }
+
+export interface PictureTool extends ToolBase {
+  kind: "picture";
+  /** What the visitor can pick; the first one is chosen at the start. */
+  ops: EditOp[];
+  /** One sentence for the upload box: what to drop in. */
+  prompt: string;
+  /** Other picture tools worth a link under this one (slugs). */
+  related: string[];
+}
+
+export interface BrowserTool extends ToolBase {
+  kind: "browser";
+  /** Which in-browser tool the page shows. */
+  engine: BrowserEngine;
+  /** One sentence for the drop box: what to drop in. */
+  prompt: string;
+  /** Other tools worth a link under this one (slugs of any kind). */
+  related: string[];
+}
+
+export type ToolFile = CheckerTool | PictureTool | BrowserTool;
 
 export const TOOLS_BASE = "/tools";
 
@@ -39,16 +74,45 @@ export function getTools(): ToolFile[] {
         .readdirSync(dir)
         .filter((name) => name.endsWith(".json"))
         .map((name) => {
-          const data = JSON.parse(fs.readFileSync(path.join(dir, name), "utf8")) as Omit<ToolFile, "slug">;
-          return { ...data, slug: name.replace(/\.json$/, "") } satisfies ToolFile;
+          const data = JSON.parse(fs.readFileSync(path.join(dir, name), "utf8")) as Omit<ToolFile, "slug" | "kind"> & {
+            kind?: ToolFile["kind"];
+          };
+          return { ...data, kind: data.kind ?? "checker", slug: name.replace(/\.json$/, "") } as ToolFile;
         })
-        .sort((a, b) => a.h1.localeCompare(b.h1))
+        .sort((a, b) => (a.order ?? 100) - (b.order ?? 100) || a.h1.localeCompare(b.h1))
     : [];
   return cache.tools;
 }
 
 export function getTool(slug: string): ToolFile | undefined {
   return getTools().find((tool) => tool.slug === slug);
+}
+
+export function getCheckerTool(slug: string): CheckerTool | undefined {
+  const tool = getTool(slug);
+  return tool?.kind === "checker" ? tool : undefined;
+}
+
+export function getPictureTools(): PictureTool[] {
+  return getTools().filter((tool): tool is PictureTool => tool.kind === "picture");
+}
+
+export function getPictureTool(slug: string): PictureTool | undefined {
+  return getPictureTools().find((tool) => tool.slug === slug);
+}
+
+export function getBrowserTools(): BrowserTool[] {
+  return getTools().filter((tool): tool is BrowserTool => tool.kind === "browser");
+}
+
+/** The tools that share the dynamic page `/tools/[slug]`: the ones that take a picture, on our servers or in the browser. */
+export function getToolPage(slug: string): PictureTool | BrowserTool | undefined {
+  const tool = getTool(slug);
+  return tool && (tool.kind === "picture" || tool.kind === "browser") ? tool : undefined;
+}
+
+export function getToolPages(): (PictureTool | BrowserTool)[] {
+  return getTools().filter((tool): tool is PictureTool | BrowserTool => tool.kind === "picture" || tool.kind === "browser");
 }
 
 export function toolPath(tool: Pick<ToolFile, "slug">): string {
@@ -79,10 +143,25 @@ export function toolIssues(tool: ToolFile): string[] {
   const words = toolWordCount(tool);
   if (words < MIN_TOOL_WORDS) issues.push(`needs ${MIN_TOOL_WORDS} words (has ${words})`);
   if (tool.faq.length < MIN_TOOL_FAQ) issues.push(`needs ${MIN_TOOL_FAQ} FAQ entries (has ${tool.faq.length})`);
-  if (tool.presets.length < MIN_TOOL_PRESETS) issues.push(`needs ${MIN_TOOL_PRESETS} presets (has ${tool.presets.length})`);
-  for (const preset of tool.presets) {
-    if (!getGuide("size", preset.guide)) issues.push(`preset "${preset.id}" points at unknown guide "${preset.guide}"`);
-    if (!getScene(preset.maker)) issues.push(`preset "${preset.id}" points at unknown maker "${preset.maker}"`);
+  if (tool.kind === "checker") {
+    if (tool.presets.length < MIN_TOOL_PRESETS) issues.push(`needs ${MIN_TOOL_PRESETS} presets (has ${tool.presets.length})`);
+    for (const preset of tool.presets) {
+      if (!getGuide("size", preset.guide)) issues.push(`preset "${preset.id}" points at unknown guide "${preset.guide}"`);
+      if (!getScene(preset.maker)) issues.push(`preset "${preset.id}" points at unknown maker "${preset.maker}"`);
+    }
+  } else if (tool.kind === "browser") {
+    if (!isBrowserEngine(tool.engine)) issues.push(`unknown engine "${tool.engine}"`);
+    for (const slug of tool.related) {
+      if (slug === tool.slug || !getToolPage(slug)) issues.push(`related tool "${slug}" is not another tool page`);
+    }
+  } else {
+    if (tool.ops.length === 0) issues.push("offers no edit");
+    for (const op of tool.ops) {
+      if (!(op in EDITS)) issues.push(`unknown edit "${op}"`);
+    }
+    for (const slug of tool.related) {
+      if (slug === tool.slug || !getToolPage(slug)) issues.push(`related tool "${slug}" is not another tool page`);
+    }
   }
   for (const slug of tool.featuredMakers) {
     if (!getScene(slug)) issues.push(`unknown featured maker "${slug}"`);
@@ -103,7 +182,7 @@ export function logToolIndexability(): void {
 }
 
 /** Official pages behind the presets, grouped by the size guide that cites them. */
-export function toolSources(tool: ToolFile): { guideSlug: string; guideTitle: string; sources: { label: string; url: string }[] }[] {
+export function toolSources(tool: CheckerTool): { guideSlug: string; guideTitle: string; sources: { label: string; url: string }[] }[] {
   const seen = new Set<string>();
   const groups: { guideSlug: string; guideTitle: string; sources: { label: string; url: string }[] }[] = [];
   for (const preset of tool.presets) {

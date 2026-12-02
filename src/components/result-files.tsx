@@ -3,7 +3,7 @@
 import { useState } from "react";
 
 import { trackEvent } from "@/lib/analytics";
-import { versionLabel } from "@/lib/edits";
+import { isEditTask, versionLabel } from "@/lib/edits";
 import { type PinShare, pinterestSaveUrl } from "@/lib/pinterest-save";
 import type { TaskView } from "@/lib/types";
 
@@ -41,8 +41,8 @@ export function ResultFiles({
   onNewVersion,
 }: {
   task: TaskView;
-  /** Where the files are shown, so downloads can be told apart: right after a generation or from My files. */
-  source: "generator" | "history";
+  /** Where the files are shown, so downloads can be told apart: right after a generation, from My files or on a free tool page. */
+  source: "generator" | "history" | "tool";
   /** What a pin saved from this design says and links to. Without it there is no Save to Pinterest link. */
   share?: PinShare;
   before?: string | null;
@@ -115,7 +115,7 @@ export function ResultFiles({
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
               src={task.preview_url}
-              alt="Your generated design"
+              alt={isEditTask(task) ? "The edited picture" : "Your generated design"}
               onError={() => setBroken(true)}
               className={`mx-auto ${pictureHeight} w-auto max-w-full rounded-xl border border-ink-200 transition-opacity ${transparent ? "checkerboard" : ""} ${editing ? "opacity-40" : ""}`}
             />

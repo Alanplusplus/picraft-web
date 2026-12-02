@@ -2,10 +2,15 @@
   "title": "Image Size Checker: Pixels, Ratio, File Size & Bleed",
   "h1": "Image size checker",
   "description": "Drop in an image and check its pixels, aspect ratio, file size and type against YouTube, LinkedIn, Amazon, MLS and print specs. It runs in your browser.",
-  "summary": "Drop in an image, pick where it is going, and see in a second whether the pixel size, aspect ratio, file size and file type meet the spec. Nothing is uploaded: the check runs in your browser.",
+  "summary": "The image size checker is a free tool that tells you in a second whether a picture meets a platform's pixel size, aspect ratio, file size and file type. Pick where it is going, drop in the image and read the result. The check runs in your browser, so nothing is uploaded.",
   "published": "2026-10-22",
   "updated": "2026-10-22",
-  "featuredMakers": ["youtube-thumbnail-maker", "business-card-maker", "amazon-product-photo", "sticker-maker"],
+  "featuredMakers": [
+    "youtube-thumbnail-maker",
+    "business-card-maker",
+    "amazon-product-photo",
+    "sticker-maker"
+  ],
   "sections": [
     {
       "heading": "What the checker looks at",
@@ -51,6 +56,10 @@
   ],
   "faq": [
     {
+      "q": "Is the image size checker free?",
+      "a": "Yes. It is free, needs no account and has no daily limit. It runs in your browser, so the image is never uploaded and nothing is counted against you."
+    },
+    {
       "q": "Is my image uploaded anywhere?",
       "a": "No. Your browser opens the file and measures it there. Nothing is uploaded, and PiCraft never sees the image or its file name. The page only records which preset you picked and whether the checks passed."
     },
@@ -89,12 +98,27 @@
       "width": 1280,
       "height": 720,
       "minWidth": 640,
-      "aspect": [16, 9],
-      "formats": ["jpg", "png"],
+      "aspect": [
+        16,
+        9
+      ],
+      "formats": [
+        "jpg",
+        "png"
+      ],
       "warnBytes": 2097152,
       "maxBytes": 52428800,
       "bytesNote": "YouTube allows 2 MB from its mobile app and 50 MB from a computer.",
-      "zones": [{ "kind": "avoid", "x": 0.8, "y": 0.84, "width": 0.2, "height": 0.16, "label": "Video length" }],
+      "zones": [
+        {
+          "kind": "avoid",
+          "x": 0.8,
+          "y": 0.84,
+          "width": 0.2,
+          "height": 0.16,
+          "label": "Video length"
+        }
+      ],
       "notes": [
         "YouTube's recommended resolution is up to 3840×2160 px; 1280×720 px is the common working size.",
         "The video length badge covers the bottom-right corner in most views. YouTube does not publish its size, so the box only marks roughly where it sits."
@@ -109,8 +133,13 @@
       "width": 2160,
       "height": 3840,
       "minHeight": 640,
-      "aspect": [9, 16],
-      "notes": ["Custom Shorts thumbnails are added in YouTube Studio on a computer."]
+      "aspect": [
+        9,
+        16
+      ],
+      "notes": [
+        "Custom Shorts thumbnails are added in YouTube Studio on a computer."
+      ]
     },
     {
       "id": "linkedin-banner",
@@ -120,11 +149,26 @@
       "maker": "linkedin-banner-maker",
       "width": 1584,
       "height": 396,
-      "aspect": [4, 1],
-      "formats": ["jpg", "png"],
+      "aspect": [
+        4,
+        1
+      ],
+      "formats": [
+        "jpg",
+        "png"
+      ],
       "maxBytes": 8388608,
       "bytesNote": "LinkedIn asks for a file under 8 MB.",
-      "zones": [{ "kind": "suggest", "x": 0.5, "y": 0, "width": 0.5, "height": 1, "label": "Text zone" }],
+      "zones": [
+        {
+          "kind": "suggest",
+          "x": 0.5,
+          "y": 0,
+          "width": 0.5,
+          "height": 1,
+          "label": "Text zone"
+        }
+      ],
       "notes": [
         "The profile photo covers the lower-left of the banner, so keep names and headlines in the right half. This is advice from the size guide, not a LinkedIn rule, and the banner crops differently on phones."
       ]
@@ -137,7 +181,10 @@
       "maker": "event-flyer-maker",
       "width": 1080,
       "height": 1350,
-      "aspect": [4, 5]
+      "aspect": [
+        4,
+        5
+      ]
     },
     {
       "id": "social-story-9x16",
@@ -147,7 +194,10 @@
       "maker": "event-flyer-maker",
       "width": 1080,
       "height": 1920,
-      "aspect": [9, 16]
+      "aspect": [
+        9,
+        16
+      ]
     },
     {
       "id": "business-card-us",
@@ -155,7 +205,13 @@
       "label": "Business card, US (3.5×2 in)",
       "guide": "business-card-size",
       "maker": "business-card-maker",
-      "print": { "trimWidth": 3.5, "trimHeight": 2, "bleed": 0.125, "unit": "in", "safe": 0.125 },
+      "print": {
+        "trimWidth": 3.5,
+        "trimHeight": 2,
+        "bleed": 0.125,
+        "unit": "in",
+        "safe": 0.125
+      },
       "notes": [
         "The safe margin shown is the common 3 mm (about 0.125 in) rule. Printers publish their own templates and some use a thinner bleed, so use the one for the product you order."
       ]
@@ -166,8 +222,16 @@
       "label": "Business card, Europe (85×55 mm)",
       "guide": "business-card-size",
       "maker": "business-card-maker",
-      "print": { "trimWidth": 85, "trimHeight": 55, "bleed": 3, "unit": "mm", "safe": 3 },
-      "notes": ["Some European printers ask for important content 5 mm inside the trim; check your printer's template."]
+      "print": {
+        "trimWidth": 85,
+        "trimHeight": 55,
+        "bleed": 3,
+        "unit": "mm",
+        "safe": 3
+      },
+      "notes": [
+        "Some European printers ask for important content 5 mm inside the trim; check your printer's template."
+      ]
     },
     {
       "id": "invitation-5x7",
@@ -175,8 +239,16 @@
       "label": "Invitation, 5×7 in (wedding or birthday)",
       "guide": "wedding-invitation-size",
       "maker": "wedding-invitation-maker",
-      "print": { "trimWidth": 5, "trimHeight": 7, "bleed": 0.125, "unit": "in", "safe": 0.25 },
-      "notes": ["A 5×7 in card fits an A7 envelope (5¼×7¼ in)."]
+      "print": {
+        "trimWidth": 5,
+        "trimHeight": 7,
+        "bleed": 0.125,
+        "unit": "in",
+        "safe": 0.25
+      },
+      "notes": [
+        "A 5×7 in card fits an A7 envelope (5¼×7¼ in)."
+      ]
     },
     {
       "id": "letter-flyer-menu",
@@ -184,7 +256,12 @@
       "label": "Flyer or menu, US Letter (8.5×11 in)",
       "guide": "flyer-size",
       "maker": "event-flyer-maker",
-      "print": { "trimWidth": 8.5, "trimHeight": 11, "bleed": 0.125, "unit": "in" }
+      "print": {
+        "trimWidth": 8.5,
+        "trimHeight": 11,
+        "bleed": 0.125,
+        "unit": "in"
+      }
     },
     {
       "id": "a4-menu",
@@ -192,8 +269,15 @@
       "label": "Menu, A4 (210×297 mm)",
       "guide": "menu-size",
       "maker": "restaurant-menu-maker",
-      "print": { "trimWidth": 210, "trimHeight": 297, "bleed": 3, "unit": "mm" },
-      "notes": ["The A4 size with bleed is about 2551×3579 px at 300 DPI."]
+      "print": {
+        "trimWidth": 210,
+        "trimHeight": 297,
+        "bleed": 3,
+        "unit": "mm"
+      },
+      "notes": [
+        "The A4 size with bleed is about 2551×3579 px at 300 DPI."
+      ]
     },
     {
       "id": "kindle-ebook-cover",
@@ -207,7 +291,10 @@
       "minHeight": 1000,
       "maxSide": 10000,
       "minHeightToWidth": 1.6,
-      "formats": ["jpg", "tiff"],
+      "formats": [
+        "jpg",
+        "tiff"
+      ],
       "maxBytes": 52428800,
       "bytesNote": "KDP asks for under 50 MB.",
       "notes": [
@@ -224,7 +311,12 @@
       "minLongSide": 1000,
       "recLongSide": 1600,
       "maxSide": 10000,
-      "formats": ["jpg", "png", "tiff", "gif"],
+      "formats": [
+        "jpg",
+        "png",
+        "tiff",
+        "gif"
+      ],
       "whiteBackground": true,
       "minFill": 0.85,
       "notes": [
@@ -241,12 +333,19 @@
       "height": 1536,
       "minWidth": 1024,
       "minHeight": 768,
-      "aspect": [4, 3],
-      "formats": ["jpg"],
+      "aspect": [
+        4,
+        3
+      ],
+      "formats": [
+        "jpg"
+      ],
       "warnBytes": 6291456,
       "maxBytes": 10485760,
       "bytesNote": "MLS Now caps files at 6 MB and OneKey MLS at 10 MB; check your own board.",
-      "notes": ["2048×1536 px suits many systems and 1024×768 px is a common minimum. Your MLS may differ."]
+      "notes": [
+        "2048×1536 px suits many systems and 1024×768 px is a common minimum. Your MLS may differ."
+      ]
     },
     {
       "id": "sticker-3in",
@@ -256,10 +355,17 @@
       "maker": "sticker-maker",
       "width": 900,
       "height": 900,
-      "aspect": [1, 1],
-      "formats": ["png"],
+      "aspect": [
+        1,
+        1
+      ],
+      "formats": [
+        "png"
+      ],
       "transparent": true,
-      "notes": ["3×3 in at 300 DPI is 900×900 px. Leave the pixels outside the artwork transparent, with the cut line just outside the white border."]
+      "notes": [
+        "3×3 in at 300 DPI is 900×900 px. Leave the pixels outside the artwork transparent, with the cut line just outside the white border."
+      ]
     },
     {
       "id": "tshirt-front",
@@ -269,8 +375,13 @@
       "maker": "t-shirt-design-maker",
       "width": 4500,
       "height": 5400,
-      "aspect": [5, 6],
-      "formats": ["png"],
+      "aspect": [
+        5,
+        6
+      ],
+      "formats": [
+        "png"
+      ],
       "transparent": true,
       "notes": [
         "15×18 in at 300 DPI is 4500×5400 px. Printful asks for at least 150 DPI at print size; Printify and Redbubble list their own minimums."

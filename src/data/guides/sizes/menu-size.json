@@ -1,10 +1,10 @@
 {
-  "title": "Restaurant Menu Size: US Letter, A4, Bleed & Readability",
-  "h1": "Restaurant Menu Print Size and Layout Limits",
-  "description": "Restaurant menu size for print: US Letter 8.5×11 in or A4 with bleed, 300 DPI specs, about 14 lines per page, web JPG sizes, and local allergen rules to check.",
+  "title": "Menu Size: US Letter, A4, A5, A3 & Bleed for Restaurants",
+  "h1": "Menu Size: Restaurant Print Sizes and Layout Limits",
+  "description": "Menu size guide for restaurants: US Letter 8.5×11 in, 11×17 in, A5, A4, A3 and DL, plus bleed, 300 DPI, about 14 lines per page and allergen rules to check.",
   "summary": "Print a one-page menu at US Letter 8.5×11 in (8.75×11.25 in with 0.125 in bleed) or A4 210×297 mm (216×303 mm with 3 mm bleed) at 300 DPI. PiCraft fits about 14 menu lines on one page; keep type large enough to read from a seated guest's distance and verify allergen rules locally.",
   "published": "2026-10-09",
-  "updated": "2026-10-17",
+  "updated": "2026-11-25",
   "scene": "restaurant-menu-maker",
   "relatedScenes": ["event-flyer-maker", "wedding-invitation-maker"],
   "relatedGuides": ["flyer-size", "blog:product-photo-checklist-for-online-stores"],
@@ -33,6 +33,30 @@
         "Choose US Letter if you print in the United States or Canada, your laminator pouches are Letter, or your existing menu sleeves expect 8.5×11 in.",
         "Choose A4 if you operate where A4 is the default copy paper and printer tray size, including most of Europe, Australia and many other regions.",
         "The two sizes are not interchangeable without scaling. A layout tuned for Letter may reflow if forced onto A4. Generate the size you will actually print rather than scaling later."
+      ]
+    },
+    {
+      "heading": "What is a good size for a menu?",
+      "paragraphs": [
+        "For a mid-length menu, A4 or US Letter is the usual choice. Better Printing, a UK printer, puts A4 at roughly 15 to 30 items; UPrinting, a US printer, says restaurants with about 15 to 25 items find 8.5×11 in has room for headings, prices and short descriptions. PiCraft's one-page layout is more cautious: it takes up to 14 lines (see below).",
+        "Go smaller for short lists and bigger for long ones. A5 and 4.25×11 in suit drinks lists, desserts and specials; 11×17 in and A3 suit long menus or placemat-style menus, and the larger sizes only work where the table has room for them."
+      ],
+      "table": {
+        "caption": "Common menu sizes and what printers use them for",
+        "columns": ["Size", "Typical use"],
+        "rows": [
+          ["US Letter 8.5×11 in", "Everyday dine-in and takeout menus"],
+          ["11×17 in", "Larger dine-in menus, often folded into panels"],
+          ["5.5×8.5 in", "Compact menus"],
+          ["4.25×11 in", "Drink or cocktail lists"],
+          ["A4 210×297 mm", "The standard menu: mid-length food and drink lists"],
+          ["A5 148×210 mm", "Drinks lists, desserts, kids' menus and short specials"],
+          ["A3 297×420 mm", "Placemat-style menus, or a longer menu on one sheet"],
+          ["DL 99×210 mm", "Slim drinks and wine lists"]
+        ]
+      },
+      "after": [
+        "The [Restaurant Menu Maker](/create/restaurant-menu-maker) makes US Letter and A4 only. A5 is half of A4 and 5.5×8.5 in is half of Letter, so a one-page design keeps its proportions at those sizes, but the type shrinks with the page: print a proof and read it at the table. Other sizes need a new layout."
       ]
     },
     {
@@ -100,6 +124,14 @@
       "a": "In the US, US Letter 8.5×11 in is common. In most other countries, A4 (210×297 mm) is standard. Both should include bleed when sent to a professional printer."
     },
     {
+      "q": "What is a good size for a menu?",
+      "a": "A4 or US Letter for a mid-length menu: Better Printing puts A4 at roughly 15 to 30 items, and UPrinting says 8.5×11 in suits about 15 to 25. Use A5 or 4.25×11 in for drinks, desserts and specials, and 11×17 in or A3 for long menus where the table has room."
+    },
+    {
+      "q": "Is A5 a good size for a menu?",
+      "a": "Yes for a short list. A5 (148×210 mm) is half of A4 and works for drinks, desserts, kids' menus and specials; a full food menu usually needs A4 or Letter. The Restaurant Menu Maker produces Letter and A4 only, and type shrinks when you scale a page down, so print a proof first."
+    },
+    {
       "q": "What are menu dimensions with bleed?",
       "a": "US Letter: 8.75×11.25 in with 0.125 in bleed. A4: 216×303 mm with 3 mm bleed per edge in PiCraft's export."
     },
@@ -140,6 +172,14 @@
     {
       "label": "WePrint.ie: Technical advice for print-ready files (3 mm bleed, A-series sizes)",
       "url": "https://weprint.ie/technical-stuff/"
+    },
+    {
+      "label": "Better Printing: Menu Sizes Explained: A4, A5, A3, DL or Custom",
+      "url": "https://www.betterprinting.co.uk/blog/menu-sizes-guide-a4-a5-a3-dl/"
+    },
+    {
+      "label": "UPrinting: Menu Sizes (8.5×11, 11×17, 5.5×8.5 and 4.25×11 in)",
+      "url": "https://www.uprinting.com/blog/menu-sizes/"
     }
   ]
 }

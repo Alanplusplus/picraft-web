@@ -6,6 +6,7 @@ import { PurchaseReturn } from "@/components/purchase-return";
 import { SessionProvider } from "@/components/session-provider";
 import { SiteFooter } from "@/components/site-footer";
 import { SiteHeader } from "@/components/site-header";
+import { getMakerMenu } from "@/lib/nav";
 import { DEFAULT_DESCRIPTION, DEFAULT_TITLE } from "@/lib/seo";
 import {
   BING_SITE_VERIFICATION,
@@ -50,7 +51,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
     <html lang="en" className={geistSans.variable}>
       <body className="min-h-screen font-sans">
         <SessionProvider>
-          <SiteHeader />
+          <SiteHeader makerMenu={getMakerMenu()} />
           <PurchaseReturn />
           <main>{children}</main>
           <SiteFooter />

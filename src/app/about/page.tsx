@@ -16,8 +16,8 @@ const SECTIONS: ProseSection[] = [
   {
     heading: "What PiCraft is",
     paragraphs: [
-      `${SITE_NAME} is a set of AI image tools. The general ones are a text to image generator and an image to image generator. The rest are makers built around a thing people actually need to produce: a photo in a trending look, a birthday invitation, a restaurant menu, a YouTube thumbnail, a sticker, a product photo for a marketplace listing. A maker is a short form instead of a blank prompt box, and it asks for the details that matter, such as names, dates, prices or what is on the sticker.`,
-      "Either way, PiCraft returns finished files in the sizes and formats you will use them in: JPGs in the shape you choose, print PDFs with bleed, transparent PNGs, pure white product images, thumbnails under the upload limit.",
+      `${SITE_NAME} is a set of AI image makers, each built around a thing people actually need to produce: a photo in a trending look, a birthday invitation, a restaurant menu, a YouTube thumbnail, a sticker, a product photo for a marketplace listing. A maker is a short form instead of a blank prompt box, and it asks for the details that matter, such as names, dates, prices or what is on the sticker.`,
+      "PiCraft returns finished files in the sizes and formats you will use them in: JPGs in the shape you choose, print PDFs with bleed, transparent PNGs, pure white product images, thumbnails under the upload limit.",
     ],
   },
   {

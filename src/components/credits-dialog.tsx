@@ -20,8 +20,6 @@ export interface PendingTask {
   downloads: string[];
   /** Credits this task costs. */
   cost: number;
-  /** What the button says once the credits have arrived, such as "Remove background"; "Create" when left out. */
-  action?: string;
 }
 
 function creditsLabel(count: number): string {
@@ -146,7 +144,7 @@ export function CreditsDialog({
                 You have {creditsLabel(credits)}. Everything you entered is still here.
               </p>
               <button type="button" onClick={onCreate} className="btn-primary w-full">
-                {task.action ?? "Create"} now · {creditsLabel(task.cost)}
+                Create now · {creditsLabel(task.cost)}
               </button>
               <button type="button" onClick={onClose} className="text-sm text-ink-500 underline">
                 Not now

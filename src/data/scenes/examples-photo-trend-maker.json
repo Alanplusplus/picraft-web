@@ -709,6 +709,66 @@
       "approved": true,
       "style": "underwater_portrait",
       "beforeAlt": "Original photo: a golden retriever sitting on a living room rug"
+    },
+    {
+      "url": "/examples/photo-trend-maker_vintage_valentine_card_0_1796100000000.webp",
+      "before": "/examples/photo-trend-maker_before_C_1791953427614.webp",
+      "alt": "Vintage Valentine card look: a couple smiling, drawn in a mid-century card style with hearts, flowers and a red bow",
+      "width": 1000,
+      "height": 1771,
+      "approved": true,
+      "style": "vintage_valentine_card",
+      "beforeAlt": "Original photo: a couple smiling together on a city sidewalk"
+    },
+    {
+      "url": "/examples/photo-trend-maker_vintage_valentine_card_1_1796100000000.webp",
+      "before": "/examples/photo-trend-maker_before_F_1791953427614.webp",
+      "alt": "Vintage Valentine card look: a tabby cat sitting in front of a big red heart, framed by flowers and a ribbon",
+      "width": 1000,
+      "height": 1777,
+      "approved": true,
+      "style": "vintage_valentine_card",
+      "beforeAlt": "Original photo: a tabby cat with green eyes sitting on a windowsill"
+    },
+    {
+      "url": "/examples/photo-trend-maker_red_valentine_photoshoot_0_1796100000000.webp",
+      "before": "/examples/photo-trend-maker_before_A_1791953427614.webp",
+      "alt": "Red Valentine photoshoot look: a smiling woman in a red top among red roses on a deep red backdrop",
+      "width": 1000,
+      "height": 1777,
+      "approved": true,
+      "style": "red_valentine_photoshoot",
+      "beforeAlt": "Original photo: a woman with wavy auburn hair taking a smiling selfie by a window"
+    },
+    {
+      "url": "/examples/photo-trend-maker_red_valentine_photoshoot_1_1796100000000.webp",
+      "before": "/examples/photo-trend-maker_before_D_1791953427614.webp",
+      "alt": "Red Valentine photoshoot look: a golden retriever with a burgundy bow tie on red velvet beside roses",
+      "width": 1000,
+      "height": 1777,
+      "approved": true,
+      "style": "red_valentine_photoshoot",
+      "beforeAlt": "Original photo: a golden retriever sitting on a living room rug"
+    },
+    {
+      "url": "/examples/photo-trend-maker_heart_bokeh_portrait_0_1796100000000.webp",
+      "before": "/examples/photo-trend-maker_before_E_1791953427614.webp",
+      "alt": "Heart bokeh portrait: a silver-haired woman in glasses at golden hour with glowing heart-shaped lights behind her",
+      "width": 1000,
+      "height": 1777,
+      "approved": true,
+      "style": "heart_bokeh_portrait",
+      "beforeAlt": "Original photo: a silver-haired woman in round glasses smiling at a kitchen table"
+    },
+    {
+      "url": "/examples/photo-trend-maker_heart_bokeh_portrait_1_1796100000000.webp",
+      "before": "/examples/photo-trend-maker_before_C_1791953427614.webp",
+      "alt": "Heart bokeh portrait: a couple smiling at golden hour with glowing heart-shaped lights in the trees behind them",
+      "width": 1000,
+      "height": 1777,
+      "approved": true,
+      "style": "heart_bokeh_portrait",
+      "beforeAlt": "Original photo: a couple smiling together on a city sidewalk"
     }
   ]
 }

@@ -5,7 +5,7 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import { api } from "@/lib/api-client";
 import { trackEvent } from "@/lib/analytics";
 import { useCheckoutDraft } from "@/lib/checkout-draft";
-import { prepareUpload } from "@/lib/image-file";
+import { dataUrlToBlob, prepareUpload } from "@/lib/image-file";
 import type { PinShare } from "@/lib/pinterest-save";
 import { describeRefusal } from "@/lib/refusal";
 import type { ClientScene, SceneField, TaskView } from "@/lib/types";
@@ -166,7 +166,7 @@ export function SceneGenerator({ scene, styleLinks }: { scene: ClientScene; styl
     setImages((prev) => ({ ...prev, [field.key]: { preview: dataUrl, url: null, uploading: true } }));
     // The session starts when the browser is idle; make sure it exists before the first upload.
     if (!ready) await refresh();
-    const res = await api.upload(dataUrl);
+    const res = await api.uploadFile(await dataUrlToBlob(dataUrl));
     setImages((prev) => ({
       ...prev,
       [field.key]: { preview: dataUrl, url: res.code === 200 && res.data ? res.data.url : null, uploading: false },

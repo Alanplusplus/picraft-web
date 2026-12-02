@@ -1,13 +1,7 @@
 import type { MetadataRoute } from "next";
 
+import hub from "@/data/hubs/ai-photoshoot.json";
 import { getCategoryPage } from "@/lib/categories";
-import {
-  generatorPath,
-  getGeneratorContent,
-  getGeneratorExamples,
-  getGenerators,
-  isGeneratorIndexable,
-} from "@/lib/generators";
 import { getGuides, guidePath, isGuideIndexable } from "@/lib/guides";
 import { getContent, getExamples, getScenes, isIndexable } from "@/lib/scenes";
 import { absoluteUrl, CATEGORIES, categoryPath, LEGAL_UPDATED_ISO } from "@/lib/site";
@@ -25,16 +19,12 @@ const newest = (dates: (string | undefined)[]) => dates.filter((date) => date !=
  */
 export default function sitemap(): MetadataRoute.Sitemap {
   const scenes = getScenes().filter(isIndexable);
-  const generators = getGenerators().filter(isGeneratorIndexable);
   const sizeGuides = getGuides("size").filter(isGuideIndexable);
   const posts = getGuides("blog").filter(isGuideIndexable);
   const stylePages = getStylePages().filter(({ file, style }) => isStyleIndexable(file, style));
   const tools = getTools().filter(isToolIndexable);
 
-  const latestScene = newest([
-    ...scenes.map((scene) => getContent(scene.slug)?.updated),
-    ...generators.map((generator) => getGeneratorContent(generator.slug)?.updated),
-  ]);
+  const latestScene = newest(scenes.map((scene) => getContent(scene.slug)?.updated));
   const latestGuide = newest([...sizeGuides, ...posts].map((guide) => guide.updated));
   const latest = newest([latestScene, latestGuide]);
 
@@ -48,13 +38,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
       lastModified: getCategoryPage(category.id).updated,
       changeFrequency: "weekly" as const,
       priority: 0.8,
-    })),
-    ...generators.map((generator) => ({
-      url: absoluteUrl(generatorPath(generator)),
-      lastModified: getGeneratorContent(generator.slug)?.updated,
-      changeFrequency: "weekly" as const,
-      priority: 0.9,
-      images: getGeneratorExamples(generator.slug).map((example) => absoluteUrl(example.url)),
     })),
     ...scenes.map((scene) => ({
       url: absoluteUrl(`/create/${scene.slug}`),
@@ -70,6 +53,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.7,
       images: styleExamples(file.scene, style).map((example) => absoluteUrl(example.url)),
     })),
+    { url: absoluteUrl("/ai-photoshoot"), lastModified: hub.updated, changeFrequency: "weekly", priority: 0.8 },
     {
       url: absoluteUrl("/gallery"),
       lastModified: latestScene,

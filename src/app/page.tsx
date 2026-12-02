@@ -3,10 +3,8 @@ import Link from "next/link";
 
 import { GuideCard } from "@/components/guide-card";
 import { JsonLd } from "@/components/json-ld";
-import { GeneratorCard } from "@/components/generator-card";
 import { SceneCard } from "@/components/scene-card";
 import { TrackedLink } from "@/components/tracked-link";
-import { getGenerators } from "@/lib/generators";
 import { getGuides, isGuideIndexable } from "@/lib/guides";
 import { getScene, getScenesByCategory } from "@/lib/scenes";
 import { DEFAULT_DESCRIPTION, DEFAULT_TITLE, pageMetadata } from "@/lib/seo";
@@ -26,7 +24,7 @@ import { getStyleFile, isStyleIndexable, styleExamples, styleLabel, stylePath } 
 export const metadata = pageMetadata({ absoluteTitle: DEFAULT_TITLE, description: DEFAULT_DESCRIPTION, path: "/" });
 
 const STEPS = [
-  { title: "Choose what you need", body: "A maker for one job, or a generator for any idea." },
+  { title: "Choose what you need", body: "A maker for one job: a sticker, an invitation, a thumbnail, a photo look." },
   { title: "Answer a few plain questions", body: "Names, dates, prices or the idea. Add a photo if the tool uses one." },
   { title: "Download files that are ready to use", body: "A print PDF, a web image or a transparent PNG, whichever the job needs." },
 ];
@@ -48,8 +46,8 @@ const FAQ = [
     a: "No. Your credits and your file history are tied to the browser you use, and we don't ask for your name. If you buy credits, our payment provider asks for an email address for the receipt, which you can use later to restore your credits on another device.",
   },
   {
-    q: "Does PiCraft have a general AI image generator?",
-    a: "Yes. The text to image and image to image generators let you pick Nano Banana or GPT Image, describe the image in your own words, add up to 16 reference photos and choose the shape and resolution. GPT Image can leave the background transparent, and GPT Image 2.6 can make a short animated GIF. The makers cover jobs that come with a spec, such as print PDFs with bleed or pure-white product images.",
+    q: "Can I write my own prompt?",
+    a: "Not in the makers. They ask plain questions about the job and write the design instructions for you, which is what keeps the size, the spelling and the file format right. PiCraft no longer has an open prompt box or a general text to image page; it is built around jobs that come with a spec, such as print PDFs with bleed or pure-white product images.",
   },
   {
     q: "Can I use the files commercially?",
@@ -187,33 +185,17 @@ export default function HomePage() {
                 AI image tools for the jobs <span className="text-brand-600">you actually have.</span>
               </h1>
               <p className="mt-6 max-w-2xl text-lg leading-relaxed text-ink-700">
-                Make invitations, thumbnails, stickers and photo trends at the right size, or describe any image and
-                let the AI draw it.
+                Make invitations, thumbnails, stickers and photo trends at the right size, with files that are ready
+                to print or post.
               </p>
               <div className="mt-8 flex flex-wrap gap-3">
-                <TrackedLink
-                  href="/text-to-image"
-                  event="cta_click"
-                  eventParams={{ location: "home_hero", target: "text-to-image" }}
-                  className="btn-primary"
-                >
-                  Text to image
-                </TrackedLink>
-                <TrackedLink
-                  href="/image-to-image"
-                  event="cta_click"
-                  eventParams={{ location: "home_hero", target: "image-to-image" }}
-                  className="btn-secondary"
-                >
-                  Image to image
-                </TrackedLink>
                 <TrackedLink
                   href="/create"
                   event="cta_click"
                   eventParams={{ location: "home_hero", target: "all_makers" }}
-                  className="px-2 py-3 text-sm font-semibold text-brand-700 hover:underline underline-offset-4"
+                  className="btn-primary"
                 >
-                  Browse all makers →
+                  Browse all makers
                 </TrackedLink>
               </div>
               <div className="mt-6">
@@ -260,15 +242,6 @@ export default function HomePage() {
       </section>
 
       <div className="mx-auto max-w-6xl px-4 sm:px-6">
-        <section className="mt-16">
-          <h2 className="text-2xl font-bold tracking-tight text-ink-950 sm:text-3xl">Generate any image</h2>
-          <div className="mt-6 grid gap-4 lg:grid-cols-2">
-            {getGenerators().map((generator) => (
-              <GeneratorCard key={generator.slug} generator={generator} wide />
-            ))}
-          </div>
-        </section>
-
         {trends.length > 0 && trendCategory && (
           <section className="mt-16">
             <div className="flex items-end justify-between gap-4">
@@ -420,18 +393,10 @@ export default function HomePage() {
             <h2 className="text-2xl font-bold tracking-tight text-white sm:text-3xl">Ready to make your first design?</h2>
             <div className="mt-8 flex flex-wrap justify-center gap-3">
               <TrackedLink
-                href="/text-to-image"
-                event="cta_click"
-                eventParams={{ location: "home_footer", target: "text-to-image" }}
-                className="btn-primary"
-              >
-                Text to image
-              </TrackedLink>
-              <TrackedLink
                 href="/create"
                 event="cta_click"
                 eventParams={{ location: "home_footer", target: "all_makers" }}
-                className="inline-flex items-center justify-center rounded-xl border border-white/25 px-5 py-3 text-sm font-semibold text-white transition hover:bg-white/10"
+                className="btn-primary"
               >
                 Browse all makers
               </TrackedLink>

@@ -38,58 +38,22 @@ export interface ClientScene {
   outputs: OutputSummary[];
 }
 
-export type GeneratorMode = "text" | "image";
-
-/** A model of the free-form generators, as listed in `data/generators/models.json`. */
-export interface ImageModel {
-  id: string;
-  name: string;
-  version: string;
-  maker: string;
-  engine: string;
-  blurb: string;
-  maxImages: number;
-  /** Credits one image costs, by resolution. */
-  credits: Record<string, number>;
-  /** The model can make a PNG with a see-through background. */
-  transparent?: boolean;
-  /** The model makes animated GIFs: the credits by number of frames, and the speeds as milliseconds per frame. */
-  animation?: { credits: Record<string, number>; speeds: Record<string, number> };
-  /** The shapes the model makes and the resolutions each is available in. */
-  aspectRatios: { value: string; resolutions: string[] }[];
-}
-
-/** What the browser needs to draw a generator form. */
-export interface ClientGenerator {
-  slug: string;
-  mode: GeneratorMode;
-  name: string;
-  summary: string;
-  placeholder: string;
-  help: string;
-  maxPromptLength: number;
-  defaultModel: string;
-  models: ImageModel[];
-}
-
-export interface ImageRequest {
-  mode: GeneratorMode;
-  prompt: string;
-  model: string;
-  aspect_ratio: string;
-  resolution: string;
-  images: string[];
-  /** A PNG with a see-through background (models with `transparent`). */
-  transparent?: boolean;
-  /** An animated GIF (models with `animation`); `speed` is one of the model's speeds. */
-  animation?: { frames: number; speed: string };
-}
-
 /** A customer's subscription, as far as the site shows it. `period_end` is a Unix time. */
 export interface AccountSubscription {
   plan: string;
   status: "active" | "canceling" | "past_due";
   period_end: number | null;
+}
+
+/**
+ * The daily allowance of the tools that cost no credits (enlarge, remove the background, enhance), counted over a rolling
+ * 24 hours. `buyer` is true once the account has bought a credit pack or a subscription, which gives the larger number.
+ */
+export interface ToolQuota {
+  limit: number;
+  used: number;
+  remaining: number;
+  buyer: boolean;
 }
 
 export interface Account {
@@ -100,6 +64,8 @@ export interface Account {
   sub_credits: number;
   sub_expires_at: number | null;
   subscription: AccountSubscription | null;
+  /** Missing when the server is older than this field. */
+  tools?: ToolQuota;
 }
 
 export interface TaskFile {
