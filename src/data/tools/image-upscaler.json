@@ -4,7 +4,42 @@
   "h1": "AI image upscaler",
   "description": "Enlarge a JPG, PNG or WebP to 2× or 4× its width and height with AI. Free, no sign-up, no watermark. You get a JPG, plus a lossless PNG up to 12 megapixels.",
   "blurb": "Enlarge a picture 2× or 4× with AI",
-  "summary": "The AI image upscaler is a free tool that enlarges a picture to 2× or 4× its width and height. An AI model redraws the missing detail instead of stretching pixels, so edges stay cleaner than with a normal resize. It needs no sign-up and adds no watermark.",
+  "summary": "Enlarge a picture 2× or 4× with AI that redraws the detail. Free, no sign-up, no watermark.",
+  "samples": [
+    {
+      "id": "woman",
+      "label": "Portrait",
+      "op": "upscale4",
+      "before": "/examples/tool-image-upscaler_woman_before_1796400000000.webp",
+      "beforeAlt": "A small 400 px photo of a silver-haired woman in round glasses",
+      "after": "/examples/tool-image-upscaler_woman_after_1796400000000.webp",
+      "afterAlt": "The same photo enlarged 4× to 1600 px wide, with sharper eyes and hair",
+      "width": 1000,
+      "height": 1335
+    },
+    {
+      "id": "street",
+      "label": "Street",
+      "op": "upscale4",
+      "before": "/examples/tool-image-upscaler_street_before_1796400000000.webp",
+      "beforeAlt": "A small 400 px photo of a bakery on a street corner",
+      "after": "/examples/tool-image-upscaler_street_after_1796400000000.webp",
+      "afterAlt": "The same photo enlarged 4× to 1600 px wide, with readable shop lettering",
+      "width": 1000,
+      "height": 1335
+    },
+    {
+      "id": "cat",
+      "label": "Pet",
+      "op": "upscale4",
+      "before": "/examples/tool-image-upscaler_cat_before_1796400000000.webp",
+      "beforeAlt": "A small 400 px photo of a grey tabby cat on a windowsill",
+      "after": "/examples/tool-image-upscaler_cat_after_1796400000000.webp",
+      "afterAlt": "The same photo enlarged 4× to 1600 px wide, with fine fur and whiskers",
+      "width": 1000,
+      "height": 1335
+    }
+  ],
   "prompt": "Drop in the picture to enlarge",
   "ops": [
     "upscale2",
@@ -16,7 +51,7 @@
     "combine-images"
   ],
   "published": "2026-12-01",
-  "updated": "2026-12-01",
+  "updated": "2026-12-04",
   "order": 2,
   "featuredMakers": [
     "t-shirt-design-maker",
@@ -28,6 +63,9 @@
     {
       "heading": "How to enlarge an image",
       "ordered": true,
+      "paragraphs": [
+        "The AI image upscaler is a free tool that enlarges a picture to 2× or 4× its width and height. An AI model redraws the missing detail instead of stretching pixels, so edges stay cleaner than with a normal resize. It needs no sign-up and adds no watermark."
+      ],
       "items": [
         "Drop a JPG, PNG or WebP of up to 12 MB into the box above, or click it to choose a file.",
         "Pick Enlarge 2× or Enlarge 4×. A button is greyed out when the enlarged picture would be too big; hover over it to see why.",

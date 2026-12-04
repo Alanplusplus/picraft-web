@@ -3,9 +3,38 @@
   "h1": "Image size checker",
   "description": "Drop in an image and check its pixels, aspect ratio, file size and type against YouTube, LinkedIn, Amazon, MLS and print specs. It runs in your browser.",
   "blurb": "Check pixels, ratio and file size against a platform's spec",
-  "summary": "The image size checker is a free tool that tells you in a second whether a picture meets a platform's pixel size, aspect ratio, file size and file type. Pick where it is going, drop in the image and read the result. The check runs in your browser, so nothing is uploaded.",
+  "summary": "Check a picture against a platform's size, shape and file rules in a second. Nothing is uploaded.",
+  "samples": [
+    {
+      "id": "youtube",
+      "label": "Fits YouTube",
+      "preset": "youtube-thumbnail",
+      "file": "checker-youtube-thumbnail.jpg",
+      "alt": "A 1280×720 YouTube thumbnail with the words I QUIT MY JOB",
+      "width": 1280,
+      "height": 720
+    },
+    {
+      "id": "banner",
+      "label": "Low-res banner",
+      "preset": "linkedin-banner",
+      "file": "checker-linkedin-banner.jpg",
+      "alt": "An 800×198 LinkedIn banner with a name and job title",
+      "width": 800,
+      "height": 198
+    },
+    {
+      "id": "square",
+      "label": "Wrong shape",
+      "preset": "social-feed-4x5",
+      "file": "checker-instagram-post.jpg",
+      "alt": "A square 1080×1080 photo of a couple, for a 4:5 feed post",
+      "width": 1080,
+      "height": 1080
+    }
+  ],
   "published": "2026-10-22",
-  "updated": "2026-10-22",
+  "updated": "2026-12-04",
   "featuredMakers": [
     "youtube-thumbnail-maker",
     "business-card-maker",
@@ -15,6 +44,9 @@
   "sections": [
     {
       "heading": "What the checker looks at",
+      "paragraphs": [
+        "The image size checker is a free tool that tells you in a second whether a picture meets a platform's pixel size, aspect ratio, file size and file type. Pick where it is going, drop in the image and read the result. The check runs in your browser, so nothing is uploaded."
+      ],
       "items": [
         "Pixel size: compares the width and height with the size the platform or printer expects, and flags an image that is below the stated minimum.",
         "Aspect ratio: shows how far the shape is from the one required and how much to crop to fix it.",

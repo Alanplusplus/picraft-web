@@ -246,26 +246,35 @@ export default function HomePage() {
               </div>
             </div>
 
-            <div className="hidden grid-cols-3 gap-3 pr-2 lg:grid xl:gap-4" aria-hidden>
+            {/* Beside the text on a desktop. Each picture opens the maker that made it, like the row on a phone. */}
+            <ul className="hidden grid-cols-3 gap-3 pr-2 lg:grid xl:gap-4">
               {HERO_COVERS.map((item, i) => (
-                <div
+                <li
                   key={item.src}
-                  className={`overflow-hidden rounded-2xl bg-white p-1 shadow-lift ring-1 ring-ink-200 ${
+                  className={
                     // Both cards of a column share one offset, so the columns step without the rows overlapping.
                     ["-rotate-2", "translate-y-5 rotate-1", "translate-y-2 rotate-2", "rotate-1", "translate-y-5 -rotate-1", "translate-y-2 rotate-2"][i]
-                  }`}
+                  }
                 >
-                  <SiteImage
-                    src={item.src}
-                    alt={item.name}
-                    width={300}
-                    height={450}
-                    sizes="130px"
-                    className={`aspect-[2/3] w-[108px] rounded-xl xl:w-[128px] ${item.contain ? "bg-white object-contain" : "object-cover"}`}
-                  />
-                </div>
+                  <TrackedLink
+                    href={`/create/${item.maker}`}
+                    event="cta_click"
+                    eventParams={{ location: "home_hero_cover", target: item.maker }}
+                    aria-label={`${item.name}: open the maker`}
+                    className="block overflow-hidden rounded-2xl bg-white p-1 shadow-lift ring-1 ring-ink-200 transition duration-200 hover:scale-[1.05] hover:ring-brand-500 focus-visible:scale-[1.05] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500"
+                  >
+                    <SiteImage
+                      src={item.src}
+                      alt={item.name}
+                      width={300}
+                      height={450}
+                      sizes="130px"
+                      className={`aspect-[2/3] w-[108px] rounded-xl xl:w-[128px] ${item.contain ? "bg-white object-contain" : "object-cover"}`}
+                    />
+                  </TrackedLink>
+                </li>
               ))}
-            </div>
+            </ul>
           </div>
         </div>
       </section>

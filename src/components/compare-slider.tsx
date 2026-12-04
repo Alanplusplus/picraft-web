@@ -16,10 +16,12 @@ interface CompareSliderProps {
   sizes: string;
   /** For pictures that are not on the site's image host (a visitor's own photo, a signed result link). */
   unoptimized?: boolean;
+  /** The result has see-through parts (a cut-out): they show a checkerboard instead of a flat grey. */
+  checker?: boolean;
 }
 
 /** Before / after viewer: drag the handle (or use the arrow keys) to reveal the original photo over the result. */
-export function CompareSlider({ before, beforeAlt, after, afterAlt, width, height, sizes, unoptimized }: CompareSliderProps) {
+export function CompareSlider({ before, beforeAlt, after, afterAlt, width, height, sizes, unoptimized, checker }: CompareSliderProps) {
   const [position, setPosition] = useState(50);
   const frame = useRef<HTMLDivElement>(null);
   const dragging = useRef(false);
@@ -82,7 +84,7 @@ export function CompareSlider({ before, beforeAlt, after, afterAlt, width, heigh
       onPointerUp={stopDragging}
       onPointerCancel={stopDragging}
       onKeyDown={onKeyDown}
-      className="relative w-full cursor-ew-resize select-none overflow-hidden bg-ink-100 outline-none focus-visible:ring-2 focus-visible:ring-brand-500"
+      className={`relative w-full cursor-ew-resize select-none overflow-hidden outline-none focus-visible:ring-2 focus-visible:ring-brand-500 ${checker ? "checkerboard" : "bg-ink-100"}`}
       style={{ aspectRatio: `${width} / ${height}`, touchAction: "pan-y" }}
     >
       <SiteImage src={after} alt={afterAlt} fill sizes={sizes} draggable={false} unoptimized={unoptimized} className="object-cover" />

@@ -4,7 +4,45 @@
   "h1": "Remove background from image",
   "description": "Upload a JPG, PNG or WebP and get the subject back as a transparent PNG at the original size. Free, no sign-up and no watermark. Uploads are deleted after.",
   "blurb": "Cut the subject out as a transparent PNG",
-  "summary": "Remove background from image is a free tool that cuts the main subject out of a photo and returns it as a transparent PNG at the same width and height as your original. It needs no sign-up and adds no watermark, and your upload is deleted as soon as it has been processed.",
+  "summary": "Cut the subject out of a photo as a transparent PNG. Free, no sign-up, no watermark.",
+  "samples": [
+    {
+      "id": "mug",
+      "label": "Product",
+      "op": "cutout",
+      "before": "/examples/tool-remove-background_mug_before_1796400000000.webp",
+      "beforeAlt": "A black coffee mug on a cluttered office desk",
+      "after": "/examples/tool-remove-background_mug_after_1796400000000.webp",
+      "afterAlt": "The coffee mug cut out with a transparent background",
+      "width": 800,
+      "height": 800,
+      "transparent": true
+    },
+    {
+      "id": "dog",
+      "label": "Pet",
+      "op": "cutout",
+      "before": "/examples/tool-remove-background_dog_before_1796400000000.webp",
+      "beforeAlt": "A golden retriever sitting on a living room rug",
+      "after": "/examples/tool-remove-background_dog_after_1796400000000.webp",
+      "afterAlt": "The golden retriever cut out with a transparent background",
+      "width": 800,
+      "height": 1067,
+      "transparent": true
+    },
+    {
+      "id": "man",
+      "label": "Portrait",
+      "op": "cutout",
+      "before": "/examples/tool-remove-background_man_before_1796400000000.webp",
+      "beforeAlt": "A bearded man in a grey hoodie smiling in a sunny park",
+      "after": "/examples/tool-remove-background_man_after_1796400000000.webp",
+      "afterAlt": "The man cut out with a transparent background",
+      "width": 800,
+      "height": 1067,
+      "transparent": true
+    }
+  ],
   "prompt": "Drop in the picture to cut out",
   "ops": [
     "cutout"
@@ -15,7 +53,7 @@
     "combine-images"
   ],
   "published": "2026-12-01",
-  "updated": "2026-12-01",
+  "updated": "2026-12-04",
   "order": 1,
   "featuredMakers": [
     "sticker-maker",
@@ -27,6 +65,9 @@
     {
       "heading": "How to remove a background",
       "ordered": true,
+      "paragraphs": [
+        "Remove background from image is a free tool that cuts the main subject out of a photo and returns it as a transparent PNG at the same width and height as your original. It needs no sign-up and adds no watermark, and your upload is deleted as soon as it has been processed."
+      ],
       "items": [
         "Drop a JPG, PNG or WebP of up to 12 MB into the box above, or click the box to choose one from your device.",
         "Press Remove background. The page shows a timer while it works; most pictures take under half a minute.",

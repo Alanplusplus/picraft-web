@@ -5,7 +5,62 @@
   "h1": "Combine images",
   "description": "Combine two to nine pictures into one: side by side, stacked or in a grid, with the gap and background you choose. Free, no sign-up, no upload.",
   "blurb": "Join pictures side by side, stacked or in a grid",
-  "summary": "Combine images is a free tool that merges two to nine photos into one picture, side by side, stacked or in a grid. It runs in your browser, so your photos are never uploaded, and it has no sign-up, no watermark and no limit.",
+  "summary": "Put two to nine pictures side by side, stacked or in a grid. It runs in your browser: nothing is uploaded.",
+  "samples": [
+    {
+      "id": "row",
+      "label": "Side by side",
+      "layout": "row",
+      "images": [
+        {
+          "file": "dog",
+          "alt": "A golden retriever sitting on a rug"
+        },
+        {
+          "file": "cat",
+          "alt": "A grey tabby cat on a windowsill"
+        }
+      ]
+    },
+    {
+      "id": "grid",
+      "label": "Grid of four",
+      "layout": "grid",
+      "images": [
+        {
+          "file": "woman",
+          "alt": "A woman with wavy auburn hair"
+        },
+        {
+          "file": "man",
+          "alt": "A bearded man in a grey hoodie"
+        },
+        {
+          "file": "senior",
+          "alt": "A silver-haired woman in round glasses"
+        },
+        {
+          "file": "couple",
+          "alt": "A couple smiling on a sidewalk"
+        }
+      ]
+    },
+    {
+      "id": "column",
+      "label": "Stacked",
+      "layout": "column",
+      "images": [
+        {
+          "file": "lake",
+          "alt": "A calm mountain lake with pine trees"
+        },
+        {
+          "file": "street",
+          "alt": "A bakery on a street corner"
+        }
+      ]
+    }
+  ],
   "prompt": "Drop in two or more pictures to combine",
   "related": [
     "image-upscaler",
@@ -13,7 +68,7 @@
     "photo-enhancer"
   ],
   "published": "2026-12-01",
-  "updated": "2026-12-01",
+  "updated": "2026-12-04",
   "order": 6,
   "featuredMakers": [
     "photo-trend-maker",
@@ -25,6 +80,9 @@
     {
       "heading": "How to combine images",
       "ordered": true,
+      "paragraphs": [
+        "Combine images is a free tool that merges two to nine photos into one picture, side by side, stacked or in a grid. It runs in your browser, so your photos are never uploaded, and it has no sign-up, no watermark and no limit."
+      ],
       "items": [
         "Drop two or more JPG, PNG or WebP pictures of up to 12 MB each into the box above, or click it to choose them. You can add up to 9, all at once or one by one.",
         "Use the arrows under each thumbnail to change the order, and Remove to take one out.",

@@ -273,13 +273,21 @@ export function SceneGenerator({
     trackEvent("example_play", { scene: scene.slug, style: sample.values.style });
   }
 
-  /** From the finished example to the visitor's own: on a phone the form is below the picture, so it is brought up. */
+  /**
+   * From the finished example to the visitor's own. A maker that starts from a photo opens the file chooser right
+   * away (this runs inside the tap, which is what lets a browser open it); the others take the visitor to the first
+   * thing to type. On a phone the form is below the picture, so it is brought up as well.
+   */
   function makeOwn() {
     trackEvent("example_make_own", { scene: scene.slug, style: example?.sample.values.style });
-    if (window.matchMedia("(max-width: 1023px)").matches) {
-      formRef.current?.scrollIntoView({ behavior: "smooth", block: "start" });
+    const photoField = example?.sample.photo ? scene.fields.find((field) => field.type === "image") : undefined;
+    const phone = window.matchMedia("(max-width: 1023px)").matches;
+    if (phone) formRef.current?.scrollIntoView({ behavior: "smooth", block: "start" });
+    if (photoField) {
+      document.getElementById(`f-${photoField.key}`)?.click();
       return;
     }
+    if (phone) return;
     const firstText = scene.fields.find((field) => field.type === "text" || field.type === "textarea");
     if (firstText) document.getElementById(`f-${firstText.key}`)?.focus({ preventScroll: true });
   }

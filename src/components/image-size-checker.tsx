@@ -19,6 +19,9 @@ import {
   type SizePreset,
 } from "@/lib/size-presets";
 
+import type { CheckerSample } from "@/lib/types";
+
+import { TileStrip } from "./sample-stage";
 import { Select } from "./select";
 import { TrackedLink } from "./tracked-link";
 
@@ -30,6 +33,8 @@ interface Loaded {
   url: string;
   name: string;
   info: ImageInfo;
+  /** One of the example pictures, not the visitor's own. */
+  example?: boolean;
 }
 
 function detectFormat(file: File): ImageFormat {
@@ -254,8 +259,11 @@ export function ImageSizeChecker({
   presets,
   guideNames,
   makerNames,
+  samples = [],
 }: {
   presets: SizePreset[];
+  /** Pictures to try without choosing a file: each is checked against its own preset. */
+  samples?: CheckerSample[];
   /** Slug to title, for the link to the size guide of the chosen preset. */
   guideNames: Record<string, string>;
   /** Slug to name, for the link to the maker that exports the chosen file. */
@@ -271,6 +279,8 @@ export function ImageSizeChecker({
   const [showGuides, setShowGuides] = useState(true);
   const [downloading, setDownloading] = useState<string | null>(null);
   const urlRef = useRef<string | null>(null);
+  const resultRef = useRef<HTMLDivElement>(null);
+  const exampleShown = loaded?.example === true;
 
   const preset = presets.find((item) => item.id === presetId) ?? presets[0];
   const checks = useMemo(() => (loaded ? runChecks(preset, loaded.info) : []), [preset, loaded]);
@@ -289,6 +299,29 @@ export function ImageSizeChecker({
 
   const options = useMemo(() => presets.map((item) => ({ value: item.id, label: item.label })), [presets]);
 
+  // The result sits below the drop box; after an example is tapped, bring it into view.
+  useEffect(() => {
+    if (exampleShown) resultRef.current?.scrollIntoView({ behavior: "smooth", block: "nearest" });
+  }, [exampleShown, loaded?.url]);
+
+  /** Reads a file and shows what the checks say about it for `using`. */
+  async function show(file: File, using: SizePreset, example = false) {
+    setBusy(true);
+    try {
+      const next = { ...(await readImage(file)), example };
+      if (urlRef.current) URL.revokeObjectURL(urlRef.current);
+      urlRef.current = next.url;
+      setLoaded(next);
+      trackEvent("tool_check", { tool: TOOL_ID, preset: using.id, result: overall(runChecks(using, next.info)) });
+    } catch {
+      setError(
+        "This browser could not open that file. JPG, PNG, WebP and GIF files work everywhere; TIFF and HEIC files often do not, so convert them first.",
+      );
+    } finally {
+      setBusy(false);
+    }
+  }
+
   async function handleFile(file: File | undefined) {
     if (!file) return;
     setError(null);
@@ -296,19 +329,23 @@ export function ImageSizeChecker({
       setError("That file is not an image. Choose a JPG, PNG, WebP or GIF file.");
       return;
     }
-    setBusy(true);
+    await show(file, preset);
+  }
+
+  /** An example: its preset is chosen and its picture (a small file from this site) is checked as if it had been dropped. */
+  async function playExample(sample: CheckerSample) {
+    const using = presets.find((item) => item.id === sample.preset);
+    if (!using || busy) return;
+    setError(null);
+    setPresetId(using.id);
+    trackEvent("example_play", { tool: TOOL_ID, sample: sample.id });
     try {
-      const next = await readImage(file);
-      if (urlRef.current) URL.revokeObjectURL(urlRef.current);
-      urlRef.current = next.url;
-      setLoaded(next);
-      trackEvent("tool_check", { tool: TOOL_ID, preset: preset.id, result: overall(runChecks(preset, next.info)) });
+      const response = await fetch(`/tool-samples/${sample.file}`);
+      if (!response.ok) throw new Error("The example could not be loaded.");
+      const blob = await response.blob();
+      await show(new File([blob], sample.file.replace(/^checker-/, ""), { type: blob.type || "image/jpeg" }), using, true);
     } catch {
-      setError(
-        "This browser could not open that file. JPG, PNG, WebP and GIF files work everywhere; TIFF and HEIC files often do not, so convert them first.",
-      );
-    } finally {
-      setBusy(false);
+      setError("The example could not be loaded. Try again, or drop your own image.");
     }
   }
 
@@ -342,7 +379,38 @@ export function ImageSizeChecker({
   const hasOverlay = Boolean(preset.print || preset.zones?.length);
 
   return (
-    <div className="mt-8 rounded-2xl border border-ink-200 bg-white p-4 shadow-sm sm:p-6">
+    <div className="mt-6 rounded-2xl border border-ink-200 bg-white p-4 shadow-sm sm:p-6">
+      {!loaded && samples.length > 0 && (
+        <div className="mb-6 border-b border-ink-100 pb-6">
+          <TileStrip
+            bare
+            ratio={4 / 3}
+            cols={3}
+            note="No upload needed"
+            onPick={(id) => {
+              const sample = samples.find((item) => item.id === id);
+              if (sample) void playExample(sample);
+            }}
+            tiles={samples.map((sample) => ({
+              id: sample.id,
+              label: sample.label,
+              content: (
+                // eslint-disable-next-line @next/next/no-img-element
+                <img
+                  src={`/tool-samples/${sample.file}`}
+                  alt={sample.alt}
+                  width={sample.width}
+                  height={sample.height}
+                  loading="eager"
+                  decoding="async"
+                  className="absolute inset-0 h-full w-full object-contain p-1 transition duration-200 group-hover:scale-[1.03]"
+                />
+              ),
+            }))}
+          />
+        </div>
+      )}
+
       <p id={labelId} className="text-sm font-semibold text-ink-950">
         1. Where is the image going?
       </p>
@@ -350,15 +418,22 @@ export function ImageSizeChecker({
         <Select id={selectId} labelledBy={labelId} value={preset.id} options={options} onChange={changePreset} />
       </div>
 
-      <div className="mt-4 rounded-xl bg-ink-50 p-4 text-sm text-ink-700">
-        <p className="font-semibold text-ink-950">{presetTargetLabel(preset)}</p>
-        {rules.length > 0 && <p className="mt-1">{rules.join(" · ")}</p>}
-        {preset.notes?.map((note) => (
-          <p key={note} className="mt-2">
-            {note}
-          </p>
-        ))}
-        <p className="mt-3 flex flex-wrap gap-x-4 gap-y-1">
+      <div className="mt-3 rounded-xl bg-ink-50 p-3 text-sm text-ink-700 sm:p-4">
+        <p>
+          <span className="font-semibold text-ink-950">{presetTargetLabel(preset)}</span>
+          {rules.length > 0 && <span>{` · ${rules.join(" · ")}`}</span>}
+        </p>
+        {preset.notes && preset.notes.length > 0 && (
+          <details className="mt-2">
+            <summary className="cursor-pointer font-medium text-ink-900">More about this size</summary>
+            {preset.notes.map((note) => (
+              <p key={note} className="mt-2">
+                {note}
+              </p>
+            ))}
+          </details>
+        )}
+        <p className="mt-2 flex flex-wrap gap-x-4 gap-y-1">
           <TrackedLink
             href={`/sizes/${preset.guide}`}
             event="tool_link_click"
@@ -378,7 +453,7 @@ export function ImageSizeChecker({
         </p>
       </div>
 
-      <p className="mt-6 text-sm font-semibold text-ink-950">2. Drop your image</p>
+      <p className="mt-5 text-sm font-semibold text-ink-950">2. Drop your image</p>
       <label
         onDragOver={(event) => {
           event.preventDefault();
@@ -390,7 +465,7 @@ export function ImageSizeChecker({
           setDragging(false);
           void handleFile(event.dataTransfer.files[0]);
         }}
-        className={`mt-2 flex cursor-pointer flex-col items-center justify-center rounded-xl border-2 border-dashed px-4 py-8 text-center transition focus-within:ring-2 focus-within:ring-ink-900 ${
+        className={`mt-2 flex cursor-pointer flex-col items-center justify-center rounded-xl border-2 border-dashed px-4 py-6 text-center transition focus-within:ring-2 focus-within:ring-ink-900 ${
           dragging ? "border-brand-500 bg-brand-50" : "border-ink-300 bg-white hover:border-ink-500"
         }`}
       >
@@ -415,11 +490,14 @@ export function ImageSizeChecker({
         )}
 
         {loaded && (
-          <div className="mt-6 grid gap-6 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)]">
+          <div ref={resultRef} className="mt-6 grid scroll-mt-20 gap-6 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)]">
             <div>
               <div className="flex items-start justify-between gap-3">
                 <div className="min-w-0">
                   <p className="truncate text-sm font-semibold text-ink-950" title={loaded.name}>
+                    {loaded.example && (
+                      <span className="mr-2 rounded-full bg-brand-50 px-2 py-0.5 text-xs font-semibold text-brand-700">Example</span>
+                    )}
                     {loaded.name}
                   </p>
                   <p className="text-sm text-ink-500">

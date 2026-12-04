@@ -1,3 +1,4 @@
+import type { CombineLayout } from "./combine";
 import type { ClientPack, ClientPlan } from "./pricing";
 
 export type FieldType = "text" | "textarea" | "select" | "image";
@@ -38,8 +39,10 @@ export interface ClientSample {
   /** What goes into the form, by field key. */
   values: Record<string, string>;
   result: { url: string; alt: string; width: number; height: number };
-  /** The photo the result was made from, for makers that start from one. */
+  /** The photo the result was made from, for makers and tools that start from one. */
   photo?: { url: string; alt: string };
+  /** The result has see-through parts (a cut-out), so it is shown on a checkerboard. */
+  transparent?: boolean;
 }
 
 /** The subset of a scene that is safe and useful to ship to the browser. */
@@ -129,4 +132,26 @@ export interface ClientPackCatalog {
 
 export interface ConfirmResult {
   status: "granted" | "settled" | "none" | "error" | "disabled";
+}
+
+/** Examples of the free tools that work on the visitor's device, from a tool's data file (see lib/tools.ts). */
+export interface CombineSample {
+  id: string;
+  label: string;
+  layout: CombineLayout;
+  /** Files `public/tool-samples/combine-<file>.webp` (and a small `-s` copy for the tile). */
+  images: { file: string; alt: string }[];
+}
+
+export interface CheckerSample {
+  id: string;
+  /** What the example shows, in a few words: a fit, or what is wrong. */
+  label: string;
+  /** The preset chosen in the checker. */
+  preset: string;
+  /** A file in `public/tool-samples/`, with exactly the pixels the verdict is meant to be about. */
+  file: string;
+  alt: string;
+  width: number;
+  height: number;
 }

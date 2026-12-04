@@ -6,9 +6,13 @@ import { trackEvent } from "@/lib/analytics";
 import { canvasFromFile, saveBlob } from "@/lib/browser-picture";
 import { autoColumns, DEFAULT_COMBINE, MAX_COMBINE_PICTURES, renderCombine, type CombineLayout, type CombineOptions } from "@/lib/combine";
 import { encode } from "@/lib/image-edit";
+import type { CombineSample } from "@/lib/types";
 
+import { Collage } from "./collage";
 import { PhotoDrop } from "./photo-drop";
+import { TileStrip } from "./sample-stage";
 import { UploadNotice } from "./upload-notice";
+import { Workbench } from "./workbench";
 
 const PREVIEW_SIDE = 1000;
 
@@ -18,6 +22,8 @@ interface Item {
   canvas: HTMLCanvasElement;
   /** An address of the picture on this device, for its thumbnail. Revoked when the picture is removed. */
   url: string;
+  /** One of the example pictures, not the visitor's own: adding their own pictures takes the place of these. */
+  sample?: boolean;
 }
 
 const LAYOUTS: { id: CombineLayout; label: string }[] = [
@@ -38,7 +44,7 @@ let nextId = 1;
  * Combine images: two to nine pictures side by side, stacked or in a grid, put together on a canvas on the visitor's
  * device (lib/combine.ts). Nothing is uploaded and nothing is limited.
  */
-export function CombineTool({ slug, prompt }: { slug: string; prompt: string }) {
+export function CombineTool({ slug, prompt, samples = [] }: { slug: string; prompt: string; samples?: CombineSample[] }) {
   const [items, setItems] = useState<Item[]>([]);
   const [options, setOptions] = useState<CombineOptions>(DEFAULT_COMBINE);
   const [reading, setReading] = useState(false);
@@ -54,7 +60,9 @@ export function CombineTool({ slug, prompt }: { slug: string; prompt: string }) 
 
   async function add(files: File[]) {
     if (reading) return;
-    const room = MAX_COMBINE_PICTURES - items.length;
+    // The example pictures make room for the visitor's own.
+    const own = items.filter((item) => !item.sample);
+    const room = MAX_COMBINE_PICTURES - own.length;
     if (room <= 0) {
       setError(`You can combine up to ${MAX_COMBINE_PICTURES} pictures. Remove one to add another.`);
       return;
@@ -73,10 +81,55 @@ export function CombineTool({ slug, prompt }: { slug: string; prompt: string }) 
         problem = `${file.name}: ${e instanceof Error ? e.message : "This image could not be read."}`;
       }
     }
-    setItems((current) => [...current, ...added]);
+    if (added.length > 0) dropSamples();
+    setItems((current) => [...current.filter((item) => !item.sample), ...added]);
     setError(problem);
     setReading(false);
     if (added.length > 0) trackEvent("tool_pick", { tool: slug, count: added.length });
+  }
+
+  /** Lets go of the example pictures' thumbnails. */
+  function dropSamples() {
+    for (const item of items) {
+      if (!item.sample) continue;
+      URL.revokeObjectURL(item.url);
+      urls.current = urls.current.filter((url) => url !== item.url);
+    }
+  }
+
+  /** Loads an example's pictures (small files from this site) as if the visitor had chosen them, with its layout. */
+  async function playExample(sample: CombineSample) {
+    if (reading) return;
+    setError(null);
+    setReading(true);
+    trackEvent("example_play", { tool: slug, sample: sample.id });
+    try {
+      const loaded = await Promise.all(
+        sample.images.map(async (image) => {
+          const response = await fetch(`/tool-samples/combine-${image.file}.webp`);
+          if (!response.ok) throw new Error("The example could not be loaded. Try again, or add your own pictures.");
+          const blob = await response.blob();
+          const canvas = await canvasFromFile(new File([blob], `${image.file}.webp`, { type: "image/webp" }));
+          const url = URL.createObjectURL(blob);
+          urls.current.push(url);
+          return { id: nextId++, name: `${image.file}.webp`, canvas, url, sample: true } satisfies Item;
+        }),
+      );
+      setOptions((current) => ({ ...current, layout: sample.layout }));
+      setItems(loaded);
+    } catch (e) {
+      setError(e instanceof Error ? e.message : "The example could not be loaded.");
+    } finally {
+      setReading(false);
+    }
+  }
+
+  /** Back to the start: the pictures are let go and the examples are offered again. */
+  function startOver() {
+    items.forEach((item) => URL.revokeObjectURL(item.url));
+    urls.current = [];
+    setItems([]);
+    setError(null);
   }
 
   function remove(id: number) {
@@ -147,213 +200,263 @@ export function CombineTool({ slug, prompt }: { slug: string; prompt: string }) 
   const customColor = !BACKGROUNDS.some((item) => item.value === options.background);
   const columns = options.columns > 0 ? options.columns : autoColumns(items.length);
 
-  return (
-    <section aria-label="Tool" className="panel mt-8 p-4 sm:p-6">
-      {items.length === 0 ? (
-        <PhotoDrop
-          prompt={prompt}
-          hint={`Choose two or more pictures at once, or add them one by one. Up to ${MAX_COMBINE_PICTURES}. JPG, PNG or WebP, up to 12 MB each.`}
-          multiple
-          busy={reading}
-          onFiles={(files) => void add(files)}
-        />
-      ) : (
-        <div className="grid gap-6 lg:grid-cols-[minmax(0,1fr)_19rem] lg:items-start">
-          <div className="min-w-0">
-            <div className="checkerboard mx-auto w-fit max-w-full overflow-hidden rounded-xl border border-ink-200">
-              <canvas ref={display} role="img" aria-label="The combined picture" className="block max-h-[32rem] w-auto max-w-full" />
-            </div>
-            {items.length < 2 && <p className="mt-2 text-center text-sm text-brand-700">Add at least one more picture to combine.</p>}
-
-            <ul className="mt-4 flex flex-wrap gap-3" aria-label="Your pictures, in order">
-              {items.map((item, index) => (
-                <li key={item.id} className="w-24">
-                  {/* eslint-disable-next-line @next/next/no-img-element */}
-                  <img src={item.url} alt={`Picture ${index + 1}: ${item.name}`} className="h-24 w-24 rounded-lg border border-ink-200 object-cover" />
-                  <div className="mt-1 flex items-center justify-between text-xs">
-                    <button
-                      type="button"
-                      onClick={() => move(item.id, -1)}
-                      disabled={index === 0}
-                      aria-label={`Move picture ${index + 1} earlier`}
-                      className="rounded px-1.5 py-0.5 font-medium text-ink-700 hover:bg-ink-100 disabled:opacity-30"
-                    >
-                      ←
-                    </button>
-                    <button
-                      type="button"
-                      onClick={() => remove(item.id)}
-                      aria-label={`Remove picture ${index + 1}`}
-                      className="rounded px-1.5 py-0.5 font-medium text-brand-700 hover:bg-ink-100"
-                    >
-                      Remove
-                    </button>
-                    <button
-                      type="button"
-                      onClick={() => move(item.id, 1)}
-                      disabled={index === items.length - 1}
-                      aria-label={`Move picture ${index + 1} later`}
-                      className="rounded px-1.5 py-0.5 font-medium text-ink-700 hover:bg-ink-100 disabled:opacity-30"
-                    >
-                      →
-                    </button>
-                  </div>
-                </li>
-              ))}
-              {items.length < MAX_COMBINE_PICTURES && (
-                <li className="w-40">
-                  <PhotoDrop
-                    prompt="Add pictures"
-                    hint="or drop them here"
-                    multiple
-                    compact
-                    busy={reading}
-                    onFiles={(files) => void add(files)}
-                  />
-                </li>
-              )}
-            </ul>
-          </div>
-
-          <div className="min-w-0 space-y-5">
-            <div>
-              <p className="text-sm font-semibold text-ink-950">Layout</p>
-              <div role="radiogroup" aria-label="Layout" className="mt-2 flex flex-wrap gap-2">
-                {LAYOUTS.map((item) => (
-                  <button
-                    key={item.id}
-                    type="button"
-                    role="radio"
-                    aria-checked={options.layout === item.id}
-                    onClick={() => set({ layout: item.id })}
-                    className={`rounded-lg border px-3.5 py-2 text-sm font-medium transition ${
-                      options.layout === item.id
-                        ? "border-ink-950 bg-ink-950 text-white"
-                        : "border-ink-300 bg-white text-ink-900 hover:border-ink-500"
-                    }`}
-                  >
-                    {item.label}
-                  </button>
-                ))}
-              </div>
-            </div>
-
-            {options.layout === "grid" && (
-              <>
-                <label className="block">
-                  <span className="text-sm font-semibold text-ink-950">Columns</span>
-                  <select
-                    value={options.columns}
-                    onChange={(event) => set({ columns: Number(event.target.value) })}
-                    className="mt-2 block w-full rounded-lg border border-ink-300 bg-white px-3 py-2 text-sm text-ink-900"
-                  >
-                    <option value={0}>Automatic ({columns})</option>
-                    {[2, 3, 4].map((n) => (
-                      <option key={n} value={n}>
-                        {n}
-                      </option>
-                    ))}
-                  </select>
-                </label>
-                <div>
-                  <p className="text-sm font-semibold text-ink-950">Each picture</p>
-                  <div role="radiogroup" aria-label="How a picture fills its cell" className="mt-2 flex flex-wrap gap-2">
-                    {(
-                      [
-                        { id: "fill", label: "Crop to fill" },
-                        { id: "fit", label: "Fit inside" },
-                      ] as const
-                    ).map((item) => (
-                      <button
-                        key={item.id}
-                        type="button"
-                        role="radio"
-                        aria-checked={options.fit === item.id}
-                        onClick={() => set({ fit: item.id })}
-                        className={`rounded-lg border px-3.5 py-2 text-sm font-medium transition ${
-                          options.fit === item.id
-                            ? "border-ink-950 bg-ink-950 text-white"
-                            : "border-ink-300 bg-white text-ink-900 hover:border-ink-500"
-                        }`}
-                      >
-                        {item.label}
-                      </button>
-                    ))}
-                  </div>
-                </div>
-              </>
-            )}
-
-            <label className="block">
-              <span className="flex justify-between text-sm font-semibold text-ink-950">
-                Gap <span className="font-normal text-ink-500">{options.gap}%</span>
-              </span>
-              <input
-                type="range"
-                min={0}
-                max={20}
-                value={options.gap}
-                onChange={(event) => set({ gap: Number(event.target.value) })}
-                className="mt-2 w-full accent-brand-600"
-              />
-            </label>
-
-            <div>
-              <p className="text-sm font-semibold text-ink-950">Background</p>
-              <div role="radiogroup" aria-label="Background" className="mt-2 flex flex-wrap items-center gap-2">
-                {BACKGROUNDS.map((item) => (
-                  <button
-                    key={item.value}
-                    type="button"
-                    role="radio"
-                    aria-checked={options.background === item.value}
-                    onClick={() => set({ background: item.value })}
-                    className={`rounded-lg border px-3 py-1.5 text-sm font-medium transition ${
-                      options.background === item.value
-                        ? "border-ink-950 bg-ink-950 text-white"
-                        : "border-ink-300 bg-white text-ink-900 hover:border-ink-500"
-                    }`}
-                  >
-                    {item.label}
-                  </button>
-                ))}
-                <label className={`flex items-center gap-2 rounded-lg border px-3 py-1.5 text-sm font-medium ${customColor ? "border-ink-950" : "border-ink-300"}`}>
-                  Color
-                  <input
-                    type="color"
-                    value={customColor ? options.background : "#f3e8d8"}
-                    onChange={(event) => set({ background: event.target.value })}
-                    className="h-6 w-8 cursor-pointer border-0 bg-transparent p-0"
-                  />
-                </label>
-              </div>
-              {options.background === "transparent" && <p className="mt-2 text-xs text-ink-500">Transparent needs PNG; a JPG fills it with white.</p>}
-            </div>
-
-            <div className="flex flex-wrap gap-2">
-              <button type="button" disabled={items.length < 2 || saving !== null} onClick={() => void download("png")} className="btn-primary">
-                {saving === "png" ? "Preparing…" : "Download PNG"}
-              </button>
-              <button
-                type="button"
-                disabled={items.length < 2 || saving !== null}
-                onClick={() => void download("jpg")}
-                className="btn-secondary !px-4 !py-2"
-              >
-                {saving === "jpg" ? "Preparing…" : "Download JPG"}
-              </button>
-            </div>
-          </div>
-        </div>
-      )}
-
+  const hasSamples = items.some((item) => item.sample);
+  const drop = (
+    <PhotoDrop
+      prompt={prompt}
+      hint={`Two or more at once, or one by one. Up to ${MAX_COMBINE_PICTURES}. JPG, PNG or WebP, up to 12 MB each.`}
+      multiple
+      busy={reading}
+      onFiles={(files) => void add(files)}
+    />
+  );
+  const footer = (
+    <>
       {error && (
-        <div role="alert" className="mt-5 rounded-lg border border-red-200 bg-red-50 p-3 text-sm text-red-800">
+        <div role="alert" className="mt-4 rounded-lg border border-red-200 bg-red-50 p-3 text-sm text-red-800">
           {error}
         </div>
       )}
       <UploadNotice />
-      <p className="mt-4 text-xs text-ink-500">Runs in your browser: the pictures are not uploaded, and there is no limit and no sign-up.</p>
+      <p className="mt-3 text-xs text-ink-500">Runs in your browser: nothing is uploaded, and there is no limit and no sign-up.</p>
+    </>
+  );
+
+  // Nothing chosen yet: the drop box next to finished examples (above it on a phone), like the makers' pages.
+  if (items.length === 0) {
+    return (
+      <section aria-label="Tool" className="mt-6">
+        <Workbench
+          phase="idle"
+          run={0}
+          showStage={samples.length > 0}
+          input={
+            <div className="panel p-4 sm:p-5">
+              {drop}
+              {footer}
+            </div>
+          }
+          output={
+            <TileStrip
+              ratio={1}
+              note="No upload needed"
+              onPick={(id) => {
+                const sample = samples.find((item) => item.id === id);
+                if (sample) void playExample(sample);
+              }}
+              tiles={samples.map((sample) => ({
+                id: sample.id,
+                label: sample.label,
+                content: <Collage sample={sample} />,
+              }))}
+            />
+          }
+        />
+      </section>
+    );
+  }
+
+  return (
+    <section aria-label="Tool" className="panel mt-6 p-4 sm:p-6">
+      {hasSamples && (
+        <div className="mb-4 flex flex-wrap items-center justify-between gap-2 rounded-lg bg-brand-50 px-3 py-2 text-sm text-brand-800">
+          <span>
+            <span className="font-semibold">Example loaded.</span> Add your own pictures to replace it.
+          </span>
+          <button type="button" onClick={startOver} className="font-medium underline underline-offset-2 hover:text-brand-900">
+            Start over
+          </button>
+        </div>
+      )}
+      <div className="grid gap-6 lg:grid-cols-[minmax(0,1fr)_19rem] lg:items-start">
+        <div className="min-w-0">
+          <div className="checkerboard mx-auto w-fit max-w-full overflow-hidden rounded-xl border border-ink-200">
+            <canvas ref={display} role="img" aria-label="The combined picture" className="block max-h-[32rem] w-auto max-w-full" />
+          </div>
+          {items.length < 2 && <p className="mt-2 text-center text-sm text-brand-700">Add at least one more picture to combine.</p>}
+
+          <ul className="mt-4 flex flex-wrap gap-3" aria-label="Your pictures, in order">
+            {items.map((item, index) => (
+              <li key={item.id} className="w-24">
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img src={item.url} alt={`Picture ${index + 1}: ${item.name}`} className="h-24 w-24 rounded-lg border border-ink-200 object-cover" />
+                <div className="mt-1 flex items-center justify-between text-xs">
+                  <button
+                    type="button"
+                    onClick={() => move(item.id, -1)}
+                    disabled={index === 0}
+                    aria-label={`Move picture ${index + 1} earlier`}
+                    className="rounded px-1.5 py-0.5 font-medium text-ink-700 hover:bg-ink-100 disabled:opacity-30"
+                  >
+                    ←
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() => remove(item.id)}
+                    aria-label={`Remove picture ${index + 1}`}
+                    className="rounded px-1.5 py-0.5 font-medium text-brand-700 hover:bg-ink-100"
+                  >
+                    Remove
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() => move(item.id, 1)}
+                    disabled={index === items.length - 1}
+                    aria-label={`Move picture ${index + 1} later`}
+                    className="rounded px-1.5 py-0.5 font-medium text-ink-700 hover:bg-ink-100 disabled:opacity-30"
+                  >
+                    →
+                  </button>
+                </div>
+              </li>
+            ))}
+            {items.length < MAX_COMBINE_PICTURES && (
+              <li className="w-40">
+                <PhotoDrop
+                  prompt="Add pictures"
+                  hint="or drop them here"
+                  multiple
+                  compact
+                  busy={reading}
+                  onFiles={(files) => void add(files)}
+                />
+              </li>
+            )}
+          </ul>
+        </div>
+
+        <div className="min-w-0 space-y-5">
+          <div>
+            <p className="text-sm font-semibold text-ink-950">Layout</p>
+            <div role="radiogroup" aria-label="Layout" className="mt-2 flex flex-wrap gap-2">
+              {LAYOUTS.map((item) => (
+                <button
+                  key={item.id}
+                  type="button"
+                  role="radio"
+                  aria-checked={options.layout === item.id}
+                  onClick={() => set({ layout: item.id })}
+                  className={`rounded-lg border px-3.5 py-2 text-sm font-medium transition ${
+                    options.layout === item.id
+                      ? "border-ink-950 bg-ink-950 text-white"
+                      : "border-ink-300 bg-white text-ink-900 hover:border-ink-500"
+                  }`}
+                >
+                  {item.label}
+                </button>
+              ))}
+            </div>
+          </div>
+
+          {options.layout === "grid" && (
+            <>
+              <label className="block">
+                <span className="text-sm font-semibold text-ink-950">Columns</span>
+                <select
+                  value={options.columns}
+                  onChange={(event) => set({ columns: Number(event.target.value) })}
+                  className="mt-2 block w-full rounded-lg border border-ink-300 bg-white px-3 py-2 text-sm text-ink-900"
+                >
+                  <option value={0}>Automatic ({columns})</option>
+                  {[2, 3, 4].map((n) => (
+                    <option key={n} value={n}>
+                      {n}
+                    </option>
+                  ))}
+                </select>
+              </label>
+              <div>
+                <p className="text-sm font-semibold text-ink-950">Each picture</p>
+                <div role="radiogroup" aria-label="How a picture fills its cell" className="mt-2 flex flex-wrap gap-2">
+                  {(
+                    [
+                      { id: "fill", label: "Crop to fill" },
+                      { id: "fit", label: "Fit inside" },
+                    ] as const
+                  ).map((item) => (
+                    <button
+                      key={item.id}
+                      type="button"
+                      role="radio"
+                      aria-checked={options.fit === item.id}
+                      onClick={() => set({ fit: item.id })}
+                      className={`rounded-lg border px-3.5 py-2 text-sm font-medium transition ${
+                        options.fit === item.id
+                          ? "border-ink-950 bg-ink-950 text-white"
+                          : "border-ink-300 bg-white text-ink-900 hover:border-ink-500"
+                      }`}
+                    >
+                      {item.label}
+                    </button>
+                  ))}
+                </div>
+              </div>
+            </>
+          )}
+
+          <label className="block">
+            <span className="flex justify-between text-sm font-semibold text-ink-950">
+              Gap <span className="font-normal text-ink-500">{options.gap}%</span>
+            </span>
+            <input
+              type="range"
+              min={0}
+              max={20}
+              value={options.gap}
+              onChange={(event) => set({ gap: Number(event.target.value) })}
+              className="mt-2 w-full accent-brand-600"
+            />
+          </label>
+
+          <div>
+            <p className="text-sm font-semibold text-ink-950">Background</p>
+            <div role="radiogroup" aria-label="Background" className="mt-2 flex flex-wrap items-center gap-2">
+              {BACKGROUNDS.map((item) => (
+                <button
+                  key={item.value}
+                  type="button"
+                  role="radio"
+                  aria-checked={options.background === item.value}
+                  onClick={() => set({ background: item.value })}
+                  className={`rounded-lg border px-3 py-1.5 text-sm font-medium transition ${
+                    options.background === item.value
+                      ? "border-ink-950 bg-ink-950 text-white"
+                      : "border-ink-300 bg-white text-ink-900 hover:border-ink-500"
+                  }`}
+                >
+                  {item.label}
+                </button>
+              ))}
+              <label className={`flex items-center gap-2 rounded-lg border px-3 py-1.5 text-sm font-medium ${customColor ? "border-ink-950" : "border-ink-300"}`}>
+                Color
+                <input
+                  type="color"
+                  value={customColor ? options.background : "#f3e8d8"}
+                  onChange={(event) => set({ background: event.target.value })}
+                  className="h-6 w-8 cursor-pointer border-0 bg-transparent p-0"
+                />
+              </label>
+            </div>
+            {options.background === "transparent" && <p className="mt-2 text-xs text-ink-500">Transparent needs PNG; a JPG fills it with white.</p>}
+          </div>
+
+          <div className="flex flex-wrap gap-2">
+            <button type="button" disabled={items.length < 2 || saving !== null} onClick={() => void download("png")} className="btn-primary">
+              {saving === "png" ? "Preparing…" : "Download PNG"}
+            </button>
+            <button
+              type="button"
+              disabled={items.length < 2 || saving !== null}
+              onClick={() => void download("jpg")}
+              className="btn-secondary !px-4 !py-2"
+            >
+              {saving === "jpg" ? "Preparing…" : "Download JPG"}
+            </button>
+          </div>
+        </div>
+      </div>
+
+      {footer}
     </section>
   );
 }

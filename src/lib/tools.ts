@@ -9,6 +9,7 @@ import { getGuide, type GuideSection } from "./guides";
 import { stripInline } from "./inline";
 import { getScene } from "./scenes";
 import type { SizePreset } from "./size-presets";
+import type { CheckerSample, ClientSample, CombineSample } from "./types";
 
 /**
  * A free tool. Its page text lives as JSON under `src/data/tools/<slug>.json`; the file name is the slug and the page
@@ -37,9 +38,34 @@ interface ToolBase {
   faq: { q: string; a: string }[];
 }
 
+/**
+ * Examples a visitor can try on a tool page without uploading anything (the tool counterpart of a maker's examples):
+ *  - a picture tool's example is a finished before / after pair, made once with the live tool and shown as it is;
+ *  - the in-browser tools run for real on small sample files kept under `public/tool-samples/` (a canvas can only read
+ *    pictures from the site's own address).
+ */
+export interface PictureSample {
+  id: string;
+  /** A word or two on the tile: what kind of picture it is. */
+  label: string;
+  /** The edit that made the result; it is chosen in the tool when the example is shown. */
+  op: EditOp;
+  /** Logical `/examples/…` paths on the image CDN. */
+  before: string;
+  beforeAlt: string;
+  after: string;
+  afterAlt: string;
+  /** Pixels of `after`; the frame keeps this shape. */
+  width: number;
+  height: number;
+  /** The result has see-through parts (a cut-out). */
+  transparent?: boolean;
+}
+
 export interface CheckerTool extends ToolBase {
   kind: "checker";
   presets: SizePreset[];
+  samples?: CheckerSample[];
 }
 
 export interface PictureTool extends ToolBase {
@@ -50,6 +76,7 @@ export interface PictureTool extends ToolBase {
   prompt: string;
   /** Other picture tools worth a link under this one (slugs). */
   related: string[];
+  samples?: PictureSample[];
 }
 
 export interface BrowserTool extends ToolBase {
@@ -60,6 +87,7 @@ export interface BrowserTool extends ToolBase {
   prompt: string;
   /** Other tools worth a link under this one (slugs of any kind). */
   related: string[];
+  samples?: CombineSample[];
 }
 
 export type ToolFile = CheckerTool | PictureTool | BrowserTool;
@@ -147,6 +175,9 @@ export function toolIssues(tool: ToolFile): string[] {
   if (tool.faq.length < MIN_TOOL_FAQ) issues.push(`needs ${MIN_TOOL_FAQ} FAQ entries (has ${tool.faq.length})`);
   if (tool.kind === "checker") {
     if (tool.presets.length < MIN_TOOL_PRESETS) issues.push(`needs ${MIN_TOOL_PRESETS} presets (has ${tool.presets.length})`);
+    for (const sample of tool.samples ?? []) {
+      if (!tool.presets.some((preset) => preset.id === sample.preset)) issues.push(`example "${sample.id}" points at unknown preset "${sample.preset}"`);
+    }
     for (const preset of tool.presets) {
       if (!getGuide("size", preset.guide)) issues.push(`preset "${preset.id}" points at unknown guide "${preset.guide}"`);
       if (!getScene(preset.maker)) issues.push(`preset "${preset.id}" points at unknown maker "${preset.maker}"`);
@@ -160,6 +191,9 @@ export function toolIssues(tool: ToolFile): string[] {
     if (tool.ops.length === 0) issues.push("offers no edit");
     for (const op of tool.ops) {
       if (!(op in EDITS)) issues.push(`unknown edit "${op}"`);
+    }
+    for (const sample of tool.samples ?? []) {
+      if (!tool.ops.includes(sample.op)) issues.push(`example "${sample.id}" uses "${sample.op}", which the tool does not offer`);
     }
     for (const slug of tool.related) {
       if (slug === tool.slug || !getToolPage(slug)) issues.push(`related tool "${slug}" is not another tool page`);
@@ -194,4 +228,16 @@ export function toolSources(tool: CheckerTool): { guideSlug: string; guideTitle:
     if (guide?.sources?.length) groups.push({ guideSlug: guide.slug, guideTitle: guide.h1, sources: guide.sources });
   }
   return groups;
+}
+
+/** What a picture tool's tiles and example view need: the pair of pictures, in the shape the makers' examples use too. */
+export function pictureClientSamples(tool: PictureTool): ClientSample[] {
+  return (tool.samples ?? []).map((sample) => ({
+    id: sample.id,
+    label: sample.label,
+    values: { op: sample.op },
+    result: { url: sample.after, alt: sample.afterAlt, width: sample.width, height: sample.height },
+    photo: { url: sample.before, alt: sample.beforeAlt },
+    ...(sample.transparent ? { transparent: true } : {}),
+  }));
 }

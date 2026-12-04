@@ -1,8 +1,10 @@
 import Link from "next/link";
 
 import { Breadcrumb } from "@/components/breadcrumb";
+import { Collage } from "@/components/collage";
 import { GuideCard } from "@/components/guide-card";
 import { JsonLd } from "@/components/json-ld";
+import { SiteImage } from "@/components/site-image";
 import { getGuide, isGuideIndexable } from "@/lib/guides";
 import { breadcrumbLd, collectionLd } from "@/lib/schema";
 import { pageMetadata } from "@/lib/seo";
@@ -22,21 +24,65 @@ export function generateMetadata() {
   return pageMetadata({ absoluteTitle: TITLE, description: DESCRIPTION, path: "/tools", noindex: !indexable });
 }
 
-function ToolCard({ tool, label }: { tool: ToolFile; label: string }) {
+const THUMB_SIZES = "(min-width: 1024px) 360px, (min-width: 640px) 45vw, 90vw";
+
+/** A picture of what the tool does, so a card says it without words: the result, with the original in its left half. */
+function Thumb({ tool }: { tool: ToolFile }) {
+  const frame = "relative block aspect-[4/3] overflow-hidden rounded-lg border border-ink-200";
+  if (tool.kind === "picture") {
+    const sample = tool.samples?.[0];
+    if (!sample) return null;
+    return (
+      <span className={`${frame} ${sample.transparent ? "checkerboard" : "bg-ink-100"}`}>
+        <SiteImage src={sample.after} alt="" fill sizes={THUMB_SIZES} className="object-cover transition duration-200 group-hover:scale-[1.03]" />
+        <span className="absolute inset-0" style={{ clipPath: "inset(0 50% 0 0)" }}>
+          <SiteImage src={sample.before} alt="" fill sizes={THUMB_SIZES} className="object-cover transition duration-200 group-hover:scale-[1.03]" />
+        </span>
+        <span className="absolute inset-y-0 left-1/2 w-0.5 -translate-x-1/2 bg-white shadow-[0_0_4px_rgba(0,0,0,0.4)]" aria-hidden />
+      </span>
+    );
+  }
+  if (tool.kind === "browser") {
+    const sample = tool.samples?.[1] ?? tool.samples?.[0];
+    return sample ? (
+      <span className={`${frame} bg-white`}>
+        <Collage sample={sample} decorative />
+      </span>
+    ) : null;
+  }
+  const sample = tool.samples?.[0];
+  if (!sample) return null;
   return (
-    <Link href={toolPath(tool)} className="group card-link flex h-full flex-col p-5">
-      <span className="w-fit rounded-full bg-brand-50 px-2.5 py-0.5 text-xs font-medium text-brand-700">{label}</span>
-      <h3 className="mt-3 font-semibold text-ink-950 group-hover:text-brand-700">{tool.h1}</h3>
-      <p className="mt-2 flex-1 text-sm leading-relaxed text-ink-500">{tool.description}</p>
+    <span className={`${frame} bg-ink-100`}>
+      {/* eslint-disable-next-line @next/next/no-img-element */}
+      <img
+        src={`/tool-samples/${sample.file}`}
+        alt=""
+        width={sample.width}
+        height={sample.height}
+        loading="lazy"
+        decoding="async"
+        className="absolute inset-0 h-full w-full object-contain p-2 transition duration-200 group-hover:scale-[1.03]"
+      />
+    </span>
+  );
+}
+
+function ToolCard({ tool }: { tool: ToolFile }) {
+  return (
+    <Link href={toolPath(tool)} className="group card-link flex h-full flex-col p-3">
+      <Thumb tool={tool} />
+      <span className="px-2 pb-2 pt-3">
+        <span className="block text-xs font-medium text-ink-500">{tool.kind === "picture" ? "Uploads one picture" : "Runs in your browser"}</span>
+        <h3 className="mt-1 font-semibold text-ink-950 group-hover:text-brand-700">{tool.h1}</h3>
+        <span className="mt-1 block text-sm leading-snug text-ink-500">{tool.blurb}</span>
+      </span>
     </Link>
   );
 }
 
 export default function ToolsPage() {
   const tools = getTools().filter(isToolIndexable);
-  const pictureTools = tools.filter((tool) => tool.kind === "picture");
-  const browserTools = tools.filter((tool) => tool.kind === "browser");
-  const checkers = tools.filter((tool) => tool.kind === "checker");
   const guideSlugs = [
     ...new Set(tools.flatMap((tool) => (tool.kind === "checker" ? tool.presets.map((preset) => preset.guide) : []))),
   ];
@@ -61,64 +107,34 @@ export default function ToolsPage() {
         ]}
       />
       <Breadcrumb crumbs={CRUMBS} />
-      <h1 className="mt-6 text-3xl font-bold tracking-tight text-ink-950 sm:text-4xl">Free tools for images and design files</h1>
-      <p className="mt-4 max-w-3xl text-base leading-relaxed text-ink-700">
-        Cut the background out of a photo, make a small picture bigger, clean up a soft one, combine pictures into one,
-        or check that a file meets the size a platform asks for. No
-        sign-up and no credits are needed. The tools that edit with AI run on our servers: you upload one picture, we
-        delete it as soon as it is processed, and each visitor gets a few uses a day (more with credits or a plan, see{" "}
-        <Link href="/pricing" className="font-medium text-brand-700 underline underline-offset-2">
-          pricing
-        </Link>
-        ). The combine and size tools run in your browser: your files are never uploaded and there is
-        no limit.
+      <h1 className="mt-5 text-3xl font-bold tracking-tight text-ink-950 sm:text-4xl">Free tools for images and design files</h1>
+      <p className="mt-2 max-w-3xl text-base leading-relaxed text-ink-700">
+        Cut out a background, enlarge or clean up a photo, combine pictures, check a file&apos;s size. No sign-up, no credits.
       </p>
 
-      {pictureTools.length > 0 && (
-        <section className="mt-10">
-          <h2 className="text-xl font-bold text-ink-950">Edit a picture</h2>
-          <div className="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-            {pictureTools.map((tool) => (
-              <ToolCard key={tool.slug} tool={tool} label="Free tool · uploads one picture" />
-            ))}
-          </div>
-        </section>
-      )}
-
-      {browserTools.length > 0 && (
-        <section className="mt-12">
-          <h2 className="text-xl font-bold text-ink-950">Free in your browser, with no limit</h2>
-          <p className="mt-2 max-w-3xl text-sm leading-relaxed text-ink-500">
-            These do their work on your own device, so nothing is uploaded and there is no daily limit.
-          </p>
-          <div className="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-            {browserTools.map((tool) => (
-              <ToolCard key={tool.slug} tool={tool} label="Free tool · runs in your browser" />
-            ))}
-          </div>
-        </section>
-      )}
-
-      {checkers.length > 0 && (
-        <section className="mt-12">
-          <h2 className="text-xl font-bold text-ink-950">Check a file</h2>
-          <p className="mt-2 max-w-3xl text-sm leading-relaxed text-ink-500">
-            Every figure comes from the{" "}
-            <Link href="/sizes" className="font-medium text-brand-700 underline underline-offset-2">
-              PiCraft size guides
-            </Link>
-            , which link the official page it was checked against.
-          </p>
-          <div className="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-            {checkers.map((tool) => (
-              <ToolCard key={tool.slug} tool={tool} label="Free tool · runs in your browser" />
-            ))}
-          </div>
-        </section>
-      )}
+      <section className="mt-6">
+        <h2 className="sr-only">All free tools</h2>
+        <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          {tools.map((tool) => (
+            <ToolCard key={tool.slug} tool={tool} />
+          ))}
+        </div>
+        <p className="mt-4 max-w-3xl text-sm leading-relaxed text-ink-500">
+          Edits that use AI run on our servers: we delete your picture as soon as it is processed, and each visitor gets a few uses a
+          day (more with credits or a plan, see{" "}
+          <Link href="/pricing" className="font-medium text-brand-700 underline underline-offset-2">
+            pricing
+          </Link>
+          ). Combining and size checks run in your browser: nothing is uploaded and there is no limit. Every size figure comes from the{" "}
+          <Link href="/sizes" className="font-medium text-brand-700 underline underline-offset-2">
+            PiCraft size guides
+          </Link>
+          .
+        </p>
+      </section>
 
       {guides.length > 0 && (
-        <section className="mt-16">
+        <section className="mt-12">
           <h2 className="text-xl font-bold text-ink-950">Size guides behind the checker</h2>
           <div className="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
             {guides.map((guide) => (

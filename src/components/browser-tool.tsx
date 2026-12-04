@@ -3,10 +3,11 @@
 import dynamic from "next/dynamic";
 
 import type { BrowserEngine } from "@/lib/browser-tools";
+import type { CombineSample } from "@/lib/types";
 
 function Loading() {
   return (
-    <section aria-label="Tool" className="panel mt-8 p-6 text-sm text-ink-500">
+    <section aria-label="Tool" className="panel mt-6 p-6 text-sm text-ink-500">
       Loading the tool…
     </section>
   );
@@ -16,9 +17,19 @@ function Loading() {
 const CombineTool = dynamic(() => import("./combine-tool").then((m) => m.CombineTool), { loading: Loading });
 
 /** The in-browser tool a `kind: "browser"` page shows. None of them uploads a picture. */
-export function BrowserTool({ slug, engine, prompt }: { slug: string; engine: BrowserEngine; prompt: string }) {
+export function BrowserTool({
+  slug,
+  engine,
+  prompt,
+  samples,
+}: {
+  slug: string;
+  engine: BrowserEngine;
+  prompt: string;
+  samples?: CombineSample[];
+}) {
   switch (engine) {
     case "combine":
-      return <CombineTool slug={slug} prompt={prompt} />;
+      return <CombineTool slug={slug} prompt={prompt} samples={samples} />;
   }
 }

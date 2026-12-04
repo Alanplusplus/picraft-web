@@ -15,7 +15,7 @@ import { getScene } from "@/lib/scenes";
 import { breadcrumbLd, faqLd, webApplicationLd, type Crumb } from "@/lib/schema";
 import { pageMetadata } from "@/lib/seo";
 import { formatDate } from "@/lib/site";
-import { getToolPage, getToolPages, isToolIndexable, logToolIndexability, toolPath } from "@/lib/tools";
+import { getToolPage, getToolPages, isToolIndexable, logToolIndexability, pictureClientSamples, toolPath } from "@/lib/tools";
 
 const H2 = "text-2xl font-bold tracking-tight text-ink-950 sm:text-3xl";
 
@@ -67,21 +67,19 @@ export default async function ToolPage({ params }: PageProps<"/tools/[slug]">) {
       <article className="mx-auto max-w-5xl px-4 pt-8 sm:px-6">
         <Breadcrumb crumbs={crumbs} />
 
-        <header className="mt-6 max-w-3xl">
+        {/* One short line, then the tool with its examples; the longer explanation follows below it. */}
+        <header className="mt-5 max-w-3xl">
           <p className="text-sm font-semibold uppercase tracking-wide text-brand-700">Free tool</p>
-          <h1 className="mt-2 text-3xl font-bold tracking-tight text-ink-950 sm:text-4xl">{tool.h1}</h1>
-          <p className="mt-3 text-sm text-ink-500">
-            Updated <time dateTime={tool.updated}>{formatDate(tool.updated)}</time>
-          </p>
-          <p className="mt-4 text-base leading-relaxed text-ink-900">
+          <h1 className="mt-1.5 text-3xl font-bold tracking-tight text-ink-950 sm:text-4xl">{tool.h1}</h1>
+          <p className="mt-2 text-base leading-relaxed text-ink-700">
             <RichText text={tool.summary} />
           </p>
         </header>
 
         {tool.kind === "picture" ? (
-          <PictureTool slug={tool.slug} ops={tool.ops} prompt={tool.prompt} />
+          <PictureTool slug={tool.slug} ops={tool.ops} prompt={tool.prompt} samples={pictureClientSamples(tool)} />
         ) : (
-          <BrowserTool slug={tool.slug} engine={tool.engine} prompt={tool.prompt} />
+          <BrowserTool slug={tool.slug} engine={tool.engine} prompt={tool.prompt} samples={tool.samples} />
         )}
 
         <div className="mx-auto mt-12 max-w-3xl">
@@ -157,10 +155,13 @@ export default async function ToolPage({ params }: PageProps<"/tools/[slug]">) {
           </section>
         )}
 
-        <p className="mt-12 text-sm text-ink-500">
+        <p className="mt-12 flex flex-wrap items-center justify-between gap-x-6 gap-y-2 text-sm text-ink-500">
           <Link href="/tools" className="font-medium text-brand-700 hover:underline">
             ← All free tools
           </Link>
+          <span>
+            Updated <time dateTime={tool.updated}>{formatDate(tool.updated)}</time>
+          </span>
         </p>
       </article>
     </>

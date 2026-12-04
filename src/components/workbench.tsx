@@ -22,6 +22,7 @@ export function Workbench({
   input,
   output,
   showStage = false,
+  againLabel = "Change something and create again",
 }: {
   phase: Phase;
   run: number;
@@ -29,6 +30,8 @@ export function Workbench({
   output: ReactNode;
   /** The result area has something to show before a design is started, so on a phone it sits above the form. */
   showStage?: boolean;
+  /** The button that brings the form back on a phone once a design is done; null when the result area has its own. */
+  againLabel?: string | null;
 }) {
   const inputRef = useRef<HTMLDivElement>(null);
   const outputRef = useRef<HTMLDivElement>(null);
@@ -50,10 +53,12 @@ export function Workbench({
   }
 
   return (
-    <div className="grid gap-4 lg:grid-cols-[minmax(340px,430px)_minmax(0,1fr)] lg:items-start lg:gap-6">
+    // `grid-cols-1` (a column that may shrink to the screen) and `min-w-0` keep a wide child, such as a row of tiles to
+    // swipe, from stretching the page wider than the phone.
+    <div className="grid grid-cols-1 gap-4 lg:grid-cols-[minmax(340px,430px)_minmax(0,1fr)] lg:items-start lg:gap-6">
       <div
         ref={inputRef}
-        className={`scroll-mt-20 lg:order-1 ${outputFirst ? "hidden lg:block" : showStage && !focusOutput ? "order-2" : "order-1"}`}
+        className={`min-w-0 scroll-mt-20 lg:order-1 ${outputFirst ? "hidden lg:block" : showStage && !focusOutput ? "order-2" : "order-1"}`}
       >
         {editing && focusOutput && (
           <button
@@ -68,14 +73,14 @@ export function Workbench({
       </div>
       <div
         ref={outputRef}
-        className={`scroll-mt-20 lg:order-2 lg:sticky lg:top-20 lg:max-h-[calc(100vh-6rem)] lg:overflow-y-auto lg:pb-1 ${
+        className={`min-w-0 scroll-mt-20 lg:order-2 lg:sticky lg:top-20 lg:max-h-[calc(100vh-6rem)] lg:overflow-y-auto lg:pb-1 ${
           focusOutput ? (editing ? "order-2" : "order-1") : showStage ? "order-1" : "hidden lg:block"
         }`}
       >
         {output}
-        {phase === "done" && !editing && (
+        {phase === "done" && !editing && againLabel && (
           <button type="button" onClick={reopenForm} className="btn-secondary mt-3 w-full lg:hidden">
-            Change something and create again
+            {againLabel}
           </button>
         )}
       </div>
