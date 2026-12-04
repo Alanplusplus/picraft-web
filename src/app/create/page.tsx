@@ -23,6 +23,7 @@ const GUIDE = [
   { need: "Restyle a photo of yourself or a pet", slug: "photo-trend-maker", name: "Photo Trend Maker" },
   { need: "Try a new haircut or hair color", slug: "hairstyle-try-on-maker", name: "Hairstyle Try-On Maker" },
   { need: "Turn a photo into a drawing", slug: "photo-to-sketch-maker", name: "Photo to Sketch Maker" },
+  { need: "Turn your goals into a vision board", slug: "vision-board-maker", name: "Vision Board Maker" },
   { need: "Sell a product online", slug: "amazon-product-photo", name: "Amazon Product Photo Maker" },
   { need: "List a property", slug: "real-estate-listing-photo", name: "Real Estate Listing Photo Editor" },
   { need: "Invite people to a wedding", slug: "wedding-invitation-maker", name: "Wedding Invitation Maker" },

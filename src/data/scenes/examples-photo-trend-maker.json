@@ -769,6 +769,126 @@
       "approved": true,
       "style": "heart_bokeh_portrait",
       "beforeAlt": "Original photo: a couple smiling together on a city sidewalk"
+    },
+    {
+      "url": "/examples/photo-trend-maker_candy_cane_studio_0_1796300000004.webp",
+      "before": "/examples/photo-trend-maker_before_A_1791953427614.webp",
+      "alt": "A smiling woman in a sparkling white sequin jumpsuit holding a pink lollipop among giant candy canes on a pink set",
+      "width": 1000,
+      "height": 1777,
+      "approved": true,
+      "style": "candy_cane_studio",
+      "beforeAlt": "Original photo: a woman with wavy auburn hair taking a smiling selfie by a window"
+    },
+    {
+      "url": "/examples/photo-trend-maker_candy_cane_studio_1_1796300000002.webp",
+      "before": "/examples/photo-trend-maker_before_B_1791953427614.webp",
+      "alt": "A smiling man in a white sequin outfit holding a giant swirl lollipop beside candy canes and frosted trees",
+      "width": 1000,
+      "height": 1777,
+      "approved": true,
+      "style": "candy_cane_studio",
+      "beforeAlt": "Original photo: a bearded man in a grey hoodie laughing in a sunny park"
+    },
+    {
+      "url": "/examples/photo-trend-maker_santa_visit_0_1796300000001.webp",
+      "before": "/examples/photo-trend-maker_before_E_1791953427614.webp",
+      "alt": "A silver-haired woman in a red reindeer sweater sitting beside a smiling Santa Claus in front of a lit Christmas tree",
+      "width": 1000,
+      "height": 1777,
+      "approved": true,
+      "style": "santa_visit",
+      "beforeAlt": "Original photo: a silver-haired woman in round glasses smiling at a kitchen table"
+    },
+    {
+      "url": "/examples/photo-trend-maker_santa_visit_1_1796300000002.webp",
+      "before": "/examples/photo-trend-maker_before_D_1791953427614.webp",
+      "alt": "A golden retriever in a Santa hat and knit scarf sitting beside Santa Claus with a Christmas tree and gifts behind",
+      "width": 1000,
+      "height": 1777,
+      "approved": true,
+      "style": "santa_visit",
+      "beforeAlt": "Original photo: a golden retriever sitting on a living room rug"
+    },
+    {
+      "url": "/examples/photo-trend-maker_ugly_sweater_0_1796300000001.webp",
+      "before": "/examples/photo-trend-maker_before_B_1791953427614.webp",
+      "alt": "A laughing bearded man in a knit hat and an ugly Christmas sweater with reindeer and snowmen at a holiday party",
+      "width": 1000,
+      "height": 1777,
+      "approved": true,
+      "style": "ugly_sweater",
+      "beforeAlt": "Original photo: a bearded man in a grey hoodie laughing in a sunny park"
+    },
+    {
+      "url": "/examples/photo-trend-maker_ugly_sweater_1_1796300000003.webp",
+      "before": "/examples/photo-trend-maker_before_C_1791953427614.webp",
+      "alt": "A smiling couple in matching ugly Christmas sweaters with reindeer and snowmen in front of a glowing tree",
+      "width": 1000,
+      "height": 1777,
+      "approved": true,
+      "style": "ugly_sweater",
+      "beforeAlt": "Original photo: a couple smiling together on a city sidewalk"
+    },
+    {
+      "url": "/examples/photo-trend-maker_pet_christmas_card_0_1796300000001.webp",
+      "before": "/examples/photo-trend-maker_before_D_1791953427614.webp",
+      "alt": "A golden retriever in a Santa hat and reindeer scarf in front of a Christmas tree, framed with a slim cream card border",
+      "width": 1000,
+      "height": 1777,
+      "approved": true,
+      "style": "pet_christmas_card",
+      "beforeAlt": "Original photo: a golden retriever sitting on a living room rug"
+    },
+    {
+      "url": "/examples/photo-trend-maker_pet_christmas_card_1_1796300000004.webp",
+      "before": "/examples/photo-trend-maker_before_F_1791953427614.webp",
+      "alt": "A tabby cat in a Santa hat and snowflake scarf sitting by a lit tree and wrapped gifts on a card-style portrait",
+      "width": 1000,
+      "height": 1777,
+      "approved": true,
+      "style": "pet_christmas_card",
+      "beforeAlt": "Original photo: a tabby cat with green eyes sitting on a windowsill"
+    },
+    {
+      "url": "/examples/photo-trend-maker_vision_board_0_1796300000001.webp",
+      "before": "/examples/photo-trend-maker_before_A_1791953427614.webp",
+      "alt": "A smiling woman cut out in the center of a cream vision board with travel, home, food and sunrise tiles and paper words",
+      "width": 1000,
+      "height": 1777,
+      "approved": true,
+      "style": "vision_board",
+      "beforeAlt": "Original photo: a woman with wavy auburn hair taking a smiling selfie by a window"
+    },
+    {
+      "url": "/examples/photo-trend-maker_vision_board_1_1796300000002.webp",
+      "before": "/examples/photo-trend-maker_before_B_1791953427614.webp",
+      "alt": "A laughing bearded man in a hoodie in the center of a vision board collage with beach, home, books and coffee tiles",
+      "width": 1000,
+      "height": 1777,
+      "approved": true,
+      "style": "vision_board",
+      "beforeAlt": "Original photo: a bearded man in a grey hoodie laughing in a sunny park"
+    },
+    {
+      "url": "/examples/photo-trend-maker_new_year_card_0_1796300000001.webp",
+      "before": "/examples/photo-trend-maker_before_C_1791953427614.webp",
+      "alt": "A smiling couple in black formal clothes in front of gold fireworks under HAPPY NEW YEAR lettering with a gold border",
+      "width": 1000,
+      "height": 1777,
+      "approved": true,
+      "style": "new_year_card",
+      "beforeAlt": "Original photo: a couple smiling together on a city sidewalk"
+    },
+    {
+      "url": "/examples/photo-trend-maker_new_year_card_1_1796300000002.webp",
+      "before": "/examples/photo-trend-maker_before_A_1791953427614.webp",
+      "alt": "A smiling woman with wavy auburn hair in a navy dress in front of gold fireworks under HAPPY NEW YEAR lettering",
+      "width": 1000,
+      "height": 1777,
+      "approved": true,
+      "style": "new_year_card",
+      "beforeAlt": "Original photo: a woman with wavy auburn hair taking a smiling selfie by a window"
     }
   ]
 }

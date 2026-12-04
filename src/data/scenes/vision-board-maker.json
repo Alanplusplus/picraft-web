@@ -1,0 +1,282 @@
+{
+  "slug": "vision-board-maker",
+  "name": "Vision Board Maker",
+  "category": "trends",
+  "summary": "Type your goals, add your photo if you like, and get a finished vision board for your phone, a Pinterest pin or your desktop.",
+  "badge": "5 styles · 4 sizes",
+  "indexable": true,
+  "seo": {
+    "title": "AI Vision Board Maker – Make a Board From Your Goals",
+    "description": "Type your goals, add your photo if you like, and get a finished vision board as a phone wallpaper, Pinterest pin or desktop image. Five styles. Free to try.",
+    "h1": "AI Vision Board Maker",
+    "intro": [
+      "Write up to eight goals, one per line, and PiCraft turns each one into a picture on a single board. Add a portrait and it sits in the middle, cut out with a thin white edge. Leave the photo out and the board is all goals.",
+      "Pick one of five styles and one of four sizes: a 9:16 phone wallpaper, a 2:3 Pinterest pin, a 16:9 desktop image or a square. The board comes back as a JPG at the exact pixel size, with no layout to fiddle with."
+    ]
+  },
+  "cost": 1,
+  "engine": {
+    "model": "gpt-image-2.6",
+    "aspectRatio": "9:16",
+    "resolution": "1K"
+  },
+  "fields": [
+    {
+      "key": "goals",
+      "label": "Your goals",
+      "type": "textarea",
+      "required": true,
+      "maxLength": 400,
+      "maxLines": 8,
+      "rows": 6,
+      "placeholder": "Run a half marathon\nCook at home most nights\nVisit Lisbon in the spring\nBuild a cozy reading nook\nStart an emergency fund\nLearn pottery",
+      "help": "One goal per line, up to 8 lines. Each line becomes one picture, so a few words that you can picture work best."
+    },
+    {
+      "key": "photo",
+      "label": "Your photo (optional)",
+      "type": "image",
+      "required": false,
+      "help": "One clear photo of one adult or a pet. It goes in the middle of the board and your likeness is kept. Leave it empty for a board of goals only."
+    },
+    {
+      "key": "style",
+      "label": "Board style",
+      "type": "select",
+      "default": "aesthetic_soft",
+      "options": [
+        {
+          "value": "aesthetic_soft",
+          "label": "Soft aesthetic",
+          "prompt": "a soft aesthetic board on a warm off-white background in a muted palette of blush pink, sage green, cream and soft beige. The pictures have rounded corners, thin white borders and gentle shadows, in airy natural light with a slightly faded, film-like finish. They sit in a relaxed, slightly overlapping layout with a few small flowers, leaves and pressed-paper details between them"
+        },
+        {
+          "value": "magazine_cutout",
+          "label": "Magazine cut-out",
+          "prompt": "a handmade cut-and-paste board on a cream paper pinboard, built like torn magazine pages. The pictures have rough, torn and scissor-cut edges, with strips of washi tape, small paper stars, hand-drawn doodles and soft paper shadows between them, in warm, optimistic colors under soft overhead light"
+        },
+        {
+          "value": "dark_gold",
+          "label": "Dark and gold",
+          "prompt": "a dark luxury board on a deep charcoal-black background with thin gold frames and fine gold accents. The pictures are moody, cinematic and warmly lit, with rich contrast and deep shadows, arranged in a clean, balanced layout with generous gaps and a refined, high-end finish"
+        },
+        {
+          "value": "minimal_grid",
+          "label": "Minimal grid",
+          "prompt": "a minimal board on a clean white background, with a tidy grid of equal-size pictures separated by thin, even gaps. The pictures are bright, calm and naturally colored, with one soft accent color repeated across them, no decoration at all and a quiet, modern, magazine-like look"
+        },
+        {
+          "value": "watercolor_dream",
+          "label": "Watercolor dream board",
+          "prompt": "a dreamy watercolor board on textured watercolor paper. Every goal picture is painted as a soft watercolor illustration with loose brushwork, bleeding edges and gentle pastel colors, framed by thin hand-drawn lines, with small painted stars, clouds and flowers between them. Only the goal pictures are painted; a portrait in the middle, if there is one, stays a photograph"
+        }
+      ]
+    },
+    {
+      "key": "word",
+      "label": "Word for the year (optional)",
+      "type": "text",
+      "required": false,
+      "maxLength": 14,
+      "placeholder": "BRAVE",
+      "help": "One short word, written once near the top of the board. Leave it empty for a board with no writing at all."
+    },
+    {
+      "key": "format",
+      "label": "Size",
+      "type": "select",
+      "default": "9x16",
+      "options": [
+        {
+          "value": "9x16",
+          "label": "Phone wallpaper 9:16 (1080×1920)",
+          "aspectRatio": "9:16",
+          "prompt": "a tall vertical 9:16 frame, like a phone screen"
+        },
+        {
+          "value": "2x3",
+          "label": "Pinterest Pin 2:3 (1000×1500)",
+          "aspectRatio": "2:3",
+          "prompt": "a 2:3 portrait frame"
+        },
+        {
+          "value": "16x9",
+          "label": "Desktop wallpaper 16:9 (1920×1080)",
+          "aspectRatio": "16:9",
+          "prompt": "a wide 16:9 landscape frame, like a computer screen"
+        },
+        {
+          "value": "1x1",
+          "label": "Square 1:1 (1080×1080)",
+          "aspectRatio": "1:1",
+          "prompt": "a square frame"
+        }
+      ]
+    }
+  ],
+  "prompt": "Design one finished vision board as a single image, composed for {{format}}.\nBoard style: {{style}}.\nThe board has one picture for each of these goals, one picture per line. Each picture shows the goal already achieved, or the place, object or moment that stands for it:\n{{goals}}\nGive the goal pictures about the same size and spread them evenly around the board. If there are fewer than eight goals, add a few extra pictures of calm everyday scenes, such as a sunrise, a plant by a window or a cup of coffee, so the board feels full.\n[[The largest picture, in the middle of the board, is the person or pet from {{photo}}, cut out neatly with a thin white edge. Keep the same face, skin tone, hairstyle, age and expression as in the photo.]]\nIf no reference image is provided, make the middle of the board the first goal's picture, drawn larger than the rest.\n[[Write the word {{word}} once, as large clean letters near the top of the board, spelled exactly like that.]]\nRules for the goal pictures: show no recognizable real person, no celebrity, no child and no baby. When a goal is about people, a wedding, a family or a baby, show a symbol of it instead, such as rings, a set dinner table or a cozy room. Draw no logos, brand names or fictional characters; when a goal names a brand, a game or a famous person, show a generic version of it. When a goal contains a number, a price or a date, show it as an object, such as a jar of coins or a blank calendar page, and do not write it. Keep every picture suitable for all ages.\nDo not draw any other text: no captions, labels, dates, logos or watermark.",
+  "outputs": [
+    {
+      "id": "wallpaper",
+      "label": "Phone wallpaper 1080×1920 JPG (9:16)",
+      "width": 1080,
+      "height": 1920,
+      "format": "jpg",
+      "when": {
+        "format": "9x16"
+      }
+    },
+    {
+      "id": "pin",
+      "label": "Pinterest Pin 1000×1500 JPG (2:3)",
+      "width": 1000,
+      "height": 1500,
+      "format": "jpg",
+      "when": {
+        "format": "2x3"
+      }
+    },
+    {
+      "id": "desktop",
+      "label": "Desktop wallpaper 1920×1080 JPG (16:9)",
+      "width": 1920,
+      "height": 1080,
+      "format": "jpg",
+      "when": {
+        "format": "16x9"
+      }
+    },
+    {
+      "id": "square",
+      "label": "Square 1080×1080 JPG (1:1)",
+      "width": 1080,
+      "height": 1080,
+      "format": "jpg",
+      "when": {
+        "format": "1x1"
+      }
+    }
+  ],
+  "specs": {
+    "heading": "Vision Board Maker file specs",
+    "columns": [
+      "Item",
+      "Spec"
+    ],
+    "rows": [
+      [
+        "Format",
+        "JPG, one file per board"
+      ],
+      [
+        "Phone wallpaper 9:16",
+        "1080×1920 px, the default; the full-screen vertical shape"
+      ],
+      [
+        "Pinterest Pin 2:3",
+        "1000×1500 px, the shape Pinterest recommends for Pins"
+      ],
+      [
+        "Desktop wallpaper 16:9",
+        "1920×1080 px, a full HD landscape image"
+      ],
+      [
+        "Square 1:1",
+        "1080×1080 px, for posts and profile-sized boards"
+      ],
+      [
+        "Goals",
+        "Up to 8 lines and 400 characters, one goal per line"
+      ],
+      [
+        "Word for the year",
+        "Optional, up to 14 characters, written once near the top"
+      ],
+      [
+        "Board styles",
+        "5: soft aesthetic, magazine cut-out, dark and gold, minimal grid, watercolor dream board"
+      ],
+      [
+        "Source photo",
+        "Optional. JPG, PNG or WebP, up to 12 MB"
+      ]
+    ],
+    "notes": [
+      "The board is made at the shape you pick and then cut to the exact pixel size, so a wallpaper is composed for a tall frame rather than cropped from a square.",
+      "Pinterest recommends 2:3, or 1000×1500 px, for standard image Pins and says Pins with an aspect ratio greater than 2:3 might get cut off in people's feeds. The [photo trends page](/categories/photo-trends) lists the other looks that use the same sizes."
+    ]
+  },
+  "steps": [
+    {
+      "title": "Write your goals",
+      "description": "One goal per line, up to eight lines. Each line becomes one picture on the board."
+    },
+    {
+      "title": "Pick a style and add a photo",
+      "description": "Choose one of five styles, such as [soft aesthetic](/create/vision-board-maker/aesthetic-vision-board), [dark and gold](/create/vision-board-maker/luxury-vision-board) or the [watercolor dream board](/create/vision-board-maker/watercolor-dream-board). A portrait for the middle and a word for the year are optional."
+    },
+    {
+      "title": "Download the JPG",
+      "description": "A finished board at the exact pixel size, as a phone wallpaper, a Pinterest pin, a desktop image or a square."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is the vision board maker free?",
+      "a": "You can try it free. New visitors get free credits and no account is needed. One credit makes one board, whichever style and size you choose, and a failed run returns the credit. If you only want to enlarge or clean up a picture, the [free tools](/tools) do not use credits."
+    },
+    {
+      "q": "Can I write my own goals?",
+      "a": "Yes. Type one goal per line, up to eight lines. Each line becomes one picture on the board, drawn as the goal achieved or as a place, object or moment that stands for it. Short goals you can picture, such as \"learn pottery\" or \"a trip to Lisbon\", work better than abstract ones such as \"be happier\"."
+    },
+    {
+      "q": "What should I put on a vision board?",
+      "a": "There is no rule, but boards are often built around a few areas of life: work, health, money, travel, home, relationships and learning. Pick the goals you would be glad to see every day, and write each one as something you can picture, such as a finish line, a tidy desk or a table set for dinner."
+    },
+    {
+      "q": "Do I have to add my photo?",
+      "a": "No. With a photo, the largest picture in the middle of the board is you or your pet, cut out with a thin white edge. Without one, the first goal fills the middle and the board is goals only. The photo field takes one clear photo of one adult or a pet."
+    },
+    {
+      "q": "Will my goals appear as words on the board?",
+      "a": "No. The goal pictures carry no captions or labels, because AI often misspells small text. The only writing is the optional word for the year, written once near the top. Zoom in to check its spelling, and generate again if a letter is wrong."
+    },
+    {
+      "q": "Why do the pictures not match my goals exactly?",
+      "a": "The pictures are made by an AI from a few words, so \"visit Lisbon\" shows an invented sunny street, not a real photo of the city, and \"a small house\" shows a house that does not exist. Read each picture as a stand-in for the goal. If one is off, edit the line and generate again."
+    },
+    {
+      "q": "Can I put people, brands or celebrities on the board?",
+      "a": "Only you or your pet, through the photo. The goal pictures are told to show no recognizable person and no celebrity, and to show a symbol instead when a goal is about people, such as rings for a wedding. They are also told to draw no logos or brand names, and to use a generic version when a goal names one. Do not upload photos of children. This includes photos of your own child and group photos in which a child appears."
+    },
+    {
+      "q": "What size should a vision board be?",
+      "a": "It depends on where you will look at it. Use 9:16 (1080×1920) for a phone wallpaper, 2:3 (1000×1500) for Pinterest, 16:9 (1920×1080) for a desktop wallpaper and 1:1 (1080×1080) for a square post. Pinterest recommends 2:3 for standard image Pins and says Pins with an aspect ratio greater than 2:3 might get cut off in people's feeds."
+    },
+    {
+      "q": "Does a vision board make my goals happen?",
+      "a": "PiCraft makes the picture and does not promise any result. A vision board is a reminder of what you want, and it works best next to a plan with small steps and dates. Treat the board as something to look at, not as a guarantee."
+    },
+    {
+      "q": "Can I make a vision board for a particular year?",
+      "a": "Yes. The maker draws no dates and no years, so the same board works for any year. If you want the year on it, add it in a photo editor or a messaging app after you download the picture."
+    },
+    {
+      "q": "Can I print the board?",
+      "a": "The files are made for screens. The 2:3 size, at 1000×1500 px, gives a small print of about 4×6 in at roughly 250 pixels per inch. A big poster will look soft, and the AI cannot make a bigger file."
+    },
+    {
+      "q": "What happens to the photo I upload?",
+      "a": "Your photo is sent to our AI provider to create the board and is not shown to other visitors. The Privacy Policy lists the providers we use and how long data is kept."
+    },
+    {
+      "q": "What if I don't like the board?",
+      "a": "Generate again. Each attempt is a new board, so the same goals can give a different layout and different pictures. You can also change one goal, pick another style or switch the size. If a generation fails, the credit is returned automatically."
+    }
+  ],
+  "related": [
+    "photo-trend-maker",
+    "photo-to-sketch-maker",
+    "hairstyle-try-on-maker"
+  ]
+}

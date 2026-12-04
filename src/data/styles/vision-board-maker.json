@@ -1,0 +1,434 @@
+{
+  "scene": "vision-board-maker",
+  "field": "style",
+  "noun": "style",
+  "collection": "Vision board styles",
+  "updated": "2026-12-03",
+  "styles": [
+    {
+      "value": "aesthetic_soft",
+      "slug": "aesthetic-vision-board",
+      "seo": {
+        "title": "Aesthetic Vision Board Maker – Soft, Pastel Boards",
+        "description": "Make an aesthetic vision board from your own goals: warm cream paper, blush and sage colors, rounded pictures and pressed flowers. Add your photo. Free to try.",
+        "h1": "Aesthetic Vision Board Maker"
+      },
+      "intro": [
+        "The soft aesthetic style is the vision board look most people have in mind when they search for an aesthetic vision board. The background is warm off-white paper in blush pink, sage green and cream. Every goal picture has rounded corners, a thin white border and a gentle shadow, and the pictures overlap a little, with pressed flowers and leaves tucked between them.",
+        "The light is airy and slightly faded, like a film photo taken next to a window. You type the goals and the maker draws the pictures, so the board is about your year and not a set of stock tiles. If you add a portrait, it sits in the middle of the board, cut out with a thin white edge."
+      ],
+      "bestFor": [
+        {
+          "title": "Phone lock screens",
+          "description": "The pastel palette keeps the clock and the icons readable on a 9:16 wallpaper, and the framed pictures give the board a calm rhythm."
+        },
+        {
+          "title": "Pinterest and posts about gentle goals",
+          "description": "Slow mornings, reading, travel, home and self-care goals look natural in this style. Choose 2:3, the shape Pinterest recommends for standard image Pins."
+        },
+        {
+          "title": "A first vision board",
+          "description": "Soft colors and rounded frames are forgiving. Pictures of very different things still look as if they belong together on one board."
+        }
+      ],
+      "designNotes": [
+        {
+          "title": "Write calm, concrete goals",
+          "description": "A cozy reading nook, morning yoga or a herb garden on the balcony all turn into pictures that fit the style. Goals that are only numbers or titles are drawn as objects, so pick something you can picture."
+        },
+        {
+          "title": "Leave the word empty or keep it gentle",
+          "description": "A word such as BLOOM, SOFT or CALM suits the style. It is written once, in large loose letters near the top. Check every letter before you share the board."
+        },
+        {
+          "title": "Add a portrait for a focal point",
+          "description": "With a photo the board has a clear center. A sharp head-and-shoulders picture of one adult or a pet, in even light, gives the cleanest cut-out."
+        },
+        {
+          "title": "Pick the size before you generate",
+          "description": "The layout is composed for the frame you choose: 9:16 for a phone, 2:3 for Pinterest, 16:9 for a desktop and 1:1 for a square post. Changing the size later means generating a new board."
+        }
+      ],
+      "tryThese": [
+        "Goals: Run a half marathon, Cook at home most nights, Visit Lisbon in the spring, Build a cozy reading nook, Start an emergency fund, Learn pottery. Word: BLOOM. Photo: a woman with wavy hair. Size 9:16",
+        "Goals: Morning yoga, A tidy desk, Weekend hiking, Grow herbs on the balcony, Read 24 books, A trip to Japan. No photo. Size 2:3",
+        "Goals: Slow Sunday mornings, A bright kitchen, Learn to bake bread, A weekend at the coast. No photo. Size 9:16",
+        "Goals: Learn to swim, Plant a flower bed, Sleep eight hours, Visit the farmers market every week. Word: CALM. Size 1:1"
+      ],
+      "promptTry": {
+        "prompt": "Make one vision board as a single image in a tall 9:16 frame. Use a warm off-white paper background in blush pink, sage green and cream. Show one picture for each of these goals, one per line, with rounded corners, thin white borders and gentle shadows, in airy natural light with a slightly faded finish. Let the pictures overlap a little and tuck a few pressed flowers and leaves between them.\n[Your goals, one per line]\nNo recognizable real people, no logos, no captions and no other text.",
+        "notes": [
+          "Replace the goals line with your own, one per line. Eight is the most that stay readable on a phone-sized board.",
+          "Add \"in the middle, a cut-out portrait of the person in my photo\" if you upload a photo, and say to keep the face the same.",
+          "Change the frame to \"2:3\" for Pinterest or \"16:9\" for a desktop wallpaper."
+        ]
+      },
+      "faq": [
+        {
+          "q": "What makes a vision board aesthetic?",
+          "a": "Mostly consistency: one palette, one kind of frame and one kind of light across every picture. This style uses blush, sage and cream, rounded frames and soft natural light, so goals as different as a marathon and a savings jar look like they belong to one board."
+        },
+        {
+          "q": "Can I use my own goals?",
+          "a": "Yes. Type up to eight goals, one per line, and each line becomes one picture on the board. The style changes how the pictures look, not what they show."
+        },
+        {
+          "q": "Do I have to add a photo?",
+          "a": "No. With a photo, the largest picture in the middle is you or your pet, cut out with a thin white edge. Without one, the first goal fills the middle and the board is goals only. Only upload photos you own or have permission to use. Do not upload photos of children. This includes photos of your own child and group photos in which a child appears."
+        },
+        {
+          "q": "Which size should I choose?",
+          "a": "It depends on where the board will live: 9:16 for a phone, 2:3 for Pinterest, 16:9 for a desktop and 1:1 for a square post. The board is composed for the shape you pick, so a wallpaper is not a cropped square."
+        },
+        {
+          "q": "Will my goals be written under the pictures?",
+          "a": "No. The pictures carry no captions, because AI often misspells small text. The only writing is the optional word for the year, so keep your list of goals next to the board if you want to read them."
+        },
+        {
+          "q": "Is it free to try?",
+          "a": "Yes. No account is needed, and new visitors start with free credits. One credit makes one board, the same for every style and size, and a failed run is refunded."
+        }
+      ]
+    },
+    {
+      "value": "magazine_cutout",
+      "slug": "magazine-cutout-vision-board",
+      "seo": {
+        "title": "Magazine Cut-Out Vision Board Maker – Paper Style",
+        "description": "Make a cut-and-paste vision board from your own goals: torn magazine-style pictures, washi tape, paper stars and doodles on a pinboard. Free to try, JPG.",
+        "h1": "Magazine Cut-Out Vision Board Maker"
+      },
+      "intro": [
+        "The magazine cut-out style copies the way many people make a vision board by hand: pictures torn or cut out of magazines and pasted on a pinboard. The background is cream paper. The goal pictures have rough, torn or scissor-cut edges and are held down with strips of washi tape, with paper stars and small hand-drawn doodles in the gaps.",
+        "The colors are warm and optimistic, and the light falls softly from above, as if you had photographed the board on a table. You write the goals and the maker draws one picture for each, so there is no hunting through old magazines and no scissors. A portrait, if you add one, is the biggest picture in the middle."
+      ],
+      "bestFor": [
+        {
+          "title": "People who like a busy, cheerful board",
+          "description": "Torn edges, tape and doodles make a board that feels made by hand and full of life. It suits long lists of goals better than a clean grid does."
+        },
+        {
+          "title": "A digital version before a paper one",
+          "description": "Make the board here to see which goals belong together, then cut the pictures you like most from real magazines and glue your own."
+        },
+        {
+          "title": "Posts and Stories at the start of a year",
+          "description": "The paper look reads as a handmade collage in a feed. Use 9:16 for a Story and 1:1 for a square post."
+        }
+      ],
+      "designNotes": [
+        {
+          "title": "Mix big and small goals",
+          "description": "The cut-out look has room for variety: a trip, a habit, a purchase and a skill can sit side by side without looking messy, because the tape and the paper edges tie them together."
+        },
+        {
+          "title": "Keep each line short",
+          "description": "A few words per goal give the AI one clear thing to draw. Long sentences with several ideas in one line produce a muddled picture."
+        },
+        {
+          "title": "Let the style supply the extras",
+          "description": "Tape, stars and doodles are added by the style, so you do not have to ask for them. Do not add decoration words to your goals."
+        },
+        {
+          "title": "Check the edges of a cut-out portrait",
+          "description": "With a photo, the portrait has a thin white edge. Zoom in on the hair and the shoulders, and generate again if the cut-out looks rough in the wrong places."
+        }
+      ],
+      "tryThese": [
+        "Goals: Start a podcast, Build a woodworking bench, Cycle across Portugal, Learn to cook Thai food, Save for a down payment, Run a 10K. Photo: a bearded man laughing outdoors. Size 9:16",
+        "Goals: Open an Etsy shop, Visit the farmers market every week, A small vegetable garden, Learn guitar, Paint more, Take a sunrise road trip. No photo. Size 1:1",
+        "Goals: Write a novel, A tidy studio, Learn to dance, A summer camping trip, Cook with fresh herbs. No photo. Size 2:3",
+        "Goals: Finish a degree, A bright first apartment, Run a 5K, Learn to drive. Word: GROW. Size 9:16"
+      ],
+      "promptTry": {
+        "prompt": "Make one handmade vision board as a single image in a tall 9:16 frame, like a cream paper pinboard built from torn magazine pages. Show one picture for each of these goals, one per line, with rough torn and scissor-cut edges, held down with strips of washi tape. Add small paper stars and hand-drawn doodles between them, in warm optimistic colors under soft overhead light.\n[Your goals, one per line]\nNo recognizable real people, no logos, no captions and no other text.",
+        "notes": [
+          "Put your own goals on the line in brackets and keep each one to a few words.",
+          "Ask for \"one larger picture in the middle\" to give the board a focal point.",
+          "Say \"1:1\" or \"2:3\" at the start if you want a square post or a Pinterest pin."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Can AI make a cut-and-paste vision board?",
+          "a": "Yes. This style draws the look of a magazine collage: torn edges, washi tape, paper stars and doodles on a pinboard. The pictures are painted by the AI from your goals, so none of them are real cut-outs, and none come from a magazine."
+        },
+        {
+          "q": "Can I use my own goals?",
+          "a": "Yes. Type up to eight goals, one per line, and each line becomes one picture on the board. The style changes how the pictures look, not what they show."
+        },
+        {
+          "q": "Do I have to add a photo?",
+          "a": "No. With a photo, the largest picture in the middle is you or your pet, cut out with a thin white edge. Without one, the first goal fills the middle and the board is goals only. Only upload photos you own or have permission to use. Do not upload photos of children. This includes photos of your own child and group photos in which a child appears."
+        },
+        {
+          "q": "Which size should I choose?",
+          "a": "It depends on where the board will live: 9:16 for a phone, 2:3 for Pinterest, 16:9 for a desktop and 1:1 for a square post. The board is composed for the shape you pick, so a wallpaper is not a cropped square."
+        },
+        {
+          "q": "Do the pictures show people or brands?",
+          "a": "No. The goal pictures are told to show no recognizable person and no logos or brand names. When a goal is about other people, such as a wedding, the board shows a symbol of it, such as rings. The only real person on a board is the one in your own photo."
+        },
+        {
+          "q": "Is it free to try?",
+          "a": "Yes. No account is needed, and new visitors start with free credits. One credit makes one board, the same for every style and size, and a failed run is refunded."
+        }
+      ]
+    },
+    {
+      "value": "dark_gold",
+      "slug": "luxury-vision-board",
+      "seo": {
+        "title": "Luxury Vision Board Maker – Dark and Gold Boards",
+        "description": "Make a luxury vision board from your own goals: a charcoal background, thin gold frames and moody, warm light. Add your photo and download a JPG. Free to try.",
+        "h1": "Luxury Vision Board Maker"
+      },
+      "intro": [
+        "The dark and gold style is a luxury vision board for people who want their goals to look serious. The background is deep charcoal, almost black. Each picture sits in a thin gold frame, with fine gold accents and generous gaps between the frames, and the pictures are moody and cinematic, with warm light and rich contrast.",
+        "It suits goals about work, money, travel and home, where a polished look matches the mood. You type the goals, and the maker draws one picture for each in the same lighting, so a board of very different goals looks like a set. A portrait, if you add one, is the largest picture in the middle."
+      ],
+      "bestFor": [
+        {
+          "title": "Career and money goals",
+          "description": "A promotion, a savings account, a first home or a new business all look at home on a dark board with gold frames. Money goals are drawn as objects, not as written amounts."
+        },
+        {
+          "title": "Phones used at night",
+          "description": "A dark wallpaper is easy on the eyes in the evening, and a 9:16 board with a gold border looks tidy behind a lock screen clock."
+        },
+        {
+          "title": "Desktop backgrounds",
+          "description": "Choose 16:9 for a work screen. The dark background keeps icons readable, and the gold frames add structure without noise."
+        }
+      ],
+      "designNotes": [
+        {
+          "title": "Pick goals with a clear setting",
+          "description": "Moody light works best on places and objects: an office with a view, a sailboat, a library, a set table. Abstract goals look flat on a dark background."
+        },
+        {
+          "title": "Keep the word short and strong",
+          "description": "A word such as FOCUS or RISE suits the style and is written once in large letters near the top. Zoom in to check each letter before you share the board."
+        },
+        {
+          "title": "Use a well-lit portrait",
+          "description": "Dark backgrounds make dim photos look worse. A portrait taken in even daylight cuts out cleanly and stands out against the charcoal."
+        },
+        {
+          "title": "Do not expect real prices or numbers",
+          "description": "A goal with an amount is drawn as an object, such as a jar of coins, and the number is never written. Keep exact amounts in your own plan."
+        }
+      ],
+      "tryThese": [
+        "Goals: Finish my first book, A corner office with a view, Travel to Kyoto, Morning swims, Build a savings account, Host dinner parties. Word: FOCUS. Photo: a silver-haired woman with glasses. Size 9:16",
+        "Goals: Run a marathon, A promotion, Sail around the islands, A quiet home library, Learn to play piano, Save for a first home. No photo. Size 16:9",
+        "Goals: Start a consulting business, A tidy home office, A trip to the Alps, Learn to cook, A weekly workout. No photo. Size 2:3",
+        "Goals: Buy a first home, Read every night, Learn French, A summer in Italy. Word: RISE. Size 1:1"
+      ],
+      "promptTry": {
+        "prompt": "Make one luxury vision board as a single image in a wide 16:9 frame. Use a deep charcoal-black background with thin gold frames and fine gold accents. Show one moody, cinematic, warmly lit picture for each of these goals, one per line, with rich contrast and deep shadows, in a clean balanced layout with generous gaps.\n[Your goals, one per line]\nNo recognizable real people, no logos, no captions and no other text.",
+        "notes": [
+          "Replace the goals line with your own and keep each goal to a few words.",
+          "Write \"in a tall 9:16 frame\" for a phone wallpaper or \"2:3\" for a Pinterest pin.",
+          "If you upload a photo, ask for a cut-out portrait in the middle with a thin gold edge and the same face."
+        ]
+      },
+      "faq": [
+        {
+          "q": "What is a luxury vision board?",
+          "a": "A vision board with a polished, high-end look: dark colors, metallic details and cinematic pictures. It does not change what you can put on it. The style only changes how the pictures are framed and lit."
+        },
+        {
+          "q": "Can I use my own goals?",
+          "a": "Yes. Type up to eight goals, one per line, and each line becomes one picture on the board. The style changes how the pictures look, not what they show."
+        },
+        {
+          "q": "Do I have to add a photo?",
+          "a": "No. With a photo, the largest picture in the middle is you or your pet, cut out with a thin white edge. Without one, the first goal fills the middle and the board is goals only. Only upload photos you own or have permission to use. Do not upload photos of children. This includes photos of your own child and group photos in which a child appears."
+        },
+        {
+          "q": "Which size should I choose?",
+          "a": "It depends on where the board will live: 9:16 for a phone, 2:3 for Pinterest, 16:9 for a desktop and 1:1 for a square post. The board is composed for the shape you pick, so a wallpaper is not a cropped square."
+        },
+        {
+          "q": "Will the board show luxury brands or cars?",
+          "a": "No. The pictures are told to draw no logos or brand names and to use a generic version when a goal names a brand. A goal such as a sports car is drawn as a car without a badge."
+        },
+        {
+          "q": "Is it free to try?",
+          "a": "Yes. No account is needed, and new visitors start with free credits. One credit makes one board, the same for every style and size, and a failed run is refunded."
+        }
+      ]
+    },
+    {
+      "value": "minimal_grid",
+      "slug": "minimalist-vision-board",
+      "seo": {
+        "title": "Minimalist Vision Board Maker – Clean Grid Boards",
+        "description": "Make a minimalist vision board from your own goals: a clean white grid of equal pictures with one soft accent color and no decoration. Free to try, JPG.",
+        "h1": "Minimalist Vision Board Maker"
+      },
+      "intro": [
+        "The minimal grid style is a minimalist vision board: a clean white background and a tidy grid of equal-size pictures with thin, even gaps. The pictures are bright and naturally colored, with one soft accent color repeated across them, and there is no tape, no flowers and no decoration of any kind.",
+        "The result looks like a page from a quiet design magazine. You type the goals and the maker draws one picture for each, all in the same calm light. If you add a portrait, it sits in the middle of the grid, larger than the other pictures. The board is easy to look at every day because nothing on it competes for attention."
+      ],
+      "bestFor": [
+        {
+          "title": "Desktop wallpapers",
+          "description": "The 16:9 size with a white grid makes a calm background for a work screen, and the equal tiles leave room for the icons."
+        },
+        {
+          "title": "People who find busy boards tiring",
+          "description": "A grid gives each goal the same weight. There is no center of attention except the portrait, and no clutter around the pictures."
+        },
+        {
+          "title": "Boards for a single theme",
+          "description": "A board for one project, such as a move, a training plan or a new routine, looks sharp in a grid, because every picture is about the same thing."
+        }
+      ],
+      "designNotes": [
+        {
+          "title": "Choose goals that belong together",
+          "description": "One accent color is repeated across the pictures, so goals from one area of life, such as health or home, give the strongest result."
+        },
+        {
+          "title": "Keep the wording plain",
+          "description": "Plain objects and places draw cleanly in a grid. Goals such as a morning walk, a clean kitchen or a long weekend away are easy for the AI to picture."
+        },
+        {
+          "title": "Skip the word for the year",
+          "description": "A minimal board needs no text. If you add one, it is written once near the top, and you should check each letter before you share the board."
+        },
+        {
+          "title": "Use six or eight goals",
+          "description": "A grid looks best when it is full. With fewer than eight goals, the maker adds calm filler pictures to complete the grid."
+        }
+      ],
+      "tryThese": [
+        "Goals: Get a promotion, Run a 10K, A quiet home office, Sail the Mediterranean, Read every night, Grow herbs on the balcony. No photo. Size 16:9",
+        "Goals: Long weekend walks, A fenced garden, A new running route, Healthy dinners, A calm morning routine, A beach trip. Photo: a golden retriever on a rug. Size 2:3",
+        "Goals: A clean kitchen, A reading corner, Weekly farmers market, A morning walk, A balcony garden, A tidy desk. No photo. Size 1:1",
+        "Goals: Learn Spanish, Take a pottery class, Swim twice a week, Save for a trip. No photo. Size 9:16"
+      ],
+      "promptTry": {
+        "prompt": "Make one minimalist vision board as a single image in a wide 16:9 frame. Use a clean white background and a tidy grid of equal-size pictures separated by thin, even gaps. Show one bright, calm, naturally colored picture for each of these goals, one per line, with one soft accent color repeated across them and no decoration at all.\n[Your goals, one per line]\nNo recognizable real people, no logos, no captions and no other text.",
+        "notes": [
+          "Name the accent color yourself, for example \"soft sage green\", to control the mood of the grid.",
+          "Write \"three columns and three rows\" if you want an exact grid.",
+          "Use \"tall 9:16 frame\" or \"2:3 frame\" instead of 16:9 for a phone or Pinterest."
+        ]
+      },
+      "faq": [
+        {
+          "q": "What is a minimalist vision board?",
+          "a": "A vision board with fewer elements: a plain background, even spacing, a limited palette and no decoration. It keeps the pictures and drops the rest, so the board is easy to live with on a desktop or a phone."
+        },
+        {
+          "q": "Can I use my own goals?",
+          "a": "Yes. Type up to eight goals, one per line, and each line becomes one picture on the board. The style changes how the pictures look, not what they show."
+        },
+        {
+          "q": "Do I have to add a photo?",
+          "a": "No. With a photo, the largest picture in the middle is you or your pet, cut out with a thin white edge. Without one, the first goal fills the middle and the board is goals only. Only upload photos you own or have permission to use. Do not upload photos of children. This includes photos of your own child and group photos in which a child appears."
+        },
+        {
+          "q": "Which size should I choose?",
+          "a": "It depends on where the board will live: 9:16 for a phone, 2:3 for Pinterest, 16:9 for a desktop and 1:1 for a square post. The board is composed for the shape you pick, so a wallpaper is not a cropped square. The grid is laid out for the shape, so a wide board has more columns than a tall one."
+        },
+        {
+          "q": "Can I choose the accent color?",
+          "a": "Not in the form. The AI picks one soft accent and repeats it across the pictures. If you want a particular color, use the prompt above in a chat image tool and name the color."
+        },
+        {
+          "q": "Is it free to try?",
+          "a": "Yes. No account is needed, and new visitors start with free credits. One credit makes one board, the same for every style and size, and a failed run is refunded."
+        }
+      ]
+    },
+    {
+      "value": "watercolor_dream",
+      "slug": "watercolor-dream-board",
+      "seo": {
+        "title": "Dream Board Maker – Watercolor Vision Board With AI",
+        "description": "Make a dream board from your own goals: every goal is painted as a loose, pastel watercolor on textured paper. Add your photo and download a JPG. Free to try.",
+        "h1": "Dream Board Maker"
+      },
+      "intro": [
+        "The watercolor style is a dream board in the old sense: a page of small paintings of the things you hope for. Every goal picture is a soft watercolor with loose brushwork, bleeding edges and pastel colors, set on textured watercolor paper and framed with thin hand-drawn lines, with small painted stars, clouds and flowers between them.",
+        "Because the pictures are painted and not photographed, even a plain goal looks gentle and a little dreamy. You type the goals and the maker paints one picture for each. If you add a portrait, it stays a photograph, cut out with a thin white edge and placed in the middle of the painted board."
+      ],
+      "bestFor": [
+        {
+          "title": "Wishes and slow goals",
+          "description": "A cottage by the sea, a garden, a dog or a book you want to write look natural as watercolors. The style suits goals about a life you want to grow into."
+        },
+        {
+          "title": "Phone wallpapers with a soft look",
+          "description": "The pale colors leave the clock and the icons readable on a 9:16 screen, and the painted frames feel calm instead of busy."
+        },
+        {
+          "title": "Pinterest boards and printable ideas",
+          "description": "Choose 2:3 for Pinterest. The painted look stands out in a feed full of photos, and it reads well as a small thumbnail."
+        }
+      ],
+      "designNotes": [
+        {
+          "title": "Write goals as scenes",
+          "description": "Watercolor does well with scenes: a house by the water, an open book, a table in the sun. Write each goal as a place or an object that you can paint."
+        },
+        {
+          "title": "Let the portrait stay a photo",
+          "description": "With a photo, only the goal pictures are painted. The portrait in the middle stays a photograph, so the board mixes your real face with the painted wishes around it."
+        },
+        {
+          "title": "Expect loose edges",
+          "description": "Watercolor bleeds and fades by design. Small details such as hands and objects can look soft, which suits the style, but zoom in and generate again if something looks wrong."
+        },
+        {
+          "title": "Add a word only if you want text",
+          "description": "A word such as DREAM is written once near the top in large letters. It is the only writing on the board, so check each letter before you share it."
+        }
+      ],
+      "tryThese": [
+        "Goals: Learn to paint, Wake up early, A cottage by the sea, Adopt a dog, A garden full of flowers, Write a book. No photo. Size 9:16",
+        "Goals: Study abroad, A studio apartment full of plants, Learn to bake bread, Swim in the ocean, Write every morning, Volunteer at an animal shelter. Word: DREAM. Photo: a woman with wavy hair. Size 2:3",
+        "Goals: A small house with a porch, A trip by train, Learn the violin, A vegetable garden. No photo. Size 1:1",
+        "Goals: Read 30 books, A quiet reading room, A trip to the mountains, Daily walks. No photo. Size 16:9"
+      ],
+      "promptTry": {
+        "prompt": "Make one dream board as a single image in a tall 9:16 frame, on textured watercolor paper. Paint one soft watercolor picture for each of these goals, one per line, with loose brushwork, bleeding edges and gentle pastel colors, framed by thin hand-drawn lines. Add small painted stars, clouds and flowers between the pictures.\n[Your goals, one per line]\nNo recognizable real people, no logos, no captions and no other text.",
+        "notes": [
+          "Replace the goals line with your own and write each one as a scene or an object.",
+          "Name a palette, such as \"lavender, peach and sky blue\", to change the mood.",
+          "For a landscape board, write \"wide 16:9 frame\", and for Pinterest write \"2:3 frame\"."
+        ]
+      },
+      "faq": [
+        {
+          "q": "What is a dream board?",
+          "a": "Another name for a vision board: a picture or a page of pictures that show what you hope for. \"Dream board\" is often used for softer, more personal boards, and this style paints each wish as a small watercolor."
+        },
+        {
+          "q": "Can I use my own goals?",
+          "a": "Yes. Type up to eight goals, one per line, and each line becomes one picture on the board. The style changes how the pictures look, not what they show."
+        },
+        {
+          "q": "Do I have to add a photo?",
+          "a": "No. With a photo, the largest picture in the middle is you or your pet, cut out with a thin white edge. Without one, the first goal fills the middle and the board is goals only. Only upload photos you own or have permission to use. Do not upload photos of children. This includes photos of your own child and group photos in which a child appears."
+        },
+        {
+          "q": "Which size should I choose?",
+          "a": "It depends on where the board will live: 9:16 for a phone, 2:3 for Pinterest, 16:9 for a desktop and 1:1 for a square post. The board is composed for the shape you pick, so a wallpaper is not a cropped square."
+        },
+        {
+          "q": "Are the watercolors made from real paintings?",
+          "a": "No. They are drawn by an AI in the style of watercolor and are not copies of any artist's work or of a real painting. Each board is new, so the same goals give different pictures every time."
+        },
+        {
+          "q": "Is it free to try?",
+          "a": "Yes. No account is needed, and new visitors start with free credits. One credit makes one board, the same for every style and size, and a failed run is refunded."
+        }
+      ]
+    }
+  ]
+}

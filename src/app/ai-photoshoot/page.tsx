@@ -211,6 +211,9 @@ export default function AiPhotoshootPage() {
             <RichText text="Redraw a photo as a pencil sketch, charcoal drawing or ink line art with the [Photo to Sketch Maker](/create/photo-to-sketch-maker)." />
           </li>
           <li>
+            <RichText text="Put your portrait in the middle of a board of your own goals with the [Vision Board Maker](/create/vision-board-maker)." />
+          </li>
+          <li>
             <RichText text="Cut out the background or enlarge a picture with the free [image tools](/tools)." />
           </li>
           <li>

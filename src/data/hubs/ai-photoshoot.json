@@ -1,6 +1,6 @@
 {
   "published": "2026-12-02",
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "seo": {
     "title": "AI Photoshoot: Turn One Photo into a Styled Photoshoot",
     "description": "Turn one photo into a styled AI photoshoot: studio portraits, retro camera looks, holiday cards and pets. See real before and afters. Free to try, no sign-up.",
@@ -18,6 +18,12 @@
           "style": "red_valentine_photoshoot",
           "before": "A",
           "note": "Red clothes, a red backdrop and soft studio light."
+        },
+        {
+          "scene": "photo-trend-maker",
+          "style": "candy_cane_studio",
+          "before": "B",
+          "note": "A pink candy-land set with a giant lollipop and a sparkling white outfit."
         },
         {
           "scene": "photo-trend-maker",
@@ -83,6 +89,18 @@
         },
         {
           "scene": "photo-trend-maker",
+          "style": "santa_visit",
+          "before": "E",
+          "note": "A friendly Santa seated beside you in a living room with a lit tree."
+        },
+        {
+          "scene": "photo-trend-maker",
+          "style": "ugly_sweater",
+          "before": "C",
+          "note": "A loud knit sweater with reindeer and tinsel, shot with party flash."
+        },
+        {
+          "scene": "photo-trend-maker",
           "style": "vintage_christmas",
           "before": "A",
           "note": "A flash-lit Christmas morning from the late 1970s or early 1980s."
@@ -98,6 +116,18 @@
           "style": "heart_bokeh_portrait",
           "before": "E",
           "note": "A warm golden-hour portrait with glowing hearts behind you."
+        },
+        {
+          "scene": "photo-trend-maker",
+          "style": "new_year_card",
+          "before": "C",
+          "note": "A gold-bordered card with firework bokeh and HAPPY NEW YEAR lettering."
+        },
+        {
+          "scene": "photo-trend-maker",
+          "style": "vision_board",
+          "before": "A",
+          "note": "Your cut-out portrait on a pinboard of travel, home, health and calm tiles."
         }
       ]
     },
@@ -106,6 +136,12 @@
       "heading": "Pets as the subject",
       "intro": "A dog or a cat can be the whole picture. These looks rebuild a pet as a handmade or sculpted object, and the maker is told to keep the coat and the markings recognizable.",
       "items": [
+        {
+          "scene": "photo-trend-maker",
+          "style": "pet_christmas_card",
+          "before": "D",
+          "note": "A pet in a Santa hat in front of a tree, framed like a printed card."
+        },
         {
           "scene": "photo-trend-maker",
           "style": "claymation",

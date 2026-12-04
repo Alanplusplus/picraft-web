@@ -1,0 +1,84 @@
+{
+  "items": [
+    {
+      "url": "/examples/vision-board-maker_aesthetic_soft_t1_1796400000001.webp",
+      "alt": "Soft aesthetic vision board with a smiling woman in the middle, BLOOM lettering and tiles for running, pottery and Lisbon",
+      "width": 1000,
+      "height": 1777,
+      "approved": true,
+      "style": "aesthetic_soft"
+    },
+    {
+      "url": "/examples/vision-board-maker_aesthetic_soft_e1_1796400000002.webp",
+      "alt": "Soft aesthetic vision board of yoga, hiking, a herb balcony, books and a trip to Japan on warm cream paper",
+      "width": 1000,
+      "height": 1500,
+      "approved": true,
+      "style": "aesthetic_soft"
+    },
+    {
+      "url": "/examples/vision-board-maker_magazine_cutout_e2_1796400000002.webp",
+      "alt": "Cut-and-paste vision board with a laughing bearded man in the middle and torn tiles for a podcast, cycling and a workbench",
+      "width": 1000,
+      "height": 1777,
+      "approved": true,
+      "style": "magazine_cutout"
+    },
+    {
+      "url": "/examples/vision-board-maker_magazine_cutout_e3_1796400000002.webp",
+      "alt": "Square cut-and-paste vision board with washi tape and tiles for a market stall, a vegetable garden, a guitar and a road trip",
+      "width": 1000,
+      "height": 1000,
+      "approved": true,
+      "style": "magazine_cutout"
+    },
+    {
+      "url": "/examples/vision-board-maker_dark_gold_e4_1796400000002.webp",
+      "alt": "Dark and gold vision board with FOCUS lettering, a smiling silver-haired woman in glasses and gold-framed goal pictures",
+      "width": 1000,
+      "height": 1777,
+      "approved": true,
+      "style": "dark_gold"
+    },
+    {
+      "url": "/examples/vision-board-maker_dark_gold_e5_1796400000002.webp",
+      "alt": "Wide dark and gold vision board with a running path, a sailboat, a home library, a piano and a house, in thin gold frames",
+      "width": 1000,
+      "height": 565,
+      "approved": true,
+      "style": "dark_gold"
+    },
+    {
+      "url": "/examples/vision-board-maker_minimal_grid_e6_1796400000002.webp",
+      "alt": "Minimal vision board with a golden retriever in the middle and white tiles for walks, a garden, a salad and a beach trip",
+      "width": 1000,
+      "height": 1500,
+      "approved": true,
+      "style": "minimal_grid"
+    },
+    {
+      "url": "/examples/vision-board-maker_minimal_grid_t2_1796400000001.webp",
+      "alt": "Wide minimalist vision board grid with a work desk, a coastal running path, a sailboat, herb pots and a jar of coins",
+      "width": 1000,
+      "height": 565,
+      "approved": true,
+      "style": "minimal_grid"
+    },
+    {
+      "url": "/examples/vision-board-maker_watercolor_dream_t3_1796400000001.webp",
+      "alt": "Watercolor dream board with painted tiles of a cottage by the sea, a golden retriever, an easel, books and a flower garden",
+      "width": 1000,
+      "height": 1771,
+      "approved": true,
+      "style": "watercolor_dream"
+    },
+    {
+      "url": "/examples/vision-board-maker_watercolor_dream_e7_1796400000002.webp",
+      "alt": "Watercolor dream board with DREAM lettering, a smiling woman in the middle and painted tiles of bread, plants and the sea",
+      "width": 1000,
+      "height": 1500,
+      "approved": true,
+      "style": "watercolor_dream"
+    }
+  ]
+}

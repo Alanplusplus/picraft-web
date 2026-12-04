@@ -1,0 +1,146 @@
+{
+  "updated": "2026-12-03",
+  "overview": {
+    "heading": "How the Vision Board Maker works",
+    "paragraphs": [
+      "You type up to eight goals, one per line, and choose one of five board styles and one of four sizes. A portrait and a single word are optional. PiCraft sends your goals, the photo if there is one and a written description of the style to an AI image model, which designs the whole board as one picture: a small picture for every goal, and your portrait cut out in the middle with a thin white edge.",
+      "It is not a drag-and-drop collage tool. You do not place pictures, resize them or search a stock library. The AI paints each goal as the finished scene or as an object or place that stands for it, so \"visit Lisbon\" becomes an invented sunny street and \"learn pottery\" becomes hands at a wheel. The pictures carry no captions. The instructions also tell the model to show no recognizable real person, no logos and no written numbers, and to use a symbol such as a pair of rings when a goal is about other people.",
+      "A vision board is a reminder, not a result. PiCraft makes the picture and does not promise that any goal will happen; the board works best next to a plan with small steps. The size is chosen before the picture is made, so a phone wallpaper is composed for a tall frame instead of cropped from a square. Each board costs one credit and gives one JPG."
+    ]
+  },
+  "whatYouGet": [
+    {
+      "title": "A finished board at the exact size",
+      "description": "1080×1920 for a phone wallpaper, 1000×1500 for a Pinterest pin, 1920×1080 for a desktop and 1080×1080 for a square. The board is made for that shape first and then cut to the exact pixel size."
+    },
+    {
+      "title": "One picture for every goal",
+      "description": "Write up to eight goals, one per line. Each line becomes a picture, and a short board is filled out with calm everyday scenes such as a sunrise or a cup of coffee."
+    },
+    {
+      "title": "Five board styles",
+      "description": "[Soft aesthetic](/create/vision-board-maker/aesthetic-vision-board), [magazine cut-out](/create/vision-board-maker/magazine-cutout-vision-board), [dark and gold](/create/vision-board-maker/luxury-vision-board), [minimal grid](/create/vision-board-maker/minimalist-vision-board) and [watercolor dream board](/create/vision-board-maker/watercolor-dream-board). There is no prompt to write."
+    },
+    {
+      "title": "Your photo in the middle, if you want it",
+      "description": "Add a clear photo of one adult or a pet and it becomes the largest picture, cut out with a thin white edge and with the likeness kept. Leave it out for a board of goals only."
+    },
+    {
+      "title": "An optional word for the year",
+      "description": "One short word, written once as large letters near the top. Everything else on the board is free of text, so there are no misspelled captions to fix."
+    }
+  ],
+  "useCases": [
+    {
+      "title": "A phone wallpaper for the new year",
+      "description": "Make the 9:16 size and set it as your lock screen, so the goals are in front of you every time you pick up your phone."
+    },
+    {
+      "title": "A board to save on Pinterest",
+      "description": "The 2:3 size is the shape Pinterest recommends for standard image Pins, so the board fits a feed without being cut off."
+    },
+    {
+      "title": "A desktop image for a work year",
+      "description": "Choose the 16:9 size and a [minimal grid](/create/vision-board-maker/minimalist-vision-board) or a [dark and gold board](/create/vision-board-maker/luxury-vision-board) for a calm background on a work screen."
+    },
+    {
+      "title": "A monthly or seasonal reset",
+      "description": "Boards are not only for January. Write the goals for a spring, a quarter or a single project, and make a new board when the list changes."
+    },
+    {
+      "title": "A shared board for a group",
+      "description": "Agree on eight goals for a team, a club or a small project and make one board for the whole group. No names or photos are needed."
+    },
+    {
+      "title": "A starting point before a hand-made board",
+      "description": "Use the AI board to decide which goals to include and how they look together, then build a paper version from the pictures that mattered most."
+    }
+  ],
+  "tips": [
+    {
+      "title": "Write goals you can picture",
+      "description": "\"Run a half marathon\" gives the AI a road and a pair of running shoes to draw. \"Be healthier\" gives it nothing. Name a place, an object or a moment."
+    },
+    {
+      "title": "Keep it to six to eight goals",
+      "description": "Eight pictures on a phone-sized board are already small. With fewer than eight, the maker adds calm filler scenes, so a short list still looks finished."
+    },
+    {
+      "title": "Start with the goal that matters most",
+      "description": "When there is no photo, the first line becomes the largest picture in the middle of the board. Put your main goal first."
+    },
+    {
+      "title": "Keep names and numbers out of the goals",
+      "description": "Pictures show things, not figures. A goal such as \"save $5,000\" is drawn as a jar of coins, not as a number, so write \"build an emergency fund\" and keep the amount in your own plan."
+    },
+    {
+      "title": "Use a clear photo of one adult or a pet",
+      "description": "A head-and-shoulders picture in even light, facing the camera, gives the AI the most to work with. Group photos, hats and dark glasses make the likeness drift."
+    },
+    {
+      "title": "Pick the style for the screen it will live on",
+      "description": "Soft and watercolor boards read well on a phone. Dark boards look best on a screen you use at night. A minimal grid suits a desktop where you want something calm."
+    },
+    {
+      "title": "Check the word for the year letter by letter",
+      "description": "AI writes large single words well, but a wrong letter does happen. Zoom in on the word before you share the board, and generate again if it is off."
+    },
+    {
+      "title": "Generate more than once",
+      "description": "Each attempt is a new board. Keep the goals, switch the style, and compare. The layout and the pictures change every time."
+    }
+  ],
+  "styleGuide": {
+    "heading": "Choosing a board style",
+    "intro": "The goals stay the same in every style. What changes is the background, the way the pictures are framed and the mood of the whole board.",
+    "items": [
+      {
+        "title": "Soft aesthetic",
+        "description": "Warm off-white paper in blush, sage and cream, with rounded pictures, thin white borders and small pressed flowers. The one to pick for a gentle, bright board on a phone."
+      },
+      {
+        "title": "Magazine cut-out",
+        "description": "A pinboard of torn and scissor-cut pictures with washi tape, paper stars and doodles. It looks hand made and suits people who like a busy, cheerful board."
+      },
+      {
+        "title": "Dark and gold",
+        "description": "A charcoal background, thin gold frames and moody, warm light. A serious, high-end look for career, money and travel goals."
+      },
+      {
+        "title": "Minimal grid",
+        "description": "A white background, equal squares and one repeated accent color, with no decoration. The quietest option, and the easiest to live with on a desktop."
+      },
+      {
+        "title": "Watercolor dream board",
+        "description": "Every goal is a loose watercolor painting with pastel colors and small painted stars and flowers. Your portrait, if you add one, stays a photograph."
+      }
+    ]
+  },
+  "checklist": {
+    "heading": "Before you set the board as a wallpaper or share it",
+    "items": [
+      "Look at every picture and ask whether it stands for the goal you wrote. If one is off, change that line and generate again.",
+      "If you added a word for the year, read it letter by letter. Generate again if a letter is wrong.",
+      "Check that your face looks like you if you added a photo, and that nothing odd appears in the hands or on the edges of the cut-out.",
+      "Make sure the board shows no private details from your own life that you do not want others to see, such as a name or a place, before you post it.",
+      "Pick the size for where it will be used: 9:16 for a phone, 2:3 for Pinterest, 16:9 for a desktop and 1:1 for a square post.",
+      "Turn the board into a plan. Write the first small step for each goal next to it, with a date.",
+      "Only upload photos you own or have permission to use. Do not upload photos of children. This includes photos of your own child and group photos in which a child appears."
+    ]
+  },
+  "limits": [
+    "The pictures are AI illustrations, not photos of real places or things. A goal such as a named city or a house type is drawn in a generic way and will not match the real one.",
+    "The board is one picture. You cannot move, resize or remove a single tile, and changing one goal means generating the whole board again, which uses another credit.",
+    "Small details can go wrong. Hands, tiny objects and the edge of a cut-out portrait sometimes look odd, and the likeness of a portrait is close but never exact.",
+    "The maker draws no captions, dates or numbers on purpose, because AI often misspells small text. The only writing is the optional word for the year, so goals are not written next to their pictures.",
+    "Goals about other people, such as a wedding, are shown as symbols and never with recognizable people. The only real person on a board is the one in your own photo.",
+    "A vision board is a reminder and not a prediction. PiCraft makes the picture and does not promise that any goal will be reached.",
+    "The files are made for screens. A 1000×1500 board gives a small print of about 4×6 in, and a large poster will look soft."
+  ],
+  "sources": [
+    {
+      "label": "Pinterest Help: Pinterest product specs",
+      "url": "https://help.pinterest.com/en/business/article/pinterest-product-specs"
+    }
+  ]
+}

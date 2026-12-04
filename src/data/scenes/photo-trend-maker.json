@@ -2,15 +2,15 @@
   "slug": "photo-trend-maker",
   "name": "Photo Trend Maker",
   "category": "trends",
-  "summary": "Turn one photo into an 80s snapshot, a claymation world, a photo booth strip and 35 more trending looks.",
-  "badge": "38 looks · 9:16",
+  "summary": "Turn one photo into an 80s snapshot, a claymation world, a photo booth strip and 41 more trending looks.",
+  "badge": "44 looks · 9:16",
   "indexable": true,
   "seo": {
     "title": "AI Photo Trend Maker – 80s, Y2K, Claymation & More",
     "description": "Upload one photo and pick a trending look: 80s flashback, Y2K digicam, claymation, photo booth strip and more. Download it as a 9:16, 2:3, 3:4 or square JPG.",
     "h1": "Photo Trend Maker",
     "intro": [
-      "Upload a photo of yourself, a friend or a pet, pick one of 38 looks and choose a size. PiCraft redraws the photo as a faded 80s snapshot, a handmade clay figure, a black-and-white photo booth strip, a glossy toy head, a chibi character, a caricature, a tarot card, a black-and-white sweater portrait, a travel postcard collage, a collectible figure in its box, a pop-up paper card, a scrapbook page or a seasonal portrait for Halloween, Thanksgiving, Christmas, Valentine's Day and New Year's Eve, and keeps the subject recognizable.",
+      "Upload a photo of yourself, a friend or a pet, pick one of 44 looks and choose a size. PiCraft redraws the photo as a faded 80s snapshot, a handmade clay figure, a black-and-white photo booth strip, a glossy toy head, a chibi character, a caricature, a tarot card, a black-and-white sweater portrait, a travel postcard collage, a collectible figure in its box, a pop-up paper card, a scrapbook page or a seasonal portrait for Halloween, Thanksgiving, Christmas, Valentine's Day and New Year's Eve (a candy cane studio shoot, a photo with Santa, an ugly Christmas sweater, a pet Christmas card and a New Year photo card among them), a vision board collage, and keeps the subject recognizable.",
       "There is no prompt to write. The default size is a full-screen 9:16 vertical image, and you can switch to 2:3 for Pinterest, 3:4 for feed posts or a 1:1 square before you create."
     ]
   },
@@ -223,6 +223,36 @@
           "value": "heart_bokeh_portrait",
           "label": "Heart Bokeh Portrait",
           "prompt": "a warm golden-hour portrait with heart-shaped bokeh. The subject is gently backlit by low sun outdoors, among trees or city lights, and the out-of-focus lights behind them form soft, glowing heart shapes of different sizes. Warm amber and rose tones, a light haze, a shallow depth of field and a flattering rim light on the hair, with the face evenly exposed. A natural, candid expression and crisp professional photography. If the photo shows a pet, it sits in the same warm light. Do not add any person or pet that is not in the photo. Add no text, no lettering and no readable signs."
+        },
+        {
+          "value": "candy_cane_studio",
+          "label": "Candy Cane Studio Shoot",
+          "prompt": "a playful holiday studio photoshoot on a candy-land set in pink, white and red. Dress the subject in a modest, tasteful sparkling white sequined outfit with sleeves and a high neckline, such as a long-sleeve jumpsuit, a sequin jacket over a plain white top or a knee-length dress, posed relaxed on a low white platform and holding one oversized pink-and-white peppermint swirl lollipop. Around them stand giant striped candy canes, a few small frosted pine trees hung with pink and red ornaments, some oversized glossy baubles and a drift of soft artificial snow on the floor, all against a clean pale pink backdrop. Bright, even studio light with crisp sparkles on the sequins, saturated candy colors and a fresh, glossy fashion-magazine finish. A confident, cheerful expression. Keep the subject's face, skin tone and hairstyle exactly as in the photo. If the photo shows a pet, give it a small sparkly bow and let it sit among the candy canes with the lollipop leaning beside it. Do not add any person or pet that is not in the photo. Add no text, no lettering and no logos."
+        },
+        {
+          "value": "santa_visit",
+          "label": "Photo with Santa",
+          "prompt": "a warm holiday photo of the subject sitting next to Santa Claus in a cozy, decorated living room. Santa is a friendly, old-fashioned figure with a full white beard, a red suit trimmed in white fur and a red hat, seated in an armchair beside the subject and looking at them with a kind smile. The subject stays the main figure, in cozy winter clothes or wearing a small Santa hat, with the same face, hair and expression as in the photo. Behind them a decorated tree glows with warm string lights, with a few wrapped gifts and a stocking on the mantel. Soft, flattering light, shallow depth of field and a natural, candid photo-album feel. If the photo shows a pet, Santa sits beside it and rests a hand gently on it, and the pet wears a tiny red scarf. Santa is the only person added to the picture; do not add any other person or pet. Add no text, no lettering and no readable signs."
+        },
+        {
+          "value": "ugly_sweater",
+          "label": "Ugly Christmas Sweater",
+          "prompt": "a funny ugly Christmas sweater party photo. Dress the subject in a gloriously over-the-top chunky knit sweater crowded with reindeer, snowmen, pom-poms, tinsel trim and tiny glowing bulbs, in clashing reds, greens, whites and gold, with a matching knit hat if it suits them. Shoot it at a festive party with a bright on-camera flash, a garland, a tree and warm lights behind them, glossy highlights and a slightly candid snapshot feel. A proud, playful expression. Keep the face, hair and skin tone exactly as in the photo. If the photo shows a pet, it wears a small knit sweater with a pom-pom. The sweater has no words, no lettering and no logos. Do not add any person or pet that is not in the photo."
+        },
+        {
+          "value": "pet_christmas_card",
+          "label": "Pet Christmas Card",
+          "prompt": "a Christmas card portrait with a pet as the star, framed like a printed holiday photo card with a slim cream border and a slightly wider margin at the bottom. The pet from the photo sits at eye level in a festive costume: a small red Santa hat, a pair of reindeer antlers or a knitted red-and-white scarf, whichever suits its coat. Behind it, a decorated Christmas tree with warm string lights softly out of focus, a few wrapped gifts and a little pine garland. Soft, warm light, shallow depth of field, sharp eyes and clear fur or feather detail. Keep the pet's breed, coat color, markings and expression exactly as in the photo. If the photo shows a person instead of a pet, dress them in a cozy holiday sweater in the same setting. Do not add any person or pet that is not in the photo. Add no text, no lettering and no readable signs."
+        },
+        {
+          "value": "vision_board",
+          "label": "Vision Board Collage",
+          "prompt": "a handmade vision board collage on a cream pinboard, built like cut-out magazine pages. The subject from the photo, cut out neatly with a thin white edge, is the large central portrait and keeps the same face and expression. Around it, eight to ten small photo tiles show a hoped-for year: a sunny beach or mountain trip, a bright airy home, a healthy meal, a tidy desk with a laptop, running shoes or a yoga mat, two coffee cups on a cafe table, a stack of books, fresh flowers, a sunrise. Between the tiles sit paper stars, washi tape, torn paper edges and a few small hand-drawn doodles. A handful of short single words such as GROW, CALM or TRAVEL appear as cut-out paper letters, spelled exactly like that. Soft, even overhead light and a warm, optimistic palette. If the photo shows a pet, the pet appears in the central portrait beside the person or alone. The tiles show no people and no children. No dates, no years and no other readable text."
+        },
+        {
+          "value": "new_year_card",
+          "label": "New Year Photo Card",
+          "prompt": "an elegant New Year greeting card portrait, framed like a printed card with a slim gold border. The subject wears refined black, navy or champagne clothes with one small sparkling accessory, in front of a deep midnight-blue backdrop filled with soft gold firework bokeh, falling gold confetti and a few glittering stars. Warm, flattering key light with a soft gold rim light, shallow depth of field, a natural, happy expression and crisp professional photography. Across the top, the words HAPPY NEW YEAR in clean, elegant gold capital letters, spelled exactly like that and nothing else. Keep the face, hair and skin tone exactly as in the photo; a pet stays recognizable with a small party bow. Do not add any person or pet that is not in the photo. Show no drinks, glasses or bottles, no numbers and no clocks."
         }
       ]
     },
@@ -346,7 +376,7 @@
     },
     {
       "title": "Pick a look and a size",
-      "description": "Choose from 38 looks, such as [80s Flashback](/create/photo-trend-maker/80s-flashback), [Claymation World](/create/photo-trend-maker/claymation) or the [Christmas Card Portrait](/create/photo-trend-maker/christmas-card)."
+      "description": "Choose from 44 looks, such as [80s Flashback](/create/photo-trend-maker/80s-flashback), [Claymation World](/create/photo-trend-maker/claymation) or the [Christmas Card Portrait](/create/photo-trend-maker/christmas-card)."
     },
     {
       "title": "Download the JPG",
@@ -398,6 +428,6 @@
   "related": [
     "hairstyle-try-on-maker",
     "photo-to-sketch-maker",
-    "sticker-maker"
+    "vision-board-maker"
   ]
 }

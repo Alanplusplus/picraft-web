@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "overview": {
     "heading": "How the Photo Trend Maker works",
     "paragraphs": [
-      "You upload one photo, choose one of 38 looks and pick a size. PiCraft sends the photo and a written description of the look to an AI image model, which redraws the whole picture in that style while keeping the subject recognizable. The result comes back as a JPG at the exact pixel size of the shape you chose.",
-      "Each look is a different kind of change. The film and camera looks, such as the [80s flashback](/create/photo-trend-maker/80s-flashback) and the [Y2K digital camera](/create/photo-trend-maker/y2k-digicam), change the clothes, the surroundings and the flaws of the picture. The handmade looks, such as the [claymation world](/create/photo-trend-maker/claymation) and the [felt miniature](/create/photo-trend-maker/felt-miniature), rebuild the scene from physical materials. The seasonal looks, such as the [Halloween costume portrait](/create/photo-trend-maker/halloween-portrait), the [Thanksgiving harvest portrait](/create/photo-trend-maker/thanksgiving-harvest), the [Christmas card portrait](/create/photo-trend-maker/christmas-card), the [snow globe](/create/photo-trend-maker/snow-globe), the [snow triptych](/create/photo-trend-maker/snow-triptych) and the [New Year's Eve party flash](/create/photo-trend-maker/new-years-eve-party), the [vintage Valentine card](/create/photo-trend-maker/vintage-valentine-card), the [red Valentine photoshoot](/create/photo-trend-maker/red-valentine-photoshoot) and the [heart bokeh portrait](/create/photo-trend-maker/heart-bokeh-portrait), dress the subject for a holiday and rebuild the room around them. The craft and illusion looks, such as the [collectible figure box](/create/photo-trend-maker/collectible-figure-box), the [pop-up paper card](/create/photo-trend-maker/pop-up-paper-card), the [scrapbook journal page](/create/photo-trend-maker/scrapbook-journal), the [mini doodle twin](/create/photo-trend-maker/mini-doodle-twin), the [instant photo pop-out](/create/photo-trend-maker/instant-photo-pop-out) and the [photo sticker sheet](/create/photo-trend-maker/photo-sticker-sheet), turn the photo into a made object or a picture trick. The portrait and character looks, the [chibi character](/create/photo-trend-maker/chibi-character), the [caricature portrait](/create/photo-trend-maker/caricature-portrait), the [tarot card portrait](/create/photo-trend-maker/tarot-card-portrait), the [mouse-drawn scribble](/create/photo-trend-maker/mouse-drawn-scribble), the [neon city game poster](/create/photo-trend-maker/neon-city-game-poster) and the [color-pop sweater portrait](/create/photo-trend-maker/color-pop-sweater), redraw the person as a cartoon, a hand-drawn character, a painted poster or a black-and-white studio portrait with a single color. The travel and story looks, the [wanderlust postcard collage](/create/photo-trend-maker/wanderlust-postcard), the [cinematic film stills](/create/photo-trend-maker/cinematic-film-stills) and the [underwater portrait](/create/photo-trend-maker/underwater-portrait), place the person in a place or a scene. The rest turn the photo into a toy head, a game screen, a blueprint, a newspaper page or a statue.",
+      "You upload one photo, choose one of 44 looks and pick a size. PiCraft sends the photo and a written description of the look to an AI image model, which redraws the whole picture in that style while keeping the subject recognizable. The result comes back as a JPG at the exact pixel size of the shape you chose.",
+      "Each look is a different kind of change. The film and camera looks, such as the [80s flashback](/create/photo-trend-maker/80s-flashback) and the [Y2K digital camera](/create/photo-trend-maker/y2k-digicam), change the clothes, the surroundings and the flaws of the picture. The handmade looks, such as the [claymation world](/create/photo-trend-maker/claymation) and the [felt miniature](/create/photo-trend-maker/felt-miniature), rebuild the scene from physical materials. The seasonal looks, such as the [Halloween costume portrait](/create/photo-trend-maker/halloween-portrait), the [Thanksgiving harvest portrait](/create/photo-trend-maker/thanksgiving-harvest), the [Christmas card portrait](/create/photo-trend-maker/christmas-card), the [snow globe](/create/photo-trend-maker/snow-globe), the [snow triptych](/create/photo-trend-maker/snow-triptych) and the [New Year's Eve party flash](/create/photo-trend-maker/new-years-eve-party), the [vintage Valentine card](/create/photo-trend-maker/vintage-valentine-card), the [red Valentine photoshoot](/create/photo-trend-maker/red-valentine-photoshoot), the [heart bokeh portrait](/create/photo-trend-maker/heart-bokeh-portrait), the [candy cane studio shoot](/create/photo-trend-maker/candy-cane-studio), the [photo with Santa](/create/photo-trend-maker/photo-with-santa), the [ugly Christmas sweater](/create/photo-trend-maker/ugly-christmas-sweater), the [pet Christmas card](/create/photo-trend-maker/pet-christmas-card) and the [New Year photo card](/create/photo-trend-maker/new-year-photo-card), dress the subject for a holiday and rebuild the room around them. The craft and illusion looks, such as the [collectible figure box](/create/photo-trend-maker/collectible-figure-box), the [pop-up paper card](/create/photo-trend-maker/pop-up-paper-card), the [scrapbook journal page](/create/photo-trend-maker/scrapbook-journal), the [mini doodle twin](/create/photo-trend-maker/mini-doodle-twin), the [instant photo pop-out](/create/photo-trend-maker/instant-photo-pop-out), the [photo sticker sheet](/create/photo-trend-maker/photo-sticker-sheet) and the [vision board collage](/create/photo-trend-maker/vision-board-collage), turn the photo into a made object or a picture trick. The portrait and character looks, the [chibi character](/create/photo-trend-maker/chibi-character), the [caricature portrait](/create/photo-trend-maker/caricature-portrait), the [tarot card portrait](/create/photo-trend-maker/tarot-card-portrait), the [mouse-drawn scribble](/create/photo-trend-maker/mouse-drawn-scribble), the [neon city game poster](/create/photo-trend-maker/neon-city-game-poster) and the [color-pop sweater portrait](/create/photo-trend-maker/color-pop-sweater), redraw the person as a cartoon, a hand-drawn character, a painted poster or a black-and-white studio portrait with a single color. The travel and story looks, the [wanderlust postcard collage](/create/photo-trend-maker/wanderlust-postcard), the [cinematic film stills](/create/photo-trend-maker/cinematic-film-stills) and the [underwater portrait](/create/photo-trend-maker/underwater-portrait), place the person in a place or a scene. The rest turn the photo into a toy head, a game screen, a blueprint, a newspaper page or a statue.",
       "The size is chosen before the image is made, not after. A 9:16 image is composed for a tall frame, so the subject is not cut off the way it would be if you cropped a square. Each generation costs one credit and gives a new result, so you can run the same photo through several looks and keep the best one. For the looks that are going around right now and where each one was reported, see [AI photo trends right now](/blog/ai-photo-trends-right-now). The [AI photoshoot](/ai-photoshoot) page groups the looks by purpose, with a real before and after for each."
     ]
   },
@@ -14,8 +14,8 @@
       "description": "1080×1920 for 9:16, 1000×1500 for 2:3, 1080×1440 for 3:4 or 1080×1080 for 1:1. The image is generated for that shape first and then cut to the exact pixel size."
     },
     {
-      "title": "38 distinct looks",
-      "description": "Camera looks, handmade looks, craft and illusion looks, game, print and art looks, portrait and character looks, travel and story looks, and ten holiday, winter and Valentine looks in one form. The [photo trends category](/categories/photo-trends) shows how they group together."
+      "title": "44 distinct looks",
+      "description": "Camera looks, handmade looks, craft and illusion looks, game, print and art looks, portrait and character looks, travel and story looks, a vision board collage, and fifteen holiday, winter and Valentine looks in one form. The [photo trends category](/categories/photo-trends) shows how they group together."
     },
     {
       "title": "A subject that stays recognizable",
@@ -49,7 +49,11 @@
     },
     {
       "title": "Holiday cards, Valentine posts and seasonal pictures",
-      "description": "The [Christmas card portrait](/create/photo-trend-maker/christmas-card), the [vintage Christmas snapshot](/create/photo-trend-maker/vintage-christmas), the [Thanksgiving harvest portrait](/create/photo-trend-maker/thanksgiving-harvest) the [Halloween costume portrait](/create/photo-trend-maker/halloween-portrait), the [vintage Valentine card](/create/photo-trend-maker/vintage-valentine-card) and the [red Valentine photoshoot](/create/photo-trend-maker/red-valentine-photoshoot) turn one photo, with or without a pet, into a seasonal picture for a card, a family chat or a holiday Pinterest board."
+      "description": "The [Christmas card portrait](/create/photo-trend-maker/christmas-card), the [candy cane studio shoot](/create/photo-trend-maker/candy-cane-studio), the [photo with Santa](/create/photo-trend-maker/photo-with-santa), the [ugly Christmas sweater](/create/photo-trend-maker/ugly-christmas-sweater), the [pet Christmas card](/create/photo-trend-maker/pet-christmas-card), the [vintage Christmas snapshot](/create/photo-trend-maker/vintage-christmas), the [New Year photo card](/create/photo-trend-maker/new-year-photo-card), the [Thanksgiving harvest portrait](/create/photo-trend-maker/thanksgiving-harvest), the [Halloween costume portrait](/create/photo-trend-maker/halloween-portrait), the [vintage Valentine card](/create/photo-trend-maker/vintage-valentine-card) and the [red Valentine photoshoot](/create/photo-trend-maker/red-valentine-photoshoot) turn one photo, with or without a pet, into a seasonal picture for a card, a group chat or a holiday Pinterest board."
+    },
+    {
+      "title": "January goals and vision boards",
+      "description": "The [vision board collage](/create/photo-trend-maker/vision-board-collage) puts your portrait in the middle of a pinboard of travel, home, health and calm tiles. Choose 9:16 for a phone wallpaper or 2:3 for a Pinterest board about goals. The AI picks the tiles, so it is a quick mood board to react to, not a planner. To put your own goals on a board, use the [Vision Board Maker](/create/vision-board-maker), where you type up to eight goals."
     },
     {
       "title": "Gifts, journals and craft boards",
@@ -245,6 +249,30 @@
       {
         "title": "Heart Bokeh Portrait",
         "description": "A warm golden-hour portrait, backlit, with glowing heart-shaped lights in the background. Best for [couples outdoors, soft portraits and pets](/create/photo-trend-maker/heart-bokeh-portrait)."
+      },
+      {
+        "title": "Candy Cane Studio Shoot",
+        "description": "A pink candy-land set with giant candy canes, a big lollipop and a sparkling white outfit with sleeves. Best for [solo portraits, holiday posts and pets](/create/photo-trend-maker/candy-cane-studio)."
+      },
+      {
+        "title": "Photo with Santa",
+        "description": "A friendly, old-fashioned Santa seated next to you in a living room with a lit tree. Best for [solo portraits, pets and holiday cards](/create/photo-trend-maker/photo-with-santa)."
+      },
+      {
+        "title": "Ugly Christmas Sweater",
+        "description": "A loud knit sweater with reindeer, snowmen and tinsel, shot with party flash. Best for [party invites, couples and pets](/create/photo-trend-maker/ugly-christmas-sweater)."
+      },
+      {
+        "title": "Pet Christmas Card",
+        "description": "A pet in a Santa hat or antlers in front of a tree, framed like a printed card with a cream border. Best for [dogs, cats and holiday cards](/create/photo-trend-maker/pet-christmas-card)."
+      },
+      {
+        "title": "Vision Board Collage",
+        "description": "Your cut-out portrait in the middle of a cream pinboard of travel, home, health and calm tiles with paper words. Best for [January posts, phone wallpapers and Pinterest](/create/photo-trend-maker/vision-board-collage)."
+      },
+      {
+        "title": "New Year Photo Card",
+        "description": "A framed card with gold fireworks, confetti and the words HAPPY NEW YEAR in gold capitals. Best for [couples, friends and greetings to send](/create/photo-trend-maker/new-year-photo-card)."
       }
     ]
   },
