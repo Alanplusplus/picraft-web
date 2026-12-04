@@ -5,14 +5,33 @@
       "alt": "Minimal business card for Elena Marsh, Brand Designer, on white stock with thin sans-serif type and a coral accent",
       "width": 800,
       "height": 457,
-      "approved": true
+      "approved": true,
+      "sample": {
+        "name": "Elena Marsh",
+        "title": "Brand Designer",
+        "company": "Marsh Studio",
+        "phone": "+1 555 014 2299",
+        "email": "elena@marshstudio.co",
+        "website": "marshstudio.co",
+        "address": "214 Pine Street, Portland, OR",
+        "style": "minimal"
+      }
     },
     {
       "url": "/examples/business-card-maker_1791450342912_1.webp",
       "alt": "Modern business card for Daniel Okafor, Architect, with navy, orange and grey geometric color blocks",
       "width": 800,
       "height": 457,
-      "approved": true
+      "approved": true,
+      "sample": {
+        "name": "Daniel Okafor",
+        "title": "Architect",
+        "company": "Okafor + Lind Architects",
+        "phone": "+1 555 019 4410",
+        "email": "daniel@okaforlind.com",
+        "website": "okaforlind.com",
+        "style": "modern"
+      }
     },
     {
       "url": "/examples/business-card-maker_1791450342913_2.webp",
@@ -33,14 +52,30 @@
       "alt": "Luxury black business card for Alexander Voss, Managing Director, with gold lettering and a VH monogram",
       "width": 800,
       "height": 457,
-      "approved": true
+      "approved": true,
+      "sample": {
+        "name": "Alexander Voss",
+        "title": "Managing Director",
+        "company": "Voss & Hale Jewellers",
+        "phone": "+1 555 012 7788",
+        "email": "a.voss@vossandhale.com",
+        "website": "vossandhale.com",
+        "style": "luxury"
+      }
     },
     {
       "url": "/examples/business-card-maker_1791450342916_5.webp",
       "alt": "Creative business card for Mina Park, Illustrator & Muralist, with colorful hand-painted shapes",
       "width": 800,
       "height": 457,
-      "approved": true
+      "approved": true,
+      "sample": {
+        "name": "Mina Park",
+        "title": "Illustrator & Muralist",
+        "email": "mina@minapark.art",
+        "website": "minapark.art",
+        "style": "creative"
+      }
     },
     {
       "url": "/examples/business-card-maker_1791450342917_6.webp",
@@ -54,7 +89,15 @@
       "alt": "Tech business card for Aisha Rahman, Co-founder & CTO, on a dark gradient with teal and violet glows",
       "width": 800,
       "height": 457,
-      "approved": true
+      "approved": true,
+      "sample": {
+        "name": "Aisha Rahman",
+        "title": "Co-founder & CTO",
+        "company": "Lattice Labs",
+        "email": "aisha@lattice.dev",
+        "website": "lattice.dev",
+        "style": "tech"
+      }
     },
     {
       "url": "/examples/business-card-maker_1791450342919_8.webp",
@@ -68,7 +111,15 @@
       "alt": "Bold business card for Lena Fischer, Photographer, with oversized black type on bright yellow",
       "width": 800,
       "height": 518,
-      "approved": true
+      "approved": true,
+      "sample": {
+        "name": "Lena Fischer",
+        "title": "Photographer",
+        "phone": "+49 151 2345 6789",
+        "email": "lena@lenafischer.de",
+        "website": "lenafischer.de",
+        "style": "bold"
+      }
     },
     {
       "url": "/examples/business-card-maker_1791450342921_10.webp",

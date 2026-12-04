@@ -2,7 +2,7 @@
   "slug": "photo-to-sketch-maker",
   "name": "Photo to Sketch Maker",
   "category": "trends",
-  "summary": "Turn a photo into a pencil sketch, charcoal drawing, ink line art, colored pencil drawing or pen and watercolor sketch.",
+  "summary": "Turn a photo into a pencil, charcoal, ink or colored pencil drawing.",
   "badge": "5 styles · 3 sizes",
   "indexable": true,
   "seo": {
@@ -26,7 +26,7 @@
       "label": "Your photo",
       "type": "image",
       "required": true,
-      "help": "One clear, well-lit photo of a person, a couple, a pet, a building or a landscape. Only upload photos you own or have permission to use."
+      "help": "One clear, well-lit photo of a person, a couple, a pet, a building or a landscape."
     },
     {
       "key": "style",

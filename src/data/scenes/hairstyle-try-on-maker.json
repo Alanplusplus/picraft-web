@@ -2,7 +2,7 @@
   "slug": "hairstyle-try-on-maker",
   "name": "Hairstyle Try-On Maker",
   "category": "trends",
-  "summary": "Try a new haircut or hair color on your own photo: bob, pixie, curtain bangs, wolf cut, waves, braid, updo, fade and more.",
+  "summary": "Try a new haircut or hair color on your own photo.",
   "badge": "12 cuts · 10 colors",
   "indexable": true,
   "seo": {
@@ -26,7 +26,7 @@
       "label": "Your photo",
       "type": "image",
       "required": true,
-      "help": "One clear photo of one adult, facing the camera, with the hair visible and no hat. Only upload photos you own or have permission to use."
+      "help": "One clear photo of one adult, facing the camera, hair visible, no hat."
     },
     {
       "key": "hairstyle",

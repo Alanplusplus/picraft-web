@@ -88,14 +88,14 @@ const HERO_JOBS = [
   { label: "Book cover", href: "/create/book-cover-maker" },
 ];
 
-/** Six real results shown beside the hero text: portraits first, since they read well at a small size. */
+/** Six real results: beside the hero text on a desktop, in a row under it on a phone. Portraits first, since they read well at a small size. */
 const HERO_COVERS = [
-  { src: "/examples/photo-trend-maker_collectible_figure_box_0_1792339400000.webp", name: "Collectible Figure Box" },
-  { src: "/examples/photo-trend-maker_snow_globe_0_1792077818845.webp", name: "Snow Globe" },
-  { src: "/examples/photo-trend-maker_chibi_character_0_1795573483000.webp", name: "Chibi Character" },
-  { src: "/examples/book-cover-maker_1791295680098_4.webp", name: "Book Cover" },
-  { src: "/examples/photo-trend-maker_arcade_16bit_0_1791953427614.webp", name: "16-bit Arcade Fighter" },
-  { src: "/examples/sticker-maker_1791294964364_3.webp", name: "Sticker Maker", contain: true },
+  { src: "/examples/photo-trend-maker_collectible_figure_box_0_1792339400000.webp", name: "Collectible Figure Box", maker: "photo-trend-maker" },
+  { src: "/examples/photo-trend-maker_snow_globe_0_1792077818845.webp", name: "Snow Globe", maker: "photo-trend-maker" },
+  { src: "/examples/photo-trend-maker_chibi_character_0_1795573483000.webp", name: "Chibi Character", maker: "photo-trend-maker" },
+  { src: "/examples/book-cover-maker_1791295680098_4.webp", name: "Book Cover", maker: "book-cover-maker" },
+  { src: "/examples/photo-trend-maker_arcade_16bit_0_1791953427614.webp", name: "16-bit Arcade Fighter", maker: "photo-trend-maker" },
+  { src: "/examples/sticker-maker_1791294964364_3.webp", name: "Sticker Maker", maker: "sticker-maker", contain: true },
 ];
 
 /** Cards for the "Trending photo looks" strip: one per look whose page is live, so the strip never links to a hidden page. */
@@ -175,21 +175,45 @@ export default function HomePage() {
       />
 
       <section className="relative overflow-hidden border-b border-ink-200 hero-glow">
-        <div className="relative mx-auto max-w-6xl px-4 pb-16 pt-14 sm:px-6 sm:pb-20 sm:pt-20">
+        <div className="relative mx-auto max-w-6xl px-4 pb-10 pt-7 sm:px-6 sm:pb-20 sm:pt-20">
           <div className="grid items-center gap-12 lg:grid-cols-[1fr_auto]">
             <div>
-              <p className="inline-flex items-center gap-2 rounded-full border border-brand-200 bg-white/80 px-3 py-1 text-xs font-semibold uppercase tracking-[0.12em] text-brand-700 shadow-sm">
+              <p className="hidden items-center gap-2 rounded-full border border-brand-200 bg-white/80 px-3 py-1 text-xs font-semibold uppercase tracking-[0.12em] text-brand-700 shadow-sm sm:inline-flex">
                 <span className="h-1.5 w-1.5 rounded-full bg-brand-500" aria-hidden />
                 {TAGLINE}
               </p>
-              <h1 className="mt-5 max-w-3xl text-4xl font-bold tracking-tight text-ink-950 sm:text-5xl lg:text-6xl lg:leading-[1.05]">
+              <h1 className="max-w-3xl text-3xl font-bold tracking-tight text-ink-950 sm:mt-5 sm:text-5xl lg:text-6xl lg:leading-[1.05]">
                 AI image tools for the jobs <span className="text-brand-600">you actually have.</span>
               </h1>
-              <p className="mt-6 max-w-2xl text-lg leading-relaxed text-ink-700">
-                Make invitations, thumbnails, stickers and photo trends at the right size, with files that are ready
-                to print or post.
+              <p className="mt-3 max-w-2xl text-base leading-snug text-ink-700 sm:mt-6 sm:text-lg sm:leading-relaxed">
+                Invitations, thumbnails, stickers and photo trends at the right size, ready to print or post.
               </p>
-              <div className="mt-8 flex flex-wrap gap-3">
+
+              {/* A phone has no room beside the text, so the results go in a row under it, and they open their maker. */}
+              <ul className="-mx-4 mt-5 flex snap-x scroll-pl-4 gap-3 overflow-x-auto px-4 pb-1 lg:hidden">
+                {HERO_COVERS.map((item) => (
+                  <li key={item.src} className="shrink-0 snap-start">
+                    <TrackedLink
+                      href={`/create/${item.maker}`}
+                      event="cta_click"
+                      eventParams={{ location: "home_hero_cover", target: item.maker }}
+                      aria-label={item.name}
+                      className="block overflow-hidden rounded-xl bg-white p-0.5 shadow-soft ring-1 ring-ink-200"
+                    >
+                      <SiteImage
+                        src={item.src}
+                        alt={item.name}
+                        width={300}
+                        height={450}
+                        sizes="120px"
+                        className={`aspect-[2/3] w-[112px] rounded-[10px] ${item.contain ? "bg-white object-contain" : "object-cover"}`}
+                      />
+                    </TrackedLink>
+                  </li>
+                ))}
+              </ul>
+
+              <div className="mt-5 flex flex-wrap gap-3 sm:mt-8">
                 <TrackedLink
                   href="/create"
                   event="cta_click"
@@ -199,7 +223,7 @@ export default function HomePage() {
                   Browse all makers
                 </TrackedLink>
               </div>
-              <div className="mt-6">
+              <div className="mt-5 sm:mt-6">
                 <p className="text-sm text-ink-500">Free to try, no sign-up. Or start from a job:</p>
                 <ul className="mt-2 flex flex-wrap gap-2">
                   {HERO_JOBS.map((job) => (
@@ -216,7 +240,7 @@ export default function HomePage() {
                   ))}
                 </ul>
               </div>
-              <div className="mt-5">
+              <div className="mt-5 hidden sm:block">
                 <p className="text-sm text-ink-500">Or fix a picture you already have, free:</p>
                 <ToolPills location="home_hero_tool" />
               </div>

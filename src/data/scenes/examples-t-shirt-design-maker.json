@@ -5,14 +5,26 @@
       "alt": "Vintage badge T-shirt design of a camper van on a mountain road at sunset, with the words “Adventure Awaits”",
       "width": 800,
       "height": 800,
-      "approved": true
+      "approved": true,
+      "sample": {
+        "idea": "A mountain range inside a circle with a camper van driving toward sunset",
+        "text": "Adventure Awaits",
+        "style": "vintage",
+        "shirt": "dark"
+      }
     },
     {
       "url": "/examples/t-shirt-design-maker_1791296938537_1.webp",
       "alt": "Vintage badge T-shirt design of a compass rose with mountain peaks and the words “Find Your Way”",
       "width": 1359,
       "height": 1359,
-      "approved": true
+      "approved": true,
+      "sample": {
+        "idea": "A compass rose with mountain peaks in the center",
+        "text": "Find Your Way",
+        "style": "vintage",
+        "shirt": "light"
+      }
     },
     {
       "url": "/examples/t-shirt-design-maker_1791452755918_2.webp",
@@ -47,14 +59,26 @@
       "alt": "Cute illustrated T-shirt design of a dinosaur wearing headphones, with the words “Jurassic Jams”",
       "width": 1299,
       "height": 1299,
-      "approved": true
+      "approved": true,
+      "sample": {
+        "idea": "A happy dinosaur wearing headphones and dancing",
+        "text": "Jurassic Jams",
+        "style": "cute",
+        "shirt": "light"
+      }
     },
     {
       "url": "/examples/t-shirt-design-maker_1791296979568_7.webp",
       "alt": "Cute illustrated T-shirt design of a cat in a teacup surrounded by donuts, with the words “Living my best life”",
       "width": 1229,
       "height": 1229,
-      "approved": true
+      "approved": true,
+      "sample": {
+        "idea": "A cat sitting in a teacup surrounded by donuts",
+        "text": "Living my best life",
+        "style": "cute",
+        "shirt": "dark"
+      }
     },
     {
       "url": "/examples/t-shirt-design-maker_1791452755921_8.webp",
@@ -75,7 +99,12 @@
       "alt": "Japanese ink T-shirt design of a koi fish swimming through swirling water beneath a red sun",
       "width": 1326,
       "height": 1326,
-      "approved": true
+      "approved": true,
+      "sample": {
+        "idea": "A koi fish swimming upstream through swirling water",
+        "style": "japanese",
+        "shirt": "dark"
+      }
     },
     {
       "url": "/examples/t-shirt-design-maker_1791452963352_11.webp",
@@ -89,7 +118,13 @@
       "alt": "Grunge T-shirt design of a vintage motorcycle with the words “Born to Ride”",
       "width": 1196,
       "height": 1196,
-      "approved": true
+      "approved": true,
+      "sample": {
+        "idea": "A vintage motorcycle with flames trailing behind it",
+        "text": "Born to Ride",
+        "style": "grunge",
+        "shirt": "dark"
+      }
     },
     {
       "url": "/examples/t-shirt-design-maker_1791452755923_13.webp",
@@ -117,21 +152,39 @@
       "alt": "Retro sports T-shirt design of crossed baseball bats behind home plate with the word “Sluggers”",
       "width": 1185,
       "height": 1185,
-      "approved": true
+      "approved": true,
+      "sample": {
+        "idea": "Crossed baseball bats behind a home plate with stars",
+        "text": "Sluggers",
+        "style": "retro_sports",
+        "shirt": "light"
+      }
     },
     {
       "url": "/examples/t-shirt-design-maker_1791297204065_17.webp",
       "alt": "Retro sports T-shirt design of a basketball with flames above a net, with the words “Nothing but net”",
       "width": 1231,
       "height": 1231,
-      "approved": true
+      "approved": true,
+      "sample": {
+        "idea": "A basketball going through a flaming hoop",
+        "text": "Nothing but net",
+        "style": "retro_sports",
+        "shirt": "dark"
+      }
     },
     {
       "url": "/examples/t-shirt-design-maker_1791297207360_18.webp",
       "alt": "Traditional tattoo T-shirt design of an anchor with red roses and a banner reading “Hold Fast”",
       "width": 1305,
       "height": 1305,
-      "approved": true
+      "approved": true,
+      "sample": {
+        "idea": "An anchor wrapped in a banner with roses around it",
+        "text": "Hold Fast",
+        "style": "tattoo",
+        "shirt": "dark"
+      }
     },
     {
       "url": "/examples/t-shirt-design-maker_1791452755926_19.webp",

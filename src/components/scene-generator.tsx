@@ -4,16 +4,18 @@ import { useEffect, useMemo, useRef, useState } from "react";
 
 import { api } from "@/lib/api-client";
 import { trackEvent } from "@/lib/analytics";
+import { cdn, ossResize } from "@/lib/cdn";
 import { useCheckoutDraft } from "@/lib/checkout-draft";
 import { dataUrlToBlob, prepareUpload } from "@/lib/image-file";
 import type { PinShare } from "@/lib/pinterest-save";
 import { describeRefusal } from "@/lib/refusal";
-import type { ClientScene, SceneField, TaskView } from "@/lib/types";
+import type { ClientSample, ClientScene, SceneField, TaskView } from "@/lib/types";
 
 import { CreditsDialog, type PendingTask } from "./credits-dialog";
 import { CreditsNudge } from "./credits-nudge";
 import { RefusalHelp } from "./refusal-help";
 import { ResultFiles } from "./result-files";
+import { SampleResult, SampleStrip, SampleWorking } from "./sample-stage";
 import { Select } from "./select";
 import { useSession } from "./session-provider";
 import { UploadNotice } from "./upload-notice";
@@ -21,11 +23,15 @@ import { type Phase, StageEmpty, StageFailed, StageWorking, Workbench } from "./
 
 const POLL_INTERVAL_MS = 3000;
 const POLL_TIMEOUT_MS = 6 * 60 * 1000;
+/** How long a free example "is made" before it appears. */
+const EXAMPLE_MS = 2200;
 
 interface ImageState {
   preview: string;
   url: string | null;
   uploading: boolean;
+  /** The photo of a free example, shown in the form as a stand-in. It was never uploaded and cannot be sent. */
+  sample?: boolean;
 }
 
 /** What the form keeps while the visitor is on the payment page (see checkout-draft.ts). */
@@ -62,9 +68,21 @@ export interface StyleLinks {
   paths: Record<string, string>;
 }
 
-export function SceneGenerator({ scene, styleLinks }: { scene: ClientScene; styleLinks?: StyleLinks }) {
+export function SceneGenerator({
+  scene,
+  styleLinks,
+  samples = [],
+}: {
+  scene: ClientScene;
+  styleLinks?: StyleLinks;
+  /** Finished examples to play back for free (see lib/samples.ts). Without any, the result area starts empty. */
+  samples?: ClientSample[];
+}) {
   const { account, ready, setAccount, refresh } = useSession();
   const [values, setValues] = useState(() => initialValues(scene));
+  // The free example on show: "working" for a moment, then "done". It is never a real design and uses no credits.
+  const [example, setExample] = useState<{ sample: ClientSample; status: "working" | "done" } | null>(null);
+  const formRef = useRef<HTMLFormElement>(null);
   // The look that was chosen when the design was started; the form may change while the result is on screen.
   const [madeWith, setMadeWith] = useState<string | undefined>();
   const [images, setImages] = useState<Record<string, ImageState>>({});
@@ -97,6 +115,16 @@ export function SceneGenerator({ scene, styleLinks }: { scene: ClientScene; styl
     const timer = setInterval(() => setElapsed(Math.round((Date.now() - started) / 1000)), 1000);
     return () => clearInterval(timer);
   }, [phase]);
+
+  useEffect(() => {
+    if (example?.status !== "working") return;
+    const sample = example.sample;
+    const timer = setTimeout(() => {
+      setExample((current) => (current && current.sample === sample ? { sample, status: "done" } : current));
+      trackEvent("example_done", { scene: scene.slug, style: sample.values.style });
+    }, EXAMPLE_MS);
+    return () => clearTimeout(timer);
+  }, [example, scene.slug]);
 
   // Paying happens on Waffo's page in this tab. The settings, the uploaded photos and the finished design go with the
   // visitor and come back if the page is loaded again; when the browser keeps the page, nothing is needed.
@@ -216,6 +244,46 @@ export function SceneGenerator({ scene, styleLinks }: { scene: ClientScene; styl
     setPayOpen(true);
   }
 
+  /**
+   * Plays a free example: the form takes the example's settings (and its photo, as a stand-in), and after a short
+   * moment the finished picture appears. Nothing is sent to the server and no credits are used.
+   */
+  function playExample(sample: ClientSample) {
+    setError(null);
+    setAppeal(null);
+    setValues((current) => {
+      const next = { ...current };
+      for (const field of scene.fields) {
+        if (field.type === "image") continue;
+        const value = sample.values[field.key];
+        if (value !== undefined) next[field.key] = value;
+        // What the example leaves out goes back to how the form opens, so the form and the picture belong together.
+        else next[field.key] = field.type === "select" ? (field.default ?? field.options?.[0]?.value ?? "") : "";
+      }
+      return next;
+    });
+    const photoField = scene.fields.find((field) => field.type === "image");
+    if (photoField && sample.photo) {
+      // Only a small copy: the form shows it as a thumbnail.
+      const stand = { preview: ossResize(cdn(sample.photo.url), 200), url: null, uploading: false, sample: true };
+      // A photo the visitor added themselves stays.
+      setImages((prev) => (prev[photoField.key] && !prev[photoField.key].sample ? prev : { ...prev, [photoField.key]: stand }));
+    }
+    setExample({ sample, status: "working" });
+    trackEvent("example_play", { scene: scene.slug, style: sample.values.style });
+  }
+
+  /** From the finished example to the visitor's own: on a phone the form is below the picture, so it is brought up. */
+  function makeOwn() {
+    trackEvent("example_make_own", { scene: scene.slug, style: example?.sample.values.style });
+    if (window.matchMedia("(max-width: 1023px)").matches) {
+      formRef.current?.scrollIntoView({ behavior: "smooth", block: "start" });
+      return;
+    }
+    const firstText = scene.fields.find((field) => field.type === "text" || field.type === "textarea");
+    if (firstText) document.getElementById(`f-${firstText.key}`)?.focus({ preventScroll: true });
+  }
+
   async function start() {
     setError(null);
     setAppeal(null);
@@ -226,7 +294,7 @@ export function SceneGenerator({ scene, styleLinks }: { scene: ClientScene; styl
       const img = images[field.key];
       if (img?.url) imageUrls[field.key] = img.url;
       else if (field.required) {
-        setError(`Please add "${field.label}".`);
+        setError(img?.sample ? "That photo belongs to the example. Add your own to make yours." : `Please add "${field.label}".`);
         return;
       }
     }
@@ -237,6 +305,7 @@ export function SceneGenerator({ scene, styleLinks }: { scene: ClientScene; styl
       return;
     }
 
+    setExample(null);
     setTask(null);
     setRefunded(false);
     setMadeWith(styleLinks ? values[styleLinks.field] : undefined);
@@ -295,7 +364,7 @@ export function SceneGenerator({ scene, styleLinks }: { scene: ClientScene; styl
         run={run}
         input={
           <div className="panel p-5 sm:p-6">
-            <form onSubmit={onSubmit} className="space-y-4">
+            <form ref={formRef} onSubmit={onSubmit} className="scroll-mt-20 space-y-4">
               {outOfCredits && !busy && phase !== "done" && (
                 <CreditsNudge
                   placement="form"
@@ -331,9 +400,11 @@ export function SceneGenerator({ scene, styleLinks }: { scene: ClientScene; styl
                         <span className="text-sm text-ink-700">
                           {images[field.key]?.uploading
                             ? "Uploading…"
-                            : images[field.key]
-                              ? "Tap to replace"
-                              : "Upload a JPG, PNG or WebP photo"}
+                            : images[field.key]?.sample
+                              ? "Example photo. Tap to use yours"
+                              : images[field.key]
+                                ? "Tap to replace"
+                                : "Upload a JPG, PNG or WebP photo"}
                         </span>
                         <input
                           id={`f-${field.key}`}
@@ -393,7 +464,7 @@ export function SceneGenerator({ scene, styleLinks }: { scene: ClientScene; styl
                     ? `Designing… ${elapsed}s`
                     : `${refunded && phase === "failed" ? "Try again" : phase === "done" ? "Create another" : "Create"} · ${scene.cost} ${scene.cost === 1 ? "credit" : "credits"}`}
               </button>
-              {/* On a phone the result area is hidden until something is made, so the files are named here. */}
+              {/* On a phone the examples above the form do not list the files, so they are named here. */}
               {!busy && outputs.length > 0 && (
                 <p className="text-xs leading-relaxed text-ink-500 lg:hidden">
                   You&apos;ll download: {outputs.map((o) => o.label).join(" · ")}
@@ -429,10 +500,22 @@ export function SceneGenerator({ scene, styleLinks }: { scene: ClientScene; styl
             />
           ) : phase === "failed" ? (
             <StageFailed refunded={refunded} />
+          ) : example?.status === "working" ? (
+            <SampleWorking key={example.sample.id} sample={example.sample} ms={EXAMPLE_MS} />
+          ) : example ? (
+            <SampleResult
+              key={example.sample.id}
+              sample={example.sample}
+              onMakeOwn={makeOwn}
+              onAnother={() => setExample(null)}
+            />
+          ) : samples.length > 0 ? (
+            <SampleStrip samples={samples} downloads={downloads} onPlay={playExample} />
           ) : (
             <StageEmpty ratio="4 / 3" downloads={downloads} />
           )
         }
+        showStage={samples.length > 0}
       />
       <CreditsDialog
         open={payOpen}

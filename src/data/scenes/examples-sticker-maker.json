@@ -6,7 +6,12 @@
       "width": 800,
       "height": 800,
       "approved": true,
-      "style": "kawaii"
+      "style": "kawaii",
+      "sample": {
+        "subject": "A tiny fox reading a book under a mushroom",
+        "text": "Bookworm",
+        "style": "kawaii"
+      }
     },
     {
       "url": "/examples/sticker-maker_1791452755909_1.webp",
@@ -30,7 +35,12 @@
       "width": 800,
       "height": 800,
       "approved": true,
-      "style": "cartoon"
+      "style": "cartoon",
+      "sample": {
+        "subject": "A superhero cat flying through clouds with a cape",
+        "text": "Super Kitty",
+        "style": "cartoon"
+      }
     },
     {
       "url": "/examples/sticker-maker_1791294959840_4.webp",
@@ -46,7 +56,12 @@
       "width": 800,
       "height": 800,
       "approved": true,
-      "style": "retro"
+      "style": "retro",
+      "sample": {
+        "subject": "A roller-skating bear with a boombox on its shoulder",
+        "text": "Groove on",
+        "style": "retro"
+      }
     },
     {
       "url": "/examples/sticker-maker_1791452755911_6.webp",
@@ -54,7 +69,11 @@
       "width": 800,
       "height": 800,
       "approved": true,
-      "style": "watercolor"
+      "style": "watercolor",
+      "sample": {
+        "subject": "A gentle whale swimming among jellyfish in deep ocean",
+        "style": "watercolor"
+      }
     },
     {
       "url": "/examples/sticker-maker_1791295033748_7.webp",
@@ -70,7 +89,12 @@
       "width": 800,
       "height": 800,
       "approved": true,
-      "style": "pixel"
+      "style": "pixel",
+      "sample": {
+        "subject": "A little astronaut planting a flower on the moon",
+        "text": "Dream big",
+        "style": "pixel"
+      }
     },
     {
       "url": "/examples/sticker-maker_1791452755912_9.webp",
@@ -86,7 +110,12 @@
       "width": 800,
       "height": 800,
       "approved": true,
-      "style": "chibi"
+      "style": "chibi",
+      "sample": {
+        "subject": "A blushing strawberry with tiny arms waving hello",
+        "text": "Hi!",
+        "style": "chibi"
+      }
     },
     {
       "url": "/examples/sticker-maker_1791452755913_11.webp",
@@ -94,7 +123,11 @@
       "width": 800,
       "height": 800,
       "approved": true,
-      "style": "chibi"
+      "style": "chibi",
+      "sample": {
+        "subject": "A sleeping dragon curled around a giant donut",
+        "style": "chibi"
+      }
     },
     {
       "url": "/examples/sticker-maker_1791295135019_12.webp",
@@ -102,7 +135,12 @@
       "width": 800,
       "height": 800,
       "approved": true,
-      "style": "doodle"
+      "style": "doodle",
+      "sample": {
+        "subject": "A light bulb sprouting leaves and small flowers",
+        "text": "Bright idea",
+        "style": "doodle"
+      }
     },
     {
       "url": "/examples/sticker-maker_1791452755914_13.webp",
@@ -118,7 +156,12 @@
       "width": 800,
       "height": 800,
       "approved": true,
-      "style": "neon"
+      "style": "neon",
+      "sample": {
+        "subject": "A flamingo standing in a puddle of neon reflections",
+        "text": "Stay lit",
+        "style": "neon"
+      }
     },
     {
       "url": "/examples/sticker-maker_1791452755915_15.webp",
@@ -134,7 +177,12 @@
       "width": 800,
       "height": 800,
       "approved": true,
-      "style": "pop"
+      "style": "pop",
+      "sample": {
+        "subject": "A slice of pizza with sunglasses giving a thumbs up",
+        "text": "Pizza time",
+        "style": "pop"
+      }
     },
     {
       "url": "/examples/sticker-maker_1791295241441_17.webp",
@@ -142,7 +190,12 @@
       "width": 800,
       "height": 800,
       "approved": true,
-      "style": "pop"
+      "style": "pop",
+      "sample": {
+        "subject": "A lipstick and a speech bubble with stars around it",
+        "text": "Bold",
+        "style": "pop"
+      }
     },
     {
       "url": "/examples/sticker-maker_1791452755916_18.webp",
@@ -158,7 +211,12 @@
       "width": 800,
       "height": 800,
       "approved": true,
-      "style": "woodcut"
+      "style": "woodcut",
+      "sample": {
+        "subject": "An anchor wrapped in rope with ocean waves behind it",
+        "text": "Steady",
+        "style": "woodcut"
+      }
     }
   ]
 }

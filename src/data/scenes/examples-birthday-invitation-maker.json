@@ -6,7 +6,16 @@
       "width": 800,
       "height": 1067,
       "approved": true,
-      "style": "party"
+      "style": "party",
+      "sample": {
+        "honoree": "Oliver",
+        "age": "is turning 4!",
+        "date": "Sunday, January 15",
+        "time": "11 AM – 1 PM",
+        "place": "Tiny Tots Playhouse",
+        "rsvp": "RSVP to Amy · 555-0199",
+        "theme": "party"
+      }
     },
     {
       "url": "/examples/birthday-invitation-maker_1791295267420_1.webp",
@@ -14,7 +23,15 @@
       "width": 800,
       "height": 1067,
       "approved": true,
-      "style": "party"
+      "style": "party",
+      "sample": {
+        "honoree": "Mila",
+        "age": "is turning 6!",
+        "date": "Saturday, March 8",
+        "time": "2:00 – 4:30 PM",
+        "place": "Rainbow Bounce Arena",
+        "theme": "party"
+      }
     },
     {
       "url": "/examples/birthday-invitation-maker_1791295334535_2.webp",
@@ -22,7 +39,16 @@
       "width": 800,
       "height": 1067,
       "approved": true,
-      "style": "unicorn"
+      "style": "unicorn",
+      "sample": {
+        "honoree": "Sophie",
+        "age": "is turning 8!",
+        "date": "Saturday, February 22",
+        "time": "3:00 – 5:00 PM",
+        "place": "Starlight Skating Rink",
+        "rsvp": "RSVP by Feb 15",
+        "theme": "unicorn"
+      }
     },
     {
       "url": "/examples/birthday-invitation-maker_1791295302280_3.webp",
@@ -30,7 +56,15 @@
       "width": 800,
       "height": 1067,
       "approved": true,
-      "style": "unicorn"
+      "style": "unicorn",
+      "sample": {
+        "honoree": "Ava",
+        "age": "is turning 5!",
+        "date": "Sunday, August 3",
+        "time": "10:30 AM",
+        "place": "Butterfly Garden Pavilion",
+        "theme": "unicorn"
+      }
     },
     {
       "url": "/examples/birthday-invitation-maker_1791295363519_4.webp",
@@ -38,7 +72,16 @@
       "width": 800,
       "height": 1067,
       "approved": true,
-      "style": "dinosaur"
+      "style": "dinosaur",
+      "sample": {
+        "honoree": "Leo",
+        "age": "is turning 6!",
+        "date": "Sunday, March 9",
+        "time": "10 AM – 12 PM",
+        "place": "Dino Discovery Museum",
+        "rsvp": "RSVP by March 1",
+        "theme": "dinosaur"
+      }
     },
     {
       "url": "/examples/birthday-invitation-maker_1791295318702_5.webp",
@@ -46,7 +89,15 @@
       "width": 800,
       "height": 1067,
       "approved": true,
-      "style": "dinosaur"
+      "style": "dinosaur",
+      "sample": {
+        "honoree": "Ethan",
+        "age": "is turning 7!",
+        "date": "Saturday, September 13",
+        "time": "2:00 – 5:00 PM",
+        "place": "Treetop Adventure Course",
+        "theme": "dinosaur"
+      }
     },
     {
       "url": "/examples/birthday-invitation-maker_1791295338668_6.webp",
@@ -54,7 +105,16 @@
       "width": 800,
       "height": 1067,
       "approved": true,
-      "style": "space"
+      "style": "space",
+      "sample": {
+        "honoree": "Zara",
+        "age": "is turning 9!",
+        "date": "Friday, April 18",
+        "time": "5:00 – 7:00 PM",
+        "place": "Galaxy Laser Tag Arena",
+        "rsvp": "RSVP to Mike · 555-0277",
+        "theme": "space"
+      }
     },
     {
       "url": "/examples/birthday-invitation-maker_1791295356179_7.webp",
@@ -62,7 +122,15 @@
       "width": 800,
       "height": 1067,
       "approved": true,
-      "style": "space"
+      "style": "space",
+      "sample": {
+        "honoree": "Noah",
+        "age": "is turning 3!",
+        "date": "Sunday, November 16",
+        "time": "11 AM – 1 PM",
+        "place": "Little Explorer Café",
+        "theme": "space"
+      }
     },
     {
       "url": "/examples/birthday-invitation-maker_1791295380698_8.webp",
@@ -70,7 +138,16 @@
       "width": 800,
       "height": 1067,
       "approved": true,
-      "style": "elegant"
+      "style": "elegant",
+      "sample": {
+        "honoree": "Richard",
+        "age": "turns 50!",
+        "date": "Saturday, May 24",
+        "time": "7:30 PM",
+        "place": "The Rooftop at Hotel Grand",
+        "rsvp": "RSVP by May 10",
+        "theme": "elegant"
+      }
     },
     {
       "url": "/examples/birthday-invitation-maker_1791295441113_9.webp",
@@ -78,7 +155,16 @@
       "width": 800,
       "height": 1067,
       "approved": true,
-      "style": "elegant"
+      "style": "elegant",
+      "sample": {
+        "honoree": "Grace",
+        "age": "turns 30!",
+        "date": "Friday, October 31",
+        "time": "8:00 PM",
+        "place": "Moonlight Lounge, Downtown",
+        "rsvp": "RSVP to Grace",
+        "theme": "elegant"
+      }
     },
     {
       "url": "/examples/birthday-invitation-maker_1791295406546_10.webp",
@@ -86,7 +172,15 @@
       "width": 800,
       "height": 1067,
       "approved": true,
-      "style": "floral"
+      "style": "floral",
+      "sample": {
+        "honoree": "Lily",
+        "age": "is turning 2!",
+        "date": "Sunday, June 8",
+        "time": "3:00 – 5:00 PM",
+        "place": "Rose Garden Park",
+        "theme": "floral"
+      }
     },
     {
       "url": "/examples/birthday-invitation-maker_1791295464283_11.webp",
@@ -94,7 +188,16 @@
       "width": 800,
       "height": 1067,
       "approved": true,
-      "style": "floral"
+      "style": "floral",
+      "sample": {
+        "honoree": "Charlotte",
+        "age": "turns 60!",
+        "date": "Saturday, July 26",
+        "time": "12:00 PM",
+        "place": "Lavender Hill Estate",
+        "rsvp": "RSVP to Anna",
+        "theme": "floral"
+      }
     },
     {
       "url": "/examples/birthday-invitation-maker_1791295448223_12.webp",
@@ -102,7 +205,16 @@
       "width": 800,
       "height": 1067,
       "approved": true,
-      "style": "safari"
+      "style": "safari",
+      "sample": {
+        "honoree": "Max",
+        "age": "is turning 5!",
+        "date": "Saturday, July 19",
+        "time": "1:00 – 4:00 PM",
+        "place": "Wild Safari Park, Zone B",
+        "rsvp": "RSVP to Karen",
+        "theme": "safari"
+      }
     },
     {
       "url": "/examples/birthday-invitation-maker_1791295454655_13.webp",
@@ -110,7 +222,15 @@
       "width": 800,
       "height": 1067,
       "approved": true,
-      "style": "safari"
+      "style": "safari",
+      "sample": {
+        "honoree": "Aiden",
+        "age": "is turning 4!",
+        "date": "Sunday, March 30",
+        "time": "10 AM",
+        "place": "Jungle Jim's Play Centre",
+        "theme": "safari"
+      }
     },
     {
       "url": "/examples/birthday-invitation-maker_1791295472938_14.webp",
@@ -118,7 +238,16 @@
       "width": 800,
       "height": 1067,
       "approved": true,
-      "style": "mermaid"
+      "style": "mermaid",
+      "sample": {
+        "honoree": "Luna",
+        "age": "is turning 7!",
+        "date": "Saturday, April 12",
+        "time": "2:00 – 4:00 PM",
+        "place": "Coral Beach Club",
+        "rsvp": "RSVP by April 5",
+        "theme": "mermaid"
+      }
     },
     {
       "url": "/examples/birthday-invitation-maker_1791295477814_15.webp",
@@ -126,7 +255,15 @@
       "width": 800,
       "height": 1067,
       "approved": true,
-      "style": "mermaid"
+      "style": "mermaid",
+      "sample": {
+        "honoree": "Isla",
+        "age": "is turning 3!",
+        "date": "Sunday, May 18",
+        "time": "11 AM",
+        "place": "Seashell Splash Pool",
+        "theme": "mermaid"
+      }
     },
     {
       "url": "/examples/birthday-invitation-maker_1791295624363_16.webp",
@@ -134,7 +271,16 @@
       "width": 800,
       "height": 1067,
       "approved": true,
-      "style": "retro"
+      "style": "retro",
+      "sample": {
+        "honoree": "Jake",
+        "age": "is turning 10!",
+        "date": "Friday, August 8",
+        "time": "6:00 – 8:00 PM",
+        "place": "Pixel Palace Arcade",
+        "rsvp": "RSVP to Dan",
+        "theme": "retro"
+      }
     },
     {
       "url": "/examples/birthday-invitation-maker_1791295540203_17.webp",
@@ -142,7 +288,15 @@
       "width": 800,
       "height": 1067,
       "approved": true,
-      "style": "retro"
+      "style": "retro",
+      "sample": {
+        "honoree": "Ryan",
+        "age": "is turning 12!",
+        "date": "Saturday, December 6",
+        "time": "4:00 PM",
+        "place": "Game Zone, 77 Pine Ave",
+        "theme": "retro"
+      }
     },
     {
       "url": "/examples/birthday-invitation-maker_1791295812568_18.webp",
@@ -150,7 +304,16 @@
       "width": 800,
       "height": 1067,
       "approved": true,
-      "style": "watercolor"
+      "style": "watercolor",
+      "sample": {
+        "honoree": "Chloe",
+        "age": "is turning 8!",
+        "date": "Saturday, January 25",
+        "time": "2:00 – 4:00 PM",
+        "place": "Art Loft Studio, 99 Birch St",
+        "rsvp": "RSVP to Jen",
+        "theme": "watercolor"
+      }
     },
     {
       "url": "/examples/birthday-invitation-maker_1791295580845_19.webp",
@@ -158,7 +321,15 @@
       "width": 800,
       "height": 1067,
       "approved": true,
-      "style": "watercolor"
+      "style": "watercolor",
+      "sample": {
+        "honoree": "Isabella",
+        "age": "turns 21!",
+        "date": "Friday, February 14",
+        "time": "9:00 PM",
+        "place": "Velvet Lounge, Arts District",
+        "theme": "watercolor"
+      }
     }
   ]
 }

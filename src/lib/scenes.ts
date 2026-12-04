@@ -56,6 +56,12 @@ export interface Example {
   before?: string;
   /** Alt text for the "before" image; falls back to a generic description. */
   beforeAlt?: string;
+  /**
+   * What was typed or chosen to make this picture, by field key. An example that has it can be played back for free in
+   * the maker's form (see lib/samples.ts); the photo of a photo maker is `before`. `gen-all.mjs` rewrites the example
+   * files without this, so add it back after a regeneration.
+   */
+  sample?: Record<string, string>;
 }
 
 export interface ContentItem {

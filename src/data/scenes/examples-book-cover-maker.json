@@ -6,7 +6,14 @@
       "width": 800,
       "height": 1208,
       "approved": true,
-      "style": "fantasy"
+      "style": "fantasy",
+      "sample": {
+        "title": "The Ember Throne",
+        "subtitle": "Book Two of the Ashen Crown",
+        "author": "Elena Castillo",
+        "genre": "fantasy",
+        "concept": "A crumbling throne engulfed in golden flames atop a mountain peak at dusk"
+      }
     },
     {
       "url": "/examples/book-cover-maker_1791452755927_1.webp",
@@ -14,7 +21,13 @@
       "width": 800,
       "height": 1208,
       "approved": true,
-      "style": "fantasy"
+      "style": "fantasy",
+      "sample": {
+        "title": "Crown of Stars",
+        "author": "Isabelle Fontaine",
+        "genre": "fantasy",
+        "concept": "A young queen in armor under a sky of swirling galaxies"
+      }
     },
     {
       "url": "/examples/book-cover-maker_1791452755928_2.webp",
@@ -22,7 +35,13 @@
       "width": 800,
       "height": 1208,
       "approved": true,
-      "style": "thriller"
+      "style": "thriller",
+      "sample": {
+        "title": "Dead Drop",
+        "author": "Marcus Cole",
+        "genre": "thriller",
+        "concept": "A rain-slicked alley in Berlin at night, a briefcase under a streetlight"
+      }
     },
     {
       "url": "/examples/book-cover-maker_1791452755929_3.webp",
@@ -30,7 +49,13 @@
       "width": 800,
       "height": 1208,
       "approved": true,
-      "style": "thriller"
+      "style": "thriller",
+      "sample": {
+        "title": "The Silent Witness",
+        "author": "Patricia Quinn",
+        "genre": "thriller",
+        "concept": "A single eye peering through a crack in a door"
+      }
     },
     {
       "url": "/examples/book-cover-maker_1791295680098_4.webp",
@@ -38,7 +63,14 @@
       "width": 800,
       "height": 1208,
       "approved": true,
-      "style": "romance"
+      "style": "romance",
+      "sample": {
+        "title": "Summer in Santorini",
+        "subtitle": "A love story in the sun",
+        "author": "Nadia Blake",
+        "genre": "romance",
+        "concept": "A couple silhouetted against a sunset over white-washed buildings"
+      }
     },
     {
       "url": "/examples/book-cover-maker_1791295660492_5.webp",
@@ -46,21 +78,41 @@
       "width": 800,
       "height": 1208,
       "approved": true,
-      "style": "romance"
+      "style": "romance",
+      "sample": {
+        "title": "Love, Rewritten",
+        "subtitle": "Sometimes the sequel is better",
+        "author": "Jordan Lee",
+        "genre": "romance",
+        "concept": "Two people back-to-back on a park bench surrounded by autumn leaves"
+      }
     },
     {
       "url": "/examples/book-cover-maker_1791452755930_6.webp",
       "alt": "Science fiction book cover for Void Walker by Kai Zhang, an astronaut drifting toward a glowing blue portal",
       "width": 800,
       "height": 1208,
-      "approved": true
+      "approved": true,
+      "sample": {
+        "title": "Void Walker",
+        "author": "Kai Zhang",
+        "genre": "scifi",
+        "concept": "An astronaut drifting toward a massive glowing portal in deep space"
+      }
     },
     {
       "url": "/examples/book-cover-maker_1791295708212_7.webp",
       "alt": "Science fiction book cover for Neon Exodus by Ravi Sharma, a colony ship leaving a neon-lit megacity",
       "width": 800,
       "height": 1208,
-      "approved": true
+      "approved": true,
+      "sample": {
+        "title": "Neon Exodus",
+        "subtitle": "The Colony Ship Trilogy",
+        "author": "Ravi Sharma",
+        "genre": "scifi",
+        "concept": "A colossal ship departing a cyberpunk megacity ringed by neon"
+      }
     },
     {
       "url": "/examples/book-cover-maker_1791452755931_8.webp",
@@ -74,77 +126,145 @@
       "alt": "Nonfiction book cover for Design Your Day by Kira Novak, a sunrise over a daily planner grid in warm peach tones",
       "width": 800,
       "height": 1208,
-      "approved": true
+      "approved": true,
+      "sample": {
+        "title": "Design Your Day",
+        "subtitle": "A creative guide to intentional living",
+        "author": "Kira Novak",
+        "genre": "nonfiction"
+      }
     },
     {
       "url": "/examples/book-cover-maker_1791452755933_10.webp",
       "alt": "Literary fiction book cover for The Glass Orchard by Simone Beaumont, glowing glass apples on trees in a misty meadow at dawn",
       "width": 800,
       "height": 1208,
-      "approved": true
+      "approved": true,
+      "sample": {
+        "title": "The Glass Orchard",
+        "author": "Simone Beaumont",
+        "genre": "literary",
+        "concept": "Delicate glass apple trees in a misty meadow at dawn"
+      }
     },
     {
       "url": "/examples/book-cover-maker_1791452755934_11.webp",
       "alt": "Literary fiction book cover for Paper Ghosts by Haruki Tanaka, origami cranes on an old wooden desk",
       "width": 800,
       "height": 1208,
-      "approved": true
+      "approved": true,
+      "sample": {
+        "title": "Paper Ghosts",
+        "author": "Haruki Tanaka",
+        "genre": "literary",
+        "concept": "Origami cranes scattered across an old wooden desk with faded letters"
+      }
     },
     {
       "url": "/examples/book-cover-maker_1791452755935_12.webp",
       "alt": "Horror book cover for The Bone Garden by V.K. Mortis, a lone figure with a lantern at a foggy cemetery gate",
       "width": 800,
       "height": 1208,
-      "approved": true
+      "approved": true,
+      "sample": {
+        "title": "The Bone Garden",
+        "author": "V.K. Mortis",
+        "genre": "horror",
+        "concept": "A fog-covered Victorian cemetery with a single figure holding a lantern"
+      }
     },
     {
       "url": "/examples/book-cover-maker_1791452755936_13.webp",
       "alt": "Horror book cover for Whispers at Willowmere by Daphne Crowe, a dark mansion reflected in black water",
       "width": 800,
       "height": 1208,
-      "approved": true
+      "approved": true,
+      "sample": {
+        "title": "Whispers at Willowmere",
+        "author": "Daphne Crowe",
+        "genre": "horror",
+        "concept": "A crumbling mansion reflected in still black water at dusk"
+      }
     },
     {
       "url": "/examples/book-cover-maker_1791295817656_14.webp",
       "alt": "Memoir book cover for Salt & Sunlight by Maria Santos, a weathered fishing boat on a pebble beach at golden hour",
       "width": 800,
       "height": 1208,
-      "approved": true
+      "approved": true,
+      "sample": {
+        "title": "Salt & Sunlight",
+        "subtitle": "Growing up on the coast",
+        "author": "Maria Santos",
+        "genre": "memoir",
+        "concept": "A weathered fishing boat on a pebble beach at golden hour"
+      }
     },
     {
       "url": "/examples/book-cover-maker_1791452755937_15.webp",
       "alt": "Memoir book cover for Letters I Never Sent by David Park, a bundle of handwritten letters tied with a ribbon",
       "width": 800,
       "height": 1208,
-      "approved": true
+      "approved": true,
+      "sample": {
+        "title": "Letters I Never Sent",
+        "author": "David Park",
+        "genre": "memoir",
+        "concept": "A stack of handwritten letters tied with a faded ribbon"
+      }
     },
     {
       "url": "/examples/book-cover-maker_1791452755938_16.webp",
       "alt": "Children's book cover for The Brave Little Cloud by Emma Bailey, a smiling cloud above a colorful riverside village",
       "width": 800,
       "height": 1208,
-      "approved": true
+      "approved": true,
+      "sample": {
+        "title": "The Brave Little Cloud",
+        "author": "Emma Bailey",
+        "genre": "children",
+        "concept": "A fluffy cloud with a smiley face floating above a colorful village"
+      }
     },
     {
       "url": "/examples/book-cover-maker_1791452755939_17.webp",
       "alt": "Children's book cover for Mango and the Magic Map by Priya Desai, a parrot holding a treasure map over a jungle",
       "width": 800,
       "height": 1208,
-      "approved": true
+      "approved": true,
+      "sample": {
+        "title": "Mango and the Magic Map",
+        "author": "Priya Desai",
+        "genre": "children",
+        "concept": "A parrot holding a treasure map in its beak over a jungle"
+      }
     },
     {
       "url": "/examples/book-cover-maker_1791452755940_18.webp",
       "alt": "Historical fiction book cover for The Mapmaker's Daughter by Catherine Byrne, a woman by candlelight with maps and a compass",
       "width": 800,
       "height": 1208,
-      "approved": true
+      "approved": true,
+      "sample": {
+        "title": "The Mapmaker's Daughter",
+        "author": "Catherine Byrne",
+        "genre": "historical",
+        "concept": "A candlelit desk with old maps and a compass, a woman in period dress"
+      }
     },
     {
       "url": "/examples/book-cover-maker_1791295893181_19.webp",
       "alt": "Historical fiction book cover for Empire of Sand by Julius Varro, the Colosseum at sunset with an eagle overhead",
       "width": 800,
       "height": 1208,
-      "approved": true
+      "approved": true,
+      "sample": {
+        "title": "Empire of Sand",
+        "subtitle": "A novel of ancient Rome",
+        "author": "Julius Varro",
+        "genre": "historical",
+        "concept": "A Roman colosseum at sunset with eagles overhead"
+      }
     }
   ]
 }

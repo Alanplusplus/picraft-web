@@ -33,10 +33,11 @@ export function MakerLayout({
       <header className="max-w-3xl">
         <div className="flex flex-wrap items-center gap-x-3 gap-y-1.5">{badges}</div>
         <h1 className="mt-2 text-2xl font-bold tracking-tight text-ink-950 sm:mt-3 sm:text-3xl lg:text-4xl">{title}</h1>
-        <p className="mt-2 text-base leading-snug text-ink-700">{summary}</p>
+        {/* Two lines at most on a phone: the pictures below say the rest. */}
+        <p className="mt-1.5 line-clamp-2 text-sm leading-snug text-ink-700 sm:mt-2 sm:line-clamp-none sm:text-base">{summary}</p>
       </header>
 
-      <div id="create" className="mt-5 scroll-mt-20 sm:mt-6">
+      <div id="create" className="mt-4 scroll-mt-20 sm:mt-6">
         {form}
       </div>
 

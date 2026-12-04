@@ -11,6 +11,7 @@ import { RichText } from "@/components/rich-text";
 import { SceneGenerator } from "@/components/scene-generator";
 import { SiteImage } from "@/components/site-image";
 import { getGuidesForScene } from "@/lib/guides";
+import { getSamples } from "@/lib/samples";
 import { getScene, toClientScene } from "@/lib/scenes";
 import { breadcrumbLd, faqLd } from "@/lib/schema";
 import { pageMetadata } from "@/lib/seo";
@@ -99,7 +100,14 @@ export default async function StylePage({ params }: PageProps<"/create/[scene]/[
         badges={<span className="rounded-full bg-brand-50 px-2.5 py-0.5 text-xs font-medium text-brand-700">{label}</span>}
         title={style.seo.h1}
         summary={scene.summary}
-        form={<SceneGenerator key={style.value} scene={presetScene} styleLinks={getStyleLinks(scene.slug)} />}
+        form={
+          <SceneGenerator
+            key={style.value}
+            scene={presetScene}
+            styleLinks={getStyleLinks(scene.slug)}
+            samples={getSamples(scene, { field: file.field, value: style.value })}
+          />
+        }
         intro={style.intro}
         note={
           <>

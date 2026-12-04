@@ -5,140 +5,280 @@
       "alt": "The Golden Fork European bistro menu in a classic cream layout with soups, mains and desserts",
       "width": 800,
       "height": 1067,
-      "approved": true
+      "approved": true,
+      "sample": {
+        "restaurantName": "The Golden Fork",
+        "cuisine": "European bistro",
+        "items": "French Onion Soup – gruyère crouton – $12\nSteak Frites – béarnaise, hand-cut fries – $28\nCreme Brûlée – vanilla bean – $10",
+        "style": "bistro",
+        "paper": "letter"
+      }
     },
     {
       "url": "/examples/restaurant-menu-maker_1791296799013_1.webp",
       "alt": "Saffron Palace Indian restaurant menu with appetizers, entrées, breads and desserts on a cream page",
       "width": 800,
       "height": 1067,
-      "approved": true
+      "approved": true,
+      "sample": {
+        "restaurantName": "Saffron Palace",
+        "cuisine": "Royal Indian cuisine",
+        "items": "Samosa (2) – potato, peas, tamarind – $7\nButter Chicken – creamy tomato, basmati – $18\nGarlic Naan – $4\nGulab Jamun (3) – $7",
+        "style": "bistro",
+        "paper": "a4"
+      }
     },
     {
       "url": "/examples/restaurant-menu-maker_1791296526386_2.webp",
       "alt": "Sakura Ramen menu with a red cherry blossom logo and a short list of ramen and sides",
       "width": 800,
       "height": 1067,
-      "approved": true
+      "approved": true,
+      "sample": {
+        "restaurantName": "Sakura Ramen",
+        "cuisine": "Authentic Japanese ramen",
+        "items": "Tonkotsu Ramen – pork broth, chashu – $16\nMiso Ramen – corn, butter – $15\nGyoza (6 pcs) – ponzu – $8\nMatcha Ice Cream – $6",
+        "style": "modern",
+        "paper": "letter"
+      }
     },
     {
       "url": "/examples/restaurant-menu-maker_1791296537958_3.webp",
       "alt": "Wave Poké Bar menu with a blue wave logo and poké bowls on a white page",
       "width": 800,
       "height": 1067,
-      "approved": true
+      "approved": true,
+      "sample": {
+        "restaurantName": "Wave Poké Bar",
+        "cuisine": "Hawaiian-inspired bowls",
+        "items": "Classic Ahi – tuna, soy, sesame, rice – $15\nSalmon Lover – avocado, mango – $16\nTofu Crunch – edamame, greens – $14\nMiso Soup – $4",
+        "style": "modern",
+        "paper": "letter"
+      }
     },
     {
       "url": "/examples/restaurant-menu-maker_1791296553700_4.webp",
       "alt": "Trailhead Tavern menu on kraft paper with mountain icons and pub dishes like loaded nachos",
       "width": 800,
       "height": 1067,
-      "approved": true
+      "approved": true,
+      "sample": {
+        "restaurantName": "Trailhead Tavern",
+        "cuisine": "Craft beer & comfort food",
+        "items": "Loaded Nachos – brisket, jalapeño – $14\nSmoked Wings (8) – dry rub – $15\nPulled Pork Sandwich – coleslaw – $16\nBrownie Sundae – $9",
+        "style": "rustic",
+        "paper": "letter"
+      }
     },
     {
       "url": "/examples/restaurant-menu-maker_1791296546569_5.webp",
       "alt": "Sunny Side Café brunch menu on kraft paper with eggs, toast, pancakes and coffee",
       "width": 800,
       "height": 1067,
-      "approved": true
+      "approved": true,
+      "sample": {
+        "restaurantName": "Sunny Side Café",
+        "cuisine": "All-day breakfast & brunch",
+        "items": "Eggs Benedict – ham, hollandaise – $14\nAvocado Toast – poached egg – $12\nFluffy Pancakes (3) – maple, butter – $11\nCappuccino – $5",
+        "style": "rustic",
+        "paper": "letter"
+      }
     },
     {
       "url": "/examples/restaurant-menu-maker_1791296887110_6.webp",
       "alt": "El Fuego Taquería menu with colorful papel picado, illustrated tacos and street food prices",
       "width": 800,
       "height": 1067,
-      "approved": true
+      "approved": true,
+      "sample": {
+        "restaurantName": "El Fuego Taquería",
+        "cuisine": "Street tacos & mezcal",
+        "items": "Al Pastor – pineapple, cilantro – $4\nCarnitas – salsa verde – $4\nBirria – consommé dip, cheese – $5\nChurros – chocolate sauce – $7",
+        "style": "street",
+        "paper": "letter"
+      }
     },
     {
       "url": "/examples/restaurant-menu-maker_1791296634773_7.webp",
       "alt": "Pho 99 Vietnamese menu with illustrated bowls of pho, banh mi and spring rolls",
       "width": 800,
       "height": 1067,
-      "approved": true
+      "approved": true,
+      "sample": {
+        "restaurantName": "Pho 99",
+        "cuisine": "Vietnamese street food",
+        "items": "Pho Tai – rare beef, rice noodles – $14\nBanh Mi – grilled pork, pickled daikon – $10\nSpring Rolls (4) – peanut sauce – $8\nVietnamese Coffee – $5",
+        "style": "street",
+        "paper": "letter"
+      }
     },
     {
       "url": "/examples/restaurant-menu-maker_1791296617151_8.webp",
       "alt": "Ember & Oak steakhouse menu in gold type on dark green with steaks and sides",
       "width": 800,
       "height": 1067,
-      "approved": true
+      "approved": true,
+      "sample": {
+        "restaurantName": "Ember & Oak",
+        "cuisine": "Wood-fired steakhouse",
+        "items": "Bone Marrow – sourdough, parsley – $16\nRibeye 16 oz – chimichurri – $58\nFilet Mignon 8 oz – truffle butter – $52\nChocolate Lava Cake – $14",
+        "style": "fine",
+        "paper": "letter"
+      }
     },
     {
       "url": "/examples/restaurant-menu-maker_1791296620475_9.webp",
       "alt": "Maison Laurent French fine dining menu in gold type on a deep green page",
       "width": 800,
       "height": 1067,
-      "approved": true
+      "approved": true,
+      "sample": {
+        "restaurantName": "Maison Laurent",
+        "cuisine": "French fine dining",
+        "items": "Soupe à l'Oignon – gruyère – $14\nDuck Confit – lentils, jus – $34\nBoeuf Bourguignon – mushrooms – $38\nTarte Tatin – crème fraîche – $16",
+        "style": "fine",
+        "paper": "a4"
+      }
     },
     {
       "url": "/examples/restaurant-menu-maker_1791296696556_10.webp",
       "alt": "The Ale House chalkboard menu with pub classics like fish and chips, with food photos",
       "width": 800,
       "height": 1067,
-      "approved": true
+      "approved": true,
+      "sample": {
+        "restaurantName": "The Ale House",
+        "cuisine": "Gastropub classics",
+        "items": "Fish & Chips – tartar sauce, mushy peas – $18\nShepherd's Pie – lamb, cheddar crust – $16\nSticky Toffee Pudding – $9\nPint of IPA – $7",
+        "style": "chalkboard",
+        "paper": "letter"
+      }
     },
     {
       "url": "/examples/restaurant-menu-maker_1791296712775_11.webp",
       "alt": "Smoke & Barrel BBQ chalkboard menu with brisket, ribs and sides, with food photos",
       "width": 800,
       "height": 1067,
-      "approved": true
+      "approved": true,
+      "sample": {
+        "restaurantName": "Smoke & Barrel BBQ",
+        "cuisine": "Low & slow Texas BBQ",
+        "items": "Brisket Plate – 1/2 lb, two sides – $22\nPulled Pork – two sides – $18\nBaby Back Ribs – half rack – $24\nCornbread – $3\nPecan Pie – $7",
+        "style": "chalkboard",
+        "paper": "letter"
+      }
     },
     {
       "url": "/examples/restaurant-menu-maker_1791296724757_12.webp",
       "alt": "Coconut Breeze tropical menu with palm leaves, hibiscus flowers and island dishes",
       "width": 800,
       "height": 1067,
-      "approved": true
+      "approved": true,
+      "sample": {
+        "restaurantName": "Coconut Breeze",
+        "cuisine": "Tropical island kitchen",
+        "items": "Jerk Chicken – rice & peas, plantain – $18\nMango Shrimp Bowl – coconut rice – $20\nFried Plantain Chips – guacamole – $8\nRum Punch – $10",
+        "style": "tropical",
+        "paper": "letter"
+      }
     },
     {
       "url": "/examples/restaurant-menu-maker_1791296720748_13.webp",
       "alt": "Aloha Grill Hawaiian menu with hibiscus flowers, palm leaves and plate lunches",
       "width": 800,
       "height": 1067,
-      "approved": true
+      "approved": true,
+      "sample": {
+        "restaurantName": "Aloha Grill",
+        "cuisine": "Hawaiian BBQ & poke",
+        "items": "Kalua Pork Plate – mac salad – $16\nGrilled Mahi-Mahi – pineapple salsa – $22\nSpam Musubi (2) – $6\nShaved Ice – $5",
+        "style": "tropical",
+        "paper": "letter"
+      }
     },
     {
       "url": "/examples/restaurant-menu-maker_retry14.webp",
       "alt": "Bamboo Garden dim sum menu in an ink-wash style with bamboo and a pale grey backdrop",
       "width": 1024,
       "height": 1536,
-      "approved": true
+      "approved": true,
+      "sample": {
+        "restaurantName": "Bamboo Garden",
+        "cuisine": "Dim sum & Cantonese",
+        "items": "Har Gow – shrimp (4) – $7\nSiu Mai – pork (4) – $6\nChar Siu Bao – BBQ pork (3) – $7\nMango Pudding – $5",
+        "style": "japanese",
+        "paper": "a4"
+      }
     },
     {
       "url": "/examples/restaurant-menu-maker_1791296814741_15.webp",
       "alt": "Zen Bowl Japanese menu with a red sun and ink-wash mountains, listing curry and donburi",
       "width": 800,
       "height": 1067,
-      "approved": true
+      "approved": true,
+      "sample": {
+        "restaurantName": "Zen Bowl",
+        "cuisine": "Japanese curry & donburi",
+        "items": "Katsu Curry – pork cutlet, rice – $16\nSalmon Don – sashimi, pickles – $18\nEdamame – sea salt – $5\nHojicha Latte – $6",
+        "style": "japanese",
+        "paper": "letter"
+      }
     },
     {
       "url": "/examples/restaurant-menu-maker_1791296835171_16.webp",
       "alt": "Burger Barn retro diner menu in red and cream with a burger and milkshake illustration",
       "width": 800,
       "height": 1067,
-      "approved": true
+      "approved": true,
+      "sample": {
+        "restaurantName": "Burger Barn",
+        "cuisine": "Smash burgers & shakes",
+        "items": "Classic Smash – cheese, pickles, sauce – $10\nBacon BBQ – onion rings, BBQ – $13\nFries – hand-cut, sea salt – $5\nMilkshake – vanilla or chocolate – $7",
+        "style": "retro",
+        "paper": "letter"
+      }
     },
     {
       "url": "/examples/restaurant-menu-maker_1791296822382_17.webp",
       "alt": "Malt Shop retro diner menu in red and white with burgers, fries and root beer floats",
       "width": 800,
       "height": 1067,
-      "approved": true
+      "approved": true,
+      "sample": {
+        "restaurantName": "Malt Shop",
+        "cuisine": "Classic American diner",
+        "items": "Double Cheeseburger – lettuce, tomato – $11\nHot Dog – mustard, relish – $7\nChili Cheese Fries – $8\nRoot Beer Float – $6",
+        "style": "retro",
+        "paper": "letter"
+      }
     },
     {
       "url": "/examples/restaurant-menu-maker_1791296829675_18.webp",
       "alt": "The Olive Branch Mediterranean wine bar menu with olive branches on a cream page",
       "width": 800,
       "height": 1067,
-      "approved": true
+      "approved": true,
+      "sample": {
+        "restaurantName": "The Olive Branch",
+        "cuisine": "Mediterranean wine bar",
+        "items": "Hummus & Pita – tahini, olive oil – $10\nGreek Salad – feta, olives – $12\nLamb Kofta – yogurt, rice – $22\nHouse Wine – glass – $11",
+        "style": "wine",
+        "paper": "a4"
+      }
     },
     {
       "url": "/examples/restaurant-menu-maker_1791296879642_19.webp",
       "alt": "Primrose Patisserie menu with burgundy floral accents, pastries and afternoon tea",
       "width": 800,
       "height": 1067,
-      "approved": true
+      "approved": true,
+      "sample": {
+        "restaurantName": "Primrose Patisserie",
+        "cuisine": "French pastries & tea",
+        "items": "Croissant – classic butter – $4\nPain au Chocolat – dark chocolate – $5\nMacaron Box (6) – assorted – $14\nAfternoon Tea Set – $32\nLavender Latte – $6",
+        "style": "wine",
+        "paper": "a4"
+      }
     }
   ]
 }

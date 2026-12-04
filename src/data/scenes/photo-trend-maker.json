@@ -2,7 +2,7 @@
   "slug": "photo-trend-maker",
   "name": "Photo Trend Maker",
   "category": "trends",
-  "summary": "Turn one photo into an 80s snapshot, a claymation world, a photo booth strip and 41 more trending looks.",
+  "summary": "Turn one photo into an 80s snapshot, a claymation scene and 40+ more trending looks.",
   "badge": "44 looks · 9:16",
   "indexable": true,
   "seo": {
@@ -26,7 +26,7 @@
       "label": "Your photo",
       "type": "image",
       "required": true,
-      "help": "One clear, well-lit photo of a person, a pet or a scene. Only upload photos you own or have permission to use."
+      "help": "One clear, well-lit photo of a person, a pet or a scene."
     },
     {
       "key": "style",

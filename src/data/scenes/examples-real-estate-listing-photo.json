@@ -7,7 +7,10 @@
       "width": 800,
       "height": 600,
       "approved": true,
-      "beforeAlt": "Original living room photo: darker lighting, toys on the floor and a cluttered coffee table"
+      "beforeAlt": "Original living room photo: darker lighting, toys on the floor and a cluttered coffee table",
+      "sample": {
+        "edit": "enhance"
+      }
     },
     {
       "url": "/examples/real-estate-listing-photo_after_1791298847079_1.webp",
@@ -16,7 +19,10 @@
       "width": 800,
       "height": 600,
       "approved": true,
-      "beforeAlt": "Original kitchen photo with dishes, towels and papers cluttering the counters and refrigerator"
+      "beforeAlt": "Original kitchen photo with dishes, towels and papers cluttering the counters and refrigerator",
+      "sample": {
+        "edit": "declutter"
+      }
     },
     {
       "url": "/examples/real-estate-listing-photo_after_1791298875212_2.webp",
@@ -25,7 +31,10 @@
       "width": 800,
       "height": 600,
       "approved": true,
-      "beforeAlt": "Original photo of the same bedroom, empty with a wood floor and a window"
+      "beforeAlt": "Original photo of the same bedroom, empty with a wood floor and a window",
+      "sample": {
+        "edit": "stage"
+      }
     },
     {
       "url": "/examples/real-estate-listing-photo_after_1791298896431_3.webp",
@@ -34,7 +43,10 @@
       "width": 800,
       "height": 600,
       "approved": true,
-      "beforeAlt": "Original daytime photo of the same house with a green lawn and blue sky"
+      "beforeAlt": "Original daytime photo of the same house with a green lawn and blue sky",
+      "sample": {
+        "edit": "twilight"
+      }
     },
     {
       "url": "/examples/real-estate-listing-photo_after_1791298915589_4.webp",
@@ -43,7 +55,10 @@
       "width": 800,
       "height": 600,
       "approved": true,
-      "beforeAlt": "Original bathroom photo with toiletries on the vanity and a towel in the foreground"
+      "beforeAlt": "Original bathroom photo with toiletries on the vanity and a towel in the foreground",
+      "sample": {
+        "edit": "declutter"
+      }
     }
   ]
 }

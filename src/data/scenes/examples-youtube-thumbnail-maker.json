@@ -6,7 +6,12 @@
       "width": 800,
       "height": 449,
       "approved": true,
-      "style": "bold"
+      "style": "bold",
+      "sample": {
+        "headline": "I QUIT MY JOB",
+        "topic": "A developer quits tech to travel, sitting at an airport with backpack and laptop",
+        "style": "bold"
+      }
     },
     {
       "url": "/examples/youtube-thumbnail-maker_1791297537603_1.webp",
@@ -14,7 +19,12 @@
       "width": 800,
       "height": 449,
       "approved": true,
-      "style": "bold"
+      "style": "bold",
+      "sample": {
+        "headline": "CRYPTO EXPLAINED",
+        "topic": "Beginner-friendly cryptocurrency explainer, blockchain as glowing interconnected blocks",
+        "style": "bold"
+      }
     },
     {
       "url": "/examples/youtube-thumbnail-maker_1791297541213_2.webp",
@@ -22,7 +32,12 @@
       "width": 800,
       "height": 449,
       "approved": true,
-      "style": "clean"
+      "style": "clean",
+      "sample": {
+        "headline": "BEST BUDGET PHONE",
+        "topic": "Budget smartphone review under $300, phones on a desk with spec comparison",
+        "style": "clean"
+      }
     },
     {
       "url": "/examples/youtube-thumbnail-maker_1791297575952_3.webp",
@@ -30,7 +45,12 @@
       "width": 800,
       "height": 449,
       "approved": true,
-      "style": "clean"
+      "style": "clean",
+      "sample": {
+        "headline": "DRAWING TIMELAPSE",
+        "topic": "Stunning pencil portrait timelapse, an artist's hand creating a face from scratch",
+        "style": "clean"
+      }
     },
     {
       "url": "/examples/youtube-thumbnail-maker_1791297571262_4.webp",
@@ -38,7 +58,12 @@
       "width": 800,
       "height": 449,
       "approved": true,
-      "style": "cinematic"
+      "style": "cinematic",
+      "sample": {
+        "headline": "30 DAYS NO SUGAR",
+        "topic": "Fitness challenge giving up sugar for 30 days, before and after, healthy food",
+        "style": "cinematic"
+      }
     },
     {
       "url": "/examples/youtube-thumbnail-maker_1791297579020_5.webp",
@@ -46,7 +71,12 @@
       "width": 800,
       "height": 449,
       "approved": true,
-      "style": "cinematic"
+      "style": "cinematic",
+      "sample": {
+        "headline": "HAUNTED HOTEL",
+        "topic": "Exploring abandoned haunted hotel at night with flashlights, eerie hallways",
+        "style": "cinematic"
+      }
     },
     {
       "url": "/examples/youtube-thumbnail-maker_1791297589883_6.webp",
@@ -54,7 +84,12 @@
       "width": 800,
       "height": 449,
       "approved": true,
-      "style": "playful"
+      "style": "playful",
+      "sample": {
+        "headline": "DON'T BUY THIS",
+        "topic": "Honest review of overrated gadgets, dramatic reaction face, red X marks on products",
+        "style": "playful"
+      }
     },
     {
       "url": "/examples/youtube-thumbnail-maker_1791297625768_7.webp",
@@ -62,7 +97,12 @@
       "width": 800,
       "height": 449,
       "approved": true,
-      "style": "playful"
+      "style": "playful",
+      "sample": {
+        "headline": "CAKE FAILS",
+        "topic": "Hilarious baking disasters, collapsed cakes, melted frosting, funny reactions",
+        "style": "playful"
+      }
     },
     {
       "url": "/examples/youtube-thumbnail-maker_1791297609512_8.webp",
@@ -70,7 +110,12 @@
       "width": 800,
       "height": 449,
       "approved": true,
-      "style": "vlog"
+      "style": "vlog",
+      "sample": {
+        "headline": "MORNING ROUTINE",
+        "topic": "Cozy morning routine, waking at sunrise, journaling with coffee, soft light",
+        "style": "vlog"
+      }
     },
     {
       "url": "/examples/youtube-thumbnail-maker_1791297660527_9.webp",
@@ -78,7 +123,12 @@
       "width": 800,
       "height": 449,
       "approved": true,
-      "style": "vlog"
+      "style": "vlog",
+      "sample": {
+        "headline": "DAY IN MY LIFE",
+        "topic": "A day in the life of a freelancer, working at coffee shops, city walks, sunset",
+        "style": "vlog"
+      }
     },
     {
       "url": "/examples/youtube-thumbnail-maker_1791297690553_10.webp",
@@ -86,7 +136,12 @@
       "width": 800,
       "height": 449,
       "approved": true,
-      "style": "tech_review"
+      "style": "tech_review",
+      "sample": {
+        "headline": "iPHONE 17 REVIEW",
+        "topic": "Hands-on review of the latest iPhone, close-up on screen and camera, sleek dark setup",
+        "style": "tech_review"
+      }
     },
     {
       "url": "/examples/youtube-thumbnail-maker_1791297668703_11.webp",
@@ -94,7 +149,12 @@
       "width": 800,
       "height": 449,
       "approved": true,
-      "style": "tech_review"
+      "style": "tech_review",
+      "sample": {
+        "headline": "BEST LAPTOP 2025",
+        "topic": "Comparing top 5 laptops side by side on a minimalist desk, specs overlay",
+        "style": "tech_review"
+      }
     },
     {
       "url": "/examples/youtube-thumbnail-maker_1791297674982_12.webp",
@@ -102,7 +162,12 @@
       "width": 800,
       "height": 449,
       "approved": true,
-      "style": "horror"
+      "style": "horror",
+      "sample": {
+        "headline": "DON'T WATCH ALONE",
+        "topic": "A creepy abandoned asylum at night, shadow figures, distorted camera angles",
+        "style": "horror"
+      }
     },
     {
       "url": "/examples/youtube-thumbnail-maker_1791297730402_13.webp",
@@ -110,7 +175,12 @@
       "width": 800,
       "height": 449,
       "approved": true,
-      "style": "horror"
+      "style": "horror",
+      "sample": {
+        "headline": "TRUE CRIME STORY",
+        "topic": "Dark investigation board with photos and red string, detective silhouette",
+        "style": "horror"
+      }
     },
     {
       "url": "/examples/youtube-thumbnail-maker_1791297706442_14.webp",
@@ -118,7 +188,12 @@
       "width": 800,
       "height": 449,
       "approved": true,
-      "style": "retro_gaming"
+      "style": "retro_gaming",
+      "sample": {
+        "headline": "RETRO GAME HUNT",
+        "topic": "Finding rare retro games at a flea market, stacks of cartridges and consoles",
+        "style": "retro_gaming"
+      }
     },
     {
       "url": "/examples/youtube-thumbnail-maker_1791297774075_15.webp",
@@ -126,7 +201,12 @@
       "width": 800,
       "height": 449,
       "approved": true,
-      "style": "retro_gaming"
+      "style": "retro_gaming",
+      "sample": {
+        "headline": "SPEEDRUN WORLD RECORD",
+        "topic": "Intense gaming speedrun, glowing monitor, fast-paced gameplay screenshot",
+        "style": "retro_gaming"
+      }
     },
     {
       "url": "/examples/youtube-thumbnail-maker_1791297738222_16.webp",
@@ -134,7 +214,12 @@
       "width": 800,
       "height": 449,
       "approved": true,
-      "style": "fitness"
+      "style": "fitness",
+      "sample": {
+        "headline": "ULTIMATE HOME GYM",
+        "topic": "Building a home gym for under $500, dumbbells and pull-up bar in a garage",
+        "style": "fitness"
+      }
     },
     {
       "url": "/examples/youtube-thumbnail-maker_1791298074231_17.webp",
@@ -142,7 +227,12 @@
       "width": 800,
       "height": 449,
       "approved": true,
-      "style": "fitness"
+      "style": "fitness",
+      "sample": {
+        "headline": "100 PUSH-UPS DAILY",
+        "topic": "A 30-day push-up challenge transformation, before and after physique shots",
+        "style": "fitness"
+      }
     },
     {
       "url": "/examples/youtube-thumbnail-maker_1791297789802_18.webp",
@@ -150,7 +240,12 @@
       "width": 800,
       "height": 449,
       "approved": true,
-      "style": "travel"
+      "style": "travel",
+      "sample": {
+        "headline": "JAPAN IN 7 DAYS",
+        "topic": "Epic Japan travel vlog, Tokyo neon, Kyoto temples, cherry blossoms, ramen",
+        "style": "travel"
+      }
     },
     {
       "url": "/examples/youtube-thumbnail-maker_1791297781495_19.webp",
@@ -158,7 +253,12 @@
       "width": 800,
       "height": 449,
       "approved": true,
-      "style": "travel"
+      "style": "travel",
+      "sample": {
+        "headline": "VAN LIFE ACROSS EUROPE",
+        "topic": "Living in a converted van traveling Europe, mountains, coastal roads, campfire",
+        "style": "travel"
+      }
     }
   ]
 }

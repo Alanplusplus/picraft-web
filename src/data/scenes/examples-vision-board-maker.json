@@ -14,7 +14,11 @@
       "width": 1000,
       "height": 1500,
       "approved": true,
-      "style": "aesthetic_soft"
+      "style": "aesthetic_soft",
+      "sample": {
+        "goals": "Daily yoga\nWeekend hiking\nA herb balcony\nRead 30 books\nA trip to Japan",
+        "style": "aesthetic_soft"
+      }
     },
     {
       "url": "/examples/vision-board-maker_magazine_cutout_e2_1796400000002.webp",
@@ -30,7 +34,11 @@
       "width": 1000,
       "height": 1000,
       "approved": true,
-      "style": "magazine_cutout"
+      "style": "magazine_cutout",
+      "sample": {
+        "goals": "Open a market stall\nGrow a vegetable garden\nLearn guitar\nTake a road trip",
+        "style": "magazine_cutout"
+      }
     },
     {
       "url": "/examples/vision-board-maker_dark_gold_e4_1796400000002.webp",
@@ -46,7 +54,11 @@
       "width": 1000,
       "height": 565,
       "approved": true,
-      "style": "dark_gold"
+      "style": "dark_gold",
+      "sample": {
+        "goals": "Run a half marathon\nLearn to sail\nBuild a home library\nPlay piano\nBuy a house",
+        "style": "dark_gold"
+      }
     },
     {
       "url": "/examples/vision-board-maker_minimal_grid_e6_1796400000002.webp",
@@ -62,7 +74,11 @@
       "width": 1000,
       "height": 565,
       "approved": true,
-      "style": "minimal_grid"
+      "style": "minimal_grid",
+      "sample": {
+        "goals": "A calm work desk\nRun along the coast\nLearn to sail\nGrow herbs\nSave $10,000",
+        "style": "minimal_grid"
+      }
     },
     {
       "url": "/examples/vision-board-maker_watercolor_dream_t3_1796400000001.webp",
@@ -70,7 +86,11 @@
       "width": 1000,
       "height": 1771,
       "approved": true,
-      "style": "watercolor_dream"
+      "style": "watercolor_dream",
+      "sample": {
+        "goals": "A cottage by the sea\nAdopt a golden retriever\nPaint every week\nRead more books\nPlant a flower garden",
+        "style": "watercolor_dream"
+      }
     },
     {
       "url": "/examples/vision-board-maker_watercolor_dream_e7_1796400000002.webp",

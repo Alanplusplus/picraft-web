@@ -8,9 +8,10 @@ export type Phase = "idle" | "submitting" | "processing" | "done" | "failed";
  * The working area of a maker or generator: what goes in on the left, what comes out on the right.
  *
  * On a desktop both sit side by side from the start, and the result stays in view while the form is used.
- * On a phone only one of them is shown at a time. The form comes first; as soon as a design is started the result
- * area takes over the screen (waiting, then the finished file), the form folds away, and one button brings it back
- * to change something and go again.
+ * On a phone one is shown above the other. With `showStage` the result area leads from the first screen (finished
+ * examples to tap), so the visitor sees what the maker gives before the form; without it only the form is shown until a
+ * design is started. As soon as a design is started the result area takes over the screen (waiting, then the finished
+ * file), the form folds away, and one button brings it back to change something and go again.
  *
  * `run` counts the designs started. Whether the form was reopened belongs to one run, so starting the next run
  * closes it again without anything having to reset it.
@@ -20,11 +21,14 @@ export function Workbench({
   run,
   input,
   output,
+  showStage = false,
 }: {
   phase: Phase;
   run: number;
   input: ReactNode;
   output: ReactNode;
+  /** The result area has something to show before a design is started, so on a phone it sits above the form. */
+  showStage?: boolean;
 }) {
   const inputRef = useRef<HTMLDivElement>(null);
   const outputRef = useRef<HTMLDivElement>(null);
@@ -47,7 +51,10 @@ export function Workbench({
 
   return (
     <div className="grid gap-4 lg:grid-cols-[minmax(340px,430px)_minmax(0,1fr)] lg:items-start lg:gap-6">
-      <div ref={inputRef} className={`scroll-mt-20 lg:order-1 ${outputFirst ? "hidden lg:block" : "order-1"}`}>
+      <div
+        ref={inputRef}
+        className={`scroll-mt-20 lg:order-1 ${outputFirst ? "hidden lg:block" : showStage && !focusOutput ? "order-2" : "order-1"}`}
+      >
         {editing && focusOutput && (
           <button
             type="button"
@@ -62,7 +69,7 @@ export function Workbench({
       <div
         ref={outputRef}
         className={`scroll-mt-20 lg:order-2 lg:sticky lg:top-20 lg:max-h-[calc(100vh-6rem)] lg:overflow-y-auto lg:pb-1 ${
-          focusOutput ? (editing ? "order-2" : "order-1") : "hidden lg:block"
+          focusOutput ? (editing ? "order-2" : "order-1") : showStage ? "order-1" : "hidden lg:block"
         }`}
       >
         {output}

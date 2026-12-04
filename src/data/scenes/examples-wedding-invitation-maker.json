@@ -6,7 +6,16 @@
       "width": 800,
       "height": 1067,
       "approved": true,
-      "style": "botanical"
+      "style": "botanical",
+      "sample": {
+        "names": "Sophia Chen & Liam Anderson",
+        "date": "Saturday, September 20, 2025",
+        "time": "Four o'clock",
+        "venue": "The Lakeview Estate",
+        "location": "Lake Tahoe, California",
+        "rsvp": "RSVP by August 15",
+        "style": "botanical"
+      }
     },
     {
       "url": "/examples/wedding-invitation-maker_1791297262555_1.webp",
@@ -14,7 +23,16 @@
       "width": 800,
       "height": 1067,
       "approved": true,
-      "style": "botanical"
+      "style": "botanical",
+      "sample": {
+        "names": "Aisha Noor & Daniel Fischer",
+        "date": "Sunday, September 28, 2025",
+        "time": "Four o'clock",
+        "venue": "Lakeside Pavilion",
+        "location": "Lake Tahoe, Nevada",
+        "rsvp": "RSVP to aisha.daniel@email.com",
+        "style": "botanical"
+      }
     },
     {
       "url": "/examples/wedding-invitation-maker_1791297287545_2.webp",
@@ -22,7 +40,15 @@
       "width": 800,
       "height": 1067,
       "approved": true,
-      "style": "minimal"
+      "style": "minimal",
+      "sample": {
+        "names": "Julia Park & Andrew Bennett",
+        "date": "Sunday, January 19, 2025",
+        "time": "Half past four",
+        "venue": "The Loft at City Hall",
+        "location": "Brooklyn, New York",
+        "style": "minimal"
+      }
     },
     {
       "url": "/examples/wedding-invitation-maker_1791297305970_3.webp",
@@ -30,7 +56,15 @@
       "width": 800,
       "height": 1067,
       "approved": true,
-      "style": "minimal"
+      "style": "minimal",
+      "sample": {
+        "names": "Sienna Blake & Oliver Grant",
+        "date": "Saturday, May 3, 2025",
+        "time": "Five o'clock",
+        "venue": "The Greenhouse at Fern Valley",
+        "location": "Portland, Oregon",
+        "style": "minimal"
+      }
     },
     {
       "url": "/examples/wedding-invitation-maker_1791297341854_4.webp",
@@ -38,7 +72,15 @@
       "width": 800,
       "height": 1067,
       "approved": true,
-      "style": "classic"
+      "style": "classic",
+      "sample": {
+        "names": "Emily Rose & Daniel Kim",
+        "date": "Saturday, October 4, 2025",
+        "time": "Half past five",
+        "venue": "The Grand Ballroom at St. Regis",
+        "rsvp": "RSVP by September 1",
+        "style": "classic"
+      }
     },
     {
       "url": "/examples/wedding-invitation-maker_1791297303028_5.webp",
@@ -46,7 +88,16 @@
       "width": 800,
       "height": 1067,
       "approved": true,
-      "style": "classic"
+      "style": "classic",
+      "sample": {
+        "names": "Zoe Chen & Alexander Wolf",
+        "date": "Saturday, December 20, 2025",
+        "time": "Six o'clock",
+        "venue": "The Winter Lodge",
+        "location": "Aspen, Colorado",
+        "rsvp": "RSVP by November 15",
+        "style": "classic"
+      }
     },
     {
       "url": "/examples/wedding-invitation-maker_1791297327188_6.webp",
@@ -54,7 +105,14 @@
       "width": 800,
       "height": 1067,
       "approved": true,
-      "style": "boho"
+      "style": "boho",
+      "sample": {
+        "names": "Aria Patel & Marcus Johnson",
+        "date": "Friday, March 21, 2025",
+        "venue": "Willow Creek Vineyard",
+        "location": "Napa Valley, California",
+        "style": "boho"
+      }
     },
     {
       "url": "/examples/wedding-invitation-maker_1791297357836_7.webp",
@@ -62,7 +120,16 @@
       "width": 800,
       "height": 1067,
       "approved": true,
-      "style": "boho"
+      "style": "boho",
+      "sample": {
+        "names": "Luna Reyes & Sebastian Cruz",
+        "date": "Friday, November 7, 2025",
+        "time": "Sunset",
+        "venue": "Desert Bloom Ranch",
+        "location": "Sedona, Arizona",
+        "rsvp": "Reply by October 1",
+        "style": "boho"
+      }
     },
     {
       "url": "/examples/wedding-invitation-maker_1791297405432_8.webp",
@@ -70,7 +137,15 @@
       "width": 800,
       "height": 1067,
       "approved": true,
-      "style": "garden"
+      "style": "garden",
+      "sample": {
+        "names": "Hannah Brooks & Caleb Wright",
+        "date": "Saturday, May 24, 2025",
+        "time": "Two o'clock",
+        "venue": "Magnolia Garden",
+        "location": "Savannah, Georgia",
+        "style": "garden"
+      }
     },
     {
       "url": "/examples/wedding-invitation-maker_1791297379313_9.webp",
@@ -78,7 +153,16 @@
       "width": 800,
       "height": 1067,
       "approved": true,
-      "style": "garden"
+      "style": "garden",
+      "sample": {
+        "names": "Natalie Kim & David Ruiz",
+        "date": "Saturday, August 9, 2025",
+        "time": "Four o'clock",
+        "venue": "Seaside Chapel",
+        "location": "Malibu, California",
+        "rsvp": "RSVP by July 1",
+        "style": "garden"
+      }
     },
     {
       "url": "/examples/wedding-invitation-maker_1791297383514_10.webp",
@@ -86,7 +170,16 @@
       "width": 800,
       "height": 1067,
       "approved": true,
-      "style": "art_deco"
+      "style": "art_deco",
+      "sample": {
+        "names": "Catherine Moore & William Hayes",
+        "date": "Saturday, August 16, 2025",
+        "time": "Five o'clock",
+        "venue": "St. Andrew's Cathedral",
+        "location": "Charleston, South Carolina",
+        "rsvp": "RSVP by July 1",
+        "style": "art_deco"
+      }
     },
     {
       "url": "/examples/wedding-invitation-maker_1791297398398_11.webp",
@@ -94,7 +187,16 @@
       "width": 800,
       "height": 1067,
       "approved": true,
-      "style": "art_deco"
+      "style": "art_deco",
+      "sample": {
+        "names": "Victoria Sterling & James Whitfield",
+        "date": "Saturday, April 5, 2025",
+        "time": "Seven o'clock in the evening",
+        "venue": "The Ritz Ballroom",
+        "location": "Manhattan, New York",
+        "rsvp": "Black tie",
+        "style": "art_deco"
+      }
     },
     {
       "url": "/examples/wedding-invitation-maker_1791297421256_12.webp",
@@ -102,7 +204,15 @@
       "width": 800,
       "height": 1067,
       "approved": true,
-      "style": "rustic"
+      "style": "rustic",
+      "sample": {
+        "names": "Claire Beaumont & Thomas Nakamura",
+        "date": "Saturday, March 22, 2025",
+        "time": "Three o'clock",
+        "venue": "Cherry Blossom Garden",
+        "location": "Washington, D.C.",
+        "style": "rustic"
+      }
     },
     {
       "url": "/examples/wedding-invitation-maker_1791297426113_13.webp",
@@ -110,7 +220,15 @@
       "width": 800,
       "height": 1067,
       "approved": true,
-      "style": "rustic"
+      "style": "rustic",
+      "sample": {
+        "names": "Amara Johnson & Erik Svensson",
+        "date": "Sunday, April 27, 2025",
+        "time": "Noon",
+        "venue": "Sunflower Farm",
+        "location": "Provence, France",
+        "style": "rustic"
+      }
     },
     {
       "url": "/examples/wedding-invitation-maker_1791297465607_14.webp",
@@ -118,7 +236,16 @@
       "width": 800,
       "height": 1067,
       "approved": true,
-      "style": "beach"
+      "style": "beach",
+      "sample": {
+        "names": "Mia Torres & Ryan Campbell",
+        "date": "Saturday, April 12, 2025",
+        "time": "Three o'clock",
+        "venue": "The Vineyard at Rosewood Estate",
+        "location": "Sonoma, California",
+        "rsvp": "RSVP by March 5",
+        "style": "beach"
+      }
     },
     {
       "url": "/examples/wedding-invitation-maker_1791297458704_15.webp",
@@ -126,7 +253,15 @@
       "width": 800,
       "height": 1067,
       "approved": true,
-      "style": "beach"
+      "style": "beach",
+      "sample": {
+        "names": "Isla Reed & Connor Walsh",
+        "date": "Saturday, June 7, 2025",
+        "time": "Five o'clock",
+        "venue": "The Sandbar",
+        "location": "Tulum, Mexico",
+        "style": "beach"
+      }
     },
     {
       "url": "/examples/wedding-invitation-maker_1791297473829_16.webp",
@@ -134,7 +269,16 @@
       "width": 800,
       "height": 1067,
       "approved": true,
-      "style": "moody"
+      "style": "moody",
+      "sample": {
+        "names": "Rose Delacroix & Henry St. Claire",
+        "date": "Saturday, June 21, 2025",
+        "time": "Four o'clock",
+        "venue": "Château Beaumont",
+        "location": "Loire Valley, France",
+        "rsvp": "RSVP by May 15",
+        "style": "moody"
+      }
     },
     {
       "url": "/examples/wedding-invitation-maker_1791297497419_17.webp",
@@ -142,7 +286,15 @@
       "width": 800,
       "height": 1067,
       "approved": true,
-      "style": "moody"
+      "style": "moody",
+      "sample": {
+        "names": "Eva Lindgren & James Okafor",
+        "date": "Saturday, February 8, 2025",
+        "time": "Six o'clock",
+        "venue": "The Modern Art Museum",
+        "location": "Chicago, Illinois",
+        "style": "moody"
+      }
     },
     {
       "url": "/examples/wedding-invitation-maker_1791297506342_18.webp",
@@ -150,7 +302,16 @@
       "width": 800,
       "height": 1067,
       "approved": true,
-      "style": "cherry_blossom"
+      "style": "cherry_blossom",
+      "sample": {
+        "names": "Priya Mehta & Liam O'Sullivan",
+        "date": "Friday, July 18, 2025",
+        "time": "Half past five",
+        "venue": "The Cliffside at Montara",
+        "location": "Montara, California",
+        "rsvp": "RSVP at priyaandliam.com",
+        "style": "cherry_blossom"
+      }
     },
     {
       "url": "/examples/wedding-invitation-maker_1791297501908_19.webp",
@@ -158,7 +319,16 @@
       "width": 800,
       "height": 1067,
       "approved": true,
-      "style": "cherry_blossom"
+      "style": "cherry_blossom",
+      "sample": {
+        "names": "Jasmine Kaur & Marco Rossi",
+        "date": "Sunday, October 12, 2025",
+        "time": "Five o'clock",
+        "venue": "The Olive Grove",
+        "location": "Tuscany, Italy",
+        "rsvp": "Reply by September 1",
+        "style": "cherry_blossom"
+      }
     }
   ]
 }

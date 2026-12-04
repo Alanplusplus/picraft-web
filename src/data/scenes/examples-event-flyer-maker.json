@@ -5,140 +5,315 @@
       "alt": "Farmers Market Opening flyer with fresh vegetables, a bright green header and vendor details",
       "width": 800,
       "height": 1067,
-      "approved": true
+      "approved": true,
+      "sample": {
+        "eventName": "Farmers Market Opening",
+        "tagline": "Fresh produce & live music",
+        "date": "Saturday, April 5 · 8 AM",
+        "place": "Town Square, Main Street",
+        "details": "40+ vendors\nFree parking\nKids activities",
+        "cta": "farmersmarket.town",
+        "style": "community"
+      }
     },
     {
       "url": "/examples/event-flyer-maker_1791295944194_1.webp",
       "alt": "Pet Adoption Fair flyer showing a dog and a cat, with date, location and a rescue group name",
       "width": 800,
       "height": 1067,
-      "approved": true
+      "approved": true,
+      "sample": {
+        "eventName": "Pet Adoption Fair",
+        "tagline": "Find your new best friend",
+        "date": "Saturday, May 17 · 10 AM",
+        "place": "City Park, Dog Run Area",
+        "details": "Dogs & cats\nFree vet check",
+        "cta": "Happy Paws Rescue",
+        "style": "community"
+      }
     },
     {
       "url": "/examples/event-flyer-maker_1791295980187_2.webp",
       "alt": "Neon Nights DJ Battle flyer with glowing neon lettering on a dark purple background",
       "width": 800,
       "height": 1067,
-      "approved": true
+      "approved": true,
+      "sample": {
+        "eventName": "Neon Nights DJ Battle",
+        "date": "Friday, June 20 · 10 PM",
+        "place": "Club Voltage, 55 Electric Ave",
+        "details": "6 DJs\n$10 cover\n21+",
+        "style": "neon"
+      }
     },
     {
       "url": "/examples/event-flyer-maker_1791295992257_3.webp",
       "alt": "Latin Dance Night flyer with a neon dancer silhouette, palm leaves and glowing pink and yellow lettering",
       "width": 800,
       "height": 1067,
-      "approved": true
+      "approved": true,
+      "sample": {
+        "eventName": "Latin Dance Night",
+        "tagline": "Salsa, bachata & merengue",
+        "date": "Every Friday · 9 PM",
+        "place": "Havana Lounge, 200 Ocean Dr",
+        "details": "Free lesson 9–10 PM",
+        "cta": "No cover before 10",
+        "style": "neon"
+      }
     },
     {
       "url": "/examples/event-flyer-maker_1791296039136_4.webp",
       "alt": "Punk Rock Showcase gig poster with a skull illustration, red and black grunge type",
       "width": 800,
       "height": 1067,
-      "approved": true
+      "approved": true,
+      "sample": {
+        "eventName": "Punk Rock Showcase",
+        "tagline": "Three bands, one night",
+        "date": "Saturday, August 9 · 7 PM",
+        "place": "The Basement, 12 Brick Lane",
+        "details": "The Razors\nBurn Notice\nStatic Void",
+        "cta": "Tickets $15",
+        "style": "gig"
+      }
     },
     {
       "url": "/examples/event-flyer-maker_1791296033555_5.webp",
       "alt": "Acoustic Open Mic poster with an acoustic guitar and coffee cup on a warm orange background",
       "width": 800,
       "height": 1067,
-      "approved": true
+      "approved": true,
+      "sample": {
+        "eventName": "Acoustic Open Mic",
+        "date": "Every Wednesday · 7 PM",
+        "place": "The Coffee Barn",
+        "details": "Sign up at 6:30\n15 min sets",
+        "style": "gig"
+      }
     },
     {
       "url": "/examples/event-flyer-maker_1791296056423_6.webp",
       "alt": "Annual Tech Summit 2025 flyer in a clean blue and white layout with event details",
       "width": 800,
       "height": 1067,
-      "approved": true
+      "approved": true,
+      "sample": {
+        "eventName": "Annual Tech Summit 2025",
+        "tagline": "Innovation · Leadership · Growth",
+        "date": "October 14–16, 2025",
+        "place": "Convention Center, Hall A",
+        "details": "50+ speakers\nStartup showcase",
+        "cta": "Register at techsummit.io",
+        "style": "corporate"
+      }
     },
     {
       "url": "/examples/event-flyer-maker_1791296082404_7.webp",
       "alt": "Women in Leadership Forum flyer in purple and white with a list of highlights",
       "width": 800,
       "height": 1067,
-      "approved": true
+      "approved": true,
+      "sample": {
+        "eventName": "Women in Leadership Forum",
+        "tagline": "Inspire · Connect · Lead",
+        "date": "Thursday, March 20 · 9 AM",
+        "place": "Hilton Downtown",
+        "details": "Keynote speaker\nPanel discussions",
+        "cta": "womenleadership.co",
+        "style": "corporate"
+      }
     },
     {
       "url": "/examples/event-flyer-maker_1791296170034_8.webp",
       "alt": "Winter Charity Gala invitation flyer in black and gold with ornate art deco lettering",
       "width": 800,
       "height": 1067,
-      "approved": true
+      "approved": true,
+      "sample": {
+        "eventName": "Winter Charity Gala",
+        "tagline": "An evening of elegance",
+        "date": "Saturday, December 13 · 6:30 PM",
+        "place": "Fairmont Hotel, Grand Ballroom",
+        "details": "Live orchestra\nSilent auction",
+        "cta": "Tables from $500",
+        "style": "gala"
+      }
     },
     {
       "url": "/examples/event-flyer-maker_1791296123268_9.webp",
       "alt": "Masquerade Ball flyer with an ornate gold feathered mask on a black background",
       "width": 800,
       "height": 1067,
-      "approved": true
+      "approved": true,
+      "sample": {
+        "eventName": "Masquerade Ball",
+        "tagline": "Unmask the mystery",
+        "date": "Saturday, October 25 · 7 PM",
+        "place": "Château des Roses",
+        "details": "Costume contest\nGourmet buffet",
+        "cta": "Masks required",
+        "style": "gala"
+      }
     },
     {
       "url": "/examples/event-flyer-maker_1791296155915_10.webp",
       "alt": "Desert Music Festival poster with a colorful sunset over red canyon mountains",
       "width": 800,
       "height": 1067,
-      "approved": true
+      "approved": true,
+      "sample": {
+        "eventName": "Desert Music Festival",
+        "tagline": "3 days · 50 artists · 1 sunset",
+        "date": "June 20–22, 2025",
+        "place": "Red Canyon Amphitheater",
+        "details": "Camping available\nFood village\nArt installations",
+        "cta": "desertfest.live",
+        "style": "festival"
+      }
     },
     {
       "url": "/examples/event-flyer-maker_1791296446820_11.webp",
       "alt": "Sunset Sounds Festival poster with a psychedelic orange and purple sun",
       "width": 800,
       "height": 1067,
-      "approved": true
+      "approved": true,
+      "sample": {
+        "eventName": "Sunset Sounds Festival",
+        "tagline": "Music under the stars",
+        "date": "August 15–17, 2025",
+        "place": "Riverside Park Amphitheater",
+        "details": "6 stages\nLocal food\nFree kids zone",
+        "cta": "sunsetsounds.co",
+        "style": "festival"
+      }
     },
     {
       "url": "/examples/event-flyer-maker_1791296212167_12.webp",
       "alt": "Vintage Flea Market flyer in retro cream and brown with an old gramophone illustration",
       "width": 800,
       "height": 1067,
-      "approved": true
+      "approved": true,
+      "sample": {
+        "eventName": "Vintage Flea Market",
+        "tagline": "Treasures from every decade",
+        "date": "First Sunday of every month",
+        "place": "Old Railway Warehouse",
+        "details": "100+ stalls\nFree entry\nStreet food",
+        "style": "vintage"
+      }
     },
     {
       "url": "/examples/event-flyer-maker_1791296201700_13.webp",
       "alt": "Retro Cinema Night poster with a film reel, popcorn and a red cinema palette",
       "width": 800,
       "height": 1067,
-      "approved": true
+      "approved": true,
+      "sample": {
+        "eventName": "Retro Cinema Night",
+        "tagline": "Classics on the big screen",
+        "date": "Saturday, November 8 · 7 PM",
+        "place": "The Grand Theatre",
+        "details": "Double feature\nPopcorn & sodas",
+        "cta": "$8 per person",
+        "style": "vintage"
+      }
     },
     {
       "url": "/examples/event-flyer-maker_1791296280239_14.webp",
       "alt": "5K Color Run flyer with runners covered in colorful powder",
       "width": 800,
       "height": 1067,
-      "approved": true
+      "approved": true,
+      "sample": {
+        "eventName": "5K Color Run",
+        "tagline": "Run. Get colorful. Have fun.",
+        "date": "Sunday, April 20 · 8 AM",
+        "place": "Lakefront Trail",
+        "details": "All ages welcome\nFree t-shirt\nMedal for finishers",
+        "cta": "colorrun.town",
+        "style": "sport"
+      }
     },
     {
       "url": "/examples/event-flyer-maker_1791296297072_15.webp",
       "alt": "CrossFit Open Day flyer in black and red with a kettlebell",
       "width": 800,
       "height": 1067,
-      "approved": true
+      "approved": true,
+      "sample": {
+        "eventName": "CrossFit Open Day",
+        "tagline": "Your first workout is free",
+        "date": "Saturday, January 11 · 9 AM",
+        "place": "Iron Box Gym, 45 Steel St",
+        "details": "Free trial class\nCoach-led intro",
+        "cta": "ironboxgym.com",
+        "style": "sport"
+      }
     },
     {
       "url": "/examples/event-flyer-maker_1791296318885_16.webp",
       "alt": "Blanket Drive flyer with folded blankets in warm tones and drop-off information",
       "width": 800,
       "height": 1067,
-      "approved": true
+      "approved": true,
+      "sample": {
+        "eventName": "Blanket Drive",
+        "tagline": "Warmth for those who need it most",
+        "date": "November 1–30",
+        "place": "Drop off at any City Library",
+        "details": "New or gently used\nAll sizes accepted",
+        "cta": "Hosted by Warm Hearts",
+        "style": "charity"
+      }
     },
     {
       "url": "/examples/event-flyer-maker_1791296304390_17.webp",
       "alt": "Charity Fun Run flyer with a smiling child running in a race bib",
       "width": 800,
       "height": 1067,
-      "approved": true
+      "approved": true,
+      "sample": {
+        "eventName": "Charity Fun Run",
+        "tagline": "Every step helps a child learn",
+        "date": "Sunday, September 7 · 9 AM",
+        "place": "Central Park Loop",
+        "details": "5K walk or run\nKids race\nAll proceeds to schools",
+        "cta": "charityfunrun.org",
+        "style": "charity"
+      }
     },
     {
       "url": "/examples/event-flyer-maker_1791296406865_18.webp",
       "alt": "AI Hackathon Weekend flyer on a dark navy background with glowing purple curves and a highlights panel",
       "width": 800,
       "height": 1067,
-      "approved": true
+      "approved": true,
+      "sample": {
+        "eventName": "AI Hackathon Weekend",
+        "tagline": "Build. Ship. Win.",
+        "date": "March 22–23, 2025",
+        "place": "Innovation Hub, Floor 3",
+        "details": "48 hours\nMentors on-site\n$10K in prizes",
+        "cta": "aihack.dev",
+        "style": "tech"
+      }
     },
     {
       "url": "/examples/event-flyer-maker_1791296372993_19.webp",
       "alt": "Startup Demo Night flyer on dark navy with a white headline, a gradient “Demo” and a list of event highlights",
       "width": 800,
       "height": 1067,
-      "approved": true
+      "approved": true,
+      "sample": {
+        "eventName": "Startup Demo Night",
+        "tagline": "10 startups. 5 minutes each.",
+        "date": "Thursday, October 2 · 6 PM",
+        "place": "TechHub Innovation Center",
+        "details": "Live pitches\nInvestor panel\nNetworking drinks",
+        "cta": "demonight.vc",
+        "style": "tech"
+      }
     }
   ]
 }

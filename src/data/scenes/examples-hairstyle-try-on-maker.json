@@ -7,7 +7,11 @@
       "width": 1000,
       "height": 1333,
       "approved": true,
-      "beforeAlt": "Original photo: a woman with wavy auburn hair taking a smiling selfie by a window"
+      "beforeAlt": "Original photo: a woman with wavy auburn hair taking a smiling selfie by a window",
+      "sample": {
+        "hairstyle": "bob_cut",
+        "haircolor": "keep"
+      }
     },
     {
       "url": "/examples/hairstyle-try-on-maker_long_braid_A_keep_1796200000000.webp",
@@ -16,7 +20,11 @@
       "width": 1000,
       "height": 1333,
       "approved": true,
-      "beforeAlt": "Original photo: a woman with wavy auburn hair taking a smiling selfie by a window"
+      "beforeAlt": "Original photo: a woman with wavy auburn hair taking a smiling selfie by a window",
+      "sample": {
+        "hairstyle": "long_braid",
+        "haircolor": "keep"
+      }
     },
     {
       "url": "/examples/hairstyle-try-on-maker_taper_fade_B_keep_1796200000000.webp",
@@ -25,7 +33,11 @@
       "width": 1000,
       "height": 1333,
       "approved": true,
-      "beforeAlt": "Original photo: a bearded man in a grey hoodie laughing in a sunny park"
+      "beforeAlt": "Original photo: a bearded man in a grey hoodie laughing in a sunny park",
+      "sample": {
+        "hairstyle": "taper_fade",
+        "haircolor": "keep"
+      }
     },
     {
       "url": "/examples/hairstyle-try-on-maker_beach_waves_E_keep_1796200000000.webp",
@@ -34,7 +46,11 @@
       "width": 1000,
       "height": 1333,
       "approved": true,
-      "beforeAlt": "Original photo: a silver-haired woman in round glasses smiling at a kitchen table"
+      "beforeAlt": "Original photo: a silver-haired woman in round glasses smiling at a kitchen table",
+      "sample": {
+        "hairstyle": "beach_waves",
+        "haircolor": "keep"
+      }
     },
     {
       "url": "/examples/hairstyle-try-on-maker_wolf_cut_G_keep_1796200000000.webp",
@@ -43,7 +59,11 @@
       "width": 1000,
       "height": 1333,
       "approved": true,
-      "beforeAlt": "Original photo: a woman with long straight black hair in a cream sweater taking a selfie in a bright hallway"
+      "beforeAlt": "Original photo: a woman with long straight black hair in a cream sweater taking a selfie in a bright hallway",
+      "sample": {
+        "hairstyle": "wolf_cut",
+        "haircolor": "keep"
+      }
     },
     {
       "url": "/examples/hairstyle-try-on-maker_bob_cut_G_burgundy_1796200000000.webp",
@@ -52,7 +72,11 @@
       "width": 1000,
       "height": 1333,
       "approved": true,
-      "beforeAlt": "Original photo: a woman with long straight black hair in a cream sweater taking a selfie in a bright hallway"
+      "beforeAlt": "Original photo: a woman with long straight black hair in a cream sweater taking a selfie in a bright hallway",
+      "sample": {
+        "hairstyle": "bob_cut",
+        "haircolor": "burgundy"
+      }
     },
     {
       "url": "/examples/hairstyle-try-on-maker_buzz_cut_H_keep_1796200000000.webp",
@@ -61,7 +85,11 @@
       "width": 1000,
       "height": 1333,
       "approved": true,
-      "beforeAlt": "Original photo: a man with short curly dark hair and round glasses smiling in a sunny cafe"
+      "beforeAlt": "Original photo: a man with short curly dark hair and round glasses smiling in a sunny cafe",
+      "sample": {
+        "hairstyle": "buzz_cut",
+        "haircolor": "keep"
+      }
     },
     {
       "url": "/examples/hairstyle-try-on-maker_messy_updo_J_keep_1796200000000.webp",
@@ -70,7 +98,11 @@
       "width": 1000,
       "height": 1333,
       "approved": true,
-      "beforeAlt": "Original photo: a woman with voluminous curly dark hair in a mustard sweater in front of a light wall"
+      "beforeAlt": "Original photo: a woman with voluminous curly dark hair in a mustard sweater in front of a light wall",
+      "sample": {
+        "hairstyle": "messy_updo",
+        "haircolor": "keep"
+      }
     },
     {
       "url": "/examples/hairstyle-try-on-maker_pixie_cut_A_platinum_1796200000000.webp",
@@ -79,7 +111,11 @@
       "width": 1000,
       "height": 1333,
       "approved": true,
-      "beforeAlt": "Original photo: a woman with wavy auburn hair taking a smiling selfie by a window"
+      "beforeAlt": "Original photo: a woman with wavy auburn hair taking a smiling selfie by a window",
+      "sample": {
+        "hairstyle": "pixie_cut",
+        "haircolor": "platinum"
+      }
     }
   ]
 }

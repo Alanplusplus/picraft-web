@@ -14,6 +14,7 @@ import { SceneGuide, SceneOverview } from "@/components/scene-sections";
 import { SiteImage } from "@/components/site-image";
 import { getGuidesForScene } from "@/lib/guides";
 import { validateInternalLinks } from "@/lib/links";
+import { getSamples } from "@/lib/samples";
 import { getContent, getExamples, getScene, getScenes, isIndexable, logIndexability, toClientScene } from "@/lib/scenes";
 import { faqLd } from "@/lib/schema";
 import { pageMetadata } from "@/lib/seo";
@@ -110,7 +111,7 @@ export default async function ScenePage({ params }: PageProps<"/create/[scene]">
             <>
               <span className="rounded-full bg-brand-50 px-2.5 py-0.5 text-xs font-medium text-brand-700">{scene.badge}</span>
               {category && (
-                <span className="text-sm text-ink-500">
+                <span className="hidden text-sm text-ink-500 sm:inline">
                   Part of{" "}
                   <Link href={categoryPath(category.id)} className="font-medium text-brand-700 hover:underline">
                     {category.name}
@@ -121,7 +122,7 @@ export default async function ScenePage({ params }: PageProps<"/create/[scene]">
           }
           title={scene.seo.h1}
           summary={scene.summary}
-          form={<SceneGenerator scene={toClientScene(scene)} styleLinks={getStyleLinks(scene.slug)} />}
+          form={<SceneGenerator scene={toClientScene(scene)} styleLinks={getStyleLinks(scene.slug)} samples={getSamples(scene)} />}
           steps={scene.steps}
         />
 

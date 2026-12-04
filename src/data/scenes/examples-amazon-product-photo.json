@@ -7,7 +7,11 @@
       "width": 800,
       "height": 800,
       "approved": true,
-      "beforeAlt": "Original snapshot of the water bottle on a kitchen counter next to a fruit bowl"
+      "beforeAlt": "Original snapshot of the water bottle on a kitchen counter next to a fruit bowl",
+      "sample": {
+        "productName": "Stainless steel water bottle",
+        "shot": "main"
+      }
     },
     {
       "url": "/examples/amazon-product-photo_after_1791298759863_1.webp",
@@ -16,7 +20,11 @@
       "width": 800,
       "height": 800,
       "approved": true,
-      "beforeAlt": "Original snapshot of the coffee mug on a cluttered office desk"
+      "beforeAlt": "Original snapshot of the coffee mug on a cluttered office desk",
+      "sample": {
+        "productName": "Black ceramic coffee mug",
+        "shot": "main"
+      }
     },
     {
       "url": "/examples/amazon-product-photo_after_1791298748566_2.webp",
@@ -25,7 +33,11 @@
       "width": 800,
       "height": 800,
       "approved": true,
-      "beforeAlt": "Original snapshot of the earbuds case on rumpled white bedding"
+      "beforeAlt": "Original snapshot of the earbuds case on rumpled white bedding",
+      "sample": {
+        "productName": "Wireless earbuds with charging case",
+        "shot": "main"
+      }
     },
     {
       "url": "/examples/amazon-product-photo_after_1791298803839_3.webp",
@@ -34,7 +46,11 @@
       "width": 800,
       "height": 800,
       "approved": true,
-      "beforeAlt": "Original snapshot of the succulent on a bathroom shelf among toiletries"
+      "beforeAlt": "Original snapshot of the succulent on a bathroom shelf among toiletries",
+      "sample": {
+        "productName": "Succulent in a white ribbed pot",
+        "shot": "lifestyle"
+      }
     },
     {
       "url": "/examples/amazon-product-photo_after_1791298821615_4.webp",

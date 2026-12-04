@@ -71,17 +71,19 @@ export default async function CategoryPage({ params }: PageProps<"/categories/[s
       <Breadcrumb crumbs={crumbs} />
 
       <h1 className="mt-6 max-w-3xl text-3xl font-bold tracking-tight text-ink-950 sm:text-4xl">{page.seo.h1}</h1>
-      <div className="mt-4 max-w-3xl space-y-3 text-base leading-relaxed text-ink-700">
+
+      {/* The makers come first, so the first screen is pictures; the text for readers follows. */}
+      <div className="mt-6 grid grid-cols-2 gap-3 sm:gap-4 lg:grid-cols-4">
+        {scenes.map((scene) => (
+          <SceneCard key={scene.slug} scene={scene} />
+        ))}
+      </div>
+
+      <div className="mt-10 max-w-3xl space-y-3 text-base leading-relaxed text-ink-700">
         {page.intro.map((paragraph) => (
           <p key={paragraph}>
             <RichText text={paragraph} />
           </p>
-        ))}
-      </div>
-
-      <div className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-        {scenes.map((scene) => (
-          <SceneCard key={scene.slug} scene={scene} />
         ))}
       </div>
 

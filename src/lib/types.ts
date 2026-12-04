@@ -27,6 +27,21 @@ export interface OutputSummary {
   when?: Record<string, string | string[]>;
 }
 
+/**
+ * A finished example a visitor can play back for free: the settings that made the picture and the picture itself.
+ * Nothing is generated and no credits are used; the form is filled with `values` and the picture is shown.
+ */
+export interface ClientSample {
+  id: string;
+  /** A few words for the tile: the name of the look, or the main text of the design. */
+  label: string;
+  /** What goes into the form, by field key. */
+  values: Record<string, string>;
+  result: { url: string; alt: string; width: number; height: number };
+  /** The photo the result was made from, for makers that start from one. */
+  photo?: { url: string; alt: string };
+}
+
 /** The subset of a scene that is safe and useful to ship to the browser. */
 export interface ClientScene {
   slug: string;
