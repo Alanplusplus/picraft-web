@@ -97,11 +97,7 @@ export function WatermarkDialog({
         </span>
       </div>
 
-      <p className="mt-4 text-sm text-ink-700">
-        Buy credits or a plan and this design is yours without the watermark right away, and so is everything you make
-        from then on. The credits are for making more.
-      </p>
-      <div className="mt-3">
+      <div className="mt-4">
         <PurchasePanel source="watermark" compact />
       </div>
     </dialog>

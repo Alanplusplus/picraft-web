@@ -54,9 +54,12 @@ function OfferCard({
   onBuy: () => void;
 }) {
   const plan = isPlan(offer);
+  const price = plan ? planPriceLabel(offer) : formatPrice(offer.priceCents);
+  // What the offer is, said once on the card: the credits first, then what they cost. How a pack or a plan works (never
+  // expires, renews until cancelled) is said once above the cards, and the button only says what pressing it does.
   return (
     <li
-      className={`relative flex flex-col rounded-2xl border bg-white p-4 ${
+      className={`relative flex items-center justify-between gap-3 rounded-2xl border bg-white p-4 sm:flex-col sm:items-stretch sm:justify-start sm:gap-0 ${
         offer.tag ? "border-brand-500 shadow-soft ring-1 ring-brand-500" : "border-ink-200"
       }`}
     >
@@ -65,38 +68,52 @@ function OfferCard({
           {offer.tag}
         </span>
       )}
-      <h3 className="text-sm font-semibold text-ink-900">{offer.name}</h3>
-      <p className="mt-1 text-2xl font-bold text-ink-950">
-        {offer.credits} <span className="text-base font-semibold">credits</span>
-      </p>
-      <p className="text-sm text-ink-700">
-        {plan ? planPriceLabel(offer) : formatPrice(offer.priceCents)}{" "}
-        <span className="text-ink-500">· {pricePerCredit(offer)} each</span>
-      </p>
-      <p className="text-xs text-ink-500">
-        {plan
-          ? `Renews every ${offer.interval} until cancelled · credits expire after ${offer.interval === "week" ? "7 days" : "a month"}`
-          : "One-time payment · credits never expire"}
-      </p>
+      <div className="min-w-0">
+        <h3 className="text-sm font-medium text-ink-600">{offer.name}</h3>
+        <p className="text-2xl font-bold leading-tight text-ink-950 sm:text-3xl">
+          {offer.credits} <span className="text-sm font-semibold text-ink-600 sm:text-base">credits</span>
+        </p>
+        <p className="mt-0.5 flex flex-wrap items-baseline gap-x-1.5 text-sm">
+          <span className="whitespace-nowrap font-semibold text-ink-900">{price}</span>
+          <span className="whitespace-nowrap text-xs text-ink-500">{pricePerCredit(offer)} each</span>
+        </p>
+      </div>
       <button
         type="button"
         onClick={onBuy}
         disabled={disabled || current}
-        className={`mt-3 ${offer.tag ? "btn-primary" : "btn-secondary"}`}
+        aria-label={`${plan ? "Subscribe to" : "Buy"} ${offer.name}: ${offer.credits} credits, ${price}`}
+        className={`shrink-0 whitespace-nowrap sm:mt-4 ${offer.tag ? "btn-primary" : "btn-secondary"}`}
       >
-        {busy
-          ? "Opening checkout…"
-          : current
-            ? "Your current plan"
-            : closed
-              ? "Opening soon"
-              : plan
-                ? `Subscribe · ${planPriceLabel(offer)}`
-                : `Buy ${offer.credits} credits`}
+        {busy ? "Opening…" : current ? "Current plan" : closed ? "Opening soon" : plan ? "Subscribe" : "Buy"}
       </button>
     </li>
   );
 }
+
+function CheckIcon() {
+  return (
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" aria-hidden className="mt-0.5 shrink-0">
+      <path d="m5 12.5 4.5 4.5L19 7.5" strokeLinecap="round" strokeLinejoin="round" />
+    </svg>
+  );
+}
+
+/** The thing most buyers are after, said in one line where they pay: any purchase takes the watermark off every design. */
+function WatermarkPerk() {
+  return (
+    <p className="flex items-start gap-2 rounded-xl border border-emerald-200 bg-emerald-50 px-3 py-2 text-sm text-emerald-900">
+      <CheckIcon />
+      <span>
+        <strong className="font-semibold">Removes the picraft.ai watermark</strong> from every design you&apos;ve made, and from the
+        ones to come.
+      </span>
+    </p>
+  );
+}
+
+const PACKS_NOTE = "One-time payment. Credits never expire.";
+const PLANS_NOTE = "Renews automatically until you cancel. Each period's credits expire with it.";
 
 /** What the visitor's subscription is doing, and the way to manage it (cancel, change the card, receipts). */
 export function SubscriptionStatus({ account }: { account: Account }) {
@@ -210,7 +227,18 @@ function RestoreForm() {
  * Back button brings the page back with its buttons free, and after "Return to merchant" PurchaseReturn waits for the
  * credits. In `compact` mode (inside a form that ran out of credits) the two kinds sit behind a small switch.
  */
-export function PurchasePanel({ returnPath, source, compact = false }: { returnPath?: string; source: string; compact?: boolean }) {
+export function PurchasePanel({
+  returnPath,
+  source,
+  compact = false,
+  perk = true,
+}: {
+  returnPath?: string;
+  source: string;
+  compact?: boolean;
+  /** Say that buying removes the watermark. Left out where the page says it in its own way, and for an account that has paid. */
+  perk?: boolean;
+}) {
   const { account } = useSession();
   const catalog = usePacks();
   const [buying, setBuying] = useState<string | null>(null);
@@ -253,9 +281,10 @@ export function PurchasePanel({ returnPath, source, compact = false }: { returnP
   const plans: ClientPlan[] = open ? catalog.plans : SUBSCRIPTION_PLANS.map(toClientPlan);
   const closed = catalog.loaded && !catalog.enabled;
   const running = account?.subscription && account.subscription.status !== "canceling" ? account.subscription : null;
+  const buyer = account?.tools?.buyer === true;
 
   const renderOffers = (offers: Offer[]) => (
-    <ul className={`grid gap-4 pt-2 ${offers.length === 2 ? "sm:grid-cols-2" : "sm:grid-cols-3"}`}>
+    <ul className={`grid gap-3 pt-3 sm:gap-4 ${offers.length === 2 ? "sm:grid-cols-2" : "sm:grid-cols-3"}`}>
       {offers.map((offer) => (
         <OfferCard
           key={offer.id}
@@ -273,6 +302,8 @@ export function PurchasePanel({ returnPath, source, compact = false }: { returnP
   return (
     <div className="space-y-5">
       {account?.subscription && <SubscriptionStatus account={account} />}
+
+      {perk && !buyer && <WatermarkPerk />}
 
       {compact && (
         <div role="tablist" aria-label="How to buy credits" className="flex gap-1 rounded-full bg-ink-100 p-1 text-sm font-medium">
@@ -301,13 +332,11 @@ export function PurchasePanel({ returnPath, source, compact = false }: { returnP
       {(!compact || kind === "packs") && (
         <section aria-labelledby={compact ? undefined : "packs-heading"}>
           {!compact && (
-            <>
-              <h2 id="packs-heading" className="text-lg font-semibold text-ink-950">
-                Credit packs
-              </h2>
-              <p className="mt-0.5 text-sm text-ink-700">One-time payment. Credits never expire.</p>
-            </>
+            <h2 id="packs-heading" className="text-lg font-semibold text-ink-950">
+              Credit packs
+            </h2>
           )}
+          <p className="text-sm text-ink-700">{PACKS_NOTE}</p>
           {renderOffers(packs)}
         </section>
       )}
@@ -315,16 +344,11 @@ export function PurchasePanel({ returnPath, source, compact = false }: { returnP
       {(!compact || kind === "plans") && (
         <section aria-labelledby={compact ? undefined : "plans-heading"}>
           {!compact && (
-            <>
-              <h2 id="plans-heading" className="text-lg font-semibold text-ink-950">
-                Subscriptions
-              </h2>
-              <p className="mt-0.5 text-sm text-ink-700">
-                Renews automatically every week or month until you cancel. The credits of each period expire with it and
-                do not roll over; spending uses them first.
-              </p>
-            </>
+            <h2 id="plans-heading" className="text-lg font-semibold text-ink-950">
+              Subscriptions
+            </h2>
           )}
+          <p className="text-sm text-ink-700">{PLANS_NOTE}</p>
           {renderOffers(plans)}
         </section>
       )}
@@ -342,10 +366,17 @@ export function PurchasePanel({ returnPath, source, compact = false }: { returnP
       {error && <p className="rounded-lg bg-brand-50 px-3 py-2 text-sm text-brand-700">{error}</p>}
 
       <p className="text-xs text-ink-500">
-        Prices are in USD. A subscription renews on its own every week or month until you cancel it in{" "}
-        <strong className="font-medium text-ink-700">Manage subscription</strong> (one click, effective at the end of the
-        period you paid for); credits that come with it are valid for that period only. Credit packs are single payments
-        and never expire. Payments are handled by Waffo, our merchant of record, and refunds follow Waffo&apos;s refund policy; see{" "}
+        {compact ? (
+          <>Prices in USD. Payments are handled by Waffo, our merchant of record. </>
+        ) : (
+          <>
+            Prices in USD. Subscriptions renew until you cancel them in{" "}
+            <strong className="font-medium text-ink-700">Manage subscription</strong> (one click, effective at the end of the period
+            you paid for), and their credits last for that period only. Payments are handled by Waffo, our merchant of record;
+            refunds follow Waffo&apos;s policy.{" "}
+          </>
+        )}
+        See{" "}
         <Link href="/terms#purchases" className="underline">
           the terms
         </Link>

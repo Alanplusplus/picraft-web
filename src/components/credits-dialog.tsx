@@ -153,14 +153,8 @@ export function CreditsDialog({
           )}
 
           {/* Kept in the page while the credits are there, so it can still notice a payment that is being waited for. */}
-          <div className={enough ? "hidden" : "mt-5"}>
-            <p className="text-sm text-ink-700">
-              You have {creditsLabel(credits)} and this needs {task.cost}. What you entered is kept while you pay, so you
-              can start the moment you are back.
-            </p>
-            <div className="mt-3">
-              <PurchasePanel source={source} compact />
-            </div>
+          <div className={enough ? "hidden" : "mt-4"}>
+            <PurchasePanel source={source} compact />
           </div>
         </>
       )}

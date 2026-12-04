@@ -21,6 +21,13 @@ const INCLUDED = [
   "Automatic refund of the credits when a generation fails or the AI model declines it",
 ];
 
+/** What a purchase gets in one look. The first one is why most people buy: it takes the watermark off every design. */
+const PERKS = [
+  { title: "No watermark", text: "Any purchase removes it from every design, the old ones too." },
+  { title: "Failed? Refunded", text: "The credits come back by themselves if a generation fails." },
+  { title: "Packs never expire", text: "Subscription credits last for the period you paid for." },
+];
+
 const COSTS = [["A design from a maker", "1 credit"]];
 
 /** The tools under a finished picture. They cost no credits: the server ones have a daily allowance, the browser ones none. */
@@ -84,14 +91,31 @@ export default function PricingPage() {
   return (
     <div className="mx-auto max-w-4xl px-4 pt-12 sm:px-6">
       <h1 className="text-3xl font-bold tracking-tight text-ink-950">Pricing</h1>
-      <p className="mt-3 max-w-2xl text-sm leading-relaxed text-ink-700">
-        Everyone starts with free credits and needs no account. Designs made with free credits carry a watermark that
-        goes away, on every design, once you buy a credit pack or subscribe weekly or monthly. Prices are in US dollars,
-        and a generation that fails is refunded automatically.
+      <p className="mt-2 max-w-2xl text-base leading-relaxed text-ink-700">
+        Start with free credits, no account needed. Buy a pack or a plan when you want more, and the watermark goes.
       </p>
 
+      <ul className="mt-6 grid gap-3 sm:grid-cols-3">
+        {PERKS.map((perk, index) => (
+          <li
+            key={perk.title}
+            className={`flex items-start gap-2.5 rounded-xl border p-3 ${
+              index === 0 ? "border-emerald-200 bg-emerald-50 text-emerald-900" : "border-ink-200 bg-white text-ink-900"
+            }`}
+          >
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" aria-hidden className="mt-0.5 shrink-0">
+              <path d="m5 12.5 4.5 4.5L19 7.5" strokeLinecap="round" strokeLinejoin="round" />
+            </svg>
+            <span className="text-sm">
+              <strong className="block font-semibold">{perk.title}</strong>
+              <span className={index === 0 ? "text-emerald-800" : "text-ink-600"}>{perk.text}</span>
+            </span>
+          </li>
+        ))}
+      </ul>
+
       <div className="mt-8">
-        <PurchasePanel returnPath="/pricing" source="pricing" />
+        <PurchasePanel returnPath="/pricing" source="pricing" perk={false} />
       </div>
 
       <section className="mt-14 grid gap-8 sm:grid-cols-2">
