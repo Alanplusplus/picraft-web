@@ -10,6 +10,7 @@ import { MakerLayout } from "@/components/maker-layout";
 import { RichText } from "@/components/rich-text";
 import { SceneGenerator } from "@/components/scene-generator";
 import { SiteImage } from "@/components/site-image";
+import { TrackedLink } from "@/components/tracked-link";
 import { getGuidesForScene } from "@/lib/guides";
 import { getSamples } from "@/lib/samples";
 import { getScene, toClientScene } from "@/lib/scenes";
@@ -25,6 +26,7 @@ import {
   styleExamples,
   styleLabel,
   stylePath,
+  styleSummary,
 } from "@/lib/styles";
 
 export const dynamicParams = false;
@@ -99,7 +101,7 @@ export default async function StylePage({ params }: PageProps<"/create/[scene]/[
       <MakerLayout
         badges={<span className="rounded-full bg-brand-50 px-2.5 py-0.5 text-xs font-medium text-brand-700">{label}</span>}
         title={style.seo.h1}
-        summary={scene.summary}
+        summary={styleSummary(style)}
         form={
           <SceneGenerator
             key={style.value}
@@ -187,31 +189,6 @@ export default async function StylePage({ params }: PageProps<"/create/[scene]/[
         </ul>
       </section>
 
-      {style.promptTry && (
-        <section className="mt-16 max-w-3xl">
-          <h2 className={H2}>{label} prompt for ChatGPT and Gemini</h2>
-          <p className="mt-4 text-base leading-relaxed text-ink-700">
-            You can try this look in a chat image tool too: upload your photo, then paste the text below. It is adapted
-            from the description PiCraft sends to the image model for this look, so a chat tool may give a different
-            result. Every run is different, so try it twice, and add the shape you want at the end, such as
-            &ldquo;vertical 2:3&rdquo;.
-          </p>
-          <pre className="mt-4 select-all whitespace-pre-wrap rounded-xl border border-ink-200 bg-ink-50 p-4 font-sans text-sm leading-relaxed text-ink-800">
-            {style.promptTry.prompt}
-          </pre>
-          <ul className="mt-4 list-disc space-y-2 pl-5 text-base leading-relaxed text-ink-700">
-            {style.promptTry.notes.map((note) => (
-              <li key={note}>
-                <RichText text={note} />
-              </li>
-            ))}
-          </ul>
-          <p className="mt-4 text-base leading-relaxed text-ink-700">
-            To skip the prompt, use the form at the top of this page and download a finished JPG at the size you pick.
-          </p>
-        </section>
-      )}
-
       <section className="mt-16 max-w-3xl">
         <h2 className={H2}>What you download</h2>
         <p className="mt-4 text-base leading-relaxed text-ink-700">
@@ -228,6 +205,49 @@ export default async function StylePage({ params }: PageProps<"/create/[scene]/[
         <h2 className={H2}>Questions about the {label} {file.noun}</h2>
         <FaqList items={style.faq} />
       </section>
+
+      {/*
+        The prompt stays for people who search for it, but it sits below the FAQ, the first thing in the section sends
+        the visitor back to the form, and the prompt text is folded away. The page must not hand visitors to a chat tool.
+      */}
+      {style.promptTry && (
+        <section className="mt-16 max-w-3xl">
+          <h2 className={H2}>{label} prompt for ChatGPT and Gemini</h2>
+          <p className="mt-4 text-base leading-relaxed text-ink-700">
+            You do not need a prompt to get this {file.noun}. The form at the top of this page already holds the
+            instructions for it: fill in the details, pick a size and download a finished JPG.
+          </p>
+          <TrackedLink
+            href="#create"
+            event="cta_click"
+            eventParams={{ location: "style_prompt", target: `${scene.slug}/${style.slug}` }}
+            className="btn-primary mt-4"
+          >
+            Try {label} now
+          </TrackedLink>
+          <details className="group mt-6 border-y border-ink-200 py-4">
+            <summary className="flex cursor-pointer list-none items-center justify-between gap-4 font-medium text-ink-900">
+              Prefer a chat image tool? Show the prompt text
+              <span className="text-ink-500 transition group-open:rotate-45">+</span>
+            </summary>
+            <p className="mt-4 text-base leading-relaxed text-ink-700">
+              Upload your photo to the chat tool, then paste the text below. It is adapted from the description PiCraft
+              sends to the image model for this {file.noun}, so a chat tool may give a different result. Every run is
+              different, so try it twice, and add the shape you want at the end, such as &ldquo;vertical 2:3&rdquo;.
+            </p>
+            <pre className="mt-4 select-all whitespace-pre-wrap rounded-xl border border-ink-200 bg-ink-50 p-4 font-sans text-sm leading-relaxed text-ink-800">
+              {style.promptTry.prompt}
+            </pre>
+            <ul className="mt-4 list-disc space-y-2 pl-5 text-base leading-relaxed text-ink-700">
+              {style.promptTry.notes.map((note) => (
+                <li key={note}>
+                  <RichText text={note} />
+                </li>
+              ))}
+            </ul>
+          </details>
+        </section>
+      )}
 
       <p className="mt-10 text-sm text-ink-500">
         Last updated: <time dateTime={file.updated}>{formatDate(file.updated)}</time>

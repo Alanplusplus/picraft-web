@@ -25,6 +25,11 @@ export interface StyleEntry {
   /** URL segment, for example "art-deco". */
   slug: string;
   seo: { title: string; description: string; h1: string };
+  /**
+   * Optional. The one line under the page title. When it is left out, the first sentence of `seo.description`
+   * is used (see `styleSummary`), so a look page never shows the maker's own line.
+   */
+  summary?: string;
   /** Two short paragraphs that say what the style looks like and who it suits. */
   intro: string[];
   bestFor: ContentItem[];
@@ -92,6 +97,17 @@ export function stylePath(sceneSlug: string, style: StyleEntry): string {
 export function styleLabel(scene: Scene, file: StyleFile, style: StyleEntry): string {
   const field = scene.fields.find((f) => f.key === file.field);
   return field?.options?.find((option) => option.value === style.value)?.label ?? style.slug;
+}
+
+/**
+ * The line under the title of a style page. It must describe this look, not the whole maker: the maker's
+ * `summary` is the same for every look ("Turn one photo into an 80s snapshot, a claymation scene and ...").
+ * Falls back to the first sentence of the meta description, which already says what this look makes.
+ */
+export function styleSummary(style: StyleEntry): string {
+  if (style.summary) return style.summary;
+  const description = style.seo.description.trim();
+  return description.match(/^.+?[.!?](?=\s|$)/)?.[0] ?? description;
 }
 
 export function styleExamples(sceneSlug: string, style: StyleEntry): Example[] {
