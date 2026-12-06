@@ -3,7 +3,7 @@ import type { MetadataRoute } from "next";
 import hub from "@/data/hubs/ai-photoshoot.json";
 import { getCategoryPage } from "@/lib/categories";
 import { cdn } from "@/lib/cdn";
-import { getGuides, guidePath, isGuideIndexable } from "@/lib/guides";
+import { getGuides, guideImages, guidePath, isGuideIndexable } from "@/lib/guides";
 import { getContent, getExamples, getScenes, isIndexable } from "@/lib/scenes";
 import { absoluteUrl, CATEGORIES, categoryPath, LEGAL_UPDATED_ISO } from "@/lib/site";
 import { getStylePages, isStyleIndexable, styleExamples, stylePath } from "@/lib/styles";
@@ -76,6 +76,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       lastModified: post.updated,
       changeFrequency: "monthly" as const,
       priority: 0.6,
+      images: guideImages(post).map((image) => cdn(image.src)),
     })),
     { url: absoluteUrl("/tools"), lastModified: newest(tools.map((tool) => tool.updated)), changeFrequency: "monthly", priority: 0.6 },
     ...tools.map((tool) => ({

@@ -3,7 +3,7 @@ import Link from "next/link";
 import { Fragment } from "react";
 
 import { getScene } from "@/lib/scenes";
-import { getRelatedGuides, GUIDE_BASE, sectionId, type Guide } from "@/lib/guides";
+import { getRelatedGuides, GUIDE_BASE, sectionId, type Guide, type GuideImage } from "@/lib/guides";
 import type { Crumb } from "@/lib/schema";
 import { formatDate, SITE_NAME } from "@/lib/site";
 
@@ -13,9 +13,58 @@ import { GuideTools } from "./free-tools";
 import { GuideCard } from "./guide-card";
 import { RichText } from "./rich-text";
 import { SceneCard } from "./scene-card";
+import { SiteImage } from "./site-image";
 import { TrackedLink } from "./tracked-link";
 
 const H2 = "text-2xl font-bold tracking-tight text-ink-950 sm:text-3xl";
+
+function Figure({ image, sizes, eager = false }: { image: GuideImage; sizes: string; eager?: boolean }) {
+  return (
+    <figure>
+      <SiteImage
+        src={image.src}
+        alt={image.alt}
+        width={image.width}
+        height={image.height}
+        sizes={sizes}
+        {...(eager ? { loading: "eager" as const, fetchPriority: "high" as const } : {})}
+        className="w-full rounded-xl border border-ink-200"
+      />
+      {image.caption && <figcaption className="mt-2 text-sm leading-snug text-ink-500">{image.caption}</figcaption>}
+    </figure>
+  );
+}
+
+/**
+ * The pictures of one section. A single landscape picture runs the full column; a single portrait one stays narrow
+ * (a 9:16 picture at full width would be taller than the screen); two or more sit side by side.
+ */
+function Figures({ images }: { images: GuideImage[] }) {
+  if (images.length === 1) {
+    const [image] = images;
+    return image.width >= image.height ? (
+      <Figure image={image} sizes="(min-width: 768px) 768px, 100vw" />
+    ) : (
+      <div className="max-w-xs">
+        <Figure image={image} sizes="(min-width: 640px) 320px, 80vw" />
+      </div>
+    );
+  }
+  const columns = images.length === 2 ? "grid-cols-2" : images.length === 3 ? "grid-cols-2 sm:grid-cols-3" : "grid-cols-2 sm:grid-cols-4";
+  const sizes =
+    images.length === 2
+      ? "(min-width: 768px) 372px, 50vw"
+      : images.length === 3
+        ? "(min-width: 768px) 248px, 50vw"
+        : "(min-width: 768px) 186px, 50vw";
+  return (
+    <div className={`grid items-start gap-3 ${columns}`}>
+      {images.map((image) => (
+        <Figure key={image.src} image={image} sizes={sizes} />
+      ))}
+    </div>
+  );
+}
 
 function MakerCta({ sceneSlug, lead, position }: { sceneSlug: string; lead: string; position: "guide_top" | "guide_bottom" }) {
   const scene = getScene(sceneSlug);
@@ -64,6 +113,12 @@ export function GuideArticle({ guide, crumbs }: { guide: Guide; crumbs: Crumb[] 
         </p>
       </header>
 
+      {guide.hero && (
+        <div className="mt-6">
+          <Figure image={guide.hero} sizes="(min-width: 768px) 768px, 100vw" eager />
+        </div>
+      )}
+
       <div className="mt-6 rounded-2xl border-l-4 border-brand-500 bg-ink-50 p-5">
         <p className="text-xs font-semibold uppercase tracking-wide text-ink-500">
           {guide.kind === "size" ? "Short answer" : "In short"}
@@ -106,6 +161,17 @@ export function GuideArticle({ guide, crumbs }: { guide: Guide; crumbs: Crumb[] 
                 <p key={paragraph}>
                   <RichText text={paragraph} />
                 </p>
+              ))}
+
+              {section.images && section.images.length > 0 && <Figures images={section.images} />}
+
+              {section.prompts?.map((prompt) => (
+                <pre
+                  key={prompt}
+                  className="select-all whitespace-pre-wrap rounded-xl border border-ink-200 bg-ink-50 p-4 font-sans text-sm leading-relaxed text-ink-800"
+                >
+                  {prompt}
+                </pre>
               ))}
 
               {section.items &&

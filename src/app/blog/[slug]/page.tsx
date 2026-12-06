@@ -3,7 +3,8 @@ import { notFound } from "next/navigation";
 
 import { GuideArticle } from "@/components/guide-article";
 import { JsonLd } from "@/components/json-ld";
-import { getGuide, getGuides, guidePath, isGuideIndexable, logGuideIndexability } from "@/lib/guides";
+import { cdn } from "@/lib/cdn";
+import { getGuide, getGuides, guideImages, guidePath, isGuideIndexable, logGuideIndexability } from "@/lib/guides";
 import { articleLd, breadcrumbLd, faqLd, type Crumb } from "@/lib/schema";
 import { pageMetadata } from "@/lib/seo";
 
@@ -47,7 +48,10 @@ export default async function BlogPostPage({ params }: PageProps<"/blog/[slug]">
             path: guidePath(guide),
             published: guide.published,
             updated: guide.updated,
-            image: `/images/scenes/${guide.scene}.webp`,
+            // The post's own pictures first (they are on the CDN), the maker's cover when it has none.
+            image: guideImages(guide).length > 0
+              ? guideImages(guide).slice(0, 6).map((image) => cdn(image.src))
+              : `/images/scenes/${guide.scene}.webp`,
           }),
           ...(guide.faq && guide.faq.length > 0 ? [faqLd(guide.faq)] : []),
         ]}

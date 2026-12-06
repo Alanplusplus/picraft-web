@@ -9,7 +9,8 @@
   "scene": "photo-trend-maker",
   "relatedGuides": [
     "blog:ai-photo-trends-right-now",
-    "blog:best-source-photos-for-ai-photo-trends"
+    "blog:best-source-photos-for-ai-photo-trends",
+    "blog:christmas-photo-prompts-for-chatgpt-and-gemini"
   ],
   "sections": [
     {
@@ -59,7 +60,7 @@
       ],
       "ordered": true,
       "after": [
-        "New visitors get free credits and do not need an account. One credit makes one picture, whichever look and size you choose, and a failed run returns the credit. The same photo can go through other looks in the [Photo Trend Maker](/create/photo-trend-maker), such as the [70s Slide Portrait](/create/photo-trend-maker/70s-slide) for a warmer, softer slide look or the [Y2K Digital Camera](/create/photo-trend-maker/y2k-digicam) look for harsh early-2000s flash."
+        "New visitors get free credits and do not need an account. One credit makes one picture, whichever look and size you choose, and a failed run returns the credit. The same photo can go through other looks in the [Photo Trend Maker](/create/photo-trend-maker), such as the [70s Slide Portrait](/create/photo-trend-maker/70s-slide) for a warmer, softer slide look or the [Y2K Digital Camera](/create/photo-trend-maker/y2k-digicam) look for harsh early-2000s flash. For a holiday version of the same flash-and-grain idea, see the [Christmas photo prompts](/blog/christmas-photo-prompts-for-chatgpt-and-gemini)."
       ]
     },
     {

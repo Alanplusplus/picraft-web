@@ -20,10 +20,32 @@ export interface GuideTable {
   rows: string[][];
 }
 
+/**
+ * A picture inside a post. `src` is the logical path of a file in the CDN folder (`/examples/<file>.webp`, see
+ * lib/cdn.ts), so a post's pictures are uploaded with `backend/scripts/upload_examples.py` like the example pictures.
+ * Pictures of people are always AI-generated and fictional; say so in the caption when it is not obvious.
+ */
+export interface GuideImage {
+  src: string;
+  /** What the picture shows, 15 to 125 characters. Plain text. */
+  alt: string;
+  width: number;
+  height: number;
+  /** Shown under the picture. Plain text. */
+  caption?: string;
+}
+
 export interface GuideSection {
   heading: string;
   /** Plain paragraphs. Use `[label](/path)` for links. */
   paragraphs?: string[];
+  /**
+   * Pictures shown after the paragraphs. One landscape picture is full width, one portrait picture is narrow, and
+   * two or more sit side by side (two columns on a phone, up to the number of pictures on a wider screen).
+   */
+  images?: GuideImage[];
+  /** Text blocks to copy, such as a prompt. Shown in a box that selects all of it with one click. */
+  prompts?: string[];
   items?: string[];
   /** Render `items` as a numbered list instead of bullets. */
   ordered?: boolean;
@@ -44,6 +66,8 @@ export interface Guide {
   summary: string;
   /** Short label of a post's topic, shown on the blog index. */
   topic?: string;
+  /** Picture under the heading, also the main image in the article's structured data. Landscape works best. */
+  hero?: GuideImage;
   published: string;
   updated: string;
   /** The maker this page leads to. */
@@ -124,7 +148,13 @@ export function getRelatedGuides(guide: Guide): Guide[] {
 export function guideText(guide: Guide): string {
   const parts: string[] = [guide.summary];
   for (const section of guide.sections) {
-    parts.push(section.heading, ...(section.paragraphs ?? []), ...(section.items ?? []), ...(section.after ?? []));
+    parts.push(
+      section.heading,
+      ...(section.paragraphs ?? []),
+      ...(section.prompts ?? []),
+      ...(section.items ?? []),
+      ...(section.after ?? []),
+    );
     if (section.table) parts.push(...section.table.columns, ...section.table.rows.flat());
   }
   for (const item of guide.faq ?? []) parts.push(item.q, item.a);
@@ -135,8 +165,28 @@ export function guideWordCount(guide: Guide): number {
   return guideText(guide).split(/\s+/).filter(Boolean).length;
 }
 
-export function guideIssues(guide: Guide): string[] {
+/** Every picture of a post, the hero first. */
+export function guideImages(guide: Guide): GuideImage[] {
+  return [...(guide.hero ? [guide.hero] : []), ...guide.sections.flatMap((section) => section.images ?? [])];
+}
+
+const MIN_ALT = 15;
+const MAX_ALT = 125;
+
+function imageIssues(guide: Guide): string[] {
   const issues: string[] = [];
+  for (const image of guideImages(guide)) {
+    if (!image.src.startsWith("/examples/")) issues.push(`picture "${image.src}" must be in the CDN folder /examples/`);
+    if (image.alt.length < MIN_ALT || image.alt.length > MAX_ALT) {
+      issues.push(`picture "${image.src}" needs alt text of ${MIN_ALT} to ${MAX_ALT} characters (has ${image.alt.length})`);
+    }
+    if (!(image.width > 0 && image.height > 0)) issues.push(`picture "${image.src}" needs its width and height`);
+  }
+  return issues;
+}
+
+export function guideIssues(guide: Guide): string[] {
+  const issues: string[] = [...imageIssues(guide)];
   if (!getScene(guide.scene)) issues.push(`unknown maker "${guide.scene}"`);
   if (guide.sections.length < MIN_GUIDE_SECTIONS) issues.push(`needs ${MIN_GUIDE_SECTIONS} sections (has ${guide.sections.length})`);
   const words = guideWordCount(guide);

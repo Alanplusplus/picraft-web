@@ -7,7 +7,12 @@
   "published": "2026-11-12",
   "updated": "2026-11-25",
   "scene": "photo-trend-maker",
-  "relatedGuides": ["blog:how-to-do-the-ai-80s-photo-trend", "blog:best-source-photos-for-ai-photo-trends"],
+  "relatedGuides": [
+    "blog:ai-christmas-photo-trend",
+    "blog:how-to-do-the-ai-80s-photo-trend",
+    "blog:best-source-photos-for-ai-photo-trends",
+    "blog:new-year-photo-ideas"
+  ],
   "sections": [
     {
       "heading": "New in roundups this week (November 20 to 25, 2026)",
@@ -20,7 +25,7 @@
         "rows": [
           ["GTA 6 loading-screen portrait", "A selfie redone as painted open-world game art: a neon sunset, a palm-lined street, a sports car. Tied to the game's November 19 launch", "India Today, Nov 24, 2026; Nano Potato, updated Nov 24, 2026; Moneycontrol, Nov 23, 2026; Storyboard18, Nov 22, 2026", "[Neon City Game Poster](/create/photo-trend-maker/neon-city-game-poster), a generic painted city poster that uses no game artwork, characters or logos"],
           ["Night flash with a luxury car", "A candid 35mm-style portrait with harsh flash, a soft glow and muted color, shot next to a black SUV", "YeTechnical, Nov 24, 2026", "[Night Out Flash](/create/photo-trend-maker/night-flash), which has the flash look without the car"],
-          ["Christmas looks", "Photo booth strips, 90s Christmas morning, holiday party flash and ugly sweater shots", "Nano Potato, updated Nov 24, 2026, which expects them to peak between Dec 15 and 22 based on last year's searches", "[Photo Booth Strip](/create/photo-trend-maker/photo-booth), [Vintage Christmas Snapshot](/create/photo-trend-maker/vintage-christmas), [New Year's Eve Party Flash](/create/photo-trend-maker/new-years-eve-party), [Ugly Christmas Sweater](/create/photo-trend-maker/ugly-christmas-sweater) and [Christmas Card Portrait](/create/photo-trend-maker/christmas-card)"],
+          ["Christmas looks", "Photo booth strips, 90s Christmas morning, holiday party flash and ugly sweater shots. See [the AI Christmas photo trend](/blog/ai-christmas-photo-trend) for this December's looks in detail", "Nano Potato, updated Nov 24, 2026, which expects them to peak between Dec 15 and 22 based on last year's searches", "[Photo Booth Strip](/create/photo-trend-maker/photo-booth), [Vintage Christmas Snapshot](/create/photo-trend-maker/vintage-christmas), [New Year's Eve Party Flash](/create/photo-trend-maker/new-years-eve-party), [Ugly Christmas Sweater](/create/photo-trend-maker/ugly-christmas-sweater) and [Christmas Card Portrait](/create/photo-trend-maker/christmas-card)"],
           ["Chibi character", "You, a couple or a pet as a big-headed cartoon with a tiny body and glossy eyes", "Dappi Stickers, Nov 22, 2026; ImgCruncher, updated Nov 25, 2026; Kenerate AI, updated Nov 25, 2026. First wave: Moneycontrol, May 12, 2026", "[Chibi Character](/create/photo-trend-maker/chibi-character)"],
           ["Black-and-white sweater portrait", "A black-and-white portrait where only an oversized knit sweater has color, with the sleeves pulled over the mouth", "ClipVersus, updated Nov 20, 2026, which says template sites trace the earliest post with the full prompt to Nov 9, 2026 on TikTok", "[Color-Pop Sweater Portrait](/create/photo-trend-maker/color-pop-sweater)"],
           ["Snow three-frame picture", "One tall image of three stacked frames of you in falling snow: an eye close-up, an umbrella shot and a portrait", "Nano Potato, updated Nov 24, 2026; PNZ Medya, Nov 4, 2026", "[Snow Triptych](/create/photo-trend-maker/snow-triptych). For a three-frame picture without the snow, see [Cinematic Film Stills](/create/photo-trend-maker/cinematic-film-stills)"],

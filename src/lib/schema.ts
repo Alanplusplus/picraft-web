@@ -39,8 +39,10 @@ export function articleLd(article: {
   path: string;
   published: string;
   updated: string;
-  image?: string;
+  /** One address or several (the main picture first). A path on the site or a full https address, such as a CDN picture. */
+  image?: string | string[];
 }): JsonObject {
+  const images = [article.image ?? []].flat().map((src) => (/^https?:\/\//.test(src) ? src : absoluteUrl(src)));
   return {
     "@context": "https://schema.org",
     "@type": "Article",
@@ -49,7 +51,7 @@ export function articleLd(article: {
     mainEntityOfPage: absoluteUrl(article.path),
     datePublished: article.published,
     dateModified: article.updated,
-    image: article.image ? absoluteUrl(article.image) : undefined,
+    image: images.length > 0 ? images : undefined,
     author: { "@type": "Organization", name: SITE_NAME, url: absoluteUrl("/") },
     publisher: {
       "@type": "Organization",

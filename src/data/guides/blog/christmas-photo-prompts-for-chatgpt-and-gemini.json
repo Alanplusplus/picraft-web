@@ -1,0 +1,303 @@
+{
+  "title": "Christmas Photo Prompts for ChatGPT and Gemini (Copy-Paste)",
+  "h1": "Christmas Photo Prompts for ChatGPT and Gemini: 7 You Can Copy",
+  "description": "Seven copy-and-paste Christmas photo prompts for ChatGPT and Gemini: card portrait, vintage snapshot, ugly sweater, candy cane, Santa, snow globe and pet card.",
+  "summary": "A good Christmas photo prompt does four things: it tells the tool to keep your face, names the scene and the props, describes the light and ends with the shape of the picture. Below are seven that you can paste into ChatGPT or Gemini with one photo, taken from the descriptions PiCraft sends to its own image model, with the fixes for the usual problems and a one-click version of each.",
+  "topic": "Photo trends",
+  "published": "2026-12-06",
+  "updated": "2026-12-06",
+  "scene": "photo-trend-maker",
+  "relatedGuides": [
+    "blog:ai-christmas-photo-trend",
+    "blog:christmas-profile-picture-ideas",
+    "blog:dog-and-cat-christmas-photo-ideas",
+    "blog:best-source-photos-for-ai-photo-trends",
+    "blog:how-to-do-the-ai-80s-photo-trend"
+  ],
+  "hero": {
+    "src": "/examples/blog-christmas-photo-prompts-chatgpt-gemini-1_1796567021000.webp",
+    "alt": "Instant prints of a tree, a golden retriever in a Santa hat, stockings and a cocoa mug on a wooden table with fairy lights",
+    "width": 1200,
+    "height": 800,
+    "caption": "AI-generated illustration for this guide."
+  },
+  "sections": [
+    {
+      "heading": "How to use these prompts",
+      "paragraphs": [
+        "Both tools take a photo and a written request. OpenAI says you can upload an existing image in ChatGPT and describe the changes you want, and that you can pick an aspect ratio from the menu or describe the shape in your prompt. Google says Gemini Apps can edit an uploaded image, and that you must be 18 or over to generate and edit images there."
+      ],
+      "items": [
+        "Pick one clear photo of yourself, a couple or a pet. A sharp, front-facing photo in daylight keeps the likeness best.",
+        "Open ChatGPT or Gemini, add the photo and paste one of the prompts below.",
+        "Add the shape at the end, such as “vertical 2:3”.",
+        "Make two or three versions. Faces drift between runs, so keep the one that still looks like you.",
+        "Change one thing at a time with a short follow-up, such as “keep everything the same, only make the sweater red”."
+      ],
+      "ordered": true,
+      "after": [
+        "In Gemini, Google says the Nano Banana 2 model accepts several reference images, while Nano Banana Lite, used when the model is set to Flash-Lite, is not designed for multiple image references or multiple edits. If a prompt comes out thin in Gemini, check which model you are on."
+      ]
+    },
+    {
+      "heading": "What makes a Christmas prompt work",
+      "paragraphs": [
+        "Every prompt below is built from the same four parts. Once you see them you can write your own for any holiday."
+      ],
+      "items": [
+        "The reference line comes first: use my photo as the reference and keep my face, hair and expression. PiCraft’s own looks open with it, because the face is the first thing to drift.",
+        "The scene and the props are named one by one: a decorated tree, string lights, wrapped gifts, a fireplace. A vague “Christmas theme” gives a flatter set than a list.",
+        "The light and the camera are described: warm window and firelight, or a bright on-camera flash. They decide whether the picture looks like a card or a party snapshot.",
+        "The limits come last: “no text”, “only one snow globe”, “no other people”. Image tools invent extras, and a short exclusion stops most of them."
+      ]
+    },
+    {
+      "heading": "Prompt 1: the Christmas card portrait",
+      "paragraphs": [
+        "A cozy living room, a knit sweater, a lit tree and a fireplace, with calm empty space near the top for a greeting. It suits a couple, one person or a pet. The picture below was made with PiCraft’s [Christmas Card Portrait](/create/photo-trend-maker/christmas-card) look."
+      ],
+      "images": [
+        {
+          "src": "/examples/photo-trend-maker_christmas_card_1_1792077141174.webp",
+          "alt": "Christmas card portrait of a smiling couple in knit sweaters on a sofa beside a decorated tree and a lit fireplace",
+          "width": 1000,
+          "height": 1510,
+          "caption": "Made with the Christmas Card Portrait look from a sample photo of a couple."
+        }
+      ],
+      "prompts": [
+        "Use the photo I upload as the reference and keep me, or my pet, recognizable: same face, hair or fur color and a natural, genuine expression.\nMake a classic Christmas card portrait shot in a cozy living room. Dress me in a chunky knit sweater or soft winter clothes in festive reds, creams and forest greens, in front of a decorated Christmas tree with warm string lights softly out of focus, a few wrapped gifts, pine garland and a glowing fireplace. Warm, flattering window and firelight, shallow depth of field and a clean, balanced composition with some calm empty space near the top, as if left for a greeting. If the photo shows a pet, give it a small ribbon or a tiny knitted scarf. No text or lettering."
+      ],
+      "after": [
+        "Write the greeting afterwards in a card or messaging app. AI tools misspell words drawn into a picture, so the prompt asks for no text. Add the shape at the end of the message: “vertical 2:3” for a Pinterest pin or a printed card, “3:4” or “square” for a feed post, “vertical 9:16” for a Story."
+      ]
+    },
+    {
+      "heading": "Prompt 2: the vintage Christmas morning snapshot",
+      "paragraphs": [
+        "The look that people call 90s Christmas morning, set a little earlier here: thick tinsel, large colored bulbs, wood paneling and a flash on a point-and-shoot camera. Name the tinsel and the bulbs, because they place the picture in time better than the word “vintage” does. The [Vintage Christmas Snapshot](/create/photo-trend-maker/vintage-christmas) look is this prompt in one click."
+      ],
+      "images": [
+        {
+          "src": "/examples/photo-trend-maker_vintage_christmas_1_1792077818845.webp",
+          "alt": "Vintage Christmas snapshot of a silver-haired woman in round glasses holding a holly mug beside a tinsel-covered tree",
+          "width": 1000,
+          "height": 1510,
+          "caption": "Made with the Vintage Christmas look from a sample photo of a woman in round glasses."
+        }
+      ],
+      "prompts": [
+        "Use the photo I upload as the reference and keep me, or my pet, recognizable: same face, hair or fur color and expression.\nMake a family snapshot from Christmas morning in the late 1970s or early 1980s, shot on consumer film with direct on-camera flash. Restyle my hair, clothes and the room with period details: a wool sweater or a flannel robe, a real tree with thick tinsel and large colored bulbs, wood-paneled walls, wrapping paper strewn across a shag carpet and a few opened gifts. Warm, slightly faded color with a red-orange cast, visible film grain, soft focus toward the edges and flash glare on skin and glass ornaments. Casual, candid framing. No date stamp, no text and no brand names."
+      ],
+      "after": [
+        "For an 80s version with a date stamp, use the prompt in [How to Do the AI 80s Photo Trend](/blog/how-to-do-the-ai-80s-photo-trend). Add the shape at the end of the message: “vertical 2:3” for a Pinterest pin or a printed card, “3:4” or “square” for a feed post, “vertical 9:16” for a Story."
+      ]
+    },
+    {
+      "heading": "Prompt 3: the ugly Christmas sweater party photo",
+      "paragraphs": [
+        "A funny picture to send before a party or to post on the day. List the clutter: reindeer, snowmen, pom-poms, tinsel. A plain request for an ugly sweater usually gives a tasteful knit, and the flash is what makes it feel like a party snapshot. Keep your shoulders in the frame so the sweater has a chest to sit on."
+      ],
+      "images": [
+        {
+          "src": "/examples/photo-trend-maker_ugly_sweater_1_1796300000003.webp",
+          "alt": "A smiling couple in matching ugly Christmas sweaters with reindeer and snowmen in front of a glowing tree",
+          "width": 1000,
+          "height": 1777,
+          "caption": "Made with the Ugly Christmas Sweater look from a sample photo of a couple."
+        }
+      ],
+      "prompts": [
+        "Use the photo I upload as the reference and keep my face, hair and skin tone the same.\nMake a funny ugly Christmas sweater party photo. Dress me in an over-the-top chunky knit sweater crowded with reindeer, snowmen, pom-poms, tinsel trim and tiny glowing bulbs, in clashing reds, greens, white and gold, with a matching knit hat. Shoot it with a bright on-camera flash at a festive party, with a garland and a lit tree behind me, and give me a proud, playful expression. The sweater has no words and no logos. If the photo shows a pet, give it a small knit sweater with a pom-pom."
+      ],
+      "after": [
+        "The one-click version is the [Ugly Christmas Sweater](/create/photo-trend-maker/ugly-christmas-sweater) look. Add the shape at the end of the message: “vertical 2:3” for a Pinterest pin or a printed card, “3:4” or “square” for a feed post, “vertical 9:16” for a Story."
+      ]
+    },
+    {
+      "heading": "Prompt 4: the candy cane studio shoot",
+      "paragraphs": [
+        "The glossy pink candy-land set that went around in December 2025: a sparkling white outfit, a giant lollipop, candy canes and frosted trees. Say “keep my face exactly the same” first, because bright candy colors pull attention and the face is the part that drifts. Zoom in on the hand that holds the lollipop before you post."
+      ],
+      "images": [
+        {
+          "src": "/examples/photo-trend-maker_candy_cane_studio_0_1796300000004.webp",
+          "alt": "A smiling woman in a sparkling white sequin jumpsuit holding a pink lollipop among giant candy canes on a pink set",
+          "width": 1000,
+          "height": 1777,
+          "caption": "Made with the Candy Cane Studio look from a sample portrait of a woman."
+        }
+      ],
+      "prompts": [
+        "Use the photo I upload as the reference and keep my face, skin tone and hairstyle exactly the same.\nMake a playful candy-land holiday photoshoot. I wear a modest sparkling white sequined outfit with sleeves, sitting relaxed on a low white platform and holding one giant pink-and-white peppermint lollipop. Around me are big striped candy canes, small frosted trees with pink and red ornaments, oversized glossy baubles and soft fake snow on a pale pink backdrop. Bright, even studio light, glossy candy colors and a cheerful expression. If the photo shows a pet, give it a small sparkly bow. No text, no logos."
+      ],
+      "after": [
+        "The one-click version is [Candy Cane Studio](/create/photo-trend-maker/candy-cane-studio). Add the shape at the end of the message: “vertical 2:3” for a Pinterest pin or a printed card, “3:4” or “square” for a feed post, “vertical 9:16” for a Story."
+      ]
+    },
+    {
+      "heading": "Prompt 5: a photo with Santa",
+      "paragraphs": [
+        "A friendly Santa sits next to you in a living room with a lit tree. Say that Santa is the only person to add, or the picture can fill up with elves and extra guests, and describe him in a few words so he looks classic. He is a generic costume character, not a real person."
+      ],
+      "images": [
+        {
+          "src": "/examples/photo-trend-maker_santa_visit_1_1796300000002.webp",
+          "alt": "A golden retriever in a Santa hat and knit scarf sitting beside Santa Claus with a Christmas tree and gifts behind",
+          "width": 1000,
+          "height": 1777,
+          "caption": "Made with the Photo with Santa look from a sample photo of a golden retriever."
+        }
+      ],
+      "prompts": [
+        "Use the photo I upload as the reference and keep me, or my pet, recognizable: same face, hair or fur color and expression.\nMake a warm holiday photo of me sitting next to a friendly, old-fashioned Santa Claus with a full white beard and a red suit trimmed in white fur, in a cozy living room with a decorated tree, warm string lights, wrapped gifts and a stocking on the mantel. I wear cozy winter clothes or a small Santa hat. If the photo shows a pet, Santa rests a hand on it and it wears a tiny red scarf. Add only Santa: no other person or pet, and no text."
+      ],
+      "after": [
+        "The one-click version is [Photo with Santa](/create/photo-trend-maker/photo-with-santa). Add the shape at the end of the message: “vertical 2:3” for a Pinterest pin or a printed card, “3:4” or “square” for a feed post, “vertical 9:16” for a Story."
+      ]
+    },
+    {
+      "heading": "Prompt 6: a snow globe of you or your pet",
+      "paragraphs": [
+        "The subject becomes a small figure inside a round glass globe, in a tiny snowy village, photographed like a real object. Say “only one snow globe”, or a chat tool may fill the mantel with a row of them, and ask for reflections and refraction in the glass. Expect the spirit of the face rather than every detail."
+      ],
+      "images": [
+        {
+          "src": "/examples/photo-trend-maker_snow_globe_0_1792077818845.webp",
+          "alt": "Snow globe photo of a golden retriever in a red scarf inside a glass globe with a snowy cottage and pine trees",
+          "width": 1000,
+          "height": 1782,
+          "caption": "Made with the Snow Globe look from a sample photo of a golden retriever."
+        }
+      ],
+      "prompts": [
+        "Use the photo I upload as the reference. Keep the subject's identity, colors and expression recognizable in miniature.\nMake a photographed physical snow globe holding a tiny sculpted figure of the subject. Show a single round glass snow globe on a wooden mantel, with the subject rebuilt as a small, simplified miniature inside it: a cozy winter outfit for a person, or a little scarf for a pet, standing in a tiny snowy village with pine trees and a small cottage on a sculpted base. Soft white flakes drift inside the glass, with realistic reflections and refraction, small curved highlights and a faint dust of glitter. Behind it, warm out-of-focus Christmas lights and a garland. It must look like a real photographed object, not a digital filter. Show only one snow globe and no text."
+      ],
+      "after": [
+        "The one-click version is [Snow Globe](/create/photo-trend-maker/snow-globe). Add the shape at the end of the message: “vertical 2:3” for a Pinterest pin or a printed card, “3:4” or “square” for a feed post, “vertical 9:16” for a Story."
+      ]
+    },
+    {
+      "heading": "Prompt 7: the pet Christmas card",
+      "paragraphs": [
+        "Your dog or cat is the star: a Santa hat, antlers or a knitted scarf, a softly lit tree and a slim cream card border. A photo taken at the pet’s eye level, with the eyes and face clear, keeps the expression best. For a cat, swap the hat for a scarf and a small bow. For taking the photo itself, the [dog and cat Christmas photo ideas](/blog/dog-and-cat-christmas-photo-ideas) have eight setups."
+      ],
+      "images": [
+        {
+          "src": "/examples/photo-trend-maker_pet_christmas_card_0_1796300000001.webp",
+          "alt": "A golden retriever in a Santa hat and reindeer scarf in front of a Christmas tree, framed with a slim cream card border",
+          "width": 1000,
+          "height": 1777,
+          "caption": "Made with the Pet Christmas Card look from a sample photo of a golden retriever."
+        }
+      ],
+      "prompts": [
+        "Use the photo I upload as the reference. Keep my pet's breed, coat color, markings and expression exactly the same.\nMake a Christmas card portrait with my pet as the star, framed like a printed holiday photo card with a slim cream border and a wider margin at the bottom. The pet sits at eye level wearing a small red Santa hat, reindeer antlers or a knitted red-and-white scarf, in front of a decorated tree with softly blurred warm lights, a few wrapped gifts and a pine garland. Soft, warm light, shallow depth of field and sharp eyes. No text."
+      ],
+      "after": [
+        "The one-click version is the [Pet Christmas Card](/create/photo-trend-maker/pet-christmas-card) look. Add the shape at the end of the message: “vertical 2:3” for a Pinterest pin or a printed card, “3:4” or “square” for a feed post, “vertical 9:16” for a Story."
+      ]
+    },
+    {
+      "heading": "Fixing what goes wrong",
+      "table": {
+        "caption": "Common problems with Christmas photo prompts and what to try",
+        "columns": [
+          "Problem",
+          "Likely reason",
+          "What to try"
+        ],
+        "rows": [
+          [
+            "The face looks different",
+            "A small, dark, angled or group photo gives the tool little to hold on to",
+            "Use a closer, sharper, front-facing photo and keep the reference line first"
+          ],
+          [
+            "There is garbled text in the picture",
+            "Image tools draw lettering and often get it wrong",
+            "Add “no text” and write your greeting afterwards in a card app"
+          ],
+          [
+            "Extra people or animals appear",
+            "A festive scene invites a crowd",
+            "Say “only me” or “no other people” in the prompt"
+          ],
+          [
+            "Hands or props look wrong",
+            "Fingers and held objects are where AI pictures slip",
+            "Zoom in, drop the held prop from the prompt or make another version"
+          ],
+          [
+            "It looks too clean",
+            "The prompt did not name the flash, grain or fade",
+            "Ask for direct on-camera flash, visible grain and warm, slightly faded color"
+          ],
+          [
+            "The shape is wrong",
+            "No shape was given, so the tool chose one",
+            "Add “vertical 2:3”, “3:4”, “square” or “vertical 9:16” at the end"
+          ]
+        ]
+      },
+      "after": [
+        "Pinterest recommends a 2:3 aspect ratio, or 1000 × 1500 pixels, for image Pins and says taller images might get cut off in feeds, so 2:3 is the safest shape for a card or a pin."
+      ]
+    },
+    {
+      "heading": "What the file carries, and one-click versions",
+      "paragraphs": [
+        "OpenAI says images generated with ChatGPT include Content Credentials and a SynthID watermark. Google says Gemini Apps add a SynthID watermark and Content Credentials to what it makes, and that its Media Watermark setting controls only the visible mark. Credentials can be lost to a screenshot or a file conversion, so do not rely on them, and say the picture is AI-made when it matters.",
+        "If you would rather not write prompts, every look above has a page with the prompt built in. Open the [Photo Trend Maker](/create/photo-trend-maker), choose a Christmas look, upload one photo, pick a size and download the JPG. New visitors get free credits and do not need an account, and one credit makes one picture. For the bigger picture of what people are posting, read [the AI Christmas photo trend](/blog/ai-christmas-photo-trend). Do not upload photos of children."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Do these prompts work in both ChatGPT and Gemini?",
+      "a": "They are written as plain descriptions, so both tools can follow them. We have not measured how each behaves, and every run is different, so expect to make more than one version and to adjust a line or two."
+    },
+    {
+      "q": "Why does my face change in the picture?",
+      "a": "Most often the photo gives the tool too little to work with: it is small, dark, angled or has several people. Start from a close, sharp, front-facing photo and keep the line about keeping your face unchanged at the start of the prompt."
+    },
+    {
+      "q": "Can I get a Christmas greeting written on the picture?",
+      "a": "You can ask, but image tools often misspell words. It is safer to ask for no text and add the greeting in a card or messaging app. PiCraft’s Christmas looks draw no text for the same reason."
+    },
+    {
+      "q": "Can I use these prompts for my dog or cat?",
+      "a": "Yes. Each prompt says “me, or my pet”, so add a clear photo of the pet taken at eye level. The pet card and snow globe prompts are written with pets in mind."
+    },
+    {
+      "q": "What size should I ask for?",
+      "a": "Ask for “vertical 2:3” for a Pinterest pin or a printed card, “3:4” or “square” for a post and “vertical 9:16” for a Story. Pinterest recommends 2:3 for image Pins."
+    },
+    {
+      "q": "Is it free to make a Christmas photo with these prompts?",
+      "a": "The prompts are free to copy. ChatGPT and Gemini both make images within limits that depend on your plan, and those limits can change. On PiCraft, new visitors get free credits and no account is needed."
+    }
+  ],
+  "sources": [
+    {
+      "label": "OpenAI Help Center: Images in ChatGPT",
+      "url": "https://help.openai.com/en/articles/11084440-images-in-chatgpt"
+    },
+    {
+      "label": "Gemini Apps Help: Generate & edit images with Gemini Apps",
+      "url": "https://support.google.com/gemini/answer/14286560?hl=en"
+    },
+    {
+      "label": "OpenAI Help Center: Provenance signals in content processed by OpenAI tools",
+      "url": "https://help.openai.com/en/articles/8912793-provenance-signals-in-content-processed-by-openai-tools"
+    },
+    {
+      "label": "Gemini Apps Help: Manage watermark settings in Gemini Apps",
+      "url": "https://support.google.com/gemini/answer/17405358?hl=en"
+    },
+    {
+      "label": "Pinterest Business help: Review ad specs (2:3 aspect ratio)",
+      "url": "https://help.pinterest.com/en/business/article/pinterest-product-specs"
+    }
+  ]
+}
