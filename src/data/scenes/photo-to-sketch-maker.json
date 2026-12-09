@@ -212,11 +212,15 @@
     {
       "q": "What if I don't like the result?",
       "a": "Generate again. Each attempt is a new drawing, so the same photo and style can give different line weight, shading and paper. If a generation fails, the credit is returned automatically."
+    },
+    {
+      "q": "Can I turn a sketch back into a photo?",
+      "a": "Yes. The [Sketch to Photo Maker](/create/sketch-to-photo-maker) turns a pencil sketch, a doodle or a child's drawing into a realistic photo that follows your lines. It is the opposite direction of this maker, and the two work well together: sketch a photo here, then see the drawing as a photo again there. The guide on [how to turn a sketch into a realistic photo](/blog/how-to-turn-a-sketch-into-a-realistic-photo) explains how."
     }
   ],
   "related": [
+    "sketch-to-photo-maker",
     "photo-trend-maker",
-    "t-shirt-design-maker",
     "sticker-maker"
   ]
 }

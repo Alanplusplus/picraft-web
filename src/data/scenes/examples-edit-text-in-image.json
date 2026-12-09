@@ -1,0 +1,184 @@
+{
+  "items": [
+    {
+      "url": "/examples/edit-text-in-image_poster_e1_1796787788669.webp",
+      "before": "/examples/edit-text-in-image_before_e_poster1_1796787788668.webp",
+      "alt": "Retro summer sale poster edited to read WINTER SALE in the same thick orange 3D letters, with 20% OFF, the sun and the palm leaves unchanged",
+      "width": 1050,
+      "height": 1400,
+      "approved": true,
+      "beforeAlt": "Original retro poster that reads SUMMER SALE 20% OFF with a sun and palm leaves",
+      "style": "poster",
+      "sample": {
+        "where": "poster",
+        "from": "SUMMER SALE",
+        "to": "WINTER SALE"
+      }
+    },
+    {
+      "url": "/examples/edit-text-in-image_poster_e2_1796787788670.webp",
+      "before": "/examples/edit-text-in-image_before_e_poster2_1796787788668.webp",
+      "alt": "Navy jazz poster edited to read EVERY SATURDAY 9 PM in the same cream type, with the golden saxophone and the venue line unchanged",
+      "width": 1050,
+      "height": 1400,
+      "approved": true,
+      "beforeAlt": "Original navy jazz poster that reads JAZZ NIGHT, EVERY FRIDAY 8 PM, with a golden saxophone",
+      "style": "poster",
+      "sample": {
+        "where": "poster",
+        "from": "EVERY FRIDAY 8 PM",
+        "to": "EVERY SATURDAY 9 PM"
+      }
+    },
+    {
+      "url": "/examples/edit-text-in-image_menu_e3_1796787788671.webp",
+      "before": "/examples/edit-text-in-image_before_e_menu1_1796787788668.webp",
+      "alt": "Chalkboard coffee menu with the Flat White price changed from $4.50 to $5.00 and the other prices and the chalk lettering unchanged",
+      "width": 1050,
+      "height": 1400,
+      "approved": true,
+      "beforeAlt": "Original chalkboard coffee menu listing Espresso $3.00, Flat White $4.50, Latte $4.75 and Cold Brew $5.00",
+      "style": "menu",
+      "sample": {
+        "where": "menu",
+        "from": "$4.50",
+        "to": "$5.00"
+      }
+    },
+    {
+      "url": "/examples/edit-text-in-image_menu_e4_1796787788672.webp",
+      "before": "/examples/edit-text-in-image_before_e_menu2_1796787788668.webp",
+      "alt": "Printed pizza menu card with the Pepperoni line changed to Prosciutto in the same green serif, with the dotted leader and the price still lined up",
+      "width": 1050,
+      "height": 1400,
+      "approved": true,
+      "beforeAlt": "Original cream pizza menu card listing Margherita, Pepperoni and Quattro Formaggi with prices",
+      "style": "menu",
+      "sample": {
+        "where": "menu",
+        "from": "Pepperoni",
+        "to": "Prosciutto"
+      }
+    },
+    {
+      "url": "/examples/edit-text-in-image_product_e5_1796787788673.webp",
+      "before": "/examples/edit-text-in-image_before_e_prod1_1796787788668.webp",
+      "alt": "Honey jar whose cream label now reads ORANGE BLOSSOM HONEY in the same brown letters, with the small flower icon and the line Raw & Local unchanged",
+      "width": 1400,
+      "height": 1400,
+      "approved": true,
+      "beforeAlt": "Original honey jar with a cream label that reads WILDFLOWER HONEY",
+      "style": "product",
+      "sample": {
+        "where": "product",
+        "from": "WILDFLOWER HONEY",
+        "to": "ORANGE BLOSSOM HONEY"
+      }
+    },
+    {
+      "url": "/examples/edit-text-in-image_product_e6_1796787788674.webp",
+      "before": "/examples/edit-text-in-image_before_e_prod2_1796787788668.webp",
+      "alt": "Matte black coffee bag whose label now reads MEDIUM ROAST in the same white type, with the mountain icon and the origin line unchanged",
+      "width": 1050,
+      "height": 1400,
+      "approved": true,
+      "beforeAlt": "Original matte black coffee bag with a label that reads DARK ROAST",
+      "style": "product",
+      "sample": {
+        "where": "product",
+        "from": "DARK ROAST",
+        "to": "MEDIUM ROAST"
+      }
+    },
+    {
+      "url": "/examples/edit-text-in-image_sign_e7_1796787788675.webp",
+      "before": "/examples/edit-text-in-image_before_e_sign1_1796787788668.webp",
+      "alt": "Pink neon sign on a dark brick wall edited to read CAFE SOL, with the same glow and the crescent moon outline",
+      "width": 1400,
+      "height": 1050,
+      "approved": true,
+      "beforeAlt": "Original pink neon sign on a brick wall that reads CAFE LUNA",
+      "style": "sign",
+      "sample": {
+        "where": "sign",
+        "from": "CAFE LUNA",
+        "to": "CAFE SOL"
+      }
+    },
+    {
+      "url": "/examples/edit-text-in-image_sign_e8_1796787788676.webp",
+      "before": "/examples/edit-text-in-image_before_e_sign2_1796787788668.webp",
+      "alt": "Green bakery shop front whose painted sign now reads Fresh Pastries Daily under BAKERY, in the same cream paint",
+      "width": 1400,
+      "height": 1050,
+      "approved": true,
+      "beforeAlt": "Original green bakery shop front with a painted sign that reads BAKERY, Fresh Bread Daily",
+      "style": "sign",
+      "sample": {
+        "where": "sign",
+        "from": "Fresh Bread Daily",
+        "to": "Fresh Pastries Daily"
+      }
+    },
+    {
+      "url": "/examples/edit-text-in-image_social_e9_1796787788677.webp",
+      "before": "/examples/edit-text-in-image_before_e_social1_1796787788668.webp",
+      "alt": "Square fashion post edited to read BACK IN STOCK in the same white letters with a thin black outline above the folded knitwear",
+      "width": 1400,
+      "height": 1400,
+      "approved": true,
+      "beforeAlt": "Original square fashion post that reads NEW ARRIVALS above folded knitwear",
+      "style": "social",
+      "sample": {
+        "where": "social",
+        "from": "NEW ARRIVALS",
+        "to": "BACK IN STOCK"
+      }
+    },
+    {
+      "url": "/examples/edit-text-in-image_social_e10_1796787788678.webp",
+      "before": "/examples/edit-text-in-image_before_e_social2_1796787788668.webp",
+      "alt": "YouTube-style thumbnail edited to read I TRIED IT FOR 7 DAYS in bold yellow letters, with the laptop screen and the stopwatch changed to match",
+      "width": 1400,
+      "height": 787,
+      "approved": true,
+      "beforeAlt": "Original thumbnail that reads I TRIED IT FOR 30 DAYS next to a laptop and a stopwatch",
+      "style": "social",
+      "sample": {
+        "where": "social",
+        "from": "30 DAYS",
+        "to": "7 DAYS"
+      }
+    },
+    {
+      "url": "/examples/edit-text-in-image_infographic_e11_1796787788679.webp",
+      "before": "/examples/edit-text-in-image_before_e_info1_1796787788668.webp",
+      "alt": "Presentation slide whose teal title now reads 5 Tips for Better Mornings, with the five rows and their icons unchanged",
+      "width": 1400,
+      "height": 1050,
+      "approved": true,
+      "beforeAlt": "Original slide titled 5 Tips for Better Sleep with five tips and icons",
+      "style": "infographic",
+      "sample": {
+        "where": "infographic",
+        "from": "Better Sleep",
+        "to": "Better Mornings"
+      }
+    },
+    {
+      "url": "/examples/edit-text-in-image_infographic_e12_1796787788680.webp",
+      "before": "/examples/edit-text-in-image_before_e_info2_1796787788668.webp",
+      "alt": "Pour-over coffee infographic whose first step now reads Heat the water, with the numbered icons and the other steps unchanged",
+      "width": 1050,
+      "height": 1400,
+      "approved": true,
+      "beforeAlt": "Original pour-over coffee infographic with four steps, the first reading Boil the water",
+      "style": "infographic",
+      "sample": {
+        "where": "infographic",
+        "from": "Boil the water",
+        "to": "Heat the water"
+      }
+    }
+  ]
+}

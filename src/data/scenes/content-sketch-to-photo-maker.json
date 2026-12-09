@@ -1,0 +1,143 @@
+{
+  "updated": "2026-12-09",
+  "overview": {
+    "heading": "How the Sketch to Photo Maker works",
+    "paragraphs": [
+      "You upload a drawing, choose what you drew and, if you like, name some colors or details. PiCraft sends the drawing and a written instruction to an AI image model, which makes a realistic photograph of the same thing. The instruction tells it to keep the shapes, proportions, pose, composition and the number of objects, and to turn every line of the drawing into a real edge or surface.",
+      "A drawing leaves a lot out: the material of a wall, the light in a room, the color of a coat, what is behind the subject. The model fills those gaps with plausible, simple choices, so the photo looks like a real place or a real thing and not like a drawing with a texture on it. If you want a red brick wall or a sunny day, say so in the optional box and the model uses it.",
+      "It works best on clear outlines on plain paper. Faint or tangled lines, several scenes on one page and a hand across the paper give the model less to follow. The result is the model's reading of your drawing, so compare it with the original, and expect that details a sketch never specified, such as a pattern on a sofa, are its choice. The guide on [how to turn a sketch into a realistic photo](/blog/how-to-turn-a-sketch-into-a-realistic-photo) shows how to photograph the drawing and gives a prompt for chat tools too."
+    ]
+  },
+  "whatYouGet": [
+    {
+      "title": "A realistic photo that follows your lines",
+      "description": "The shapes, the proportions, the pose and the composition of the drawing are kept, and real materials, light, shadows and a background are added."
+    },
+    {
+      "title": "Eight kinds of drawing, each with its own instruction",
+      "description": "Building, interior, product, animal, cartoon or anime character, child's drawing, adult portrait and landscape. The setting tells the model what to make real and how to light it."
+    },
+    {
+      "title": "Control over colors and details",
+      "description": "An optional line such as red brick, white window frames and a sunny day steers what the drawing did not show."
+    },
+    {
+      "title": "A JPG and a lossless PNG in the shape of your drawing",
+      "description": "A wide sketch gives a wide photo and a tall one a tall photo, with the long side up to 2560 px."
+    }
+  ],
+  "useCases": [
+    {
+      "title": "Architecture and exterior concepts",
+      "description": "Turn a pencil sketch of a house, a shop front or a pavilion into a photo-style view for a first conversation with a client or a neighbor."
+    },
+    {
+      "title": "Interior ideas",
+      "description": "Turn a perspective sketch of a living room or a kitchen into a lit, furnished photo to compare materials and moods before you commit to a plan."
+    },
+    {
+      "title": "Product concepts",
+      "description": "Turn a design sketch of a shoe, a lamp or a bag into a studio-style picture for a pitch, a mood board or a crowdfunding draft."
+    },
+    {
+      "title": "Children's drawings made real",
+      "description": "Turn a drawing of a dinosaur, a rocket or a house with a red roof into a real one, and keep the colors and the shapes the child chose. A fun keepsake for the child to see."
+    },
+    {
+      "title": "Cartoon and character art in real life",
+      "description": "See how an original character or a creature would look photographed on location, for a story, a game design or a cosplay idea."
+    },
+    {
+      "title": "Pets, landscapes and portraits",
+      "description": "Turn a pencil sketch of a cat, a lake with a cabin or an adult portrait into a photo, either as a gift idea or to see what the drawing would look like in life."
+    }
+  ],
+  "tips": [
+    {
+      "title": "Photograph the paper flat and in daylight",
+      "description": "Hold the phone directly above the sheet near a window, with no shadow of your hand or the phone across it. A scan is even better."
+    },
+    {
+      "title": "Crop the paper edges out before you upload",
+      "description": "The model is told to leave out the paper, but a crop that fills the frame with the drawing gives it the clearest picture of what to build."
+    },
+    {
+      "title": "Draw one main subject",
+      "description": "One house, one chair or one animal is read clearly. A page with six small sketches gives a confused result, so upload each one on its own."
+    },
+    {
+      "title": "Use clear, confident outlines",
+      "description": "Dark, continuous lines are followed closely. Faint pencil lines and scribbled shading can be misread as texture or as extra objects."
+    },
+    {
+      "title": "Name the materials and the light",
+      "description": "A short line such as concrete and timber, warm evening light or a white studio background does more for the photo than any other setting."
+    },
+    {
+      "title": "Pick the setting that matches the drawing",
+      "description": "The building setting builds walls and a sky, the interior one adds daylight and furniture, the product one uses a plain studio background. The closest match gives the most believable photo."
+    },
+    {
+      "title": "Create again for variations",
+      "description": "Each run is a new reading of your drawing. Two or three runs give different materials and lighting, and you can keep the one that matches your idea."
+    }
+  ],
+  "styleGuide": {
+    "heading": "What did you draw?",
+    "intro": "The setting adds a short instruction about what to make real and how to photograph it.",
+    "items": [
+      {
+        "title": "Building sketch",
+        "description": "Real walls, glass, a roof and a natural sky, photographed from the angle of your sketch."
+      },
+      {
+        "title": "Interior sketch",
+        "description": "The same layout and furniture in the same places, with real materials and daylight, from the same viewpoint."
+      },
+      {
+        "title": "Product sketch",
+        "description": "Realistic materials and finishes under soft studio light on a plain background, in the proportions of your drawing."
+      },
+      {
+        "title": "Animal sketch",
+        "description": "Real fur, feathers or skin, natural eyes, and the pose, the markings and the colors the drawing shows."
+      },
+      {
+        "title": "Cartoon character",
+        "description": "The character as it would look in real life, with real skin, hair and fabric, in the same outfit and pose."
+      },
+      {
+        "title": "Child's drawing",
+        "description": "Animals, vehicles, houses and places turned into real ones, keeping the playful shapes and the colors the child chose."
+      },
+      {
+        "title": "Portrait sketch",
+        "description": "An adult with natural skin, real hair and clothing in the pose of the drawing. It is for original sketches, not for turning someone's photo or likeness into a different picture."
+      },
+      {
+        "title": "Landscape sketch",
+        "description": "A real place with real light, vegetation and sky, in the composition of the drawing."
+      }
+    ]
+  },
+  "checklist": {
+    "heading": "Before you share or use the photo",
+    "items": [
+      "Compare the photo with your drawing and check that the shapes, the pose and the number of objects match.",
+      "Look for details that the drawing did not show and the AI added, such as a pattern, a sign or an extra window, and decide whether you want them.",
+      "Zoom in on hands, faces, text and small parts: these are where an AI photo most often goes wrong.",
+      "If the photo is a concept for a client, say clearly that it is an AI visualization, not a construction drawing or a product sample.",
+      "Check that the photo has no text, signature or frame that you did not ask for.",
+      "Make sure the drawing is yours or that you have permission to use it, and that it does not copy someone else's artwork or a trademarked character.",
+      "Keep the original drawing: the photo is a new picture, not a replacement."
+    ]
+  },
+  "limits": [
+    "A photo is the model's reading of your drawing. Colors, materials, patterns and the background are its choices unless you name them, and small details can differ from what you pictured.",
+    "Faint or tangled lines, several scenes on one page and drawings with a hand or a shadow across them give weaker results than one clear subject on plain paper.",
+    "It does not make realistic photos of children or babies. If a drawing shows a child, the figure is drawn as a soft illustrated character, and photographs of children must not be uploaded.",
+    "Hands, faces, small text and fine mechanical parts can come out wrong. An architecture or interior result is a concept picture, not a drawing to build from.",
+    "Exaggerated cartoon or anime proportions are reshaped to look believable, so a character may not look like the drawing in every detail.",
+    "It is not for turning other artists' artwork, trademarked characters or photographs of real people into new pictures."
+  ]
+}

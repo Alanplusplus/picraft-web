@@ -110,6 +110,10 @@ export interface TaskView {
    * an older server and on the results of the enlarge, cut out and enhance tools.
    */
   watermarked?: boolean;
+  /** The fixes the page may offer on this finished design (see lib/edits.ts): empty when the maker has none or they are off. */
+  fixes?: string[];
+  /** Set when this design was made by a fix of another one: which kind. */
+  fix?: string | null;
   error: string | null;
   /** Why a failed task failed, in a word: blocked, busy, timeout, bad_image, no_image, render, failed, ... */
   error_code?: string | null;

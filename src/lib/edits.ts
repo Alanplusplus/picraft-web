@@ -44,6 +44,80 @@ export const EDITS: Record<EditOp, EditInfo> = {
   },
 };
 
+/**
+ * The fixes of a finished design (backend/app/services/fixes.py): the AI draws the design again with one change. Unlike
+ * the edits above a fix is a generation of its own: it costs a credit (FIX_COST), a failed one is given back, and the new
+ * design carries the watermark until the account has paid, like any other design. Which makers offer fixes is up to the
+ * server: `TaskView.fixes` lists the kinds for a design.
+ */
+export type FixKind = "text" | "translate" | "recolor" | "remove";
+
+export const FIX_COST = 1;
+
+/** Kept in step with TEXT_MAX and TARGET_MAX in backend/app/services/fixes.py. */
+export const FIX_TEXT_MAX = 120;
+export const FIX_TARGET_MAX = 40;
+
+/** Languages of Latin script, the ones that were tried; kept in step with LANGUAGES in backend/app/services/fixes.py. */
+export const FIX_LANGUAGES: { value: string; label: string }[] = [
+  { value: "es", label: "Spanish" },
+  { value: "fr", label: "French" },
+  { value: "de", label: "German" },
+  { value: "pt", label: "Portuguese" },
+  { value: "it", label: "Italian" },
+];
+
+export interface FixInfo {
+  kind: FixKind;
+  /** On the button. */
+  label: string;
+  /** In the progress line. */
+  doing: string;
+  /** What the version is called in the row of versions. */
+  version: string;
+  /** What it does, for the button's tooltip. */
+  hint: string;
+}
+
+export const FIXES: Record<FixKind, FixInfo> = {
+  text: {
+    kind: "text",
+    label: "Change a text",
+    doing: "Changing the text",
+    version: "Text changed",
+    hint: "Say what it says now and what it should say instead. Everything else stays.",
+  },
+  translate: {
+    kind: "translate",
+    label: "Translate",
+    doing: "Translating the design",
+    version: "Translated",
+    hint: "Writes all the text of the design in another language, in the same style.",
+  },
+  recolor: {
+    kind: "recolor",
+    label: "Change a color",
+    doing: "Changing the color",
+    version: "Recolored",
+    hint: "Pick a color for one part of the design.",
+  },
+  remove: {
+    kind: "remove",
+    label: "Remove something",
+    doing: "Removing it",
+    version: "Removed something",
+    hint: "Takes one thing out of the design and fills the space.",
+  },
+};
+
+const FIX_KINDS = Object.keys(FIXES) as FixKind[];
+
+/** The fixes to offer on a design, in the order of FIXES (the server decides which makers have them). */
+export function fixKinds(task: Pick<TaskView, "fixes">): FixKind[] {
+  const offered = task.fixes ?? [];
+  return FIX_KINDS.filter((kind) => offered.includes(kind));
+}
+
 /** Kept in step with the limits in backend/app/services/edits.py. */
 const MIN_CUTOUT_SIDE = 32;
 const MAX_CUTOUT_PIXELS = 40_000_000;
@@ -102,6 +176,8 @@ export function isEditTask(task: Pick<TaskView, "scene">): boolean {
  */
 export function versionLabel(task: TaskView, index: number): string {
   if (index === 0 && !isEditTask(task)) return "First version";
+  const fix = FIX_KINDS.find((kind) => kind === task.fix);
+  if (fix) return FIXES[fix].version;
   if (task.scene === "cutout") return "No background";
   if (task.scene === "enhance") return "Enhanced";
   if (task.scene === "upscale") {

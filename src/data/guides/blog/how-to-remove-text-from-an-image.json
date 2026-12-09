@@ -1,0 +1,224 @@
+{
+  "title": "How to Remove Text from an Image Without Blur",
+  "h1": "How to Remove Text from an Image (Captions, Date Stamps, Lettering)",
+  "description": "How to take text out of your own picture and fill the gap so it looks natural: crop, clone or AI. Covers captions, subtitles, date stamps and signs.",
+  "summary": "To remove text from a picture you own, crop it out if it sits at the edge, clone it out if the background is flat, or use an AI editor that redraws what would be behind the letters. AI works best on captions, date stamps and lettering over simple backgrounds. Compare the result with the original, and only remove text from pictures you made or have the right to edit.",
+  "topic": "Editing images",
+  "published": "2026-12-09",
+  "updated": "2026-12-09",
+  "scene": "remove-text-from-image",
+  "relatedScenes": [
+    "edit-text-in-image",
+    "translate-text-in-image",
+    "photo-trend-maker"
+  ],
+  "relatedGuides": [
+    "blog:how-to-edit-text-in-an-image",
+    "blog:how-to-translate-text-in-an-image",
+    "blog:how-to-do-the-ai-80s-photo-trend"
+  ],
+  "sections": [
+    {
+      "heading": "Which method to use for removing text",
+      "paragraphs": [
+        "The right way to remove text depends on where it sits and what is behind it. Text at the edge can simply be cropped away. Text on a flat color can be cloned out. Text over a detailed photo needs the gap filled with something believable, and that is what an AI editor is for."
+      ],
+      "table": {
+        "columns": [
+          "Where the text is",
+          "Best method"
+        ],
+        "rows": [
+          [
+            "At an edge or in a corner",
+            "Crop"
+          ],
+          [
+            "On a flat color, a sky or a smooth gradient",
+            "Clone or healing brush"
+          ],
+          [
+            "Over grass, water, a wall or other texture",
+            "AI fill"
+          ],
+          [
+            "A big headline across the middle of a design",
+            "AI fill, then check the result closely"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Method 1: crop it out",
+      "paragraphs": [
+        "If the text is a caption at the bottom or a date stamp in a corner, cropping is the quickest fix and leaves no trace. The cost is size and shape: you lose pixels, and the picture is no longer the original ratio. Check that the cropped picture still fits where you will use it, such as a square post or a printed frame."
+      ]
+    },
+    {
+      "heading": "Method 2: clone or heal it by hand",
+      "paragraphs": [
+        "When the background is plain, paint the text out yourself."
+      ],
+      "items": [
+        "Zoom in until the letters are easy to see.",
+        "Set a clone or healing brush slightly bigger than the letter strokes.",
+        "Sample the clean background right next to the text and paint over a few letters at a time.",
+        "Zoom out to check for smears, repeated patterns or a lighter patch where the text was."
+      ],
+      "ordered": true,
+      "after": [
+        "On texture such as grass, brick or a crowd, hand cloning repeats the same patch and the pattern gives it away. That is where the next method is faster."
+      ]
+    },
+    {
+      "heading": "Method 3: let an AI fill in what was behind the text",
+      "paragraphs": [
+        "Google says Nano Banana 3 “understands individual objects within a scene” and fills in what was hidden behind each piece, so one element can change without disturbing the others. The same ability helps with text: the model redraws the area under the letters instead of blurring it. PiCraft's [Remove Text from Image](/create/remove-text-from-image) maker turns it into a form."
+      ],
+      "items": [
+        "Upload the picture.",
+        "Choose what should go: all text, captions and subtitles, date and time stamps, or lettering in the scene.",
+        "To remove only one text, type it exactly as it is written in the optional box.",
+        "Create, zoom in on the area where the text was, and download the JPG or the lossless PNG."
+      ],
+      "ordered": true,
+      "images": [
+        {
+          "src": "/examples/remove-text-from-image_before_r_cap1_1796787788668.webp",
+          "alt": "Original puppy picture with a meme caption at the top and at the bottom",
+          "width": 1000,
+          "height": 1000,
+          "caption": "Before: meme-style captions on a photo"
+        },
+        {
+          "src": "/examples/remove-text-from-image_caption_r3_1796787788701.webp",
+          "alt": "Golden retriever puppy tilting its head on a lawn, with the top and bottom meme captions removed and the grass rebuilt",
+          "width": 1400,
+          "height": 1400,
+          "caption": "After: captions removed, lawn filled in"
+        }
+      ],
+      "after": [
+        "The file keeps the shape of your picture, up to 2560 px on the long side, for one credit. A picture made before any purchase carries a tiled picraft.ai watermark, and buying credits removes it. The pictures here are AI-made stand-ins."
+      ]
+    },
+    {
+      "heading": "Remove one text and keep the rest",
+      "paragraphs": [
+        "Sometimes a picture has several texts and only one should go, such as a SALE sign in a shop window while the street sign stays. In our tests the optional box made the difference. With the box empty, the tool removes everything in the group you chose. With a phrase typed exactly as written, it removes that phrase and leaves the other text readable and unchanged."
+      ],
+      "images": [
+        {
+          "src": "/examples/remove-text-from-image_before_r_scene1_1796787788668.webp",
+          "alt": "Original street corner with a SALE sign in a shop window and an Elm Street sign",
+          "width": 1000,
+          "height": 750,
+          "caption": "Before: a shop window with a SALE sign and a street sign"
+        },
+        {
+          "src": "/examples/remove-text-from-image_scene_r9_1796787788707.webp",
+          "alt": "Street corner with only the SALE sign removed from the shop window and the Elm Street sign left as it was",
+          "width": 1400,
+          "height": 1050,
+          "caption": "After: only the SALE sign removed"
+        }
+      ]
+    },
+    {
+      "heading": "Date stamps on old photos and scans",
+      "paragraphs": [
+        "The orange stamp in the corner of a film-era print is one of the most common requests, and it is usually the easiest, because it sits on a small area of sky, sand or grass. Choose the date and time stamps option and the tool removes it and fills the corner. If you want the stamp back as a design choice, the [80s photo trend guide](/blog/how-to-do-the-ai-80s-photo-trend) shows how to add one on purpose."
+      ],
+      "images": [
+        {
+          "src": "/examples/remove-text-from-image_before_r_stamp1_1796787788668.webp",
+          "alt": "Original film-style picnic photo with an orange date stamp in the bottom right corner",
+          "width": 1000,
+          "height": 750,
+          "caption": "Before: a picnic photo with a date stamp"
+        },
+        {
+          "src": "/examples/remove-text-from-image_stamp_r5_1796787788703.webp",
+          "alt": "Picnic on a sunny lawn with the orange date stamp removed from the bottom right corner and the grass rebuilt",
+          "width": 1400,
+          "height": 1050,
+          "caption": "After: the stamp removed from the corner"
+        }
+      ]
+    },
+    {
+      "heading": "What can go wrong, and how to fix it",
+      "table": {
+        "columns": [
+          "Problem",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "A faint ghost of the letters is left",
+            "Run it again, or run the result through the tool once more."
+          ],
+          [
+            "The fill looks smeared on a busy background",
+            "Try again, crop a little, or accept a small patch of simple texture. Foliage and crowds are the hardest."
+          ],
+          [
+            "Other text was removed too",
+            "Choose a narrower option or type only the text to remove."
+          ],
+          [
+            "A logo or badge disappeared",
+            "Name the text you want gone, so the logo is left alone."
+          ],
+          [
+            "The text covers a face or fine detail",
+            "Expect an invented fill there. Keep the original and check it at full size."
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Only remove text you have the right to remove",
+      "paragraphs": [
+        "Use this on pictures you made or have permission to edit: your own photos, your own designs, your own screenshots. It is not for removing someone else's watermark or credit line, which can infringe their rights, and it must not be used to alter receipts, tickets, IDs or other documents that someone will rely on. The [Acceptable Use Policy](/aup) has the details.",
+        "Keep the original, and check the result at full size before you use it. To replace the words instead of deleting them, see [how to edit text in an image](/blog/how-to-edit-text-in-an-image), or [translate them](/blog/how-to-translate-text-in-an-image)."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "How do I remove text from an image without blur?",
+      "a": "Crop it if it is at the edge, clone it out if the background is flat, or use an AI editor that redraws what is behind the letters. A blur tool only hides the words. An AI fill replaces them with believable background."
+    },
+    {
+      "q": "Can I remove a date stamp from a photo?",
+      "a": "Yes. Choose the date and time stamps option in Remove Text from Image and the stamp is removed and the corner is filled. Check the area at full size, because a stamp over a detailed part of the picture is harder than one over sky or sand."
+    },
+    {
+      "q": "Can AI remove subtitles or a meme caption from a picture?",
+      "a": "Yes. Choose captions and subtitles and the tool removes the lines and fills the area behind them. A caption over a plain background comes out cleanest, and one across a face or fine detail needs a closer look."
+    },
+    {
+      "q": "Can I use this to remove a watermark?",
+      "a": "No. The tool is for text on pictures you made or have the right to edit. Removing another person's watermark or credit line can infringe their rights and is not what it is for."
+    },
+    {
+      "q": "Will the picture keep its size and shape?",
+      "a": "Yes. The result keeps the shape of the picture you uploaded, up to 2560 px on the long side, and you can download a JPG or a lossless PNG."
+    },
+    {
+      "q": "Can I remove only one word or one line?",
+      "a": "Yes. Type that text exactly as it is written in the optional box. It is removed and the other text is left as it was."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google: Introducing Nano Banana 3 (Dec 8, 2026)",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
+    },
+    {
+      "label": "Google AI for Developers: Image generation with Gemini",
+      "url": "https://ai.google.dev/gemini-api/docs/image-generation"
+    }
+  ]
+}

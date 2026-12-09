@@ -14,7 +14,7 @@ import type { ClientSample, SceneField } from "./types";
 export const MAX_SAMPLES = 6;
 
 /** The field that names the look of a design, in the order makers use them. */
-const LOOK_KEYS = ["style", "theme", "genre", "visual", "hairstyle", "edit", "shot"];
+const LOOK_KEYS = ["style", "theme", "genre", "visual", "hairstyle", "edit", "shot", "language", "where", "scope", "drawing"];
 
 export function lookField(scene: Scene): SceneField | undefined {
   for (const key of LOOK_KEYS) {

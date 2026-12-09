@@ -1,0 +1,135 @@
+{
+  "updated": "2026-12-09",
+  "overview": {
+    "heading": "How Edit Text in Image works",
+    "paragraphs": [
+      "You upload one picture, choose where its text sits, type the words as they read now and type the words you want instead. PiCraft sends the picture and a written instruction to an AI image model, which draws the picture again with only that text changed. The instruction asks for the same font style, weight, size, color, spacing and effects, and for everything else to stay as it is.",
+      "This is different from opening the picture in an editor and typing a new text box over it. A text box leaves the old letters under it, or forces you to paint over them first, and you have to find a matching font yourself. Here the old letters are replaced, and the new ones follow the surface they sit on: the curve of a jar, the glow of a neon tube, the outline and shadow around a headline.",
+      "The price of that is that the model redraws the whole picture, not just the letters. In our own tests on a flyer, the parts that were not meant to change stayed visually the same, and the new headline came out spelled as written. It is still an AI redraw, so fine detail can shift and a letter can occasionally come out wrong. That is why the page asks you to compare the result with your original before you use it. If you would rather do it by hand or with a chat tool, the guide on [how to edit text in an image](/blog/how-to-edit-text-in-an-image) compares the options."
+    ]
+  },
+  "whatYouGet": [
+    {
+      "title": "The same picture with the new words",
+      "description": "One piece of text is replaced in every place it appears, in a font style, color and size that match the old text, with the layout, the artwork and all other text left alone."
+    },
+    {
+      "title": "A JPG and a lossless PNG",
+      "description": "Both files are the same edit. The JPG is small enough to post or send. The PNG keeps every pixel, which suits further editing or printing."
+    },
+    {
+      "title": "The shape of your own picture",
+      "description": "A tall poster stays tall and a wide thumbnail stays wide. Nothing is cropped to a preset size, and the long side is up to 2560 px."
+    },
+    {
+      "title": "Six kinds of text with their own care",
+      "description": "Posters, menus, product labels, signs, social posts and infographics each get a short instruction that fits them, such as keeping the curve of a package or the glow of a neon sign."
+    }
+  ],
+  "useCases": [
+    {
+      "title": "Fix a typo in a design you cannot open",
+      "description": "You have the exported picture of a poster or a post, but not the layered file, and the date or the spelling is wrong. Type the wrong text and the right text and download the corrected picture."
+    },
+    {
+      "title": "Reuse a flyer for the next event",
+      "description": "Change the date, the weekday or the venue on last month's flyer instead of rebuilding it. The artwork and the layout stay, and only the words change."
+    },
+    {
+      "title": "Update a menu or a price list",
+      "description": "Swap a dish name or a price on a photographed or exported menu. The columns, the dotted leaders and the alignment are kept, so the menu still reads as one design."
+    },
+    {
+      "title": "Change the wording on a label mock-up",
+      "description": "Try \"Orange Blossom Honey\" where the label says \"Wildflower Honey\", or a new roast on a coffee bag, before you order a print run. It is a quick look at a variant, not a print-ready file."
+    },
+    {
+      "title": "Refresh a social post or a thumbnail",
+      "description": "Turn \"30 days\" into \"7 days\" or \"New arrivals\" into \"Back in stock\" and keep the colors, the outline and the glow of the headline."
+    },
+    {
+      "title": "Edit the title of a slide or an infographic",
+      "description": "Change a title or a step name in a picture of a slide and keep the icons, the spacing and the other text boxes in place."
+    }
+  ],
+  "tips": [
+    {
+      "title": "Type the old text exactly as it is written",
+      "description": "The AI finds the text by reading it, so use the same spelling, capitals and punctuation that the picture shows. \"Summer Sale\" and \"SUMMER SALE\" are the same words to a reader, but copy what you see."
+    },
+    {
+      "title": "Change one piece of text at a time",
+      "description": "Each run changes one text, in every place where it appears. For a second change, upload the edited picture again. Two small edits in a row are more reliable than one long instruction."
+    },
+    {
+      "title": "To change only one of several matches, add its neighbors",
+      "description": "If \"20%\" appears three times and you want only the big one changed, write it with the words around it, for example \"20% OFF\", so the instruction points at one place."
+    },
+    {
+      "title": "Keep the new text about as long as the old text",
+      "description": "A new word that is twice as long has to squeeze into the same space, and letters shrink or crowd. Shorten the wording or use a bigger gap when you can."
+    },
+    {
+      "title": "Start from the sharpest version you have",
+      "description": "A screenshot of a screenshot gives the AI soft edges to copy. Use the original export or a straight-on photo in good light, and avoid steep angles."
+    },
+    {
+      "title": "Choose the closest type of text",
+      "description": "The setting tells the model what to keep: the dotted leaders on a menu, the curve of a package, the glow of a neon sign. Pick the one that matches, and use poster for everything else that is flat."
+    },
+    {
+      "title": "Zoom in before you use the result",
+      "description": "Read every letter of the new text and look at the area around it. If a letter is off, create again: each run is a new attempt, and an error in one run is often gone in the next."
+    }
+  ],
+  "styleGuide": {
+    "heading": "Where is the text?",
+    "intro": "The setting you choose adds a short instruction about what has to stay the same around the text. Use the closest match.",
+    "items": [
+      {
+        "title": "Poster or flyer",
+        "description": "Designed lettering on a flat layout, often with an outline, a shadow or a glow. The effects on the letters are copied to the new text."
+      },
+      {
+        "title": "Menu or price list",
+        "description": "Columns of names and prices. The alignment, the dot leaders or rules and the prices on the other lines are kept."
+      },
+      {
+        "title": "Product label",
+        "description": "Text on a jar, a bag or a box. The curve of the package, the print texture, the light and the reflections on the letters are kept."
+      },
+      {
+        "title": "Sign or storefront",
+        "description": "Painted, neon, vinyl or carved lettering in a photo. The material, the perspective and the glow or reflections follow the new letters."
+      },
+      {
+        "title": "Social post",
+        "description": "Bold graphic lettering with an outline, a glow or a shadow on top of a picture. The layout and the effects stay."
+      },
+      {
+        "title": "Infographic or slide",
+        "description": "Titles and labels in boxes next to icons and charts. The icons, the spacing and the size of every text box stay."
+      }
+    ]
+  },
+  "checklist": {
+    "heading": "Before you post, print or send it",
+    "items": [
+      "Read the new text letter by letter, including numbers, dates, accents and punctuation.",
+      "Compare the whole picture with your original: logos, small text, faces in the background and fine textures are the places that drift.",
+      "Check that every other piece of text is unchanged, especially prices, phone numbers and web addresses.",
+      "Check that the new text has the same font style, weight and color as the old text around it, and sits on the same line.",
+      "If the picture will be printed, check the PNG at full size, not the preview.",
+      "Make sure you made the picture or have the right to change it, and that the change is not meant to mislead anyone about who said or sold what.",
+      "Keep the original file: an AI edit is a new picture, not a replacement for the source."
+    ]
+  },
+  "limits": [
+    "The whole picture is drawn again, so it is not a pixel-for-pixel copy of the parts you did not change. Fine texture, tiny text and faces in the background can shift slightly.",
+    "The new text looks like the old font but is not the same font file. Unusual scripts and hand lettering can come out a little different, and spelling can occasionally go wrong, so always read it.",
+    "Long text, dense paragraphs and very small print are unreliable. Use the tool for headlines, names, dates, prices and short lines.",
+    "One piece of text is changed per run, in every place where it appears. A separate run is needed for each different text.",
+    "It does not give you a layered or editable file. The result is a flat JPG or PNG, and a further change is another run.",
+    "It is not for IDs, receipts, invoices, bank statements, tickets, certificates or screenshots of conversations, and the Acceptable Use Policy forbids altering them."
+  ]
+}

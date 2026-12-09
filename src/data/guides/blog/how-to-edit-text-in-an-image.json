@@ -1,0 +1,269 @@
+{
+  "title": "How to Edit Text in an Image and Keep the Font",
+  "h1": "How to Edit Text in an Image Without Redoing the Design",
+  "description": "Four ways to change the words in a picture: the original file, an image editor, an AI prompt or one upload on PiCraft. What keeps the font and the look.",
+  "summary": "The cleanest way to edit text in an image is to open the original design file and retype the text layer. If you only have the flat JPG or PNG, an AI image editor can redraw just those words in the same style while the rest of the picture stays put. Give it the exact old text and the exact new text, then compare the result with the original, because a redraw can shift small details.",
+  "topic": "Editing images",
+  "published": "2026-12-09",
+  "updated": "2026-12-09",
+  "scene": "edit-text-in-image",
+  "relatedScenes": [
+    "translate-text-in-image",
+    "remove-text-from-image",
+    "youtube-thumbnail-maker"
+  ],
+  "relatedGuides": [
+    "blog:how-to-translate-text-in-an-image",
+    "blog:how-to-remove-text-from-an-image",
+    "blog:youtube-thumbnail-best-practices"
+  ],
+  "sections": [
+    {
+      "heading": "Which way to edit the text depends on what you have",
+      "paragraphs": [
+        "The best way to change the words in an image is to open the original design file and edit the text layer. When all you have is the finished JPG or PNG, there are three other routes: patch the picture by hand in an image editor, ask an AI image editor to redraw only those words, or upload it to a tool built for this one job. What sits behind the text decides which one is worth your time."
+      ],
+      "table": {
+        "columns": [
+          "What you have",
+          "Best way",
+          "Keeps the font"
+        ],
+        "rows": [
+          [
+            "The original Canva, Figma, PowerPoint or Photoshop file",
+            "Open it and edit the text layer",
+            "Yes, exactly"
+          ],
+          [
+            "A flat picture with text on a plain color",
+            "An image editor and a matching font",
+            "Only if you find the font"
+          ],
+          [
+            "A flat picture with text on a photo, a texture or 3D lettering",
+            "An AI text edit",
+            "It looks the same, but it is redrawn"
+          ],
+          [
+            "A picture where the text is tiny or blurry",
+            "Rebuild that part of the design",
+            "Not applicable"
+          ]
+        ]
+      },
+      "after": [
+        "The rest of this page covers the three ways to work on a flat picture, how to write the old and the new text so an AI gets it right, and what to check afterwards."
+      ]
+    },
+    {
+      "heading": "Method 1: go back to the original file",
+      "paragraphs": [
+        "If the picture was exported from a design app, find the project. The text is still a live layer there, so you retype it, export again and nothing else changes. Look in the app's recent projects, a shared folder, or ask whoever made the design.",
+        "Most flat pictures no longer have a source file. They are a poster someone sent as a JPG, a screenshot of your own menu, a product photo with a label, or a sign you photographed. That is where the next two methods come in."
+      ]
+    },
+    {
+      "heading": "Method 2: patch the picture by hand in an image editor",
+      "paragraphs": [
+        "This works well when the text sits on a flat color or a simple gradient, because covering the old letters is easy."
+      ],
+      "items": [
+        "Paint over the old letters with the background, using a clone or healing brush or a copied patch from next to them.",
+        "Find a font that matches the old letters, or one that is close in weight and width.",
+        "Type the new text, then match the color, size, letter spacing and any outline or shadow.",
+        "Zoom to 100 percent and check the edges. A gray halo or a hard line through a gradient shows right away.",
+        "Export a new JPG or PNG at the original size."
+      ],
+      "ordered": true,
+      "after": [
+        "It takes ten minutes on a clean background and much longer on a photo, a wooden sign or glossy 3D letters, where you also have to rebuild the shadow, the reflection and the texture the old text sat on. That is the part an AI editor does faster."
+      ]
+    },
+    {
+      "heading": "Method 3: ask an AI image editor to change the words",
+      "paragraphs": [
+        "Google announced Nano Banana 3 on December 8, 2026 and gives “Swap a poster headline without breaking the layout” as an example of what it can do. It also lists text rendering and localization as a feature: “Render crisp, legible text, or translate copy inside existing visuals.” Other chat tools that accept a picture can try the same job, and each behaves a little differently. This method works in any of them."
+      ],
+      "items": [
+        "Upload the picture and say what it is: a poster, a menu, a label, a sign.",
+        "Quote the old text exactly as it reads, then quote the new text exactly as you want it spelled.",
+        "Add one line that says everything else must stay the same.",
+        "Compare the result with the original at full size and read every letter of the new text.",
+        "If a letter is wrong, run it again or shorten the text. Each run is a new attempt."
+      ],
+      "ordered": true,
+      "prompts": [
+        "Edit this picture. Change only the text “SUMMER SALE” to “WINTER SALE”, spelled exactly as written, in the same font, size, color and style. Keep everything else exactly as it is: the layout, the artwork, the colors and all other text. If that text appears in more than one place, change each of them."
+      ],
+      "after": [
+        "Google's Gemini image documentation recommends the same habits: be specific, say what to keep, and refine with short follow-ups such as “keep everything the same, but…”. That is why the prompt above puts both texts in quotation marks and ends with what must not change."
+      ]
+    },
+    {
+      "heading": "Method 4: upload it to PiCraft and type the old and new text",
+      "paragraphs": [
+        "The [Edit Text in Image](/create/edit-text-in-image) maker is that prompt turned into a form, so there is nothing to write. It uses Google's Nano Banana 3 model and makes one edit for one credit."
+      ],
+      "items": [
+        "Upload the picture.",
+        "Choose where the text is: a poster or flyer, a menu or price list, a product label, a sign or storefront, a social post, or an infographic or slide.",
+        "Type the text exactly as it reads now, then the new text.",
+        "Create, check the result and download the JPG or the lossless PNG."
+      ],
+      "ordered": true,
+      "images": [
+        {
+          "src": "/examples/edit-text-in-image_before_e_poster1_1796787788668.webp",
+          "alt": "Original retro poster that reads SUMMER SALE 20% OFF with a sun and palm leaves",
+          "width": 750,
+          "height": 1000,
+          "caption": "Before: the original poster"
+        },
+        {
+          "src": "/examples/edit-text-in-image_poster_e1_1796787788669.webp",
+          "alt": "The same retro poster edited to read WINTER SALE in the same thick orange 3D letters",
+          "width": 1050,
+          "height": 1400,
+          "caption": "After: only the headline changed"
+        }
+      ],
+      "after": [
+        "The file keeps the shape of your picture, up to 2560 px on the long side. New visitors get free credits and no account is needed. A picture made before any purchase carries a tiled picraft.ai watermark, and buying credits removes it. The pictures on this page are AI-made stand-ins edited with PiCraft, not client work."
+      ]
+    },
+    {
+      "heading": "How to write the old and the new text",
+      "paragraphs": [
+        "Most failed edits come from the instruction, not from the picture. Type the old text letter for letter, including capitals, punctuation and symbols, so the tool can find it. Type the new text the way you want it printed."
+      ],
+      "table": {
+        "columns": [
+          "You want to change",
+          "Old text",
+          "New text"
+        ],
+        "rows": [
+          [
+            "A price",
+            "$4.50",
+            "$5.00"
+          ],
+          [
+            "A date or time",
+            "Saturday 7 PM",
+            "Sunday 6 PM"
+          ],
+          [
+            "A typo",
+            "Grand Openning",
+            "Grand Opening"
+          ],
+          [
+            "A headline",
+            "SUMMER SALE",
+            "WINTER SALE"
+          ],
+          [
+            "A dish or flavor name",
+            "Pepperoni",
+            "Prosciutto"
+          ]
+        ]
+      },
+      "images": [
+        {
+          "src": "/examples/edit-text-in-image_before_e_menu1_1796787788668.webp",
+          "alt": "Original chalkboard coffee menu listing Espresso $3.00, Flat White $4.50, Latte $4.75 and Cold Brew $5.00",
+          "width": 750,
+          "height": 1000,
+          "caption": "Before: the old price"
+        },
+        {
+          "src": "/examples/edit-text-in-image_menu_e3_1796787788671.webp",
+          "alt": "The chalkboard coffee menu with the Flat White price changed to $5.00",
+          "width": 1050,
+          "height": 1400,
+          "caption": "After: only the price changed"
+        }
+      ],
+      "after": [
+        "Change one piece of text per run. If the same words appear in several places, such as a name on a poster and again in the small print, all of them change in the same run. Short text in large letters is the most reliable, and a long line is better shortened or split into two edits. There are pages tuned for [menus and price lists](/create/edit-text-in-image/menu-price-list), [posters and flyers](/create/edit-text-in-image/poster-flyer) and [product labels](/create/edit-text-in-image/product-label)."
+      ]
+    },
+    {
+      "heading": "What can still go wrong, and how to fix it",
+      "table": {
+        "columns": [
+          "Problem",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "A letter in the new text is wrong",
+            "Run it again. A letter that is wrong in one run is often right in the next."
+          ],
+          [
+            "The font looks a little different",
+            "That is normal: the AI draws letters that look like the old ones, not the same font file. For an exact font, go back to the design file."
+          ],
+          [
+            "Something else in the picture shifted",
+            "The whole picture is drawn again, so fine texture, tiny text and faces in the background can change. Compare with the original and keep it for anything where detail matters."
+          ],
+          [
+            "The old text is too small or blurry to read",
+            "Use the best version of the picture you have, or retype that part by hand. A tool cannot change words it cannot read."
+          ],
+          [
+            "Only some of the matching text changed",
+            "Edit again for each remaining place, and say where it is."
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Edit only what is yours",
+      "paragraphs": [
+        "Change the words on pictures you made or have permission to change: your own poster, menu, label, sign or post. Do not use it on receipts, invoices, bank statements, tickets, IDs, certificates or a screenshot of a conversation or payment. The [Acceptable Use Policy](/aup) forbids altering documents that someone will rely on.",
+        "Keep the original file next to the edit, and read the new text aloud once before you print or post it. To change every line into another language, see [how to translate text in an image](/blog/how-to-translate-text-in-an-image). To delete text instead of replacing it, see [how to remove text from an image](/blog/how-to-remove-text-from-an-image)."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "How do I edit text in an image for free?",
+      "a": "If you have the original file in Canva, Figma or PowerPoint, editing the text layer costs nothing. For a flat JPG or PNG, a free image editor can patch it by hand, and chat image tools have free tiers whose limits change. On PiCraft, new visitors get free credits and no account is needed, and one credit makes one edit."
+    },
+    {
+      "q": "How do I change text in an image and keep the same font?",
+      "a": "From the original file the font is exactly the same. From a flat picture, an AI editor copies the shape, weight, spacing and color of the old letters, so the new text looks like the same font without being the same font file. Check the result against the original, especially with script or hand lettering."
+    },
+    {
+      "q": "Can I edit text in a JPG or PNG?",
+      "a": "Yes. The text in a JPG or PNG is part of the picture's pixels, not a separate layer, so the old letters have to be painted over and the new ones drawn in. An image editor does that by hand and an AI editor does it for you."
+    },
+    {
+      "q": "Can ChatGPT or Gemini edit text in an image?",
+      "a": "Chat image tools that accept a picture can try. Google lists swapping a poster headline as an example for Nano Banana 3, which is available in the Gemini app. Results differ between tools and between runs, so keep the instruction exact and read the new text carefully."
+    },
+    {
+      "q": "Why did the AI change something else in my picture?",
+      "a": "An AI editor redraws the whole picture instead of moving one layer, so fine details can drift even when you ask for only the text to change. Say that everything else must stay the same, compare at full size and keep the original file."
+    },
+    {
+      "q": "Can I edit text in someone else's image?",
+      "a": "Only when you have permission, for example a design you made or a client file you were asked to change. Do not alter documents, screenshots or anything that would mislead people about what was said, paid or promised."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google: Introducing Nano Banana 3 (Dec 8, 2026)",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
+    },
+    {
+      "label": "Google AI for Developers: Image generation with Gemini",
+      "url": "https://ai.google.dev/gemini-api/docs/image-generation"
+    }
+  ]
+}

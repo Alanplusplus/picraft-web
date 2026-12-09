@@ -1,0 +1,429 @@
+{
+  "scene": "sketch-to-photo-maker",
+  "field": "drawing",
+  "noun": "option",
+  "collection": "Turn any kind of sketch into a photo",
+  "updated": "2026-12-09",
+  "styles": [
+    {
+      "value": "building",
+      "slug": "building",
+      "seo": {
+        "title": "Architecture Sketch to Realistic Photo – Building Render",
+        "description": "Turn a pencil or ink sketch of a house, a shop or a building into a realistic photo-style render with real materials, sky and light. Download a JPG or PNG.",
+        "h1": "Architecture Sketch to Realistic Photo"
+      },
+      "summary": "Turn a sketch of a house or a building into a realistic photo-style picture with real materials and light.",
+      "intro": [
+        "Upload a pencil or ink sketch of a house, a shop front, a pavilion or any building, choose Building sketch, and PiCraft turns it into a realistic photo from the same angle. Your lines become real walls, glass, a roof and a footpath, and the sky and the surroundings are added.",
+        "In our tests a pencil sketch of a modern two-storey house with a flat roof and a timber-clad section became a photo of that house, with the timber, the large glass windows, a driveway and a lawn, under a clear sky. An ink sketch of a corner café with an awning became a photo of a brick corner building with striped awnings, round tables outside and a cobbled street."
+      ],
+      "bestFor": [
+        {
+          "title": "First conversations with a client or a neighbor",
+          "description": "A quick, photo-style picture of a concept is easier to react to than a line drawing. It is a visualization for discussion, not a design document."
+        },
+        {
+          "title": "Students and hobby designers",
+          "description": "See how a sketch could look built, and try different materials and light by naming them in the optional box."
+        },
+        {
+          "title": "Shop fronts, extensions and garden buildings",
+          "description": "Concepts for a facade, an extension or a small building where the drawing is simple and the shape is clear."
+        }
+      ],
+      "designNotes": [
+        {
+          "title": "Name the materials",
+          "description": "A line such as red brick and a cloudy sky steers what the drawing did not show. In our test the red brick was followed closely. Sky and light are the model's choice unless you say."
+        },
+        {
+          "title": "Draw the building in perspective with clear edges",
+          "description": "Confident lines at the edges of walls, roofs and windows are followed closely. A faint sketch with no clear roof line gives a less certain result."
+        },
+        {
+          "title": "Expect the surroundings to be invented",
+          "description": "The ground, the plants, the street and the sky are the model's guess. If you want a specific setting, such as a hillside or a city street, write it in the box."
+        },
+        {
+          "title": "Treat it as a concept",
+          "description": "The picture can add or change details, such as the number of windows. It is not a drawing to build from and should not be shown as a finished design."
+        }
+      ],
+      "tryThese": [
+        "Drawing: a pencil sketch of a modern house. Colors or details: white render, timber cladding and a clear blue sky.",
+        "Drawing: an ink sketch of a corner café. Colors or details: red brick and a cloudy sky.",
+        "Drawing: a sketch of a garden studio. Colors or details: black cladding, large glass doors, a lawn.",
+        "Drawing: a pavilion sketch. Colors or details: concrete and timber, warm evening light."
+      ],
+      "faq": [
+        {
+          "q": "How do I turn an architectural sketch into a realistic image?",
+          "a": "Upload the sketch, choose Building sketch, add materials and light in the optional box if you like, and create. You get a realistic photo of the building from the same angle, as a JPG and a PNG."
+        },
+        {
+          "q": "Is it accurate enough for a client presentation?",
+          "a": "It is a concept picture. The model follows your shapes, but it can add or change details, so show it as an AI visualization of an idea and not as the final design."
+        },
+        {
+          "q": "Can I choose the materials and the weather?",
+          "a": "Yes. Name them in the optional box, for example red brick and a cloudy sky or concrete and timber at sunset. The materials were followed in our tests, and the sky is more of a suggestion."
+        },
+        {
+          "q": "Can it work from a sketch on a napkin or a phone photo?",
+          "a": "Yes, if the lines are dark and clear. Photograph the sketch flat in daylight and crop out the table, because clear lines on plain paper give the best result."
+        }
+      ]
+    },
+    {
+      "value": "interior",
+      "slug": "interior",
+      "seo": {
+        "title": "Interior Sketch to Photo – Turn a Room Drawing into a Render",
+        "description": "Turn a pencil or marker sketch of a living room, kitchen or bedroom into a realistic photo with real materials, daylight and furniture. Download a JPG or PNG.",
+        "h1": "Interior Sketch to Photo"
+      },
+      "summary": "Turn a perspective sketch of a room into a lit, furnished, realistic photo.",
+      "intro": [
+        "Upload a perspective sketch of a living room, a kitchen, a bedroom or a shop interior, choose Interior sketch, and PiCraft turns it into a realistic photo from the same viewpoint, with the same layout and the furniture in the same places. Real materials, daylight and shadows are added.",
+        "In our tests a pencil sketch of a living room with a sofa, an armchair, a coffee table, a bookshelf and a large window became a photo of that room with oak floors, a rug and soft daylight. A marker sketch of a kitchen with an island, pendant lights and open shelves became a photo of a kitchen with wooden cabinets and warm morning light."
+      ],
+      "bestFor": [
+        {
+          "title": "Comparing layouts and moods",
+          "description": "See how a room could feel with oak, white walls and daylight, before you commit to a plan or a purchase."
+        },
+        {
+          "title": "Interior design students and DIY planners",
+          "description": "Turn a quick sketch of a room into a picture you can share and talk about."
+        },
+        {
+          "title": "Shop and cafe concepts",
+          "description": "Try the look of a counter, a seating corner or a window display from a simple perspective sketch."
+        }
+      ],
+      "designNotes": [
+        {
+          "title": "Draw the room in one-point or two-point perspective",
+          "description": "A clear sense of floor, walls and ceiling lets the model place furniture believably. A flat plan view is read as a top-down view, not as a room."
+        },
+        {
+          "title": "Say what the room is made of",
+          "description": "Write the floor, the wall color and the light in the optional box, for example warm morning light and white walls. In our kitchen test the morning light was followed."
+        },
+        {
+          "title": "Keep the furniture simple and large",
+          "description": "A sofa, a table, a bookshelf are read clearly. Many small objects on a shelf are turned into plausible clutter, not copied one by one."
+        },
+        {
+          "title": "Check proportions and doors",
+          "description": "Look at the sizes of furniture, the doors and the windows. A sketch is loose about scale, and the photo can fix or change it."
+        }
+      ],
+      "tryThese": [
+        "Drawing: a pencil sketch of a living room. Colors or details: oak floor, cream sofa, soft daylight.",
+        "Drawing: a marker sketch of a kitchen. Colors or details: warm morning light and white walls.",
+        "Drawing: a bedroom sketch. Colors or details: linen bedding, a wooden headboard, a green plant.",
+        "Drawing: a cafe interior sketch. Colors or details: terrazzo counter, evening light."
+      ],
+      "faq": [
+        {
+          "q": "How do I turn an interior sketch into a realistic photo?",
+          "a": "Upload the sketch, choose Interior sketch, add materials and light in the optional box and create. You get a photo of the room from the same viewpoint, as a JPG and a PNG."
+        },
+        {
+          "q": "Will it keep my layout and furniture positions?",
+          "a": "The model is told to keep the layout, and the furniture in the same places. Loose drawings leave room for it to move a thing, so compare the photo with your sketch."
+        },
+        {
+          "q": "Can I use it for a client presentation?",
+          "a": "As a visual idea, yes. It is not a measured visualization, and it can change sizes and add details, so call it an AI concept picture."
+        },
+        {
+          "q": "Can it make a render from a floor plan?",
+          "a": "No. It is built for a perspective view of a room. A plan view shows no walls or furniture heights, so the result is a guess."
+        }
+      ]
+    },
+    {
+      "value": "product",
+      "slug": "product",
+      "seo": {
+        "title": "Product Sketch to Photo – Turn a Design Drawing into a Photo",
+        "description": "Turn a pencil or pen sketch of a shoe, a lamp, a bag or any product into a realistic studio-style photo with real materials and light. Download a JPG or PNG.",
+        "h1": "Product Sketch to Photo"
+      },
+      "summary": "Turn a design sketch of a product into a realistic studio-style photo.",
+      "intro": [
+        "Upload a pencil or pen sketch of a product, such as a sneaker, a lamp, a bag, a chair or a bottle, choose Product sketch, and PiCraft turns it into a realistic studio photo on a plain background. The shape and the proportions of your drawing are kept, and real materials, finishes and soft light are added.",
+        "In our tests a side-view pencil sketch of a running sneaker became a photo of a pale grey sneaker with a mesh upper and a sole, and a pen sketch of a table lamp with a dome shade and a wooden base became a cream lamp with a brass stem and a brass base when the box said warm brass base and a cream shade."
+      ],
+      "bestFor": [
+        {
+          "title": "Pitches and mood boards",
+          "description": "Show an idea as a photo in a pitch deck or a mood board instead of a line drawing."
+        },
+        {
+          "title": "Crowdfunding and concept pages",
+          "description": "Make a first picture of a product that does not exist yet. Say clearly that it is a concept, not a sample."
+        },
+        {
+          "title": "Comparing colors and materials",
+          "description": "Run the same sketch with different finishes in the optional box and compare."
+        }
+      ],
+      "designNotes": [
+        {
+          "title": "Draw one product, in a clear view",
+          "description": "A side view or a three-quarter view with clean outlines is read best. A page with several variants gives a confused result."
+        },
+        {
+          "title": "Name the material and the color",
+          "description": "Write brass, matte black plastic or cream fabric in the optional box. A lamp in our test took on the brass and cream that were named."
+        },
+        {
+          "title": "Expect simplified details",
+          "description": "Stitching, logos, buttons and small parts are guessed. A concept picture shows the idea, not how it is built."
+        },
+        {
+          "title": "Do not present it as a real sample",
+          "description": "A concept picture of a product that is not made must not be shown in a store listing as if it were a photograph of the real item."
+        }
+      ],
+      "tryThese": [
+        "Drawing: a pencil sketch of a sneaker. Colors or details: white mesh upper and a gum sole.",
+        "Drawing: a pen sketch of a table lamp. Colors or details: warm brass base and a cream shade.",
+        "Drawing: a sketch of a backpack. Colors or details: olive canvas and brown leather straps.",
+        "Drawing: a sketch of a water bottle. Colors or details: matte black steel."
+      ],
+      "faq": [
+        {
+          "q": "How do I turn a product sketch into a photo?",
+          "a": "Upload the sketch, choose Product sketch, name the materials and colors in the optional box, and create. You get a realistic studio-style photo, as a JPG and a PNG."
+        },
+        {
+          "q": "Can I use the picture to sell a product?",
+          "a": "Not as a photo of a real product that does not exist. For a listing, use real photos of the real item. A concept picture is fine for a pitch or a mood board if it is labeled as a concept."
+        },
+        {
+          "q": "Will the shape match my sketch?",
+          "a": "The model is told to keep the shape and the proportions. Small parts and details are guessed, so compare the picture with your sketch."
+        },
+        {
+          "q": "Can it make a transparent or white background?",
+          "a": "The result has a plain studio background. For a cut-out, use the free [background remover](/tools/remove-background) on the result."
+        }
+      ]
+    },
+    {
+      "value": "animal",
+      "slug": "animal",
+      "seo": {
+        "title": "Animal Sketch to Photo – Turn a Pet Drawing into a Photo",
+        "description": "Turn a pencil or ink sketch of a cat, a dog, a fox or any animal into a realistic photo with real fur, eyes and light. Download a JPG or PNG.",
+        "h1": "Animal Sketch to Photo"
+      },
+      "summary": "Turn a sketch of a cat, a dog, a fox or another animal into a realistic photo.",
+      "intro": [
+        "Upload a pencil or ink sketch of an animal, choose Animal sketch, and PiCraft turns it into a realistic photo with real fur or feathers, natural eyes and soft light, keeping the pose, the markings and the colors that your drawing shows.",
+        "In our tests a pencil sketch of a sitting tabby cat looking at the viewer became a photo of a tabby cat with the same stripes and the same pose on a wooden floor, and an ink sketch of a red fox in profile became a photo of a fox with the same pose, standing in a snowy forest when the box said a snowy forest background."
+      ],
+      "bestFor": [
+        {
+          "title": "Pet portraits from a drawing",
+          "description": "See your drawing of your own pet as a photo, as a gift idea or a keepsake."
+        },
+        {
+          "title": "Wildlife and nature sketches",
+          "description": "Turn a field sketch into a photo-style picture of the animal in a setting you describe."
+        },
+        {
+          "title": "Illustrators and authors",
+          "description": "Check how a drawn animal would look in real life for a book, a story or a school project."
+        }
+      ],
+      "designNotes": [
+        {
+          "title": "Clear outline and pose",
+          "description": "A side view or a front view with a clear outline is followed closely. The pose and the direction of the eyes are kept."
+        },
+        {
+          "title": "Add the colors that the pencil cannot show",
+          "description": "A graphite sketch has no color. Name the coat, the eyes and the setting in the optional box, for example a ginger cat with green eyes on a windowsill."
+        },
+        {
+          "title": "Describe the setting",
+          "description": "Without a setting the model picks a plain one, such as a wooden floor. A line such as a snowy forest background places the animal."
+        },
+        {
+          "title": "Zoom in on eyes and paws",
+          "description": "Eyes, whiskers and paws are the places where an AI photo goes wrong first. Run it again if they look off."
+        }
+      ],
+      "tryThese": [
+        "Drawing: a pencil sketch of a cat. Colors or details: a ginger coat and green eyes.",
+        "Drawing: an ink sketch of a fox. Colors or details: a snowy forest background.",
+        "Drawing: a sketch of a dog. Colors or details: a golden coat in a sunny garden.",
+        "Drawing: a sketch of a bird. Colors or details: a blue and yellow feathered bird on a branch."
+      ],
+      "faq": [
+        {
+          "q": "How do I turn a sketch of my pet into a photo?",
+          "a": "Upload the drawing, choose Animal sketch, add colors and a setting in the optional box, and create. You get a realistic photo of the animal with the pose of your drawing, as a JPG and a PNG."
+        },
+        {
+          "q": "Will the photo look like my real pet?",
+          "a": "It looks like the animal in your drawing, and a drawing is not a likeness of a real animal. Name the coat color and the markings in the optional box to get closer. If you have a photo of your pet, the [Photo to Sketch Maker](/create/photo-to-sketch-maker) goes the other way."
+        },
+        {
+          "q": "Can it make a bird or a wild animal?",
+          "a": "Yes. Wild animals, birds and farm animals work in the same way. Describe the setting in the optional box."
+        },
+        {
+          "q": "Does it keep the pose of my sketch?",
+          "a": "Yes. The pose, the direction of the head and the proportions are kept, and the fur, the eyes and the light are added."
+        }
+      ]
+    },
+    {
+      "value": "character",
+      "slug": "cartoon-character",
+      "seo": {
+        "title": "Cartoon to Real Life – Turn a Character Drawing into a Photo",
+        "description": "Turn a cartoon, anime or fantasy character sketch into a realistic photo with real skin, fabric and materials. Download a JPG or PNG.",
+        "h1": "Cartoon to Real Life: Character Sketch to Photo"
+      },
+      "summary": "See how a cartoon, anime or fantasy character would look in real life.",
+      "intro": [
+        "Upload a sketch of a cartoon, anime or fantasy character of your own, choose Cartoon character, and PiCraft turns it into a realistic photo of a real person or creature on location, in the same outfit, pose and colors. Cartoon proportions are reshaped to look believable.",
+        "In our tests a cartoon pencil sketch of a small winged dragon became a photo of a green dragon with small wings on a forest path, with scales and a believable shadow, and an anime-style sketch of an armored knight with a cape became a photo of a knight in plate armor with a dark cape, in front of a castle wall."
+      ],
+      "bestFor": [
+        {
+          "title": "Writers, game designers and illustrators",
+          "description": "See your own character as if photographed on location, for a pitch, a story or a game bible."
+        },
+        {
+          "title": "Costume and cosplay planning",
+          "description": "Check how an outfit might look in real fabric before you make it."
+        },
+        {
+          "title": "Your own art",
+          "description": "A fun way to see a drawing of your own as a photograph."
+        }
+      ],
+      "designNotes": [
+        {
+          "title": "Use your own characters",
+          "description": "Turning another artist's artwork or a trademarked character into a photo and publishing it can infringe their rights. Use characters you created."
+        },
+        {
+          "title": "Expect exaggerated shapes to be reshaped",
+          "description": "Large eyes, tiny bodies and impossible proportions are made believable. The pose and the outfit are kept."
+        },
+        {
+          "title": "Name the setting and the materials",
+          "description": "A line such as plate armor, a dark cape and a castle wall steers what the sketch left out."
+        },
+        {
+          "title": "Characters that are not people",
+          "description": "Creatures, robots and mascots are handled well. Keep human characters adult. The maker does not make realistic photos of children."
+        }
+      ],
+      "tryThese": [
+        "Drawing: a cartoon sketch of a small dragon. Colors or details: green scales, a forest path.",
+        "Drawing: an anime-style sketch of a knight. Colors or details: silver plate armor, a dark cape, a castle wall.",
+        "Drawing: a sketch of a robot mascot. Colors or details: brushed metal and a yellow visor.",
+        "Drawing: a sketch of a fantasy wizard. Colors or details: a blue robe and a wooden staff."
+      ],
+      "faq": [
+        {
+          "q": "How do I turn a cartoon into a real-life photo?",
+          "a": "Upload your drawing of the character, choose Cartoon character, add the setting and the materials in the optional box, and create. You get a realistic photo with the outfit, pose and colors of the drawing, as a JPG and a PNG."
+        },
+        {
+          "q": "Can I use a famous cartoon character?",
+          "a": "Use characters that you drew. Turning someone else's artwork or a trademarked character into a photo and publishing it can infringe their rights."
+        },
+        {
+          "q": "Will the proportions stay the same?",
+          "a": "The pose and the outfit stay. Cartoon proportions such as huge eyes are reshaped to look believable, so the character will not look identical."
+        },
+        {
+          "q": "Does it work with a human character?",
+          "a": "Yes, for adult characters. It does not make realistic photos of children, and a drawn child is drawn as a soft illustrated character instead."
+        }
+      ]
+    },
+    {
+      "value": "child",
+      "slug": "childs-drawing",
+      "seo": {
+        "title": "Child's Drawing to Real Picture – Make Kids Art Real",
+        "description": "Turn a child's crayon or marker drawing of a dinosaur, a house or a rocket into a realistic picture, keeping the shapes and colors the child chose.",
+        "h1": "Child's Drawing to Real Picture"
+      },
+      "summary": "See a child's drawing of a dinosaur, a house or a rocket as a real picture.",
+      "intro": [
+        "Upload a photo of a child's crayon or marker drawing, choose Child's drawing, and PiCraft turns it into a realistic picture. The animals, the vehicles, the houses and the places are made real, and the playful shapes, the proportions and the colors the child chose are kept.",
+        "In our tests a crayon drawing of a house with a red roof, a yellow sun, an apple tree and a rainbow became a picture of a house with a red tile roof, blue and yellow walls, an apple tree and a rainbow in the sky. A marker drawing of a green dinosaur with orange spots became a green dinosaur with orange markings on a grassy hill, and a rocket drawing became a rocket with a flame among stars and a golden moon."
+      ],
+      "bestFor": [
+        {
+          "title": "Parents and teachers",
+          "description": "A fun way to show a child their own drawing as a real picture. Upload the drawing, never a photo of the child."
+        },
+        {
+          "title": "Keepsakes and gifts",
+          "description": "Make a printed picture from a drawing next to the original, as a keepsake."
+        },
+        {
+          "title": "Classroom projects",
+          "description": "Turn the drawings of a class into real pictures for a display or a story."
+        }
+      ],
+      "designNotes": [
+        {
+          "title": "Upload the drawing, never a photo of a child",
+          "description": "Photograph the paper flat, with no child in the frame. The Acceptable Use Policy does not allow photographs of children."
+        },
+        {
+          "title": "Animals, vehicles, houses and places work best",
+          "description": "Dinosaurs, monsters, rockets, cars and houses become real objects. Drawings of people are handled with care, and a drawn child is not turned into a photo of a child."
+        },
+        {
+          "title": "The colors the child chose are kept",
+          "description": "A green dinosaur stays green and a red roof stays red. Add details in the optional box to steer the setting, such as a sunny day or a night sky."
+        },
+        {
+          "title": "Some details move",
+          "description": "In our house test the layout shifted a little. Compare the picture with the drawing and talk about the differences with the child."
+        }
+      ],
+      "tryThese": [
+        "Drawing: a crayon drawing of a house, a sun and a rainbow. Colors or details: a sunny day.",
+        "Drawing: a marker drawing of a dinosaur. Colors or details: a grassy hill and a blue sky.",
+        "Drawing: a drawing of a rocket and the moon. Colors or details: a night sky.",
+        "Drawing: a drawing of a car with big wheels. Colors or details: a dirt road."
+      ],
+      "faq": [
+        {
+          "q": "How do I turn my child's drawing into a real picture?",
+          "a": "Photograph the drawing flat, upload it, choose Child's drawing and create. The animals, objects and places become real while the child's shapes and colors are kept. You get a JPG and a PNG."
+        },
+        {
+          "q": "Can I upload a photo of my child?",
+          "a": "No. Upload the drawing only. The Acceptable Use Policy does not allow photographs of children, and the maker does not turn a drawn child into a realistic photo."
+        },
+        {
+          "q": "Will it keep the colors my child used?",
+          "a": "Yes, the colors and the playful shapes are kept as far as a real object allows. Name extra details in the optional box."
+        },
+        {
+          "q": "Can I print it next to the drawing?",
+          "a": "Yes. The PNG keeps every pixel. Print the picture and the drawing side by side as a keepsake. Check the result first, because the AI can add details."
+        }
+      ]
+    }
+  ]
+}

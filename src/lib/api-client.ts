@@ -1,5 +1,5 @@
 import { readGaIds } from "./analytics";
-import type { EditOp } from "./edits";
+import type { EditOp, FixKind } from "./edits";
 import type { Account, ClientPackCatalog, ConfirmResult, Envelope, TaskView } from "./types";
 
 async function request<T>(url: string, body?: unknown): Promise<Envelope<T>> {
@@ -75,6 +75,13 @@ export const api = {
     request<{ task_id: string; account: Account }>(`/api/task/${encodeURIComponent(taskId)}/process`, {
       op,
       file,
+      ga: readGaIds(),
+    }),
+  /** A fix of a finished design that costs a credit (see FIXES in lib/edits.ts); the answer is a new task to poll. */
+  fixTask: (taskId: string, kind: FixKind, fields: Record<string, string>) =>
+    request<{ task_id: string; account: Account }>(`/api/task/${encodeURIComponent(taskId)}/fix`, {
+      kind,
+      fields,
       ga: readGaIds(),
     }),
   /** An edit of a picture the visitor uploaded (the free tools under /tools); `image` is the link `upload` returned. */

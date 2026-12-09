@@ -1,0 +1,201 @@
+{
+  "slug": "edit-text-in-image",
+  "name": "Edit Text in Image",
+  "category": "edits",
+  "summary": "Change a word, a price or a date in a picture and keep the font, color and layout.",
+  "badge": "6 text types · JPG + PNG",
+  "indexable": true,
+  "seo": {
+    "title": "Edit Text in Image – Change Words in a Picture Online",
+    "description": "Change the words in a picture and keep the font, color and layout. Upload a poster, menu, label or sign, type the old and new text, download a JPG or PNG.",
+    "h1": "Edit Text in an Image",
+    "intro": [
+      "Upload a picture that has text in it, such as a poster, a flyer, a menu, a product label, a sign or a social post. Type the words you want to change and the words you want instead, say what kind of picture it is and create. PiCraft rewrites that text in the same font style, size and color and leaves the rest of the picture as it was.",
+      "It is an AI edit, not a text box laid over your picture, so the new letters follow the surface they sit on: the curve of a bottle, the glow of a neon sign, the outline around a headline. You get a JPG and a lossless PNG in the shape of your own picture. Read the new text before you use it, because an AI redraw can occasionally misspell or move a letter."
+    ]
+  },
+  "cost": 1,
+  "engine": {
+    "model": "nano-banana-3",
+    "aspectRatio": "auto",
+    "resolution": "2K"
+  },
+  "fields": [
+    {
+      "key": "photo",
+      "label": "Your picture",
+      "type": "image",
+      "required": true,
+      "help": "A picture of your own with the text in it. Not for IDs, receipts, bank statements or tickets."
+    },
+    {
+      "key": "where",
+      "label": "Where is the text?",
+      "type": "select",
+      "default": "poster",
+      "options": [
+        {
+          "value": "poster",
+          "label": "Poster or flyer",
+          "prompt": "a poster, flyer or invitation: designed lettering on a flat layout, possibly with an outline, a shadow or a glow on the letters."
+        },
+        {
+          "value": "menu",
+          "label": "Menu or price list",
+          "prompt": "a menu or price list: keep the columns, the prices, the dot leaders or rules and the alignment of every line."
+        },
+        {
+          "value": "product",
+          "label": "Product label",
+          "prompt": "a product label or packaging: keep the curve of the package, the print texture, the lighting and the reflections on the letters."
+        },
+        {
+          "value": "sign",
+          "label": "Sign or storefront",
+          "prompt": "a sign or storefront: keep the material of the lettering (painted, neon, vinyl or carved), the perspective, the lighting and the reflections."
+        },
+        {
+          "value": "social",
+          "label": "Social post",
+          "prompt": "a social media post, banner or thumbnail: keep the layout and the effects on the letters, such as an outline, a glow and a shadow."
+        },
+        {
+          "value": "infographic",
+          "label": "Infographic or slide",
+          "prompt": "an infographic or a slide: keep the charts, the icons, the spacing and the size of every text box."
+        }
+      ]
+    },
+    {
+      "key": "from",
+      "label": "Text to change",
+      "type": "text",
+      "required": true,
+      "maxLength": 120,
+      "placeholder": "Summer Sale 20% off"
+    },
+    {
+      "key": "to",
+      "label": "New text",
+      "type": "text",
+      "required": true,
+      "maxLength": 120,
+      "placeholder": "Winter Sale 30% off"
+    }
+  ],
+  "prompt": "Edit {{photo}}. Change only the text \"{{from}}\" to \"{{to}}\", spelled exactly as written, with the same capital letters and punctuation. If that text appears in several places, change each of them.\nThe picture is {{where}}\nThe new text must look as if it had always been there: the same font style, weight, size, color, spacing, alignment and effects as the old text, on the same line, fitting the same space.\nKeep everything else exactly the same: all other text, the layout, the photo or illustration, the colors, the background and the lighting. Do not add any text, logo or watermark.",
+  "outputs": [
+    {
+      "id": "edited-jpg",
+      "label": "Edited picture JPG (shape of your picture, up to 2K)",
+      "format": "jpg",
+      "native": true,
+      "maxSide": 2560
+    },
+    {
+      "id": "edited-png",
+      "label": "Edited picture PNG, lossless (shape of your picture, up to 2K)",
+      "format": "png",
+      "native": true,
+      "maxSide": 2560
+    }
+  ],
+  "specs": {
+    "heading": "Edit Text in Image file specs",
+    "columns": [
+      "Item",
+      "Spec"
+    ],
+    "rows": [
+      [
+        "Files",
+        "One JPG and one lossless PNG of the edited picture"
+      ],
+      [
+        "Size",
+        "The shape of your picture, up to 2560 px on the long side"
+      ],
+      [
+        "Text to change",
+        "Up to 120 characters; every place that shows it is changed"
+      ],
+      [
+        "Source picture",
+        "JPG, PNG or WebP, up to 12 MB"
+      ],
+      [
+        "Cost",
+        "1 credit for each edit; a failed run returns the credit"
+      ]
+    ],
+    "notes": [
+      "The whole picture is redrawn, so the result is made at about 2K and is not a pixel-for-pixel copy of the parts you did not change. Compare it with your original before you use it.",
+      "To change a second piece of text, use the edited picture as the new upload. Each change is its own run and uses one credit."
+    ]
+  },
+  "steps": [
+    {
+      "title": "Upload the picture",
+      "description": "A poster, menu, label, sign or post with the text in it. A sharp picture where the text is easy to read works best."
+    },
+    {
+      "title": "Say what to change",
+      "description": "Pick where the text is, type the words as they are now and type the words you want instead."
+    },
+    {
+      "title": "Check and download",
+      "description": "Read the new text, then download the JPG or the lossless PNG. If a letter is off, create again."
+    }
+  ],
+  "faq": [
+    {
+      "q": "How do I edit text in an image?",
+      "a": "Upload the picture, choose where the text is (a poster, a menu, a label, a sign, a post or a slide), type the text exactly as it reads now and type the new text. PiCraft redraws the picture with only that text changed, in the same font style, size and color. There is no text box to place and no font to pick."
+    },
+    {
+      "q": "Will the new text use the same font?",
+      "a": "It will look like the same font, not be the same font file. The AI copies the shape, weight, spacing, color and effects of the old letters, which works well for common type and for lettering with a clear style. A very unusual script or hand lettering can come out a little different, so compare the result with your original."
+    },
+    {
+      "q": "Is it free to edit text in an image?",
+      "a": "You can try it with the free credits new visitors get, and no account is needed. One credit makes one edit. A picture you make before buying anything carries a tiled picraft.ai watermark, and any purchase removes it from your designs. A failed run returns the credit automatically."
+    },
+    {
+      "q": "Does the rest of the picture stay the same?",
+      "a": "Almost. The model is told to keep everything except the text you named, and in tests the other parts of a design stayed visually the same. Because the whole picture is drawn again, small details such as fine texture, tiny text or a face in the background can shift. Always compare the edit with the original."
+    },
+    {
+      "q": "What if the new text comes out misspelled?",
+      "a": "Create again. Each run is a new attempt, and a misspelled letter in one run is often right in the next. Short text and large letters are the most reliable. If the text is long, split it into two edits or shorten it, and always read the result before you print or post it."
+    },
+    {
+      "q": "Can I change more than one piece of text?",
+      "a": "One piece per run. Upload the edited picture again to change the next one. If the same text appears in several places, for example a name on a poster and on its small print, all of those places are changed in one run."
+    },
+    {
+      "q": "Which pictures work best?",
+      "a": "Sharp posters, flyers, menus, labels, signs and social graphics where the old text is large enough to read. Very small text, text that is blurry or partly hidden, and pictures with dozens of lines of text give the AI less to follow. Use the highest quality version of the picture that you have."
+    },
+    {
+      "q": "Can I use it to change a price, a date or a number on a document?",
+      "a": "Use it on pictures that are yours, such as your own poster, menu, label or post. Do not use it to alter receipts, invoices, bank statements, tickets, IDs, certificates or any other document that someone will rely on. The [Acceptable Use Policy](/aup) forbids that, and an account that does it can be closed."
+    },
+    {
+      "q": "Can I edit the text in a screenshot or in someone else's image?",
+      "a": "Only edit pictures you made or have permission to change. Altering a screenshot of a conversation, a post or a payment to make it look like something it was not is not allowed. Changing the wording of your own design, label or sign is what the tool is for."
+    },
+    {
+      "q": "Which file should I download, JPG or PNG?",
+      "a": "Use the JPG to post or send, because it is small. Use the PNG when you plan to edit the picture further or print it, because it keeps every pixel. Both files are the same picture in the same shape as the one you uploaded."
+    },
+    {
+      "q": "Can I translate the text instead of changing it?",
+      "a": "Yes. The [Translate Text in Image](/create/translate-text-in-image) maker replaces all the text in a picture with a translation in the same style, so you do not have to type each line. To delete text without replacing it, use [Remove Text from Image](/create/remove-text-from-image)."
+    }
+  ],
+  "related": [
+    "translate-text-in-image",
+    "remove-text-from-image",
+    "event-flyer-maker"
+  ]
+}

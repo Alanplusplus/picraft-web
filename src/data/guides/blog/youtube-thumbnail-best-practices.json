@@ -7,8 +7,14 @@
   "published": "2026-10-09",
   "updated": "2026-10-14",
   "scene": "youtube-thumbnail-maker",
-  "relatedScenes": ["linkedin-banner-maker", "book-cover-maker"],
-  "relatedGuides": ["size:youtube-thumbnail-size"],
+  "relatedScenes": [
+    "linkedin-banner-maker",
+    "book-cover-maker"
+  ],
+  "relatedGuides": [
+    "size:youtube-thumbnail-size",
+    "blog:how-to-edit-text-in-an-image"
+  ],
   "sections": [
     {
       "heading": "Design for the size viewers actually see",
@@ -23,7 +29,7 @@
       "paragraphs": [
         "Headline text on a thumbnail is not a title rewrite. It is a cue. Two to five concrete words often work better than a full sentence because each letter has to survive compression and a small display.",
         "Place text in the left or right third of the frame, not centered over the whole image. Keep letters thick and high contrast: light text on a dark band, or dark text on a bright area. Avoid low-contrast pairs such as yellow on white or red on orange.",
-        "Do not duplicate the video title word for word. Let the title explain the topic while the thumbnail shows the moment or outcome: an expression, a product, or a clear before-and-after split."
+        "Do not duplicate the video title word for word. Let the title explain the topic while the thumbnail shows the moment or outcome: an expression, a product, or a clear before-and-after split. If you only have the exported thumbnail and need to change a word, [how to edit text in an image](/blog/how-to-edit-text-in-an-image) covers the options."
       ],
       "items": [
         "Prefer nouns and verbs over filler words.",

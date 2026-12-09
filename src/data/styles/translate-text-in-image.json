@@ -1,0 +1,363 @@
+{
+  "scene": "translate-text-in-image",
+  "field": "language",
+  "noun": "translation",
+  "collection": "Translate an image into another language",
+  "updated": "2026-12-09",
+  "styles": [
+    {
+      "value": "english",
+      "slug": "to-english",
+      "seo": {
+        "title": "Translate Image to English – Keep the Layout and Font",
+        "description": "Translate the text in a picture into English and get a new picture back, with the English words in the same place and style. Menus, signs, labels, posters.",
+        "h1": "Translate an Image to English"
+      },
+      "summary": "Upload a menu, a sign or a label in another language and get the same picture back with English text.",
+      "intro": [
+        "Upload a picture with text in another language, such as a menu from Tokyo, a chalkboard from a Paris bakery, a market sign in Madrid or the label of a tea tin from China, and PiCraft gives it back in English. The English words sit where the original words were, in a similar font style, color and size, so the picture still looks like itself.",
+        "A camera translator shows English over the live view and loses it as soon as you move the phone. This makes a picture file instead: a translated menu you can send to the people you are eating with, a sign you want to remember, or a product label you want to read before you buy. It reads Japanese, Chinese, Russian, Arabic, French, Spanish and most other languages, and names, prices, phone numbers and addresses are left as they are."
+      ],
+      "bestFor": [
+        {
+          "title": "Menus, signs and notices when you travel",
+          "description": "Photograph the menu board or the notice and translate the picture. You get a keepable image of the whole menu with the dishes and the prices in place, not a word list."
+        },
+        {
+          "title": "Product labels from foreign shops",
+          "description": "Turn the label of a tin, a jar or a box into English to read the weight, the flavor and the instructions in the design itself. For ingredients, allergens and medicine, have a person check it."
+        },
+        {
+          "title": "Pictures that people send you",
+          "description": "A poster, a flyer or a post in another language can be translated and shared with someone who does not read it, without copying any text out."
+        }
+      ],
+      "designNotes": [
+        {
+          "title": "Photograph straight at the text",
+          "description": "The AI reads the original first, so a straight-on, well-lit picture gives the best result. A menu photographed at a steep angle, in the dark or from far away loses lines."
+        },
+        {
+          "title": "Expect names to be translated too",
+          "description": "A shop name in Japanese came back as \"Sakura Ramen\". If a name must stay as it is, type it in the box for words to leave as they are and it is not touched."
+        },
+        {
+          "title": "Prices and numbers stay",
+          "description": "Yen, euro, ruble and other prices keep their numbers and symbols; nothing is converted. A line such as \"Naranjas 2 € el kilo\" becomes \"Oranges 2 € per kilo\". Digits written in another script, such as Arabic-Indic numerals, come out as 1, 2, 3."
+        },
+        {
+          "title": "Read the result against the original",
+          "description": "Check that every line is there and that nothing was merged. A short label with no context can be translated too literally, so for dish names with a story, ask the staff."
+        }
+      ],
+      "tryThese": [
+        "Picture: a photo of a ramen shop menu board in Japanese. Language: English. Leave as they are: the shop name.",
+        "Picture: a chalkboard sign in French from a bakery. Language: English.",
+        "Picture: a hand-painted market stall sign in Spanish. Language: English.",
+        "Picture: the label of a tea tin printed in Chinese. Language: English."
+      ],
+      "faq": [
+        {
+          "q": "How do I translate an image to English?",
+          "a": "Upload the picture, keep English chosen under Translate into, and create. The text is read, translated and drawn back into the picture in the same places. You download a JPG and a lossless PNG of the English version."
+        },
+        {
+          "q": "Which languages can it translate into English?",
+          "a": "It reads text in most languages. We have tried Japanese, Chinese, Russian, Arabic, French and Spanish pictures with good results, for example a Russian cafe sign that became \"Coffee Shop Cozy\" and an Arabic menu that became \"The Palm Restaurant\". Handwriting, very small print and text at a steep angle are less reliable in any language."
+        },
+        {
+          "q": "Does it translate prices or convert currencies?",
+          "a": "No. Prices and numbers are kept exactly as they are in the picture, with the same currency symbol. If you need yen or euros converted, do that separately."
+        },
+        {
+          "q": "Can I translate a picture of a page of a book or a manga?",
+          "a": "Use pictures you made or may copy. A page of a book or a comic belongs to its publisher, and translating and sharing it can break their rights. Menus, signs, your own documents and your own designs are what the tool is for."
+        },
+        {
+          "q": "Is the translation good enough for allergy or medicine information?",
+          "a": "No. It is a good first translation for reading, but ingredients, allergens, dosage and safety text must be checked by a native speaker, the shop staff or an official source."
+        }
+      ]
+    },
+    {
+      "value": "spanish",
+      "slug": "to-spanish",
+      "seo": {
+        "title": "Translate Image to Spanish – Menus, Flyers and Labels",
+        "description": "Translate the text in a picture into Spanish and get the design back with the Spanish words in place. Flyers, menus, posters and product labels, in the same style.",
+        "h1": "Translate an Image to Spanish"
+      },
+      "summary": "Make a Spanish version of an English flyer, menu or label without rebuilding the design.",
+      "intro": [
+        "Upload an English flyer, a menu, a poster or a product label, choose Spanish and create. PiCraft translates every piece of text and draws it back into the design in the same place, in a similar font, color and size, with the artwork untouched. You get a Spanish version of the picture that is ready to post or print after a quick read.",
+        "This is the fast way to serve customers who read Spanish: a Spanish copy of the weekend flyer, the café menu or the market poster. In our tests a yoga flyer became \"Yoga Matutino\" with \"Todos los sábados a las 9 AM en el parque\", and a café menu came back as \"Desayuno\" with each dish translated and the prices untouched."
+      ],
+      "bestFor": [
+        {
+          "title": "Small businesses with Spanish-speaking customers",
+          "description": "A café, a studio, a shop or a market stall can offer the same flyer or menu in both languages without a designer or a layout tool."
+        },
+        {
+          "title": "Events and community notices",
+          "description": "Classes, school notices, local events and volunteering calls reach more people when the same picture exists in Spanish."
+        },
+        {
+          "title": "Product labels and social posts",
+          "description": "Try a Spanish version of a label or a post to see how the text fits before you commission a final design."
+        }
+      ],
+      "designNotes": [
+        {
+          "title": "Check the accents and the punctuation",
+          "description": "Spanish uses accents (á, é, í, ó, ú), the letter ñ and opening question and exclamation marks. A missing mark changes a word, so read every line before you print."
+        },
+        {
+          "title": "Know which Spanish you are getting",
+          "description": "Words differ by region. The café menu came back with \"jugo de naranja\", which is the Latin American word, where Spain says \"zumo\". For a specific market, have a native speaker from there check it."
+        },
+        {
+          "title": "Text gets longer",
+          "description": "Spanish usually takes more letters than English. The AI shrinks or wraps the words to fit the space, so look at the result for lines that became small."
+        },
+        {
+          "title": "Keep brand names as they are",
+          "description": "List the name of the café, the dish names or the slogan in the box for words to leave as they are, and they stay in the original language."
+        }
+      ],
+      "tryThese": [
+        "Picture: an English café menu card. Language: Spanish. Leave as they are: the café name.",
+        "Picture: a yoga class flyer with the weekday and the time. Language: Spanish.",
+        "Picture: a farmers market flyer. Language: Spanish.",
+        "Picture: a product label for a jar of honey. Language: Spanish."
+      ],
+      "faq": [
+        {
+          "q": "How do I translate a flyer or a menu to Spanish?",
+          "a": "Upload the picture, choose Spanish under Translate into and create. The text is translated and drawn back into the same places in a matching style. You download a JPG and a lossless PNG."
+        },
+        {
+          "q": "Is it Spanish from Spain or from Latin America?",
+          "a": "You cannot choose the region, and the AI picks one. In our tests it used Latin American wording in places, for example \"jugo\". If the picture is for one market, have a native speaker from it read the result."
+        },
+        {
+          "q": "Will the Spanish text fit in the same space?",
+          "a": "Spanish is usually longer than English, so letters can shrink or wrap. If a line becomes too small, shorten the English first or run it again."
+        },
+        {
+          "q": "Can I use the Spanish picture for my business?",
+          "a": "Yes, for your own designs. Have a Spanish speaker read it once before you print or publish, especially for prices, opening hours, health claims and anything legal."
+        }
+      ]
+    },
+    {
+      "value": "french",
+      "slug": "to-french",
+      "seo": {
+        "title": "Translate Image to French – Same Design, New Language",
+        "description": "Translate the text in a picture into French and get the design back with the French words in the same place and style. Posters, menus, labels and flyers.",
+        "h1": "Translate an Image to French"
+      },
+      "summary": "Turn an English poster, menu or label into French and keep the design as it is.",
+      "intro": [
+        "Upload an English poster, menu, flyer or label, choose French and create. PiCraft translates the text and draws it back where the English was, in a similar font, color and size, with the illustration left alone. The French version comes back as a new picture file.",
+        "In our tests a farmers market flyer became \"Marché fermier\" with \"Légumes frais, pain et fleurs\" and \"Tous les dimanches, 8 h à 13 h\", and a tin of green jasmine tea came back as \"Thé vert au jasmin\". The AI also followed French habits for times and for the names of things, not just the words, which a word-by-word swap would miss."
+      ],
+      "bestFor": [
+        {
+          "title": "Businesses that sell in French",
+          "description": "A shop, a café or a studio with customers in France, Belgium, Switzerland or Canada can make a French copy of a flyer or a menu quickly."
+        },
+        {
+          "title": "Product labels and packaging ideas",
+          "description": "See how a label, such as a tea or a honey jar, looks in French before you order a print run."
+        },
+        {
+          "title": "Events, classes and markets",
+          "description": "A market, a class or a festival poster reaches more people with a French edition next to the English one."
+        }
+      ],
+      "designNotes": [
+        {
+          "title": "Check accents, apostrophes and spacing",
+          "description": "French has accents (é, è, ê, à, ç), and a space before ?, !, : and ;. A missing accent changes a word, so read each line."
+        },
+        {
+          "title": "Dates and times change form",
+          "description": "French uses the 24-hour clock in writing, such as \"8 h à 13 h\", and puts the day before the month. Numbers stay as they are, and the AI adapts the form, so check that the times still mean the same."
+        },
+        {
+          "title": "Keep brand names in their language",
+          "description": "Type the name of the shop or the product in the box for words to leave as they are, and the AI does not translate it."
+        },
+        {
+          "title": "French is longer than English",
+          "description": "Expect lines to grow by a few letters. The AI fits them into the same space, so check the smallest text on the picture."
+        }
+      ],
+      "tryThese": [
+        "Picture: a farmers market flyer in English. Language: French.",
+        "Picture: a tea tin or a honey jar label in English. Language: French. Leave as they are: the brand name.",
+        "Picture: a menu card with prices in dollars. Language: French.",
+        "Picture: a poster for a weekly class. Language: French."
+      ],
+      "faq": [
+        {
+          "q": "How do I translate an image to French?",
+          "a": "Upload the picture, choose French under Translate into and create. The text is translated and redrawn in the same places in a matching style, and you download a JPG and a lossless PNG."
+        },
+        {
+          "q": "Does it handle French accents correctly?",
+          "a": "In our tests the accents came out right, and the AI wrote \"Légumes frais\" and \"Thé vert au jasmin\" correctly. An AI can still drop or move an accent, so read every line, especially on small text."
+        },
+        {
+          "q": "Is it French for France or for Canada?",
+          "a": "You cannot choose the region. The result is standard French. A business in Canada or Switzerland should have a local speaker check wording, units and any legal text."
+        },
+        {
+          "q": "Are the prices converted to euros?",
+          "a": "No. Prices and numbers stay as they are in the picture, with their original symbols. Change them separately if you need another currency."
+        }
+      ]
+    },
+    {
+      "value": "german",
+      "slug": "to-german",
+      "seo": {
+        "title": "Translate Image to German – Keep the Original Layout",
+        "description": "Translate the text in a picture into German and get the design back with the German words in the same place and style. Flyers, menus, posters and labels.",
+        "h1": "Translate an Image to German"
+      },
+      "summary": "Make a German version of an English menu, flyer or label and keep the design intact.",
+      "intro": [
+        "Upload an English menu, flyer, poster or label, choose German and create. PiCraft translates the text and draws it back into the design where the English was, in a similar font, color and size, and leaves the artwork alone. You get the German version as a new picture.",
+        "German is a language where long compound words and capitalized nouns change the look of a line. In our tests a café menu came back as \"Frühstück\" with \"Pfannkuchen mit Ahornsirup\", \"Frischer Orangensaft\" and \"Filterkaffee\", a bakery sign became \"BÄCKEREI\" with \"Täglich frisches Brot\", and a slide became \"5 Tipps für besseren Schlaf\". The AI has to fit longer words into the same space, and it has to get compounds right, which is the main thing to look at in the result."
+      ],
+      "bestFor": [
+        {
+          "title": "Menus and price lists",
+          "description": "A German version of a café or restaurant menu for guests who read German, with the dishes translated and the prices untouched."
+        },
+        {
+          "title": "Flyers and posters",
+          "description": "Events, classes and market posters for Germany, Austria and Switzerland, with the layout and the artwork of the original."
+        },
+        {
+          "title": "Labels and product pictures",
+          "description": "See a label in German before you order a print run, to check how longer words fit."
+        }
+      ],
+      "designNotes": [
+        {
+          "title": "Look at long words",
+          "description": "German compounds such as \"Pfannkuchen mit Ahornsirup\" are long. In one of our runs a farmers market flyer came back with \"BAUERN MARKT\" as two words, where German writes \"Bauernmarkt\". If a word shrinks, breaks badly or is split, shorten the English or run the picture again."
+        },
+        {
+          "title": "Nouns start with a capital",
+          "description": "German nouns are capitalized and some letters are special (ä, ö, ü, ß). Check them on every line, because a missing umlaut changes a word."
+        },
+        {
+          "title": "Formal or informal",
+          "description": "German addresses readers as Sie or du. The AI chooses one for you, so check that it fits the tone of your business, and ask a native speaker for customer-facing text."
+        },
+        {
+          "title": "Keep names as they are",
+          "description": "List the shop name or product name in the box for words to leave as they are, and it stays in the original language."
+        }
+      ],
+      "tryThese": [
+        "Picture: an English café menu card. Language: German. Leave as they are: the café name.",
+        "Picture: a farmers market flyer. Language: German.",
+        "Picture: a tea tin label. Language: German.",
+        "Picture: a poster for a weekly class with a time and a place. Language: German."
+      ],
+      "faq": [
+        {
+          "q": "How do I translate an image to German?",
+          "a": "Upload the picture, choose German under Translate into and create. The text is translated and redrawn in the same places in a matching style, and you download a JPG and a lossless PNG."
+        },
+        {
+          "q": "Does it handle umlauts and the ß?",
+          "a": "In our tests umlauts came out right. An AI can still get a letter wrong, so read every word, especially on small text, before you print or post."
+        },
+        {
+          "q": "Will long German words fit?",
+          "a": "The AI fits the new words into the old space and can make letters smaller or break lines. If a line looks cramped, shorten the English wording and run it again."
+        },
+        {
+          "q": "Is it suitable for a menu I will print for customers?",
+          "a": "It is a good first draft. For anything customers rely on, such as allergens and prices, have a German speaker read it first."
+        }
+      ]
+    },
+    {
+      "value": "japanese",
+      "slug": "to-japanese",
+      "seo": {
+        "title": "Translate Image to Japanese – Keep Your Design",
+        "description": "Translate the text in a picture into Japanese, drawn back into the same design with matching color and layout. Menus, flyers, posters and labels.",
+        "h1": "Translate an Image to Japanese"
+      },
+      "summary": "Turn an English menu, flyer or poster into Japanese and keep the layout and the artwork.",
+      "intro": [
+        "Upload an English menu, flyer, poster or label, choose Japanese and create. PiCraft translates the text and draws it back into the design in the same place, in matching color and weight, using Japanese letters. The artwork and the layout stay as they were.",
+        "Japanese is written in a different script, and the lines look different from English ones. In our tests a café menu came back with \"朝食\" and each dish in katakana, and a farmers market flyer became \"ファーマーズマーケット\" with \"毎週日曜日\" and \"午前8時〜午後1時\". Because Japanese text is usually shorter than the English, the new words tend to fit easily."
+      ],
+      "bestFor": [
+        {
+          "title": "Menus and signs for Japanese-speaking guests",
+          "description": "A Japanese copy of a café or restaurant menu or a notice, with the prices left as they are."
+        },
+        {
+          "title": "Flyers and posters",
+          "description": "Events, markets and classes with a Japanese edition next to the English one, in the same design."
+        },
+        {
+          "title": "Product and shop pictures",
+          "description": "A Japanese version of a label or a banner to show how it will look in a market that reads Japanese."
+        }
+      ],
+      "designNotes": [
+        {
+          "title": "Words from other languages become katakana",
+          "description": "Names such as \"Sunny Side Cafe\" or \"Farmers Market\" are written in katakana, the script for borrowed words. If a name must stay in Latin letters, put it in the box for words to leave as they are."
+        },
+        {
+          "title": "Dates and times change form",
+          "description": "Japanese writes the weekday and the 12-hour time in its own way, such as 午前8時 for 8 AM. Check that the times still mean what you meant."
+        },
+        {
+          "title": "Check the characters",
+          "description": "An AI can draw a character slightly wrong, especially in small text. Have a Japanese reader look at the result before you publish it."
+        },
+        {
+          "title": "Let the lines be shorter",
+          "description": "Japanese is more compact than English, so leave some space in the design. The AI centers or aligns the new text the way the old text was."
+        }
+      ],
+      "tryThese": [
+        "Picture: an English café menu card. Language: Japanese. Leave as they are: the café name, if you want it in Latin letters.",
+        "Picture: a farmers market flyer. Language: Japanese.",
+        "Picture: a product label for a jar of honey. Language: Japanese.",
+        "Picture: a poster for a weekly class with a weekday and a time. Language: Japanese."
+      ],
+      "faq": [
+        {
+          "q": "How do I translate an image to Japanese?",
+          "a": "Upload the picture, choose Japanese under Translate into and create. The text is translated and redrawn in the same places in matching color, and you download a JPG and a lossless PNG."
+        },
+        {
+          "q": "Will the Japanese characters be drawn correctly?",
+          "a": "In our tests the characters were correct and the layout was kept. Because the AI draws the letters, a small error is possible, so ask a Japanese reader to check anything you publish."
+        },
+        {
+          "q": "Can it translate from Japanese too?",
+          "a": "Yes. A Japanese menu or sign can be translated into English or any of the other languages. Choose the language you want to read and upload the picture."
+        },
+        {
+          "q": "Is the font the same as in my design?",
+          "a": "It matches the weight and the color, but Japanese has its own typefaces, so the letter shapes are the closest Japanese match to the old font, not the same font."
+        }
+      ]
+    }
+  ]
+}

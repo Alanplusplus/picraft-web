@@ -114,6 +114,54 @@
       }
     ]
   },
+  "edits": {
+    "updated": "2026-12-09",
+    "seo": {
+      "title": "Edit, Translate or Remove Text in an Image – AI Makers",
+      "description": "Change the words in a poster, menu or label, translate a picture into another language, or remove a caption or date stamp. Upload a picture, download a JPG or PNG.",
+      "h1": "Edit, Translate and Remove Text in Images"
+    },
+    "intro": [
+      "You often have a finished picture and no file behind it: a poster exported as a JPG, a menu card you photographed, a label, a sign, a post. Then one thing is wrong. The price changed, the date moved, the text is in the wrong language, or a caption has to go. The makers in this group take your picture and change only its text, in the same font style, size and color, so you do not have to rebuild the design.",
+      "There are three jobs. [Edit Text in Image](/create/edit-text-in-image) replaces one piece of text with the words you type. [Translate Text in Image](/create/translate-text-in-image) replaces all the text with a translation into English, Spanish, French, German, Portuguese, Italian, Japanese, Korean or Simplified Chinese. [Remove Text from Image](/create/remove-text-from-image) takes out all text, captions, a date stamp or lettering in a scene and fills in what was behind it. Each one keeps the shape of the picture you upload."
+    ],
+    "sections": [
+      {
+        "heading": "What these makers have in common",
+        "items": [
+          "You upload your own picture, and the result is that picture with the text changed, not a new design.",
+          "The file keeps the shape of the picture you uploaded, up to 2560 px on the long side, as a JPG and a lossless PNG.",
+          "One credit makes one picture. New visitors get free credits, and a failed run returns the credit.",
+          "The whole picture is drawn again, so compare the result with your original: fine texture, tiny text and faces in the background can shift, and a letter can occasionally come out wrong."
+        ]
+      },
+      {
+        "heading": "Which one do you need?",
+        "paragraphs": [
+          "Use Edit Text in Image to fix a price, a date or a typo, or to reuse last month's poster. Use Translate Text in Image for a menu, flyer, label or sign that has to be read in another language, and keep names and brand words as they are in the optional box. Use Remove Text from Image for a meme caption, subtitles, a film-style date stamp or lettering in a scene.",
+          "Each has a short guide: [how to edit text in an image](/blog/how-to-edit-text-in-an-image), [how to translate text in an image](/blog/how-to-translate-text-in-an-image) and [how to remove text from an image](/blog/how-to-remove-text-from-an-image). Use these tools only on pictures you made or have permission to change. They are not for receipts, tickets, IDs or any document that someone will rely on, and not for removing another person's watermark."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Can I change the text in a picture if I do not have the original file?",
+        "a": "Yes. Upload the finished JPG or PNG, type the old text exactly as it reads and the new text, and the maker redraws the picture with only that text changed. If you do have the original design file, editing the text layer there is still the cleanest way."
+      },
+      {
+        "q": "Will the new text use the same font?",
+        "a": "It will look like the same font: the shape, weight, spacing and color of the old letters are copied. It is not the same font file, so unusual scripts and hand lettering can come out a little different. Compare the result with your original."
+      },
+      {
+        "q": "Does the picture keep its size and shape?",
+        "a": "Yes. The result has the same shape as the picture you uploaded, up to 2560 px on the long side, and comes as a JPG and a lossless PNG."
+      },
+      {
+        "q": "What should I not use these makers for?",
+        "a": "Do not change receipts, invoices, bank statements, tickets, IDs, certificates or screenshots of conversations or payments, and do not use them to take another person's watermark or credit off their work. The Acceptable Use Policy has the details."
+      }
+    ]
+  },
   "print": {
     "updated": "2026-10-09",
     "seo": {

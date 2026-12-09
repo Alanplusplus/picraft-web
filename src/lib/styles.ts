@@ -52,8 +52,8 @@ export interface StyleFile {
   scene: string;
   /** Key of the select field the styles belong to. */
   field: string;
-  /** What the option is called on the page: "style" or "theme". */
-  noun: "style" | "theme" | "genre";
+  /** What the option is called on the page: "style" or "theme", "translation" for languages, "option" when none fits. */
+  noun: "style" | "theme" | "genre" | "option" | "translation";
   /** Heading for the list of styles on the maker page, for example "Birthday invitation themes". */
   collection: string;
   updated: string;

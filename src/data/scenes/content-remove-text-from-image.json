@@ -1,0 +1,127 @@
+{
+  "updated": "2026-12-09",
+  "overview": {
+    "heading": "How Remove Text from Image works",
+    "paragraphs": [
+      "You upload a picture, choose what should go (all the text, a caption or subtitle, a date stamp, or lettering that is part of the scene) and, if you like, name one phrase to limit the removal. PiCraft sends the picture and a written instruction to an AI image model, which erases the text and draws in what would be behind it: the sky, the wall, the fabric, the pattern or the plain color around the gap.",
+      "That is different from the blur or the clone-stamp tool that most people reach for first. A blur leaves a smudge where the words were, and a flat patch of color is easy to spot. The model rebuilds the area from its surroundings, so on a plain, a gradient or a repeating background the place where the text was is hard to find.",
+      "It is still a guess. The AI does not know what was really behind the letters, so on a busy or detailed background it invents the missing part and can leave a faint trace. Use it on your own pictures: your own graphics, your own photos with a caption or a date stamp, or a design you want to reuse without its text. It is not meant for taking another person's watermark or copyright notice off their work. The guide on [how to remove text from an image](/blog/how-to-remove-text-from-an-image) compares cropping, cloning and AI fill, and shows when each one is enough."
+    ]
+  },
+  "whatYouGet": [
+    {
+      "title": "The picture without the text",
+      "description": "The words are erased and the space is filled with a continuation of the background, the texture and the lines around it, with no blur and no flat patch."
+    },
+    {
+      "title": "Four kinds of removal",
+      "description": "All the text, a caption or subtitle bar, a date or time stamp, or lettering in the scene such as a sign, a label or a shirt. Each gets its own instruction."
+    },
+    {
+      "title": "Control over which text goes",
+      "description": "Name a phrase or its place, for example the word SALE in the top left corner, and only that text is removed. All other text is left alone."
+    },
+    {
+      "title": "A JPG and a lossless PNG in the shape of your picture",
+      "description": "Both files are the same result, with the long side up to 2560 px and no crop to a preset size."
+    }
+  ],
+  "useCases": [
+    {
+      "title": "Clean a photo that has a date stamp",
+      "description": "Scanned film photos and old digital prints often carry an orange date in a corner. Remove it and the picture is ready for a frame, an album page or a post."
+    },
+    {
+      "title": "Take the caption off a picture you made",
+      "description": "Reuse a picture from your own post, slide or video frame without its caption bar or subtitles, for another caption, another language or a clean version."
+    },
+    {
+      "title": "Reuse a graphic without its text",
+      "description": "Remove the headline and the small print from a poster or a banner you designed, and keep the artwork for a new message."
+    },
+    {
+      "title": "Prepare a picture for new text",
+      "description": "Erase the old wording, then put the new wording in with the Edit Text in Image maker or in your own design tool, on a clean background."
+    },
+    {
+      "title": "Clean up lettering in a scene",
+      "description": "Take the words off a sign, a package or a shirt in a photo that you took, when the lettering is distracting or when it shows a name that you do not want to publish."
+    },
+    {
+      "title": "Make a text-free version of a promo image",
+      "description": "Remove the sale badge and the headline from a product promo you made, so that the product picture can be used on a page that has its own text."
+    }
+  ],
+  "tips": [
+    {
+      "title": "Say which text goes if not all of it",
+      "description": "Type the words as they appear, or where they are, in the optional box. Quoting the words works better than describing a color or a size."
+    },
+    {
+      "title": "Text on a plain background is the easy case",
+      "description": "Sky, a wall, a studio backdrop, a gradient or a repeating pattern can be continued without a trace. Text across a face, a crowd or fine foliage means the AI has to invent a lot."
+    },
+    {
+      "title": "Include the bar or shadow behind a caption",
+      "description": "A subtitle often sits on a dark band or has a shadow. The caption option removes those too, so the area does not keep a ghost of the letters."
+    },
+    {
+      "title": "Use the sharpest version you have",
+      "description": "A sharp picture gives the AI clear edges and texture to continue. A blurry or heavily compressed one gives a soft, less convincing fill."
+    },
+    {
+      "title": "Do a second run for a stubborn trace",
+      "description": "If a faint outline is left, upload the result and run it again with the option for the remaining text. Each run is one credit."
+    },
+    {
+      "title": "Zoom in on the places where the text was",
+      "description": "Look at the edges of the gap at full size. A repeated tile, a bent line or a smudge shows up there first."
+    },
+    {
+      "title": "Do not use it on work that is not yours",
+      "description": "A watermark or a signature on someone else's picture is there on purpose. Removing it is not allowed here, and for a stock picture the right step is a licence."
+    }
+  ],
+  "styleGuide": {
+    "heading": "What should go?",
+    "intro": "The setting tells the model what kind of text to remove and how to rebuild what was behind it.",
+    "items": [
+      {
+        "title": "All the text",
+        "description": "Every letter, word and number in the picture is removed, and graphics, icons and illustrations that are not text are kept. Use it on posters, slides, banners and promo images."
+      },
+      {
+        "title": "Captions and subtitles",
+        "description": "The text added over a picture, usually near the top or bottom edge, together with the band or the shadow behind it. Use it on meme-style captions and video frames with subtitles."
+      },
+      {
+        "title": "Date and time stamps",
+        "description": "The small orange or white digits that were printed in a corner of a photo. The rest of the picture is left as it is."
+      },
+      {
+        "title": "Lettering in the scene",
+        "description": "Words that are part of the photographed world: signs, labels, packages, shirts and walls. Each surface is rebuilt as it would look without letters."
+      }
+    ]
+  },
+  "checklist": {
+    "heading": "Before you post, print or reuse it",
+    "items": [
+      "Zoom in on every place where text was and look for a smudge, a faint outline, a repeated pattern or a bent line.",
+      "Check that text you wanted to keep is still there and has not changed.",
+      "Check that graphics, logos and icons that were not meant to go are still in place.",
+      "Compare the whole picture with your original: faces, small objects and fine textures can shift slightly.",
+      "Check that the picture is yours or that you have the right to change it, and that you are not removing a watermark, a signature or a credit that belongs to someone else.",
+      "If you will put new text in, use the PNG, which keeps every pixel.",
+      "Keep the original file: the result is a new picture, not a replacement."
+    ]
+  },
+  "limits": [
+    "The empty space is the model's guess of what was behind the text. On a busy or detailed background it can differ from the real thing, and a faint trace can remain.",
+    "Text across a face, across fine patterns or over a crowd is hard to hide, because a large part of the picture has to be invented.",
+    "With the option for all text, a logo that is made of letters can be taken away with the other words, and a logo that is made of shapes may stay. Name the text you want removed when it matters.",
+    "The whole picture is redrawn at about 2K, so the parts you did not change are not a pixel-for-pixel copy of the original.",
+    "It is not a forensic or evidence tool. Do not use it to hide information in a picture that someone relies on, or in an ID, a receipt, a statement or a record.",
+    "It is not for removing another person's watermark, signature or copyright notice. The Acceptable Use Policy forbids it."
+  ]
+}

@@ -1,0 +1,210 @@
+{
+  "title": "How to Translate Text in an Image and Keep the Design",
+  "h1": "How to Translate Text in an Image (Read It or Redraw It)",
+  "description": "Two ways to translate the text in a picture: read the translation on your phone, or get a new picture with the words translated in the same style.",
+  "summary": "To understand a sign or a menu, point Google Translate's camera at it and read the translation on your screen. To get a new picture with the text replaced by the translation, in the same style and layout, use an AI image editor such as PiCraft's Translate Text in Image. Have a native speaker check the result before you print or publish it.",
+  "topic": "Translation",
+  "published": "2026-12-09",
+  "updated": "2026-12-09",
+  "scene": "translate-text-in-image",
+  "relatedScenes": [
+    "edit-text-in-image",
+    "remove-text-from-image",
+    "restaurant-menu-maker"
+  ],
+  "relatedGuides": [
+    "blog:how-to-edit-text-in-an-image",
+    "blog:how-to-remove-text-from-an-image",
+    "blog:youtube-thumbnail-best-practices"
+  ],
+  "sections": [
+    {
+      "heading": "Two jobs: understand the text, or make a translated picture",
+      "paragraphs": [
+        "Translating the text in an image can mean two different things. You may only want to read it, for example a sign, a menu or a label while traveling. Or you may want a new picture with the words already translated, so you can send it, post it or print it. Different tools do each job."
+      ],
+      "table": {
+        "columns": [
+          "You want to",
+          "Use",
+          "You get"
+        ],
+        "rows": [
+          [
+            "Read a sign, menu or label",
+            "A translation app with a camera mode",
+            "The translation on your screen"
+          ],
+          [
+            "Share or print a flyer, menu or label in another language",
+            "An AI image editor that redraws the text",
+            "A new picture with the translated words in place"
+          ],
+          [
+            "Translate a long document",
+            "A document translator",
+            "Text you can copy and edit"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Method 1: use the Google Translate camera to understand it",
+      "paragraphs": [
+        "Google's help page says you can use your phone's camera in the Translate app to translate text such as signs or handwritten notes. Open the app, choose the languages, tap Camera and point it at the text. To translate a picture that is already on your phone, tap All Images. You can select part of the text, copy it or have it read aloud, and if you download a language first, camera translation works offline.",
+        "The same page warns that accuracy depends on the clarity of the text: small, unclear or stylized text may not be translated accurately, and common, clear fonts give the best results."
+      ],
+      "after": [
+        "This is the right tool for reading. It shows a translation, but it does not hand you a new picture, so for something to post, print or send, use the next method."
+      ]
+    },
+    {
+      "heading": "Method 2: get a new picture with the translation in place",
+      "paragraphs": [
+        "An AI image editor reads the text in the picture, translates it and draws the picture again with the new words in the same style. Google lists this as a feature of Nano Banana 3, “translate copy inside existing visuals”. PiCraft's [Translate Text in Image](/create/translate-text-in-image) maker uses that model and turns it into a short form."
+      ],
+      "items": [
+        "Upload the picture: a menu, flyer, label, sign or slide.",
+        "Choose the language to translate into: English, Spanish, French, German, Portuguese, Italian, Japanese, Korean or Simplified Chinese.",
+        "If some words should stay as they are, type them in the optional box.",
+        "Create, check the result and download the JPG or the lossless PNG."
+      ],
+      "ordered": true,
+      "images": [
+        {
+          "src": "/examples/translate-text-in-image_before_t_fr_chalk_1796787788668.webp",
+          "alt": "Original chalkboard sign of a French bakery, Boulangerie Dupont, written in French",
+          "width": 750,
+          "height": 1000,
+          "caption": "Before: a French bakery sign"
+        },
+        {
+          "src": "/examples/translate-text-in-image_english_t2_1796787788682.webp",
+          "alt": "The French bakery chalkboard sign translated into English with the same hand lettering",
+          "width": 1050,
+          "height": 1400,
+          "caption": "After: the same sign in English"
+        }
+      ],
+      "after": [
+        "The result keeps the shape of your picture, up to 2560 px on the long side, and one credit makes one picture. A picture made before any purchase carries a tiled picraft.ai watermark, and buying credits removes it. The pictures on this page are AI-made stand-ins, not real shops."
+      ]
+    },
+    {
+      "heading": "Keep names and brand words in the original language",
+      "paragraphs": [
+        "A shop name, a dish name or a product name often should not be translated. Type those words in the optional box and the tool leaves them exactly as they are and translates everything around them. In the example below, the Japanese shop name stays in Japanese and the menu lines are in English."
+      ],
+      "images": [
+        {
+          "src": "/examples/translate-text-in-image_before_t_ja_menu_1796787788668.webp",
+          "alt": "Original wooden menu board of a ramen shop written in Japanese",
+          "width": 750,
+          "height": 1000,
+          "caption": "Before: a ramen menu board in Japanese"
+        },
+        {
+          "src": "/examples/translate-text-in-image_english_t15_1796787788694.webp",
+          "alt": "The ramen menu board translated into English with the shop name left in Japanese",
+          "width": 1050,
+          "height": 1400,
+          "caption": "After: translated, with the shop name kept"
+        }
+      ],
+      "after": [
+        "Spell the kept words the way they are written in the picture, so the tool recognizes them."
+      ]
+    },
+    {
+      "heading": "Which languages work",
+      "paragraphs": [
+        "Google's Gemini documentation recommends these languages for best performance with its image models: English, Arabic (Egypt), German, Spanish (Mexico), French, Hindi, Indonesian, Italian, Japanese, Korean, Portuguese (Brazil), Russian, Ukrainian, Vietnamese and Chinese. PiCraft offers nine target languages from that list: English, Spanish, French, German, Portuguese, Italian, Japanese, Korean and Simplified Chinese.",
+        "In our own runs, menus and signs in Japanese, Chinese, Korean, Russian and Arabic were read and translated into English, and English pictures were translated into Spanish, French, German, Japanese, Korean and Chinese. We did not test every language pair, so check the less common ones closely."
+      ]
+    },
+    {
+      "heading": "What to check in the translated picture",
+      "table": {
+        "columns": [
+          "Check",
+          "Why"
+        ],
+        "rows": [
+          [
+            "Numbers and prices",
+            "Digits in other numeral systems, such as Arabic-Indic digits, may come out as 1, 2, 3. That is fine for most readers, but read every price."
+          ],
+          [
+            "Accents and special letters",
+            "Look at é, ñ, ü, ß and similar letters in Spanish, French and German text. Small type is where they slip."
+          ],
+          [
+            "Long compound words",
+            "German compounds can be split into two words, as in “BAUERN MARKT” for Bauernmarkt. Correct them if it matters."
+          ],
+          [
+            "Regional wording",
+            "Spanish and French differ between countries. The translation is general, so adjust local terms."
+          ],
+          [
+            "Names and dish names",
+            "Decide which to keep in the original language and put them in the optional box."
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Menus, flyers, labels and signs",
+      "paragraphs": [
+        "Menus are the most common job. Translate a price list to [English](/create/translate-text-in-image/to-english), [Spanish](/create/translate-text-in-image/to-spanish), [French](/create/translate-text-in-image/to-french), [German](/create/translate-text-in-image/to-german) or [Japanese](/create/translate-text-in-image/to-japanese) in one pass, keeping the colors and the type. If you are making a menu from scratch, the [Restaurant Menu Maker](/create/restaurant-menu-maker) designs it, and you can translate the finished picture afterwards.",
+        "Flyers, product labels, class schedules and slides work the same way. If one line needs different wording after the translation, change just that line with [Edit Text in Image](/create/edit-text-in-image)."
+      ]
+    },
+    {
+      "heading": "Before you print or publish it",
+      "paragraphs": [
+        "An AI translation is a strong first draft, not a certified one. Ask a native speaker to read anything you will print or publish, and do not rely on it for allergen, medical, legal or safety wording. Keep the original picture, and translate only pictures you made or have permission to change. The [Acceptable Use Policy](/aup) forbids altering documents that someone will rely on."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "How do I translate text in an image?",
+      "a": "To read it, open a translation app such as Google Translate, tap Camera and point it at the text or pick the picture from your phone. To get a new picture with the translation inside, upload the picture to an AI image editor such as PiCraft's Translate Text in Image, choose the language and download the result."
+    },
+    {
+      "q": "Can I translate the text in a picture and keep the same layout and font style?",
+      "a": "Yes, with an AI image editor that redraws the picture. It translates the words and sets them in a similar font, size and color in the same place. It is redrawn, not the same font file, so compare the result with your original."
+    },
+    {
+      "q": "Is there a free way to translate an image?",
+      "a": "Translation apps with a camera mode let you read a translation on your screen. For a new translated picture, PiCraft gives new visitors free credits and needs no account. One credit makes one picture, and a picture made before any purchase carries a watermark."
+    },
+    {
+      "q": "Does it work with Japanese, Chinese, Korean or Arabic text?",
+      "a": "In our runs, menus and signs in all four were read and translated into English, and English pictures were translated into Japanese, Korean and Chinese. Small or heavily stylized lettering is harder, so use the sharpest version of the picture you have."
+    },
+    {
+      "q": "Can I leave some words untranslated?",
+      "a": "Yes. Type them in the optional box, exactly as they are written in the picture, and they stay as they are while the rest is translated. This suits shop names, dish names and brands."
+    },
+    {
+      "q": "How accurate is the translation?",
+      "a": "It is usually good for menus, signs, flyers and labels, and less reliable for idioms, slang, regional wording and small or stylized text. Have a native speaker review anything you will print, and never rely on it for allergen, medical, legal or safety text."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google Translate Help: Translate images",
+      "url": "https://support.google.com/translate/answer/6142483"
+    },
+    {
+      "label": "Google: Introducing Nano Banana 3 (Dec 8, 2026)",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
+    },
+    {
+      "label": "Google AI for Developers: Image generation with Gemini",
+      "url": "https://ai.google.dev/gemini-api/docs/image-generation"
+    }
+  ]
+}

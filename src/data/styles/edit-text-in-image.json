@@ -1,0 +1,429 @@
+{
+  "scene": "edit-text-in-image",
+  "field": "where",
+  "noun": "option",
+  "collection": "Edit text in any kind of picture",
+  "updated": "2026-12-09",
+  "styles": [
+    {
+      "value": "poster",
+      "slug": "poster-flyer",
+      "seo": {
+        "title": "Edit Text on a Poster or Flyer – Change Words Online",
+        "description": "Change a headline, a date or a venue on a poster or flyer and keep the lettering style, color and artwork. Upload the picture, type the new words, download a JPG or PNG.",
+        "h1": "Edit Text on a Poster or Flyer"
+      },
+      "summary": "Change a headline, a date or a venue on a poster or flyer picture and keep the design.",
+      "intro": [
+        "You have the exported picture of a poster or a flyer, but not the layered file, and the date has changed, the venue is different or the headline has a typo. Upload the picture, type the words as they read now and the words you want, and PiCraft draws the poster again with only that text changed, in the same lettering style, color and size.",
+        "In our tests a retro sale poster changed from \"SUMMER SALE\" to \"WINTER SALE\" with the same thick orange 3D letters and dark outline, and a jazz poster changed \"EVERY FRIDAY 8 PM\" to \"EVERY SATURDAY 9 PM\" in the same cream type. The sun, the palm leaves, the saxophone and every other line stayed as they were."
+      ],
+      "bestFor": [
+        {
+          "title": "Reusing a flyer for the next event",
+          "description": "Change the weekday, the time or the venue on last month's flyer instead of rebuilding it from scratch."
+        },
+        {
+          "title": "Fixing a typo in a finished export",
+          "description": "When the layered file is gone and only the PNG is left, a one-line fix is faster than recreating the design."
+        },
+        {
+          "title": "Trying a different headline",
+          "description": "See how \"WINTER SALE\" or \"CLEARANCE\" looks in the same letters before you commit to a print run."
+        }
+      ],
+      "designNotes": [
+        {
+          "title": "Keep the new text about as long as the old text",
+          "description": "A headline that is twice as long has to shrink or wrap. \"SUMMER SALE\" to \"WINTER SALE\" fits easily, \"SUMMER SALE\" to \"END OF SEASON CLEARANCE\" will not."
+        },
+        {
+          "title": "Type the old text exactly as it is written",
+          "description": "Copy the capitals, the punctuation and the spacing you see. The AI finds the words by reading them, and \"EVERY FRIDAY 8 PM\" is a safer match than \"Friday evening\"."
+        },
+        {
+          "title": "Effects on the letters are copied",
+          "description": "An outline, a shadow or a 3D edge on the old letters is reproduced on the new ones. Very ornate script lettering is the case where the match is least exact."
+        },
+        {
+          "title": "Check the small print",
+          "description": "Read the other lines on the poster, especially addresses, phone numbers and prices. The AI is told not to touch them, and a quick read makes sure it did not."
+        }
+      ],
+      "tryThese": [
+        "Picture: a summer sale poster. Text to change: SUMMER SALE. New text: WINTER SALE.",
+        "Picture: a club or concert poster. Text to change: EVERY FRIDAY 8 PM. New text: EVERY SATURDAY 9 PM.",
+        "Picture: a market flyer. Text to change: Town Square. New text: Harbor Street.",
+        "Picture: a class poster. Text to change: Free for beginners. New text: Beginners welcome."
+      ],
+      "faq": [
+        {
+          "q": "How do I change the text on a poster or flyer image?",
+          "a": "Upload the picture, keep \"Poster or flyer\" chosen, type the text as it is now and the new text, and create. You download the edited poster as a JPG and a lossless PNG in the same shape as your original."
+        },
+        {
+          "q": "Will it keep the font and the colors?",
+          "a": "It matches the style, the weight, the color and the effects of the old letters. It is not the original font file, so very ornate lettering can come out a little different. Compare the result with your original."
+        },
+        {
+          "q": "Can I change a date on a flyer?",
+          "a": "Yes. Type the date as printed, for example \"EVERY FRIDAY 8 PM\", and the new date. Check the result letter by letter, because digits are the most important thing to get right."
+        },
+        {
+          "q": "Can I edit a poster that is not mine?",
+          "a": "Only edit posters you made or have permission to change. Altering someone else's poster and passing it off as theirs is not allowed."
+        }
+      ]
+    },
+    {
+      "value": "menu",
+      "slug": "menu-price-list",
+      "seo": {
+        "title": "Edit Text on a Menu Image – Change Dishes and Prices",
+        "description": "Change a dish name or a price on a picture of a menu or price list and keep the columns, leaders and fonts. Upload, type the new text, download a JPG or PNG.",
+        "h1": "Edit Text on a Menu or Price List Image"
+      },
+      "summary": "Change a dish or a price on a picture of a menu and keep the layout of every line.",
+      "intro": [
+        "A menu changes more often than the design file does. Upload the picture of your menu or price list, type the dish or the price as it reads now and the one you want, and PiCraft redraws the menu with that one change, keeping the columns, the dotted leaders and the lettering style.",
+        "In our tests a chalkboard coffee menu changed \"$4.50\" to \"$5.00\" and only the Flat White line was touched, while the other prices stayed. A printed pizza menu changed \"Pepperoni\" to \"Prosciutto\" in the same green serif, with the dots and the price still lined up."
+      ],
+      "bestFor": [
+        {
+          "title": "Price updates",
+          "description": "A new price for one item, on a printed or a chalkboard menu picture, without redoing the whole design."
+        },
+        {
+          "title": "Swapping a dish",
+          "description": "Replace a seasonal dish with the next one and keep the layout, the leaders and the spacing."
+        },
+        {
+          "title": "Fixing a typo before printing",
+          "description": "Correct a misspelled dish name on the final export when the layered file is not at hand."
+        }
+      ],
+      "designNotes": [
+        {
+          "title": "To change one price, include its neighbors",
+          "description": "If \"$5.00\" appears on several lines and you want only one changed, type the dish with the price, for example \"Flat White $4.50\", so the AI knows which line you mean."
+        },
+        {
+          "title": "Keep the new item about as long as the old one",
+          "description": "A longer dish name pushes into the leader dots or the price. Shorten it or change the line above and below as well in a second run."
+        },
+        {
+          "title": "Change one line per run",
+          "description": "Each run changes one piece of text in every place it appears. For three price changes, run the edited picture again two more times."
+        },
+        {
+          "title": "Check every price afterwards",
+          "description": "A menu is a document guests rely on. Read every price and every dish, and compare the picture with your price list, before you print or post it."
+        }
+      ],
+      "tryThese": [
+        "Picture: a chalkboard coffee menu. Text to change: $4.50. New text: $5.00.",
+        "Picture: a printed pizza menu card. Text to change: Pepperoni. New text: Prosciutto.",
+        "Picture: a brunch menu. Text to change: Avocado toast. New text: Smashed avocado toast.",
+        "Picture: a price list for a barber shop. Text to change: Haircut. New text: Cut and style."
+      ],
+      "faq": [
+        {
+          "q": "How do I change a price on a menu image?",
+          "a": "Upload the picture of the menu, keep \"Menu or price list\" chosen, type the old price and the new price, and create. The AI redraws the menu with the price changed and the layout kept. Include the dish name when the same price appears more than once."
+        },
+        {
+          "q": "Does it keep the dotted leaders and the alignment?",
+          "a": "The menu setting tells the AI to keep the columns, the leaders or rules and the alignment of every line. In our test the dots and the prices stayed lined up, and you should still check the result."
+        },
+        {
+          "q": "Can it change a handwritten chalkboard menu?",
+          "a": "Yes. A chalkboard menu in our test kept its chalk lettering after the price was changed. Messy handwriting is less reliable than neat lettering."
+        },
+        {
+          "q": "Can I build a new menu from scratch instead?",
+          "a": "Yes. The [Restaurant Menu Maker](/create/restaurant-menu-maker) designs a printable menu from your dishes and prices, in sizes for print."
+        }
+      ]
+    },
+    {
+      "value": "product",
+      "slug": "product-label",
+      "seo": {
+        "title": "Edit Text on a Product Label – Change the Wording",
+        "description": "Change the name, flavor or weight on a product label picture and keep the curve of the package, the light and the print. Upload, type the new words, download.",
+        "h1": "Edit Text on a Product Label Image"
+      },
+      "summary": "Change the wording on a jar, a bag or a box in a product picture and keep the curve and the light.",
+      "intro": [
+        "Upload a picture of a jar, a bag, a box or a tin, type the wording on the label as it is now and the wording you want, and PiCraft redraws the picture with the new text on the package. The text follows the shape of the package, the print texture and the light, so it looks printed on and not pasted over.",
+        "In our tests a honey jar changed from \"WILDFLOWER HONEY\" to \"ORANGE BLOSSOM HONEY\" on the same cream label in the same brown letters, and a coffee bag changed from \"DARK ROAST\" to \"MEDIUM ROAST\" in the same white type on matte black."
+      ],
+      "bestFor": [
+        {
+          "title": "Variants of one product",
+          "description": "Make a flavor, roast or scent variant of a product picture for a mock-up, a pitch or a test listing, with a quick look at the result."
+        },
+        {
+          "title": "Correcting a label draft",
+          "description": "Fix a wrong name or weight in a picture of a packaging draft without rendering the package again."
+        },
+        {
+          "title": "Pictures for your own store",
+          "description": "Keep the product photo of your own jar or bag up to date when the name on the label changes."
+        }
+      ],
+      "designNotes": [
+        {
+          "title": "Use it on products that are yours",
+          "description": "A product picture must show what is really sold. Do not use it to change the claim, the weight or the ingredients on a picture of a product so that it does not match the real package."
+        },
+        {
+          "title": "Keep the new name about as long as the old one",
+          "description": "\"ORANGE BLOSSOM HONEY\" is longer than \"WILDFLOWER HONEY\" and the AI had to use smaller letters to fit it. Very long names shrink quickly."
+        },
+        {
+          "title": "Small print on a label is fragile",
+          "description": "The large name changes reliably. Tiny lines such as weight, barcode text and ingredients are the first to blur, so change big words and check the small ones."
+        },
+        {
+          "title": "A mock-up is not a print file",
+          "description": "The result is a picture of a package, not artwork for a printer. For print, change the wording in your layout file."
+        }
+      ],
+      "tryThese": [
+        "Picture: a honey jar. Text to change: WILDFLOWER HONEY. New text: ORANGE BLOSSOM HONEY.",
+        "Picture: a coffee bag. Text to change: DARK ROAST. New text: MEDIUM ROAST.",
+        "Picture: a candle in a glass jar. Text to change: Vanilla. New text: Sandalwood.",
+        "Picture: a tea tin. Text to change: Green Jasmine. New text: Earl Grey."
+      ],
+      "faq": [
+        {
+          "q": "How do I change the text on a product label in a photo?",
+          "a": "Upload the picture of the package, choose Product label, type the text as it is now and the new text, and create. The AI redraws the picture with the new words, following the curve of the package and the light."
+        },
+        {
+          "q": "Will the new text follow the curve of the jar?",
+          "a": "The product setting asks the AI to keep the curve, the print texture, the lighting and the reflections on the letters. In our tests the new words sat on the label as if printed on it."
+        },
+        {
+          "q": "Can I use it for an Amazon or store listing picture?",
+          "a": "Only if the picture still matches the real product. A listing picture must show what is sold, so do not change claims, weights or ingredients on a picture so that it does not match the package."
+        },
+        {
+          "q": "Can I change the small text on the label?",
+          "a": "Small print is less reliable. Change the large name first, and for weights and ingredients check the result letter by letter, or change them in your design file."
+        }
+      ]
+    },
+    {
+      "value": "sign",
+      "slug": "sign-storefront",
+      "seo": {
+        "title": "Edit Text on a Sign Photo – Change the Words",
+        "description": "Change the words on a neon sign, a painted sign or a shop front in a picture and keep the glow, material and perspective. Upload, type the new text, download.",
+        "h1": "Edit Text on a Sign or Storefront Photo"
+      },
+      "summary": "Change the words on a neon, painted or shop sign in a photo and keep the glow and the perspective.",
+      "intro": [
+        "Upload a photo of a sign or a shop front, type the words as they read now and the words you want, and PiCraft redraws the sign with the new text, in the same material, the same perspective and the same light. A neon tube stays a neon tube, and painted letters stay painted.",
+        "In our tests a pink neon sign changed from \"CAFE LUNA\" to \"CAFE SOL\" with the same glow on the brick wall, and a hand-painted bakery sign changed from \"Fresh Bread Daily\" to \"Fresh Pastries Daily\" in the same cream paint on dark green board. The window, the baskets and the street stayed as they were."
+      ],
+      "bestFor": [
+        {
+          "title": "Mock-ups for a new shop name or a rebrand",
+          "description": "See how a different name looks on the same shop front before you order the real sign."
+        },
+        {
+          "title": "Storefront and signage concepts",
+          "description": "Try a new tagline or opening hours on a painted or neon sign in a photo of the place."
+        },
+        {
+          "title": "Pictures for social posts and mock-ups",
+          "description": "Use a picture of your own sign with a changed text for an announcement, a teaser or a pitch."
+        }
+      ],
+      "designNotes": [
+        {
+          "title": "Say what the lettering is made of",
+          "description": "Choosing Sign or storefront tells the AI to keep the material, the perspective and the glow or reflections. A neon sign keeps its glow and a painted sign keeps its brush edges."
+        },
+        {
+          "title": "Keep the new words about as long as the old ones",
+          "description": "\"CAFE LUNA\" to \"CAFE SOL\" fits the same neon shape. A much longer name has to shrink, and a neon sign cannot easily be bent to hold it."
+        },
+        {
+          "title": "A concept, not a sign-maker's drawing",
+          "description": "The result shows how the sign could look. A signmaker needs a proper design file with dimensions."
+        },
+        {
+          "title": "Do not use it to make a fake notice",
+          "description": "Changing the words on a real sign to make a notice, an official sign or a statement that does not exist is not allowed."
+        }
+      ],
+      "tryThese": [
+        "Picture: a neon sign on a brick wall. Text to change: CAFE LUNA. New text: CAFE SOL.",
+        "Picture: a painted bakery shop front. Text to change: Fresh Bread Daily. New text: Fresh Pastries Daily.",
+        "Picture: a chalk A-frame sign. Text to change: Open 9 to 5. New text: Open 8 to 6.",
+        "Picture: a wooden sign above a door. Text to change: The Blue Door. New text: The Green Door."
+      ],
+      "faq": [
+        {
+          "q": "How do I change the text on a sign in a photo?",
+          "a": "Upload the photo, choose Sign or storefront, type the text on the sign and the new text, and create. The sign is redrawn with the new words, in the same material and light."
+        },
+        {
+          "q": "Does a neon sign keep its glow?",
+          "a": "In our test a pink neon sign kept its glow on the brick wall after the words changed. The AI is told to keep the material, the perspective and the reflections."
+        },
+        {
+          "q": "Can I edit text on a photo of a road sign?",
+          "a": "Do not use it to make road signs, official notices or warnings that look real. Use it on your own shop front, your own sign or a mock-up for a project."
+        },
+        {
+          "q": "Can I use the picture to order a real sign?",
+          "a": "Use it as a visual idea. A signmaker needs a design file with sizes, fonts and materials."
+        }
+      ]
+    },
+    {
+      "value": "social",
+      "slug": "social-post",
+      "seo": {
+        "title": "Edit Text in a Social Post or Thumbnail Image",
+        "description": "Change the headline on a social post, banner or thumbnail picture and keep the outline, glow and layout. Upload, type the new text, download a JPG or PNG.",
+        "h1": "Edit Text in a Social Post or Thumbnail"
+      },
+      "summary": "Change the headline on a post, banner or thumbnail and keep the outline, the glow and the layout.",
+      "intro": [
+        "Upload the picture of a social post, a banner or a thumbnail, type the headline as it is now and the one you want, and PiCraft redraws the picture with the new words in the same bold lettering. Outlines, glows and shadows on the letters are kept, so the headline looks like part of the design.",
+        "In our tests a square fashion post changed from \"NEW ARRIVALS\" to \"BACK IN STOCK\" in the same white letters with a thin black outline, and a thumbnail changed from \"30 DAYS\" to \"7 DAYS\". The AI also changed the matching \"30-DAY CHALLENGE\" text on the laptop screen and the number on the stopwatch, since the instruction says to change every place the text appears."
+      ],
+      "bestFor": [
+        {
+          "title": "Reusing a post for a new offer",
+          "description": "Keep the picture and the lettering style and change the headline for the next sale or the next drop."
+        },
+        {
+          "title": "Testing a thumbnail headline",
+          "description": "Make two or three versions of a thumbnail with a different number or a different promise, and compare them."
+        },
+        {
+          "title": "Correcting a design you only have as a PNG",
+          "description": "Fix a wrong word in an exported banner when the project file is no longer available."
+        }
+      ],
+      "designNotes": [
+        {
+          "title": "Every matching place changes",
+          "description": "If \"30 DAYS\" is also on a screen in the picture, it is changed too. If you want only the headline, type the whole headline, such as \"I TRIED IT FOR 30 DAYS\"."
+        },
+        {
+          "title": "Keep thumbnail text short",
+          "description": "Three to five words in large letters read best at small size. A longer headline shrinks and loses the punch of the design."
+        },
+        {
+          "title": "Check the platform crop",
+          "description": "A thumbnail is shown small and cropped by the platform. Look at the result at thumbnail size, and keep the text away from the edges."
+        },
+        {
+          "title": "Read the result at full size",
+          "description": "Large headline letters are the most reliable case for the AI, but check the small handle or caption on the post too."
+        }
+      ],
+      "tryThese": [
+        "Picture: an Instagram post for a clothing shop. Text to change: NEW ARRIVALS. New text: BACK IN STOCK.",
+        "Picture: a YouTube thumbnail. Text to change: 30 DAYS. New text: 7 DAYS.",
+        "Picture: a Facebook event banner. Text to change: Friday. New text: Saturday.",
+        "Picture: a product promo graphic. Text to change: 20% OFF. New text: 30% OFF."
+      ],
+      "faq": [
+        {
+          "q": "How do I change the text on an Instagram post image?",
+          "a": "Upload the picture, choose Social post, type the headline as it is now and the new headline, and create. You get the post back as a JPG and a PNG in the same shape, with the lettering style kept."
+        },
+        {
+          "q": "Does it keep the outline and the glow on the letters?",
+          "a": "The social setting asks the AI to keep the layout and the effects on the letters, such as outline, glow and shadow. In our tests the new headline kept the same outline."
+        },
+        {
+          "q": "Why did the text change in more than one place?",
+          "a": "The instruction changes every place where the text appears. If a number also appears on a screen or a badge, it changes too. Type a longer phrase to point at one place only."
+        },
+        {
+          "q": "Can I build a thumbnail from scratch?",
+          "a": "Yes. The [YouTube Thumbnail Maker](/create/youtube-thumbnail-maker) designs a thumbnail at the exact size, with your title typeset in the picture."
+        }
+      ]
+    },
+    {
+      "value": "infographic",
+      "slug": "infographic-slide",
+      "seo": {
+        "title": "Edit Text in an Infographic or Slide Image",
+        "description": "Change a title or a step label in a picture of an infographic or a slide and keep the icons, spacing and layout. Upload, type the new words, download.",
+        "h1": "Edit Text in an Infographic or Slide Image"
+      },
+      "summary": "Change a title or a step label in a picture of an infographic or a slide and keep the layout.",
+      "intro": [
+        "Upload the picture of an infographic or a slide, type the title or the label as it is now and the new words, and PiCraft redraws it with only that text changed. The icons, the spacing, the other text boxes and the colors stay as they are.",
+        "In our tests a sleep-tips slide changed its title from \"5 Tips for Better Sleep\" to \"5 Tips for Better Mornings\" in the same teal type, and a pour-over coffee infographic changed the first step from \"Boil the water\" to \"Heat the water\" with the numbered icon and the line next to it intact."
+      ],
+      "bestFor": [
+        {
+          "title": "Reusing a slide for a new topic",
+          "description": "Keep the layout and the icons of a slide and change the title to start a new presentation."
+        },
+        {
+          "title": "Fixing a typo in an exported graphic",
+          "description": "A wrong word in a picture of an infographic, with no source file to hand, can be fixed in one run."
+        },
+        {
+          "title": "Updating a step or a label",
+          "description": "Change one step name in a how-to picture without rebuilding the whole graphic."
+        }
+      ],
+      "designNotes": [
+        {
+          "title": "Change words, not data",
+          "description": "Use it for titles, labels and step names. Do not use it to change the numbers in a chart or a statistic, because a picture that shows false data is misleading."
+        },
+        {
+          "title": "Keep the text in its box",
+          "description": "The AI is told to keep the size of every text box. A longer label wraps or shrinks, so keep it close to the old length."
+        },
+        {
+          "title": "Check the icons next to the text",
+          "description": "The icons should be exactly as before. If an icon changed or moved, run it again."
+        },
+        {
+          "title": "Zoom in on small labels",
+          "description": "Large titles are reliable. Axis labels, footnotes and captions are small, and a quick read makes sure they did not change."
+        }
+      ],
+      "tryThese": [
+        "Picture: a presentation slide with a title. Text to change: 5 Tips for Better Sleep. New text: 5 Tips for Better Mornings.",
+        "Picture: a how-to infographic. Text to change: Boil the water. New text: Heat the water.",
+        "Picture: a process diagram. Text to change: Review. New text: Approval.",
+        "Picture: a timeline graphic. Text to change: Q3. New text: Q4."
+      ],
+      "faq": [
+        {
+          "q": "How do I edit the text in an infographic image?",
+          "a": "Upload the picture, choose Infographic or slide, type the text as it is now and the new text, and create. You get the infographic back as a JPG and a PNG with only that text changed."
+        },
+        {
+          "q": "Will the icons and the layout stay the same?",
+          "a": "In our tests they did. The infographic setting tells the AI to keep the charts, the icons, the spacing and the size of every text box."
+        },
+        {
+          "q": "Can I change numbers in a chart?",
+          "a": "Do not use it to change the data in a chart, a statistic or a financial figure. A graphic that shows false numbers is misleading, and the Acceptable Use Policy does not allow documents meant to deceive."
+        },
+        {
+          "q": "Can I translate the whole infographic instead?",
+          "a": "Yes. The [Translate Text in Image](/create/translate-text-in-image) maker translates all the text at once and keeps the design."
+        }
+      ]
+    }
+  ]
+}

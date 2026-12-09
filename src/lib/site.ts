@@ -69,7 +69,7 @@ export const SOCIAL_PROFILES: { name: string; url: string }[] = [
   { name: "TAAFT", url: "https://theresanaiforthat.com/@picraftai/" },
 ].filter((profile) => profile.url);
 
-export type CategoryId = "trends" | "photos" | "print" | "creators" | "merch";
+export type CategoryId = "trends" | "photos" | "edits" | "print" | "creators" | "merch";
 
 export interface Category {
   id: CategoryId;
@@ -91,6 +91,12 @@ export const CATEGORIES: Category[] = [
     slug: "product-and-listing-photos",
     name: "Photos to spec",
     description: "Product shots and listing photos that follow marketplace and MLS rules.",
+  },
+  {
+    id: "edits",
+    slug: "edit-text-in-pictures",
+    name: "Text in pictures",
+    description: "Change, translate or remove the words in a picture you already have, in the same style.",
   },
   {
     id: "print",

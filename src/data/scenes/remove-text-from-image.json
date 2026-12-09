@@ -1,0 +1,183 @@
+{
+  "slug": "remove-text-from-image",
+  "name": "Remove Text from Image",
+  "category": "edits",
+  "summary": "Erase text from a picture and fill the space with the background, with no blur.",
+  "badge": "4 text types · JPG + PNG",
+  "indexable": true,
+  "seo": {
+    "title": "Remove Text from Image – Erase Words, Fill the Background",
+    "description": "Remove text, captions, date stamps and lettering from your own pictures. The space is filled with matching background, not blurred. Download a JPG or PNG.",
+    "h1": "Remove Text from an Image",
+    "intro": [
+      "Upload a picture and say which text should go: all of it, a caption or subtitle, a date stamp, or lettering that is part of the scene such as a sign, a label or a shirt. PiCraft erases it and draws in what should be behind it, continuing the background, the texture and the lines around the gap, so the picture looks as if the text had never been there.",
+      "A blur or a patch of flat color leaves the place where the text used to be easy to spot. This is an AI edit that rebuilds the area, and you can limit it to one phrase if you want other text to stay. Use it on your own pictures, such as your own design, a photo with a date stamp or a graphic you want to reuse. It is not meant for taking someone else's watermark or copyright notice off their work."
+    ]
+  },
+  "cost": 1,
+  "engine": {
+    "model": "nano-banana-3",
+    "aspectRatio": "auto",
+    "resolution": "2K"
+  },
+  "fields": [
+    {
+      "key": "photo",
+      "label": "Your picture",
+      "type": "image",
+      "required": true,
+      "help": "A picture of your own. Not for removing someone else's watermark or copyright notice, and not for IDs or receipts."
+    },
+    {
+      "key": "scope",
+      "label": "What should go?",
+      "type": "select",
+      "default": "all",
+      "options": [
+        {
+          "value": "all",
+          "label": "All text",
+          "prompt": "all the text in the picture: every letter, word and number that is written or printed in it, wherever it sits. Keep the graphics, icons and illustrations that are not text."
+        },
+        {
+          "value": "caption",
+          "label": "Captions and subtitles",
+          "prompt": "the caption or subtitle text that was added over the picture, usually in a band or near the top or bottom edge, including any bar or shadow behind the letters. Leave the rest of the picture as it is."
+        },
+        {
+          "value": "stamp",
+          "label": "Date and time stamps",
+          "prompt": "the date or time stamp that was printed in a corner of the photo, usually small orange or white digits. Leave the rest of the photo as it is."
+        },
+        {
+          "value": "scene",
+          "label": "Lettering in the scene",
+          "prompt": "the lettering that is part of the scene, such as the words on signs, labels, packages, shirts and walls. Rebuild each surface the way it would look without letters, with its own material, color and texture."
+        }
+      ]
+    },
+    {
+      "key": "which",
+      "label": "Only this text (optional)",
+      "type": "text",
+      "required": false,
+      "maxLength": 100,
+      "placeholder": "The word SALE in the top left corner"
+    }
+  ],
+  "prompt": "Edit {{photo}}: remove {{scope}}\n[[This applies to one text only, not to the rest: remove {{which}} and keep all other text exactly as it is, readable and unchanged.]]\nFill each empty space with what would really be behind the text: continue the background, texture, pattern, lines and colors around it, so that the picture looks as if the text had never been there. No blur, no smudge, no ghost letters, no outline and no flat patch of color.\nKeep everything else exactly the same: the objects, the people, the other graphics, logos and icons, the colors, the lighting and the composition. Do not add any new text, logo or watermark.",
+  "outputs": [
+    {
+      "id": "clean-jpg",
+      "label": "Picture without the text JPG (shape of your picture, up to 2K)",
+      "format": "jpg",
+      "native": true,
+      "maxSide": 2560
+    },
+    {
+      "id": "clean-png",
+      "label": "Picture without the text PNG, lossless (shape of your picture, up to 2K)",
+      "format": "png",
+      "native": true,
+      "maxSide": 2560
+    }
+  ],
+  "specs": {
+    "heading": "Remove Text from Image file specs",
+    "columns": [
+      "Item",
+      "Spec"
+    ],
+    "rows": [
+      [
+        "Files",
+        "One JPG and one lossless PNG of the picture without the text"
+      ],
+      [
+        "What can go",
+        "All text, a caption or subtitle, a date stamp, or lettering in the scene; or one phrase you name"
+      ],
+      [
+        "Size",
+        "The shape of your picture, up to 2560 px on the long side"
+      ],
+      [
+        "Source picture",
+        "JPG, PNG or WebP, up to 12 MB"
+      ],
+      [
+        "Cost",
+        "1 credit for each removal; a failed run returns the credit"
+      ]
+    ],
+    "notes": [
+      "The space is rebuilt by an AI, so it is the model's guess of what was behind the text. On a flat or repeating background it is hard to see; on a detailed one it can differ from the real thing.",
+      "The whole picture is redrawn at about 2K, so the parts you did not change are not a pixel-for-pixel copy of the original."
+    ]
+  },
+  "steps": [
+    {
+      "title": "Upload the picture",
+      "description": "A picture of your own with the text you want gone. A sharp picture gives the AI the most to continue from."
+    },
+    {
+      "title": "Say what should go",
+      "description": "Choose all the text, a caption, a date stamp or lettering in the scene, and name one phrase if only that should be removed."
+    },
+    {
+      "title": "Check and download",
+      "description": "Look at the places where the text was, then download the JPG or the lossless PNG. If a trace is left, create again."
+    }
+  ],
+  "faq": [
+    {
+      "q": "How do I remove text from an image?",
+      "a": "Upload the picture, choose what should go (all the text, a caption, a date stamp or lettering in the scene), and create. If only one phrase should be removed, type it in the optional box. PiCraft erases the text and draws in the background that would be behind it, then gives you a JPG and a PNG."
+    },
+    {
+      "q": "Will it blur the area where the text was?",
+      "a": "No. The AI is told to continue the background, texture, pattern and lines around the gap instead of blurring, smearing or covering it with a flat patch. On a plain, a gradient or a repeating background the result is clean. On a detailed or busy background a faint trace or a slightly invented detail can remain, so zoom in and check."
+    },
+    {
+      "q": "Is it free to remove text from a picture?",
+      "a": "You can try it with the free credits new visitors get, and no account is needed. One credit makes one edit. A picture you make before buying anything carries a tiled picraft.ai watermark, and any purchase removes it from your designs. A failed run returns the credit automatically."
+    },
+    {
+      "q": "Can I remove a watermark from someone else's picture?",
+      "a": "No. Use this tool on pictures you made or have the right to change. Taking a watermark, a signature or a copyright notice off someone else's work is not allowed under the [Acceptable Use Policy](/aup) and can break copyright law. If you want to use a stock picture, license it."
+    },
+    {
+      "q": "Can I remove a date stamp from an old photo?",
+      "a": "Yes, that is a common use. Choose \"Date and time stamps\". The small digits in the corner are removed and the photo is rebuilt behind them. A stamp on a dark, plain corner leaves no trace; one over fine detail, such as foliage or a patterned wall, may need a second try."
+    },
+    {
+      "q": "Can I take the text off a sign or a shirt in a photo?",
+      "a": "Yes. Choose \"Lettering in the scene\", and the AI rebuilds the sign, the label or the fabric without the letters. It works best when the surface is simple. If you only want one sign or one word gone, describe it in the optional box so the other lettering stays."
+    },
+    {
+      "q": "Can I remove only some of the text?",
+      "a": "Yes. Type the text or its place in the optional box, for example \"the word SALE in the top left corner\" or \"the price tags\". The AI is told to leave all other text alone. Quote the words as they appear in the picture, because that is how it finds them."
+    },
+    {
+      "q": "Which pictures work best?",
+      "a": "Pictures where the text sits on a fairly simple background, such as a poster, a graphic, a slide, a photo with a caption bar or a photo with a date stamp. Text across a face, across fine patterns or over a busy crowd is hard to hide, because the AI has to invent what was behind it."
+    },
+    {
+      "q": "Does it also remove logos or watermarks made of pictures?",
+      "a": "It is built for letters and numbers. A logo made of shapes may stay, or may be taken away with the text around it. Use it on your own graphics, where you decide what stays. For a person, an object or a background, the free [background remover](/tools/remove-background) is the better tool."
+    },
+    {
+      "q": "Can I use the result commercially?",
+      "a": "Yes, for your own pictures, as long as you have the rights to the original picture and to whatever is in it. Removing text does not give you rights that you did not have."
+    },
+    {
+      "q": "Can I put new text in after I remove the old text?",
+      "a": "Yes. Use the [Edit Text in Image](/create/edit-text-in-image) maker to change a word in place, or [Translate Text in Image](/create/translate-text-in-image) to turn all the text into another language."
+    }
+  ],
+  "related": [
+    "edit-text-in-image",
+    "translate-text-in-image",
+    "photo-trend-maker"
+  ]
+}

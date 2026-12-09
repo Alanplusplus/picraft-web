@@ -1,0 +1,190 @@
+{
+  "items": [
+    {
+      "url": "/examples/sketch-to-photo-maker_building_k1_1796787788708.webp",
+      "before": "/examples/sketch-to-photo-maker_before_k_build1_1796787788668.webp",
+      "alt": "Photo of a modern two-storey house with a flat roof, large glass windows and timber cladding, made from a pencil sketch",
+      "width": 1400,
+      "height": 1050,
+      "approved": true,
+      "beforeAlt": "Original pencil sketch of a modern two-storey house with large windows",
+      "style": "building",
+      "sample": {
+        "drawing": "building"
+      }
+    },
+    {
+      "url": "/examples/sketch-to-photo-maker_building_k2_1796787788709.webp",
+      "before": "/examples/sketch-to-photo-maker_before_k_build2_1796787788668.webp",
+      "alt": "Photo of a red brick corner cafe building with striped awnings, round tables and a cobbled street, made from an ink sketch",
+      "width": 1050,
+      "height": 1400,
+      "approved": true,
+      "beforeAlt": "Original black ink sketch of a corner cafe building with an awning and outdoor tables",
+      "style": "building",
+      "sample": {
+        "drawing": "building",
+        "details": "red brick and a cloudy sky"
+      }
+    },
+    {
+      "url": "/examples/sketch-to-photo-maker_interior_k3_1796787788710.webp",
+      "before": "/examples/sketch-to-photo-maker_before_k_int1_1796787788668.webp",
+      "alt": "Photo of a living room with a sofa, an armchair, a coffee table, a bookshelf and a large window, made from a pencil sketch",
+      "width": 1400,
+      "height": 1050,
+      "approved": true,
+      "beforeAlt": "Original pencil sketch of a living room in perspective",
+      "style": "interior",
+      "sample": {
+        "drawing": "interior"
+      }
+    },
+    {
+      "url": "/examples/sketch-to-photo-maker_interior_k4_1796787788711.webp",
+      "before": "/examples/sketch-to-photo-maker_before_k_int2_1796787788668.webp",
+      "alt": "Photo of a kitchen with wooden cabinets, an island, pendant lights and open shelves in warm morning light, made from a marker sketch",
+      "width": 1400,
+      "height": 1050,
+      "approved": true,
+      "beforeAlt": "Original marker and pen sketch of a kitchen with an island and pendant lights",
+      "style": "interior",
+      "sample": {
+        "drawing": "interior",
+        "details": "warm morning light and white walls"
+      }
+    },
+    {
+      "url": "/examples/sketch-to-photo-maker_product_k5_1796787788712.webp",
+      "before": "/examples/sketch-to-photo-maker_before_k_prod1_1796787788668.webp",
+      "alt": "Studio photo of a pale grey running sneaker with a mesh upper, made from a pencil design sketch",
+      "width": 1400,
+      "height": 1400,
+      "approved": true,
+      "beforeAlt": "Original pencil design sketch of a running sneaker in side view",
+      "style": "product",
+      "sample": {
+        "drawing": "product"
+      }
+    },
+    {
+      "url": "/examples/sketch-to-photo-maker_product_k6_1796787788713.webp",
+      "before": "/examples/sketch-to-photo-maker_before_k_prod2_1796787788668.webp",
+      "alt": "Studio photo of a table lamp with a cream dome shade and a brass stem and base, made from a pen sketch",
+      "width": 1400,
+      "height": 1400,
+      "approved": true,
+      "beforeAlt": "Original pen sketch of a table lamp with a dome shade and a round base",
+      "style": "product",
+      "sample": {
+        "drawing": "product",
+        "details": "warm brass base and a cream shade"
+      }
+    },
+    {
+      "url": "/examples/sketch-to-photo-maker_animal_k7_1796787788714.webp",
+      "before": "/examples/sketch-to-photo-maker_before_k_ani1_1796787788668.webp",
+      "alt": "Photo of a sitting tabby cat looking at the viewer on a wooden floor, made from a pencil sketch",
+      "width": 1400,
+      "height": 1400,
+      "approved": true,
+      "beforeAlt": "Original pencil sketch of a sitting tabby cat",
+      "style": "animal",
+      "sample": {
+        "drawing": "animal"
+      }
+    },
+    {
+      "url": "/examples/sketch-to-photo-maker_animal_k8_1796787788715.webp",
+      "before": "/examples/sketch-to-photo-maker_before_k_ani2_1796787788668.webp",
+      "alt": "Photo of a red fox in profile standing in a snowy forest, made from an ink sketch",
+      "width": 1400,
+      "height": 1400,
+      "approved": true,
+      "beforeAlt": "Original ink sketch of a red fox standing in profile with a bushy tail",
+      "style": "animal",
+      "sample": {
+        "drawing": "animal",
+        "details": "a snowy forest background"
+      }
+    },
+    {
+      "url": "/examples/sketch-to-photo-maker_character_k9_1796787788716.webp",
+      "before": "/examples/sketch-to-photo-maker_before_k_chr1_1796787788668.webp",
+      "alt": "Photo of a small green dragon with wings sitting on a forest path, made from a cartoon sketch",
+      "width": 1050,
+      "height": 1400,
+      "approved": true,
+      "beforeAlt": "Original cartoon pencil sketch of a cute winged dragon sitting down",
+      "style": "character",
+      "sample": {
+        "drawing": "character"
+      }
+    },
+    {
+      "url": "/examples/sketch-to-photo-maker_character_k10_1796787788717.webp",
+      "before": "/examples/sketch-to-photo-maker_before_k_chr2_1796787788668.webp",
+      "alt": "Photo of a knight in plate armor with a dark cape in front of a castle wall, made from an anime-style sketch",
+      "width": 1050,
+      "height": 1400,
+      "approved": true,
+      "beforeAlt": "Original anime-style pencil sketch of an armored knight with a cape and a sword",
+      "style": "character",
+      "sample": {
+        "drawing": "character"
+      }
+    },
+    {
+      "url": "/examples/sketch-to-photo-maker_child_k11_1796787788718.webp",
+      "before": "/examples/sketch-to-photo-maker_before_k_kid1_1796787788668.webp",
+      "alt": "Picture of a house with a red tile roof, an apple tree and a rainbow under a bright sun, made from a child's crayon drawing",
+      "width": 1400,
+      "height": 1050,
+      "approved": true,
+      "beforeAlt": "Original child's crayon drawing of a house, a sun, an apple tree and a rainbow",
+      "style": "child",
+      "sample": {
+        "drawing": "child"
+      }
+    },
+    {
+      "url": "/examples/sketch-to-photo-maker_child_k12_1796787788719.webp",
+      "before": "/examples/sketch-to-photo-maker_before_k_kid2_1796787788668.webp",
+      "alt": "Picture of a green dinosaur with orange markings on a grassy hill under a blue sky, made from a child's marker drawing",
+      "width": 1400,
+      "height": 1050,
+      "approved": true,
+      "beforeAlt": "Original child's marker drawing of a green dinosaur with orange spots",
+      "style": "child",
+      "sample": {
+        "drawing": "child"
+      }
+    },
+    {
+      "url": "/examples/sketch-to-photo-maker_child_k13_1796787788720.webp",
+      "before": "/examples/sketch-to-photo-maker_before_k_kid3_1796787788668.webp",
+      "alt": "Picture of a red rocket with a flame flying past stars and a golden moon, made from a child's crayon drawing",
+      "width": 1050,
+      "height": 1400,
+      "approved": true,
+      "beforeAlt": "Original child's crayon drawing of a rocket flying to the moon among stars",
+      "style": "child",
+      "sample": {
+        "drawing": "child"
+      }
+    },
+    {
+      "url": "/examples/sketch-to-photo-maker_landscape_k14_1796787788721.webp",
+      "before": "/examples/sketch-to-photo-maker_before_k_land1_1796787788668.webp",
+      "alt": "Photo of a mountain lake with pine trees and a wooden cabin, made from a pencil landscape sketch",
+      "width": 1400,
+      "height": 1050,
+      "approved": true,
+      "beforeAlt": "Original pencil landscape sketch of a mountain lake with pine trees and a cabin",
+      "style": "landscape",
+      "sample": {
+        "drawing": "landscape"
+      }
+    }
+  ]
+}

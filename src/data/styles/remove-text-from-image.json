@@ -1,0 +1,289 @@
+{
+  "scene": "remove-text-from-image",
+  "field": "scope",
+  "noun": "option",
+  "collection": "Remove text from any kind of picture",
+  "updated": "2026-12-09",
+  "styles": [
+    {
+      "value": "all",
+      "slug": "all-text",
+      "seo": {
+        "title": "Remove All Text from an Image – Clean Background Fill",
+        "description": "Remove every word and number from a picture of your own and fill the space with matching background, with no blur. Download a clean JPG or PNG.",
+        "h1": "Remove All Text from an Image"
+      },
+      "summary": "Erase every word and number from a picture and get the clean background back, with no blur.",
+      "intro": [
+        "Upload a picture with text written across it, such as a quote over a landscape, a headline over a beach, a promo banner or a slide, and choose All text. PiCraft erases every letter and number and rebuilds the sky, the sand, the wall or the plain color behind them, so the picture looks as if it had never carried any text.",
+        "In our tests a lake sunrise with \"Dream Big\" and \"Start today\" across the sky came back as a clean sky and mountains, and a sunset beach with \"SUMMER VIBES\" and \"Beach Festival 2026\" came back as clean palm trees against a smooth gradient sky. There was no blur, no ghost of the letters and no flat patch of color where the text had been."
+      ],
+      "bestFor": [
+        {
+          "title": "Reusing artwork you made",
+          "description": "Take the headline off a banner or a poster you designed and keep the picture for a new message."
+        },
+        {
+          "title": "Getting a text-free background",
+          "description": "Make a clean version of a promo picture or a quote graphic that you can lay your own text over."
+        },
+        {
+          "title": "Cleaning up a slide or a screenshot of your own work",
+          "description": "Remove labels and captions from your own slide picture for a version without text."
+        }
+      ],
+      "designNotes": [
+        {
+          "title": "Simple backgrounds work best",
+          "description": "Sky, water, a wall, a gradient and plain color are continued without a trace. Text across a face or fine foliage is harder, because more has to be invented."
+        },
+        {
+          "title": "Graphics that are not text are kept",
+          "description": "Icons, illustrations and shapes are meant to stay, but a badge or a logo made mostly of letters can go with the text. Check what is left."
+        },
+        {
+          "title": "Name the text if only some should go",
+          "description": "To keep a logo or a small line, type the text you want removed in the optional box, and the rest stays."
+        },
+        {
+          "title": "Use the PNG if you will add new text",
+          "description": "The PNG keeps every pixel, which is better if you will lay your own words over the clean picture."
+        }
+      ],
+      "tryThese": [
+        "Picture: a landscape with a quote across the sky. What should go: All text.",
+        "Picture: a beach photo with a festival headline. What should go: All text.",
+        "Picture: a promo banner you designed. What should go: All text.",
+        "Picture: a slide with a title and labels. What should go: All text. Only this text: the title."
+      ],
+      "faq": [
+        {
+          "q": "How do I remove all the text from an image?",
+          "a": "Upload the picture, keep \"All text\" chosen and create. Every letter and number is erased and the background is rebuilt behind it. You download a JPG and a lossless PNG."
+        },
+        {
+          "q": "Will it blur the spot where the text was?",
+          "a": "No. The AI continues the background around the gap. On a smooth sky, a wall or a gradient the result is clean, and on a detailed background a faint trace can remain, so zoom in."
+        },
+        {
+          "q": "Does it remove logos and icons too?",
+          "a": "Icons and illustrations are meant to stay. A logo made of letters can be removed with the text. Name only the text you want gone in the optional box if you want a logo kept."
+        },
+        {
+          "q": "Can I remove a watermark with this?",
+          "a": "Not from someone else's picture. Taking off another person's watermark, signature or copyright notice is not allowed under the [Acceptable Use Policy](/aup). Use it on your own graphics."
+        }
+      ]
+    },
+    {
+      "value": "caption",
+      "slug": "captions-subtitles",
+      "seo": {
+        "title": "Remove Captions and Subtitles from a Picture",
+        "description": "Remove meme captions, text bars and video subtitles from your own picture and rebuild the background behind them. Download a clean JPG or PNG.",
+        "h1": "Remove Captions and Subtitles from a Picture"
+      },
+      "summary": "Take the caption bar or the subtitles off a picture and get the clean picture back.",
+      "intro": [
+        "Upload a picture with a caption or subtitles over it, such as a meme-style caption, a text bar or the subtitle lines of a video frame, and choose Captions and subtitles. PiCraft removes the lines of text and any band or shadow behind them and rebuilds the picture underneath.",
+        "In our tests a puppy picture with a caption at the top and the bottom came back as a clean picture of the puppy on the lawn, and a night-time street frame with two lines of white subtitles came back with clean wet pavement. The reflections on the street and the grass beside the puppy continued naturally through the places where the letters had been."
+      ],
+      "bestFor": [
+        {
+          "title": "Clean versions of your own posts",
+          "description": "Get the picture from your own meme or post without its caption so you can write another or share it plain."
+        },
+        {
+          "title": "Video frames of your own footage",
+          "description": "Take the subtitles off a still from your own video for a thumbnail or a clean frame."
+        },
+        {
+          "title": "Translating or replacing a caption",
+          "description": "Remove the old caption, then add a new one in your own design tool or put a new text with the [Edit Text in Image](/create/edit-text-in-image) maker."
+        }
+      ],
+      "designNotes": [
+        {
+          "title": "The band and the shadow go too",
+          "description": "A caption usually has an outline, a shadow or a dark band behind it. The Captions and subtitles setting removes those with the letters, so no ghost is left."
+        },
+        {
+          "title": "Check the edges of the picture",
+          "description": "Captions sit near the top and the bottom edge, where the AI has less context. Look at the corners of the result for anything repeated or smeared."
+        },
+        {
+          "title": "Busy backgrounds take a second look",
+          "description": "Subtitles over grass, crowds or fine patterns are harder than over a sky or a road. If you see a trace, run the result again."
+        },
+        {
+          "title": "Use your own material",
+          "description": "Only remove captions from pictures you made or have the right to edit. Taking the credit or the caption off someone else's picture is not allowed."
+        }
+      ],
+      "tryThese": [
+        "Picture: a meme-style picture you made. What should go: Captions and subtitles.",
+        "Picture: a video frame with two lines of subtitles. What should go: Captions and subtitles.",
+        "Picture: a photo with a text bar across the bottom. What should go: Captions and subtitles.",
+        "Picture: a slide with a caption under a photo. What should go: Captions and subtitles."
+      ],
+      "faq": [
+        {
+          "q": "How do I remove a caption from a picture?",
+          "a": "Upload the picture, choose Captions and subtitles and create. The lines of text and the band or shadow behind them are removed and the picture is rebuilt underneath. You download a JPG and a lossless PNG."
+        },
+        {
+          "q": "Can it remove video subtitles?",
+          "a": "It works on a picture, so use a still frame from your own video. It removes the subtitle lines from that frame, and it does not remove subtitles from a moving video."
+        },
+        {
+          "q": "Will the caption bar leave a mark?",
+          "a": "The setting removes the bar or the shadow with the letters. On a plain background no trace is left, and on a busy one a faint trace is possible, so zoom in."
+        },
+        {
+          "q": "Can I take a caption off someone else's picture?",
+          "a": "Only if you have the right to edit it. Removing the caption or the credit from another person's picture to pass it off as your own is not allowed."
+        }
+      ]
+    },
+    {
+      "value": "stamp",
+      "slug": "date-stamp",
+      "seo": {
+        "title": "Remove a Date Stamp from a Photo – Clean Fill, No Blur",
+        "description": "Remove the orange date or time stamp from a scanned or digital photo of your own and rebuild the picture behind it. Download a clean JPG or PNG.",
+        "h1": "Remove a Date Stamp from a Photo"
+      },
+      "summary": "Take the orange date or time stamp off an old photo and rebuild what was behind it.",
+      "intro": [
+        "Old film scans and early digital photos often carry a small orange date in a corner. Upload the photo, choose Date and time stamps, and PiCraft erases the digits and rebuilds the grass, the sand, the water or the wall behind them, leaving the rest of the photo as it was.",
+        "In our tests a 1990s-style picnic photo with \"'98 7 14\" in the corner came back with clean grass, and a beach sunset with \"'03 8 22\" came back with clean wet sand and the glow of the light on it still intact. The digits are small, so the area that has to be rebuilt is small, which is why a stamp is one of the easiest kinds of text to remove."
+      ],
+      "bestFor": [
+        {
+          "title": "Family photos and scans",
+          "description": "Clean up photos that are going into a frame, an album or a photo book, where the stamp distracts from the picture."
+        },
+        {
+          "title": "Prints of travel and holiday shots",
+          "description": "Remove the stamp from a film photo of a beach, a park or a street before you enlarge or print it."
+        },
+        {
+          "title": "Restoration projects",
+          "description": "Combine with the free [image upscaler](/tools/image-upscaler) to prepare an old scan, and keep the original file as a record."
+        }
+      ],
+      "designNotes": [
+        {
+          "title": "Stamps in corners of simple texture are easiest",
+          "description": "Grass, sand, water, sky and plain walls hide a rebuilt patch well. A stamp over a face, a patterned fabric or fine lettering is harder."
+        },
+        {
+          "title": "Scan at a good size",
+          "description": "A sharp, large scan gives the AI texture to continue. A small, blurry copy gives a softer fill."
+        },
+        {
+          "title": "Remove only the stamp",
+          "description": "The setting is told to leave the rest of the photo as it is. Compare the photo with your scan and check that the grain and the colors match around the corner."
+        },
+        {
+          "title": "Keep the original",
+          "description": "The result is a rebuilt corner, not a recovered one. Keep the unedited scan for the record, especially for family history."
+        }
+      ],
+      "tryThese": [
+        "Picture: a 1990s film photo with an orange date in the bottom right corner. What should go: Date and time stamps.",
+        "Picture: a beach photo with a date in the corner. What should go: Date and time stamps.",
+        "Picture: a scanned print with a time stamp. What should go: Date and time stamps.",
+        "Picture: a digital photo from an old camera with a stamp. What should go: Date and time stamps."
+      ],
+      "faq": [
+        {
+          "q": "How do I remove the date from a photo?",
+          "a": "Upload the photo, choose Date and time stamps and create. The digits are erased and the corner is rebuilt. You download a JPG and a lossless PNG."
+        },
+        {
+          "q": "Will it leave a mark where the date was?",
+          "a": "On grass, sand, water, sky or a plain wall in our tests, no mark was left. Over fine detail a faint trace can remain, so zoom in on the corner."
+        },
+        {
+          "q": "Does it change the rest of the photo?",
+          "a": "The setting tells the AI to keep everything else the same. The whole picture is drawn again at about 2K, so compare the photo with your original, especially for faces and fine texture."
+        },
+        {
+          "q": "Can it also remove a time stamp from a video frame?",
+          "a": "It works on a still picture. A frame from your own video works, and a moving video does not."
+        }
+      ]
+    },
+    {
+      "value": "scene",
+      "slug": "lettering-in-scene",
+      "seo": {
+        "title": "Remove Text from a Sign or Label in a Photo",
+        "description": "Remove the words from a sign, a mug, a package or a wall in your own photo and rebuild the surface without letters. Download a clean JPG or PNG.",
+        "h1": "Remove Text from a Sign or a Label in a Photo"
+      },
+      "summary": "Take the words off a sign, a mug or a wall in a photo and rebuild the surface as it would look without them.",
+      "intro": [
+        "Some text is part of the scene, not added on top: the words on a shop window, a street sign, a mug, a notebook or a wall. Upload your photo, choose Lettering in the scene, and PiCraft removes the letters and rebuilds each surface as it would look without them, with its own material, color and texture.",
+        "In our tests a street corner came back with the \"SALE\" sign gone from the window and a blank street sign, and a desk photo came back with the words gone from a mug and a notebook, with the ceramic and the cover still looking like ceramic and cloth. The rest of the photo, the plant, the tree and the pavement, stayed as it was."
+      ],
+      "bestFor": [
+        {
+          "title": "Photos where a name should not show",
+          "description": "Take a shop name or a street name out of your own photo before you post it."
+        },
+        {
+          "title": "Cleaner product and lifestyle pictures",
+          "description": "Remove stray words from a mug, a notebook or a package in your own photo so that the picture does not distract."
+        },
+        {
+          "title": "Backgrounds for design work",
+          "description": "Make a version of a street or interior photo with no readable text, for a layout or a mock-up."
+        }
+      ],
+      "designNotes": [
+        {
+          "title": "Say which text to remove",
+          "description": "If only one sign should go, type its words in the optional box, such as the word SALE. Without that, all lettering in the scene is removed."
+        },
+        {
+          "title": "Simple surfaces work best",
+          "description": "A plain mug, a painted board or a blank cover is rebuilt convincingly. Text on a patterned fabric or a busy shelf is harder."
+        },
+        {
+          "title": "Do not use it to hide information that matters",
+          "description": "Do not remove a street name or a sign to mislead someone about where a picture was taken, or edit evidence. It is for cleaning up your own pictures."
+        },
+        {
+          "title": "No license plates, IDs or documents",
+          "description": "Do not upload photos of IDs, licenses, receipts or other people's private information. The Acceptable Use Policy forbids it."
+        }
+      ],
+      "tryThese": [
+        "Picture: a street corner photo with a shop sign. What should go: Lettering in the scene. Only this text: the word SALE.",
+        "Picture: a mug on a desk with printed words. What should go: Lettering in the scene.",
+        "Picture: a notebook with a printed cover title. What should go: Lettering in the scene.",
+        "Picture: a shop window with a handwritten sign. What should go: Lettering in the scene."
+      ],
+      "faq": [
+        {
+          "q": "How do I remove text from a sign or a label in a photo?",
+          "a": "Upload the photo, choose Lettering in the scene and create. The letters are removed and the surface is rebuilt without them. Type the words in the optional box if only one sign should go."
+        },
+        {
+          "q": "Will the sign or the mug still look real?",
+          "a": "In our tests the mug still looked like ceramic and the notebook like cloth after the words were gone. A complicated surface can show a faint trace, so zoom in."
+        },
+        {
+          "q": "Can I remove only one sign and keep the others?",
+          "a": "Yes. Type the words of the sign you want removed in the optional box, for example the word SALE, and the AI is told to leave all other text alone."
+        },
+        {
+          "q": "Can I use it to hide where a photo was taken?",
+          "a": "Do not use it to mislead people about a place or to alter evidence. It is meant for cleaning up your own pictures."
+        }
+      ]
+    }
+  ]
+}

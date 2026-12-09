@@ -1,0 +1,122 @@
+{
+  "items": [
+    {
+      "url": "/examples/remove-text-from-image_all_r1_1796787788699.webp",
+      "before": "/examples/remove-text-from-image_before_r_all1_1796787788668.webp",
+      "alt": "Mountain lake at sunrise with the Dream Big and Start today text removed, leaving a clean pink and blue sky",
+      "width": 1400,
+      "height": 1050,
+      "approved": true,
+      "beforeAlt": "Original mountain lake at sunrise with Dream Big and Start today written across the sky",
+      "style": "all",
+      "sample": {
+        "scope": "all"
+      }
+    },
+    {
+      "url": "/examples/remove-text-from-image_all_r10_1796787788700.webp",
+      "before": "/examples/remove-text-from-image_before_r_all3_1796787788668.webp",
+      "alt": "Palm trees on a sunset beach with the SUMMER VIBES headline and the festival line removed, leaving a clean gradient sky",
+      "width": 1400,
+      "height": 1050,
+      "approved": true,
+      "beforeAlt": "Original sunset beach with SUMMER VIBES and Beach Festival 2026 written across the sky",
+      "style": "all",
+      "sample": {
+        "scope": "all"
+      }
+    },
+    {
+      "url": "/examples/remove-text-from-image_caption_r3_1796787788701.webp",
+      "before": "/examples/remove-text-from-image_before_r_cap1_1796787788668.webp",
+      "alt": "Golden retriever puppy tilting its head on a lawn, with the top and bottom meme captions removed and the grass rebuilt",
+      "width": 1400,
+      "height": 1400,
+      "approved": true,
+      "beforeAlt": "Original puppy picture with a meme caption at the top and at the bottom",
+      "style": "caption",
+      "sample": {
+        "scope": "caption"
+      }
+    },
+    {
+      "url": "/examples/remove-text-from-image_caption_r4_1796787788702.webp",
+      "before": "/examples/remove-text-from-image_before_r_cap2_1796787788668.webp",
+      "alt": "Night street with wet pavement and neon reflections, with the two lines of subtitles removed",
+      "width": 1400,
+      "height": 787,
+      "approved": true,
+      "beforeAlt": "Original night street video frame with two lines of white subtitles at the bottom",
+      "style": "caption",
+      "sample": {
+        "scope": "caption"
+      }
+    },
+    {
+      "url": "/examples/remove-text-from-image_stamp_r5_1796787788703.webp",
+      "before": "/examples/remove-text-from-image_before_r_stamp1_1796787788668.webp",
+      "alt": "Picnic on a sunny lawn with the orange date stamp removed from the bottom right corner and the grass rebuilt",
+      "width": 1400,
+      "height": 1050,
+      "approved": true,
+      "beforeAlt": "Original film-style picnic photo with an orange date stamp in the bottom right corner",
+      "style": "stamp",
+      "sample": {
+        "scope": "stamp"
+      }
+    },
+    {
+      "url": "/examples/remove-text-from-image_stamp_r6_1796787788704.webp",
+      "before": "/examples/remove-text-from-image_before_r_stamp2_1796787788668.webp",
+      "alt": "Sunset beach with a lighthouse and the orange date stamp removed from the bottom right corner, leaving clean wet sand",
+      "width": 1400,
+      "height": 1050,
+      "approved": true,
+      "beforeAlt": "Original film-style beach photo with an orange date stamp in the bottom right corner",
+      "style": "stamp",
+      "sample": {
+        "scope": "stamp"
+      }
+    },
+    {
+      "url": "/examples/remove-text-from-image_scene_r7_1796787788705.webp",
+      "before": "/examples/remove-text-from-image_before_r_scene1_1796787788668.webp",
+      "alt": "Street corner with the SALE sign removed from the shop window and the street name sign left blank",
+      "width": 1400,
+      "height": 1050,
+      "approved": true,
+      "beforeAlt": "Original street corner with a SALE sign in a shop window and an Elm Street sign",
+      "style": "scene",
+      "sample": {
+        "scope": "scene"
+      }
+    },
+    {
+      "url": "/examples/remove-text-from-image_scene_r8_1796787788706.webp",
+      "before": "/examples/remove-text-from-image_before_r_scene2_1796787788668.webp",
+      "alt": "Ceramic mug and notebook on a desk with the printed words removed from the mug and from the notebook cover",
+      "width": 1050,
+      "height": 1400,
+      "approved": true,
+      "beforeAlt": "Original desk with a mug that says MORNING BREW and a notebook titled PLANNER 2026",
+      "style": "scene",
+      "sample": {
+        "scope": "scene"
+      }
+    },
+    {
+      "url": "/examples/remove-text-from-image_scene_r9_1796787788707.webp",
+      "before": "/examples/remove-text-from-image_before_r_scene1_1796787788668.webp",
+      "alt": "Street corner with only the SALE sign removed from the shop window and the Elm Street sign left as it was",
+      "width": 1400,
+      "height": 1050,
+      "approved": true,
+      "beforeAlt": "Original street corner with a SALE sign in a shop window and an Elm Street sign",
+      "style": "scene",
+      "sample": {
+        "scope": "all",
+        "which": "the word SALE"
+      }
+    }
+  ]
+}

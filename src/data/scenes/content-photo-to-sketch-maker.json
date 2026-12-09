@@ -5,7 +5,7 @@
     "paragraphs": [
       "You upload one photo, choose one of five drawing styles and pick a size. PiCraft sends the photo and a written description of the drawing to an AI image model, which redraws the whole picture on paper with hatching, smudged shading or ink lines instead of photographic detail. The instructions also tell the model to keep the composition, the pose and the proportions, and to keep faces and pets recognizable.",
       "The difference from a photo filter matters for the result. A filter keeps every pixel's detail and only changes its tone, so a busy photo becomes a busy sketch. An AI drawing decides what to leave out, so a cluttered background can become a few loose lines and the face gets the most careful work. It can also drift from the photo in small ways, such as the number of buttons or the shape of a window, so compare the two before you share it.",
-      "The size is chosen before the drawing is made. A 3:4 portrait is composed for a tall frame, a square for a profile picture and a 4:3 landscape for a street or a view, so the subject is not cut off the way it can be when you crop afterwards. Each drawing costs one credit and gives one JPG."
+      "The size is chosen before the drawing is made. A 3:4 portrait is composed for a tall frame, a square for a profile picture and a 4:3 landscape for a street or a view, so the subject is not cut off the way it can be when you crop afterwards. Each drawing costs one credit and gives one JPG. For the reverse, turning a drawing into a photo, see [how to turn a sketch into a realistic photo](/blog/how-to-turn-a-sketch-into-a-realistic-photo)."
     ]
   },
   "whatYouGet": [

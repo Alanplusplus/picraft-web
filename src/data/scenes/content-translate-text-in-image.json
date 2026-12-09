@@ -1,0 +1,119 @@
+{
+  "updated": "2026-12-09",
+  "overview": {
+    "heading": "How Translate Text in Image works",
+    "paragraphs": [
+      "You upload a picture that has text in it and choose the language you want to read. PiCraft sends the picture and a written instruction to an AI image model. The model reads the text, translates its meaning and draws the translation back in the place where each piece of text was, in a similar font style, weight, color and size. Names, phone numbers, web addresses, street addresses, prices and numbers are kept as they are.",
+      "The result is a new picture, not a list of words. That is the difference from a camera translator, which lays a translation over what the lens sees for as long as you point the phone at it. Here the translated picture is a file you can save, post, print or send to someone who does not read the original language.",
+      "The translation is a good first version, not a certified one. Menus, signs, labels and posters usually come out right. Idioms, wordplay, very short labels and specialist terms are where a human reader should check, and anything about allergies, medicine, safety or the law needs a person, not an AI. The guide on [how to translate text in an image](/blog/how-to-translate-text-in-an-image) compares this with a phone camera translator and shows what to check before you print."
+    ]
+  },
+  "whatYouGet": [
+    {
+      "title": "The picture in the language you chose",
+      "description": "Every piece of text in the picture is translated into one language and drawn back in the same place, with the layout, the artwork and the colors left alone."
+    },
+    {
+      "title": "Nine languages to translate into",
+      "description": "English, Spanish, French, German, Portuguese, Italian, Japanese, Korean and Simplified Chinese. The picture itself can be in almost any language."
+    },
+    {
+      "title": "Words that stay as they are",
+      "description": "Names, phone numbers, addresses, web addresses, prices and numbers are not translated, and an optional box lets you list brand names or slogans that must stay in the original language."
+    },
+    {
+      "title": "A JPG and a lossless PNG in the shape of your picture",
+      "description": "Both files are the same translation, with the long side up to 2560 px and no crop to a preset size."
+    }
+  ],
+  "useCases": [
+    {
+      "title": "Read a foreign menu and keep it",
+      "description": "Translate a photographed menu board into English and send the picture to the people you are eating with, instead of reading dishes out loud one by one."
+    },
+    {
+      "title": "Understand a sign, a notice or a timetable",
+      "description": "Translate a notice board, a shop sign or a poster in a language you do not read and keep the picture for later."
+    },
+    {
+      "title": "Translate a product label before you buy",
+      "description": "Turn the label of a tea tin, a jar or a box into your own language to read the ingredients, the weight and the instructions in the design itself. For allergens and medicine, check with a person."
+    },
+    {
+      "title": "Localize your own flyer or post",
+      "description": "Make a Spanish or French version of an English flyer, a menu or a social graphic for a market with another language, and keep the same artwork."
+    },
+    {
+      "title": "Translate a slide or an infographic",
+      "description": "Reuse a chart or a how-to picture for readers of another language without rebuilding it in a design tool."
+    },
+    {
+      "title": "Read a picture from a chat or a social post",
+      "description": "Translate a picture someone sent you that has text embedded in it, where copying the text out is not possible."
+    }
+  ],
+  "tips": [
+    {
+      "title": "Use a sharp, straight-on picture",
+      "description": "The AI has to read the original text first. A picture taken straight at a menu or a sign, in good light, is read far better than one taken at a steep angle or in the dark."
+    },
+    {
+      "title": "Crop to the part you care about",
+      "description": "A picture with a wall of small print gives weaker results than one cropped to a heading, a menu section or a label. Two crops translate better than one crowded photo."
+    },
+    {
+      "title": "List the words that must not change",
+      "description": "Brand names, dish names, a slogan or a product name that people search for should stay in the original language. Type them in the optional box, separated by commas."
+    },
+    {
+      "title": "Start from the original for every language",
+      "description": "To make Spanish and French versions, run the original twice. Translating a translated picture adds errors."
+    },
+    {
+      "title": "Expect text to get longer or shorter",
+      "description": "German words are often longer than English ones, and Japanese is often shorter. The AI fits the new text into the old space, so letters can shrink or wrap. Compare the result with the original layout."
+    },
+    {
+      "title": "Have a speaker check anything that matters",
+      "description": "For a menu you are reading to choose a dish, the translation is usually enough. For a restaurant's own printed menu, a legal notice or a label with allergen information, have a native speaker check every line."
+    }
+  ],
+  "styleGuide": {
+    "heading": "Choosing the language",
+    "intro": "You pick the language you want the picture to be in. The language of the original is detected for you.",
+    "items": [
+      {
+        "title": "English",
+        "description": "The most common choice: menus, signs and labels from anywhere translated so you can read them. We have tried Japanese, Chinese, French, Spanish, Russian and Arabic originals."
+      },
+      {
+        "title": "Spanish, French, German, Portuguese and Italian",
+        "description": "Latin-script languages in which accents and special letters matter. Check the accents and the endings of every word before you print."
+      },
+      {
+        "title": "Japanese, Korean and Simplified Chinese",
+        "description": "Scripts that have no spaces between words and use their own letter shapes. The text is drawn in matching weight and color. Text that was a long English line often comes out shorter."
+      }
+    ]
+  },
+  "checklist": {
+    "heading": "Before you rely on the translation",
+    "items": [
+      "Compare the translated picture with the original line by line and check that no piece of text was missed or merged with another.",
+      "Check names, phone numbers, addresses, prices and numbers: they should be exactly as in the original.",
+      "Read accents, umlauts and special characters in the new language, because a missing mark changes a word.",
+      "For allergens, medicine, safety, legal or financial text, ask a native speaker or use an official translation.",
+      "Check that the new text fits its space and that nothing overlaps or runs off the edge.",
+      "If the picture is for customers, have a speaker of that language read it once before you publish it.",
+      "Keep the original picture: the translated file is a new picture, not a replacement."
+    ]
+  },
+  "limits": [
+    "It is a machine translation. Idioms, wordplay, brand slogans and specialist terms can be wrong, and a very short label has little context to translate from.",
+    "Handwriting, text at a steep angle, tiny print and very dense pages are read less reliably. A missed line is more likely than a mistranslated one, so check that all the text is there.",
+    "All text goes into one language per run. A picture with text in two languages has both translated into the language you pick.",
+    "The new text is drawn by an AI, so letters can be wrong, especially accents and rare characters. Read the result before you use it.",
+    "The whole picture is redrawn at about 2K. The parts that were not text can shift slightly and are not a pixel-for-pixel copy.",
+    "It is not for IDs, passports, receipts, bank statements, medical records or any private document, and not for presenting a changed document as the original."
+  ]
+}

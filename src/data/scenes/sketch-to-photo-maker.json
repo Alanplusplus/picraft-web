@@ -1,0 +1,203 @@
+{
+  "slug": "sketch-to-photo-maker",
+  "name": "Sketch to Photo Maker",
+  "category": "trends",
+  "summary": "Turn a pencil sketch, a doodle or a child's drawing into a realistic photo.",
+  "badge": "8 drawing types · JPG + PNG",
+  "indexable": true,
+  "seo": {
+    "title": "Sketch to Photo Maker – Turn a Drawing into a Real Picture",
+    "description": "Turn a pencil sketch, doodle, cartoon or child's drawing into a realistic photo with AI. It keeps your shapes and pose. Download a JPG or PNG, no prompt needed.",
+    "h1": "Sketch to Photo Maker",
+    "intro": [
+      "Upload a drawing, say what you drew, and PiCraft turns it into a realistic photo. It follows your lines, so a house with a crooked chimney stays a house with a crooked chimney, and it supplies what a drawing leaves out: real materials, light, shadows and a believable background.",
+      "It works from pencil sketches, pen drawings, doodles, cartoons, character art, architectural sketches, interior sketches, product ideas and children's drawings. There is no prompt to write: choose the kind of drawing, add a few details such as colors if you like, and download the photo in the same shape as your drawing. It is the other half of the [Photo to Sketch Maker](/create/photo-to-sketch-maker)."
+    ]
+  },
+  "cost": 1,
+  "engine": {
+    "model": "nano-banana-3",
+    "aspectRatio": "auto",
+    "resolution": "2K"
+  },
+  "fields": [
+    {
+      "key": "sketch",
+      "label": "Your drawing",
+      "type": "image",
+      "required": true,
+      "help": "A pencil sketch, pen drawing, doodle or child's drawing, photographed or scanned. Plain paper and good light work best."
+    },
+    {
+      "key": "drawing",
+      "label": "What did you draw?",
+      "type": "select",
+      "default": "building",
+      "options": [
+        {
+          "value": "building",
+          "label": "Building sketch",
+          "prompt": "the building in the drawing, built for real: real walls, glass, roof and materials, a natural sky and surroundings, photographed from the same angle as the drawing."
+        },
+        {
+          "value": "interior",
+          "label": "Interior sketch",
+          "prompt": "the room in the drawing, furnished for real: real materials and fabrics, natural daylight, the same layout and the same furniture in the same places, photographed from the same viewpoint."
+        },
+        {
+          "value": "product",
+          "label": "Product sketch",
+          "prompt": "the product in the drawing, manufactured for real: realistic materials and finishes, soft studio lighting, a plain background, and the shape and proportions of the drawing."
+        },
+        {
+          "value": "animal",
+          "label": "Animal sketch",
+          "prompt": "the animal in the drawing, as a real animal: real fur, feathers or skin, natural eyes, and the pose, the markings and the colors shown in the drawing."
+        },
+        {
+          "value": "character",
+          "label": "Cartoon character",
+          "prompt": "the character in the drawing as it would look in real life: real skin, hair and fabric, the same outfit, pose and colors, photographed on location like a real person or creature."
+        },
+        {
+          "value": "child",
+          "label": "Child's drawing",
+          "prompt": "whatever the child drew, made real: keep the playful shapes, the proportions and the colors the child chose, and turn the animals, objects, vehicles and places into real ones."
+        },
+        {
+          "value": "person",
+          "label": "Portrait sketch",
+          "prompt": "the adult in the drawing, as a real person: natural skin, real hair and fabric, and the face shape, expression, pose and clothing shown in the drawing."
+        },
+        {
+          "value": "landscape",
+          "label": "Landscape sketch",
+          "prompt": "the scene in the drawing, as a real place: real light, atmosphere, vegetation and sky, with the same composition as the drawing."
+        }
+      ]
+    },
+    {
+      "key": "details",
+      "label": "Colors or details (optional)",
+      "type": "text",
+      "required": false,
+      "maxLength": 120,
+      "placeholder": "Red brick, white window frames, a sunny day"
+    }
+  ],
+  "prompt": "Turn {{sketch}} into a realistic photograph of {{drawing}}\nKeep exactly what the drawing shows: the same shapes, proportions, pose, composition and number of objects, with every line of the drawing becoming a real edge or surface. Add only what a drawing leaves out, such as materials, textures, light and the background, and keep those plausible and simple.\n[[Colors and details to use: {{details}}.]]\nIt must look like a real photograph taken with a camera, with natural light and shadows, not like a drawing, a painting, an illustration or a 3D cartoon. Leave out the paper, the pencil lines and the edges of the sheet.\nDo not make a photorealistic image of a child or a baby: if the drawing shows one, draw that figure as a soft, clearly illustrated character instead. Do not add any text, signature, frame or watermark.",
+  "outputs": [
+    {
+      "id": "photo-jpg",
+      "label": "Photo JPG (shape of your drawing, up to 2K)",
+      "format": "jpg",
+      "native": true,
+      "maxSide": 2560
+    },
+    {
+      "id": "photo-png",
+      "label": "Photo PNG, lossless (shape of your drawing, up to 2K)",
+      "format": "png",
+      "native": true,
+      "maxSide": 2560
+    }
+  ],
+  "specs": {
+    "heading": "Sketch to Photo file specs",
+    "columns": [
+      "Item",
+      "Spec"
+    ],
+    "rows": [
+      [
+        "Files",
+        "One JPG and one lossless PNG of the photo"
+      ],
+      [
+        "Size",
+        "The shape of your drawing, up to 2560 px on the long side"
+      ],
+      [
+        "Drawing types",
+        "Building, interior, product, animal, cartoon or anime character, child's drawing, adult portrait, landscape"
+      ],
+      [
+        "Source drawing",
+        "JPG, PNG or WebP, up to 12 MB; a phone photo of the paper is fine"
+      ],
+      [
+        "Cost",
+        "1 credit for each photo; a failed run returns the credit"
+      ]
+    ],
+    "notes": [
+      "The photo is made at the shape of your drawing, so a wide sketch gives a wide photo. Crop the paper edges out of your picture before you upload it.",
+      "The model draws what a sketch leaves out, so colors, materials and the background are its choices unless you name them in the optional box."
+    ]
+  },
+  "steps": [
+    {
+      "title": "Upload the drawing",
+      "description": "A pencil sketch, pen drawing, doodle or child's drawing. Photograph it flat, in daylight, with the paper edges cropped out."
+    },
+    {
+      "title": "Say what you drew",
+      "description": "Pick the kind of drawing and, if you like, add colors or details such as red brick or a sunny day."
+    },
+    {
+      "title": "Check and download",
+      "description": "Compare the photo with your drawing, then download the JPG or the lossless PNG. Create again for another version."
+    }
+  ],
+  "faq": [
+    {
+      "q": "How do I turn a sketch into a photo?",
+      "a": "Upload the drawing, choose what you drew (a building, a room, a product, an animal, a character, a child's drawing, a person or a landscape) and create. PiCraft makes a realistic photo that follows your lines and adds real materials, light and a background. You can name colors or details in the optional box. For a prompt that works in chat tools too and tips on photographing the drawing, read [how to turn a sketch into a realistic photo](/blog/how-to-turn-a-sketch-into-a-realistic-photo)."
+    },
+    {
+      "q": "Is it free to turn a drawing into a photo?",
+      "a": "You can try it with the free credits new visitors get, and no account is needed. One credit makes one photo. A picture you make before buying anything carries a tiled picraft.ai watermark, and any purchase removes it from your designs. A failed run returns the credit automatically."
+    },
+    {
+      "q": "Will the photo look like my drawing?",
+      "a": "The model is told to keep the shapes, proportions, pose, composition and number of objects. It follows clear, confident lines closely. Where the drawing is vague, it makes a plausible choice, so details such as the color of a roof or the pattern of a sofa can differ from what you pictured. Name them in the optional box to steer it."
+    },
+    {
+      "q": "What kinds of drawings work best?",
+      "a": "Clear outlines on plain paper: a pencil sketch, a pen drawing, a marker drawing or a clean doodle with one main subject. Very faint lines, messy overlapping scribbles, several scenes on one page and photos of a page with a hand or a shadow across it give the AI less to follow."
+    },
+    {
+      "q": "Can it turn my child's drawing into a real picture?",
+      "a": "Yes, it is a popular use. Animals, monsters, houses, cars, rockets and imaginary places turn into real ones while keeping the child's shapes and colors. It does not make realistic photos of children or babies: if the drawing shows a child, that figure is drawn as a soft illustrated character, not as a photo. Do not upload photographs of children."
+    },
+    {
+      "q": "Can it make an architectural or interior render from a sketch?",
+      "a": "Yes. Choose a building or a room, and add the materials and the light in the optional box, for example concrete and timber, or warm evening light. It gives a photo-style visualization of the same layout and viewpoint. It is a quick concept picture for ideas and clients, not a construction document, and the model can add or change details."
+    },
+    {
+      "q": "Can it turn a cartoon or anime sketch into a real-life photo?",
+      "a": "Yes. Choose the cartoon or anime character option and the drawing becomes a photo of a real person or creature with the same outfit, pose and colors. Results vary with how realistic the original proportions are; exaggerated cartoon faces and bodies are reshaped to look believable."
+    },
+    {
+      "q": "Which file should I download, JPG or PNG?",
+      "a": "Use the JPG to post or send, because it is small. Use the PNG when you want to edit the picture further or print it, because it keeps every pixel. Both files are the same photo, in the same shape as your drawing."
+    },
+    {
+      "q": "Can I use a drawing that is not mine?",
+      "a": "Only use drawings you made or have permission to use. Turning another artist's artwork or a trademarked character into a photo and publishing it can infringe their rights. Do not upload photographs of people or children. The [Acceptable Use Policy](/aup) has the details."
+    },
+    {
+      "q": "Can I use the photos commercially?",
+      "a": "Yes, for your own drawings, as long as the drawing does not infringe anyone's rights. A product concept or a render for a client is fine. Check the result carefully first, because an AI photo can add details that your design does not have."
+    },
+    {
+      "q": "What if I want the opposite, a photo turned into a sketch?",
+      "a": "Use the [Photo to Sketch Maker](/create/photo-to-sketch-maker). It turns a photo into a pencil sketch, a charcoal drawing, ink line art, a colored pencil drawing or a pen and watercolor wash."
+    }
+  ],
+  "related": [
+    "photo-to-sketch-maker",
+    "photo-trend-maker",
+    "t-shirt-design-maker"
+  ]
+}

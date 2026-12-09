@@ -1,0 +1,239 @@
+{
+  "items": [
+    {
+      "url": "/examples/translate-text-in-image_english_t1_1796787788681.webp",
+      "before": "/examples/translate-text-in-image_before_t_ja_menu_1796787788668.webp",
+      "alt": "Japanese ramen shop menu board translated into English, reading Sakura Ramen, Soy Sauce Ramen, Miso Ramen, Gyoza and Beer with the prices unchanged",
+      "width": 1050,
+      "height": 1400,
+      "approved": true,
+      "beforeAlt": "Original wooden menu board of a ramen shop written in Japanese",
+      "style": "english",
+      "sample": {
+        "language": "english"
+      }
+    },
+    {
+      "url": "/examples/translate-text-in-image_english_t2_1796787788682.webp",
+      "before": "/examples/translate-text-in-image_before_t_fr_chalk_1796787788668.webp",
+      "alt": "French bakery chalkboard sign translated into English, with Dupont Bakery, Country bread, Butter croissant and Apple tart in the same chalk lettering",
+      "width": 1050,
+      "height": 1400,
+      "approved": true,
+      "beforeAlt": "Original chalkboard sign of a French bakery, Boulangerie Dupont, written in French",
+      "style": "english",
+      "sample": {
+        "language": "english"
+      }
+    },
+    {
+      "url": "/examples/translate-text-in-image_english_t3_1796787788683.webp",
+      "before": "/examples/translate-text-in-image_before_t_es_market_1796787788668.webp",
+      "alt": "Spanish market stall sign translated into English, reading FRESH FRUITS, Oranges 2 € per kilo and Strawberries 3 € per tray",
+      "width": 1400,
+      "height": 1050,
+      "approved": true,
+      "beforeAlt": "Original hand-painted market stall sign in Spanish that reads FRUTAS FRESCAS",
+      "style": "english",
+      "sample": {
+        "language": "english"
+      }
+    },
+    {
+      "url": "/examples/translate-text-in-image_spanish_t5_1796787788684.webp",
+      "before": "/examples/translate-text-in-image_before_t_en_cafe_1796787788668.webp",
+      "alt": "English cafe menu card translated into Spanish, with Desayuno and the dishes in Spanish, and the prices unchanged",
+      "width": 1050,
+      "height": 1400,
+      "approved": true,
+      "beforeAlt": "Original cream cafe menu card in English for Sunny Side Cafe",
+      "style": "spanish",
+      "sample": {
+        "language": "spanish"
+      }
+    },
+    {
+      "url": "/examples/translate-text-in-image_spanish_t6_1796787788685.webp",
+      "before": "/examples/translate-text-in-image_before_t_en_yoga_1796787788668.webp",
+      "alt": "Yoga class flyer translated into Spanish, reading Yoga Matutino, Todos los sábados a las 9 AM en el parque, with the green leaves unchanged",
+      "width": 1050,
+      "height": 1400,
+      "approved": true,
+      "beforeAlt": "Original yoga class flyer in English with green watercolor leaves",
+      "style": "spanish",
+      "sample": {
+        "language": "spanish"
+      }
+    },
+    {
+      "url": "/examples/translate-text-in-image_french_t7_1796787788686.webp",
+      "before": "/examples/translate-text-in-image_before_t_en_market_1796787788668.webp",
+      "alt": "Farmers market flyer translated into French, reading MARCHÉ FERMIER, Légumes frais, pain et fleurs and Tous les dimanches 8 h à 13 h",
+      "width": 1050,
+      "height": 1400,
+      "approved": true,
+      "beforeAlt": "Original farmers market flyer in English with illustrated vegetables",
+      "style": "french",
+      "sample": {
+        "language": "french"
+      }
+    },
+    {
+      "url": "/examples/translate-text-in-image_french_t8_1796787788687.webp",
+      "before": "/examples/translate-text-in-image_before_t_en_tea_1796787788668.webp",
+      "alt": "Cardboard tea tube whose label is translated into French and reads THÉ VERT AU JASMIN",
+      "width": 1400,
+      "height": 1400,
+      "approved": true,
+      "beforeAlt": "Original cardboard tea tube with an English label that reads GREEN JASMINE TEA",
+      "style": "french",
+      "sample": {
+        "language": "french"
+      }
+    },
+    {
+      "url": "/examples/translate-text-in-image_german_t10_1796787788688.webp",
+      "before": "/examples/translate-text-in-image_before_t_en_cafe_1796787788668.webp",
+      "alt": "English cafe menu card translated into German, with Frühstück, Pfannkuchen mit Ahornsirup, Frischer Orangensaft and Filterkaffee",
+      "width": 1050,
+      "height": 1400,
+      "approved": true,
+      "beforeAlt": "Original cream cafe menu card in English for Sunny Side Cafe",
+      "style": "german",
+      "sample": {
+        "language": "german"
+      }
+    },
+    {
+      "url": "/examples/translate-text-in-image_german_t20_1796787788689.webp",
+      "before": "/examples/translate-text-in-image_before_e_sign2_1796787788668.webp",
+      "alt": "Green bakery shop front whose sign is translated into German and reads BÄCKEREI, Täglich frisches Brot",
+      "width": 1400,
+      "height": 1050,
+      "approved": true,
+      "beforeAlt": "Original green bakery shop front with an English sign that reads BAKERY, Fresh Bread Daily",
+      "style": "german",
+      "sample": {
+        "language": "german"
+      }
+    },
+    {
+      "url": "/examples/translate-text-in-image_german_t22_1796787788690.webp",
+      "before": "/examples/translate-text-in-image_before_e_info1_1796787788668.webp",
+      "alt": "Presentation slide translated into German, titled 5 Tipps für besseren Schlaf, with the five tips in German and the icons unchanged",
+      "width": 1400,
+      "height": 1050,
+      "approved": true,
+      "beforeAlt": "Original slide titled 5 Tips for Better Sleep in English",
+      "style": "german",
+      "sample": {
+        "language": "german"
+      }
+    },
+    {
+      "url": "/examples/translate-text-in-image_japanese_t11_1796787788691.webp",
+      "before": "/examples/translate-text-in-image_before_t_en_cafe_1796787788668.webp",
+      "alt": "English cafe menu card translated into Japanese, with the cafe name and the dishes in Japanese and the prices unchanged",
+      "width": 1050,
+      "height": 1400,
+      "approved": true,
+      "beforeAlt": "Original cream cafe menu card in English for Sunny Side Cafe",
+      "style": "japanese",
+      "sample": {
+        "language": "japanese"
+      }
+    },
+    {
+      "url": "/examples/translate-text-in-image_japanese_t12_1796787788692.webp",
+      "before": "/examples/translate-text-in-image_before_t_en_market_1796787788668.webp",
+      "alt": "Farmers market flyer translated into Japanese, with the title in katakana and the day and the hours in Japanese",
+      "width": 1050,
+      "height": 1400,
+      "approved": true,
+      "beforeAlt": "Original farmers market flyer in English with illustrated vegetables",
+      "style": "japanese",
+      "sample": {
+        "language": "japanese"
+      }
+    },
+    {
+      "url": "/examples/translate-text-in-image_english_t4_1796787788693.webp",
+      "before": "/examples/translate-text-in-image_before_t_zh_tea_1796787788668.webp",
+      "alt": "Round green tea tin whose label is translated from Chinese into English and reads JASMINE TEA, Handpicked, 100g",
+      "width": 1400,
+      "height": 1400,
+      "approved": true,
+      "beforeAlt": "Original green tea tin with a label written in Chinese",
+      "style": "english",
+      "sample": {
+        "language": "english"
+      }
+    },
+    {
+      "url": "/examples/translate-text-in-image_english_t15_1796787788694.webp",
+      "before": "/examples/translate-text-in-image_before_t_ja_menu_1796787788668.webp",
+      "alt": "Japanese ramen menu board translated into English with the shop name in Japanese left as it was, and the four dishes in English with prices unchanged",
+      "width": 1050,
+      "height": 1400,
+      "approved": true,
+      "beforeAlt": "Original wooden menu board of a ramen shop written in Japanese",
+      "style": "english",
+      "sample": {
+        "language": "english",
+        "keep": "らーめん 桜"
+      }
+    },
+    {
+      "url": "/examples/translate-text-in-image_english_t18_1796787788695.webp",
+      "before": "/examples/translate-text-in-image_before_t_ru_cafe_1796787788668.webp",
+      "alt": "Russian cafe chalkboard sign translated into English, reading Coffee Shop Cozy, Coffee 150 ₽, Tea 120 ₽ and Fresh pastries every day",
+      "width": 1400,
+      "height": 1050,
+      "approved": true,
+      "beforeAlt": "Original chalkboard sign in a cafe window written in Russian",
+      "style": "english",
+      "sample": {
+        "language": "english"
+      }
+    },
+    {
+      "url": "/examples/translate-text-in-image_english_t19_1796787788696.webp",
+      "before": "/examples/translate-text-in-image_before_t_ar_menu_1796787788668.webp",
+      "alt": "Arabic restaurant menu card translated into English, reading The Palm Restaurant, Hummus 12, Falafel 10 and Mint Tea 5",
+      "width": 1050,
+      "height": 1400,
+      "approved": true,
+      "beforeAlt": "Original printed menu card of a restaurant written in Arabic",
+      "style": "english",
+      "sample": {
+        "language": "english"
+      }
+    },
+    {
+      "url": "/examples/translate-text-in-image_chinese_t13_1796787788697.webp",
+      "before": "/examples/translate-text-in-image_before_t_en_tea_1796787788668.webp",
+      "alt": "Cardboard tea tube whose label is translated into Simplified Chinese and reads 茉莉绿茶",
+      "width": 1400,
+      "height": 1400,
+      "approved": true,
+      "beforeAlt": "Original cardboard tea tube with an English label that reads GREEN JASMINE TEA",
+      "style": "chinese",
+      "sample": {
+        "language": "chinese"
+      }
+    },
+    {
+      "url": "/examples/translate-text-in-image_korean_t14_1796787788698.webp",
+      "before": "/examples/translate-text-in-image_before_t_en_yoga_1796787788668.webp",
+      "alt": "Yoga class flyer translated into Korean, with the title and the three lines in Korean and the green leaves unchanged",
+      "width": 1050,
+      "height": 1400,
+      "approved": true,
+      "beforeAlt": "Original yoga class flyer in English with green watercolor leaves",
+      "style": "korean",
+      "sample": {
+        "language": "korean"
+      }
+    }
+  ]
+}

@@ -1,0 +1,261 @@
+{
+  "title": "How to Turn a Sketch into a Realistic Photo with AI",
+  "h1": "How to Turn a Sketch into a Realistic Photo (Drawing to Image)",
+  "description": "Turn a pencil sketch, doodle or child's drawing into a realistic photo with AI: how to photograph the drawing, a prompt that works and what to expect.",
+  "summary": "Photograph or scan the drawing flat, upload it to an image AI and ask for a realistic photo that keeps your shapes and adds real materials, light and a background. Google's Gemini guide gives a prompt template for exactly this. On PiCraft you pick what you drew and download a photo in the shape of your drawing. Name the colors and materials you want, because the AI guesses anything the lines do not say.",
+  "topic": "Drawing to photo",
+  "published": "2026-12-09",
+  "updated": "2026-12-09",
+  "scene": "sketch-to-photo-maker",
+  "relatedScenes": [
+    "photo-to-sketch-maker",
+    "photo-trend-maker"
+  ],
+  "relatedGuides": [
+    "blog:best-source-photos-for-ai-photo-trends",
+    "blog:ai-photo-trends-right-now"
+  ],
+  "sections": [
+    {
+      "heading": "How sketch to photo works",
+      "paragraphs": [
+        "A sketch-to-photo tool reads your lines as shapes, proportions and layout, and then invents what a drawing leaves out: materials, colors, light and a background. The closer the photo has to stay to your lines, the clearer those lines need to be."
+      ],
+      "table": {
+        "columns": [
+          "The AI keeps",
+          "The AI makes up"
+        ],
+        "rows": [
+          [
+            "Shapes, proportions and pose",
+            "Colors and materials"
+          ],
+          [
+            "Layout and viewpoint",
+            "Light, shadows and reflections"
+          ],
+          [
+            "The number of objects",
+            "Background and small details"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Step 1: get a clean picture of the drawing",
+      "paragraphs": [
+        "Most disappointing results start with a poor photo of the page, not with the AI."
+      ],
+      "items": [
+        "Draw on plain paper with dark, confident lines. Faint pencil gives the AI little to follow.",
+        "Photograph the page flat from straight above, in daylight, or scan it.",
+        "Crop out the table, the edges of the paper, your hand and any shadow.",
+        "Keep one main subject per page. Several scenes on one sheet confuse the result."
+      ],
+      "ordered": true
+    },
+    {
+      "heading": "Step 2: a prompt for ChatGPT or Gemini",
+      "paragraphs": [
+        "Google's Gemini image guide has a template for this under “bring something to life”: upload a rough sketch and ask the model to refine it into a finished image, with the text “Turn this rough [medium] sketch of a [subject] into a [style description] photo. Keep the [specific features] from the sketch but add [new details/materials].” Filled in for a building, it can read like this."
+      ],
+      "prompts": [
+        "Turn this rough pencil sketch of a two-storey house into a realistic daylight photo. Keep the flat roof, the large windows and the shape of the house exactly as drawn, but add real materials: white render walls, timber cladding, a gravel driveway and a blue sky. No text and no people."
+      ],
+      "after": [
+        "Swap in your own subject, name the features that must not change, and name the materials and the light. If the first result is close, refine with a short follow-up such as “keep everything the same, but make the evening light warmer.”"
+      ]
+    },
+    {
+      "heading": "Step 3: or do it in one click on PiCraft",
+      "paragraphs": [
+        "The [Sketch to Photo Maker](/create/sketch-to-photo-maker) wraps that prompt in a form. It runs on Google's Nano Banana 3 and makes one photo for one credit."
+      ],
+      "items": [
+        "Upload the drawing.",
+        "Choose what you drew: a building, a room, a product, an animal, a cartoon character, a child's drawing, a portrait or a landscape.",
+        "Add colors or details in the optional box, such as red brick or evening light.",
+        "Create, compare the photo with your drawing and download the JPG or the lossless PNG."
+      ],
+      "ordered": true,
+      "images": [
+        {
+          "src": "/examples/sketch-to-photo-maker_before_k_build1_1796787788668.webp",
+          "alt": "Original pencil sketch of a modern two-storey house with large windows",
+          "width": 1000,
+          "height": 750,
+          "caption": "Before: a pencil sketch of a house"
+        },
+        {
+          "src": "/examples/sketch-to-photo-maker_building_k1_1796787788708.webp",
+          "alt": "Photo of a modern two-storey house with a flat roof, large glass windows and timber cladding, made from a pencil sketch",
+          "width": 1400,
+          "height": 1050,
+          "caption": "After: the same house as a photo"
+        }
+      ],
+      "after": [
+        "The photo keeps the shape of your drawing, up to 2560 px on the long side. A picture made before any purchase carries a tiled picraft.ai watermark, and buying credits removes it. The drawings on this page are AI-made stand-ins for real sketches."
+      ]
+    },
+    {
+      "heading": "Sketch to photo by type of drawing",
+      "paragraphs": [
+        "Each kind of drawing needs a different detail from you. These are the things worth typing into the optional box."
+      ],
+      "table": {
+        "columns": [
+          "You drew",
+          "Worth adding",
+          "Page"
+        ],
+        "rows": [
+          [
+            "A building",
+            "Walls, roof, season and time of day",
+            "[Building sketch to photo](/create/sketch-to-photo-maker/building)"
+          ],
+          [
+            "A room",
+            "Wall and floor colors, materials, the light",
+            "[Interior sketch to photo](/create/sketch-to-photo-maker/interior)"
+          ],
+          [
+            "A product",
+            "Material, color, a plain studio background",
+            "[Product sketch to photo](/create/sketch-to-photo-maker/product)"
+          ],
+          [
+            "An animal",
+            "Breed or species, fur color, the setting",
+            "[Animal sketch to photo](/create/sketch-to-photo-maker/animal)"
+          ],
+          [
+            "A cartoon character",
+            "Outfit colors and a realistic setting",
+            "[Cartoon to real photo](/create/sketch-to-photo-maker/cartoon-character)"
+          ],
+          [
+            "A child's drawing",
+            "Nothing, or keep the child's colors",
+            "[Child's drawing to real picture](/create/sketch-to-photo-maker/childs-drawing)"
+          ]
+        ]
+      },
+      "images": [
+        {
+          "src": "/examples/sketch-to-photo-maker_before_k_prod1_1796787788668.webp",
+          "alt": "Original pencil design sketch of a running sneaker in side view",
+          "width": 1000,
+          "height": 1000,
+          "caption": "Before: a pencil design sketch of a sneaker"
+        },
+        {
+          "src": "/examples/sketch-to-photo-maker_product_k5_1796787788712.webp",
+          "alt": "Studio photo of a pale grey running sneaker with a mesh upper, made from a pencil design sketch",
+          "width": 1400,
+          "height": 1400,
+          "caption": "After: a studio photo of the sneaker"
+        }
+      ]
+    },
+    {
+      "heading": "Turning a child's drawing into a real picture",
+      "paragraphs": [
+        "This is one of the most popular uses: a dinosaur, a rocket, a house with a rainbow, turned into a real one while the shapes and colors the child chose stay. Upload the drawing itself, not a photo of the child.",
+        "PiCraft does not make realistic photos of children or babies. If the drawing shows a child, that figure is drawn as a soft, clearly illustrated character instead of a photo."
+      ],
+      "images": [
+        {
+          "src": "/examples/sketch-to-photo-maker_before_k_kid1_1796787788668.webp",
+          "alt": "Original child's crayon drawing of a house, a sun, an apple tree and a rainbow",
+          "width": 1000,
+          "height": 750,
+          "caption": "Before: a child's crayon drawing of a house"
+        },
+        {
+          "src": "/examples/sketch-to-photo-maker_child_k11_1796787788718.webp",
+          "alt": "Picture of a house with a red tile roof, an apple tree and a rainbow under a bright sun, made from a child's crayon drawing",
+          "width": 1400,
+          "height": 1050,
+          "caption": "After: the house as a real picture"
+        }
+      ]
+    },
+    {
+      "heading": "What the AI gets wrong, and what to do",
+      "table": {
+        "columns": [
+          "Problem",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "Colors differ from what you imagined",
+            "Name them in the optional box. The AI picks a plausible color for anything the drawing does not say."
+          ],
+          [
+            "An object was added or went missing",
+            "Simplify the drawing and keep to one subject per page."
+          ],
+          [
+            "Faint lines were ignored",
+            "Go over the lines with a darker pen and photograph again."
+          ],
+          [
+            "A cartoon face looks different",
+            "Exaggerated proportions are reshaped to look believable. Choose the cartoon option and expect a realistic version."
+          ],
+          [
+            "A render is used as a plan",
+            "A concept picture is not a construction document, and the AI can add details your design does not have."
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Use your own drawings, and go the other way too",
+      "paragraphs": [
+        "Use drawings you made or have permission to use. Turning another artist's work or a trademarked character into a photo and publishing it can infringe their rights, and the [Acceptable Use Policy](/aup) asks you not to upload photographs of children.",
+        "For the opposite direction, turning a photo into a drawing, see the [Photo to Sketch Maker](/create/photo-to-sketch-maker). For more looks to try on a photo, see [AI photo trends right now](/blog/ai-photo-trends-right-now)."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "How do I turn a sketch into a realistic image?",
+      "a": "Photograph or scan the drawing flat, upload it to an image AI, and ask for a realistic photo that keeps your shapes and adds real materials, light and a background. On PiCraft, upload it, choose what you drew, add any colors or details and create."
+    },
+    {
+      "q": "What is a good prompt for sketch to photo?",
+      "a": "One that names the medium and the subject, says which features to keep, and names the materials and the light to add. Google's Gemini guide suggests “Turn this rough [medium] sketch of a [subject] into a [style description] photo. Keep the [specific features] from the sketch but add [new details/materials].”"
+    },
+    {
+      "q": "Can AI turn a child's drawing into a real picture?",
+      "a": "Yes. Animals, monsters, houses, rockets and imaginary places turn into real ones while keeping the child's shapes and colors. PiCraft does not make realistic photos of children, so a child in the drawing is drawn as an illustrated character."
+    },
+    {
+      "q": "Can I turn an architectural sketch into a render?",
+      "a": "Yes. Choose building or room, add the materials and the light, and you get a photo-style picture of the same layout and viewpoint. It is a quick concept for ideas and clients, not a construction document."
+    },
+    {
+      "q": "Is there a free sketch to photo converter?",
+      "a": "Chat image tools have free tiers whose limits change. On PiCraft, new visitors get free credits and no account is needed. One credit makes one photo, and a picture made before any purchase carries a watermark."
+    },
+    {
+      "q": "Can I turn a photo into a sketch instead?",
+      "a": "Yes. The Photo to Sketch Maker turns a photo into a pencil sketch, a charcoal drawing, ink line art, a colored pencil drawing or a pen and watercolor wash."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google AI for Developers: Image generation with Gemini",
+      "url": "https://ai.google.dev/gemini-api/docs/image-generation"
+    },
+    {
+      "label": "Google: Introducing Nano Banana 3 (Dec 8, 2026)",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
+    }
+  ]
+}

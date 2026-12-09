@@ -1,0 +1,208 @@
+{
+  "slug": "translate-text-in-image",
+  "name": "Translate Text in Image",
+  "category": "edits",
+  "summary": "Translate the text in a picture and get it back in the same design, font and layout.",
+  "badge": "9 languages · JPG + PNG",
+  "indexable": true,
+  "seo": {
+    "title": "Translate Text in Image – Keep the Layout and Font",
+    "description": "Translate the text in a picture into English, Spanish, French, German, Japanese and more, drawn back into the same design. Menus, signs, posters and labels.",
+    "h1": "Translate Text in an Image",
+    "intro": [
+      "Upload a picture with text in it, such as a menu, a sign, a poster, a product label or a social post, and choose the language you want to read. PiCraft finds the text, translates it and draws the translation back into the picture in the same place, in a similar font, color and size, so you get a finished picture and not a list of words.",
+      "A translation app that overlays text on a camera view leaves you with a screenshot of overlapping boxes. This tool redraws the picture with the new words in it, so you can post it, print it or send it. Names, phone numbers, web addresses and street addresses are kept as they are, and you can list brand names or other words that must stay in the original language."
+    ]
+  },
+  "cost": 1,
+  "engine": {
+    "model": "nano-banana-3",
+    "aspectRatio": "auto",
+    "resolution": "2K"
+  },
+  "fields": [
+    {
+      "key": "photo",
+      "label": "Your picture",
+      "type": "image",
+      "required": true,
+      "help": "A picture of your own with text in any language. Not for IDs, receipts, bank statements or tickets."
+    },
+    {
+      "key": "language",
+      "label": "Translate into",
+      "type": "select",
+      "default": "english",
+      "options": [
+        {
+          "value": "english",
+          "label": "English",
+          "prompt": "English"
+        },
+        {
+          "value": "spanish",
+          "label": "Spanish",
+          "prompt": "Spanish"
+        },
+        {
+          "value": "french",
+          "label": "French",
+          "prompt": "French"
+        },
+        {
+          "value": "german",
+          "label": "German",
+          "prompt": "German"
+        },
+        {
+          "value": "portuguese",
+          "label": "Portuguese",
+          "prompt": "Portuguese"
+        },
+        {
+          "value": "italian",
+          "label": "Italian",
+          "prompt": "Italian"
+        },
+        {
+          "value": "japanese",
+          "label": "Japanese",
+          "prompt": "Japanese"
+        },
+        {
+          "value": "korean",
+          "label": "Korean",
+          "prompt": "Korean"
+        },
+        {
+          "value": "chinese",
+          "label": "Chinese (Simplified)",
+          "prompt": "Simplified Chinese"
+        }
+      ]
+    },
+    {
+      "key": "keep",
+      "label": "Words to leave as they are (optional)",
+      "type": "text",
+      "required": false,
+      "maxLength": 80,
+      "placeholder": "Brand and dish names, for example Sakura Ramen"
+    }
+  ],
+  "prompt": "Translate all the text in {{photo}} into {{language}}, so that a person who reads {{language}} can read all of it. Translate the meaning naturally; do not spell out the original words in Latin letters.\nReplace each piece of text in the place where it is: the same position, size, font style, weight, color and effects as the old text, with the new words fitted into the same space.\nKeep names, phone numbers, email addresses, web addresses, street addresses, prices and numbers as they are.\n[[Also leave these words in their original language: {{keep}}.]]\nKeep everything else exactly the same: the layout, the photo or illustration, the colors, the background and the lighting. Do not add any text, logo or watermark.",
+  "outputs": [
+    {
+      "id": "translated-jpg",
+      "label": "Translated picture JPG (shape of your picture, up to 2K)",
+      "format": "jpg",
+      "native": true,
+      "maxSide": 2560
+    },
+    {
+      "id": "translated-png",
+      "label": "Translated picture PNG, lossless (shape of your picture, up to 2K)",
+      "format": "png",
+      "native": true,
+      "maxSide": 2560
+    }
+  ],
+  "specs": {
+    "heading": "Translate Text in Image file specs",
+    "columns": [
+      "Item",
+      "Spec"
+    ],
+    "rows": [
+      [
+        "Files",
+        "One JPG and one lossless PNG of the translated picture"
+      ],
+      [
+        "Languages",
+        "English, Spanish, French, German, Portuguese, Italian, Japanese, Korean and Simplified Chinese"
+      ],
+      [
+        "Size",
+        "The shape of your picture, up to 2560 px on the long side"
+      ],
+      [
+        "Source picture",
+        "JPG, PNG or WebP, up to 12 MB, text in any language"
+      ],
+      [
+        "Cost",
+        "1 credit for each translation; a failed run returns the credit"
+      ]
+    ],
+    "notes": [
+      "All the text in the picture is translated in one run into the one language you choose. For another language, run the original picture again.",
+      "The whole picture is redrawn, so it is made at about 2K and the parts you did not change are not a pixel-for-pixel copy of the original."
+    ]
+  },
+  "steps": [
+    {
+      "title": "Upload the picture",
+      "description": "A menu, sign, poster, label or post with text in any language. A sharp, straight-on picture works best."
+    },
+    {
+      "title": "Choose the language",
+      "description": "Pick the language you want to read, and list any words, such as a brand name, that must stay as they are."
+    },
+    {
+      "title": "Check and download",
+      "description": "Read the translation, then download the JPG or the lossless PNG. For anything important, have a speaker check it."
+    }
+  ],
+  "faq": [
+    {
+      "q": "How do I translate the text in an image?",
+      "a": "Upload the picture, choose the language you want and create. PiCraft reads the text in the picture, translates it and draws the translation back into the same places in a matching style. You get a JPG and a PNG of the translated picture, in the same shape as your original."
+    },
+    {
+      "q": "How is this different from Google Translate or Google Lens?",
+      "a": "Google Translate and Lens show a translation on your screen, as an overlay or as a block of text. This tool produces a new picture file in which the translation is part of the design, so you can send it, post it or print it. For a quick look at a sign in a foreign city a camera translator is faster; for a picture you want to keep or share, use this."
+    },
+    {
+      "q": "Which languages can it translate from and into?",
+      "a": "It reads text in most languages, including ones that use a different script, such as Japanese, Chinese, Arabic or Cyrillic. You can translate into English, Spanish, French, German, Portuguese, Italian, Japanese, Korean or Simplified Chinese. If you need another language, tell us through the contact page."
+    },
+    {
+      "q": "Is it free to translate a picture?",
+      "a": "You can try it with the free credits new visitors get, and no account is needed. One credit translates one picture into one language. A picture you make before buying anything carries a tiled picraft.ai watermark, and any purchase removes it from your designs. A failed run returns the credit."
+    },
+    {
+      "q": "Will the translated picture keep the original layout?",
+      "a": "The model is told to keep every piece of text where it is, with the same style, color and size, and to fit the new words into the same space. A translation is often longer or shorter than the original, so letters can shrink, wrap or sit a little differently. Compare the result with your original."
+    },
+    {
+      "q": "Can I trust the translation?",
+      "a": "It is a good first translation, not a certified one. Menus, signs, product labels and posters usually come out right, but idioms, wordplay, very short labels and specialist terms can be wrong. For allergy information, medicine, legal or safety text, do not rely on it: ask a speaker or a professional."
+    },
+    {
+      "q": "Does it translate names, phone numbers and addresses?",
+      "a": "No. Names, phone numbers, email and web addresses, street addresses, prices and numbers are kept as they are. If a brand name, a dish name or a slogan must stay in the original language, type it in the optional box and it is left alone."
+    },
+    {
+      "q": "Which pictures work best?",
+      "a": "Sharp, straight-on pictures where the text is large enough to read: menus, signs, posters, flyers, product labels, slides and social graphics. Handwriting, text at a steep angle, tiny print, and pictures with a lot of dense text are less reliable. Photograph a document or a page flat and in good light."
+    },
+    {
+      "q": "Can I translate a screenshot, a receipt or a document?",
+      "a": "Use it on pictures that are yours, such as a menu you photographed, your own poster or a label. Do not upload IDs, passports, bank statements, receipts, medical records or other people's private documents, and do not use the result to pass off a changed document as the original. See the [Acceptable Use Policy](/aup)."
+    },
+    {
+      "q": "Can I translate into more than one language?",
+      "a": "Run it once for each language, starting from your original picture each time. Each run uses one credit. Starting from the original rather than from a translated copy gives the cleanest result."
+    },
+    {
+      "q": "Can I change one word instead of translating everything?",
+      "a": "Yes. The [Edit Text in Image](/create/edit-text-in-image) maker changes one piece of text and leaves the rest as it is, and [Remove Text from Image](/create/remove-text-from-image) deletes text without replacing it."
+    }
+  ],
+  "related": [
+    "edit-text-in-image",
+    "remove-text-from-image",
+    "restaurant-menu-maker"
+  ]
+}
