@@ -1,6 +1,6 @@
 "use client";
 
-import Link from "next/link";
+import Link from "@/components/link";
 import type { ComponentProps } from "react";
 
 import { trackEvent, type EventParams } from "@/lib/analytics";

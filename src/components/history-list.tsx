@@ -1,12 +1,14 @@
 "use client";
 
-import Link from "next/link";
+import Link from "@/components/link";
 import { useCallback, useEffect, useRef, useState } from "react";
 
 import { api } from "@/lib/api-client";
+import type { Tr } from "@/lib/i18n";
 import { FILE_RETENTION_DAYS, SUPPORT_EMAIL } from "@/lib/site";
 import type { TaskView } from "@/lib/types";
 
+import { useLocale, useTr } from "./locale-provider";
 import { ResultFiles } from "./result-files";
 import { useSession } from "./session-provider";
 
@@ -20,25 +22,29 @@ const POLL_MS = 5000;
 /** Show how long a file has left only when it is getting close. */
 const SHOW_DAYS_LEFT = 14;
 const DAY_S = 24 * 60 * 60;
-/** The site is in English, so dates are too, whatever the browser's language is. */
-const LOCALE = "en-US";
+function dateLocale(locale: ReturnType<typeof useLocale>): string {
+  return locale === "en" ? "en-US" : locale;
+}
 
 export function HistoryNotice() {
   const { account } = useSession();
+  const tr = useTr();
   return (
     <div className="mt-10 rounded-2xl bg-ink-50 p-5 text-sm leading-relaxed text-ink-700">
       <p>
-        Files are kept for {FILE_RETENTION_DAYS} days and then deleted automatically, so download the ones you want to
-        keep.
+        {tr("Files are kept for {days} days and then deleted automatically, so download the ones you want to keep.", {
+          days: FILE_RETENTION_DAYS,
+        })}
       </p>
       {account && (
         <p className="mt-2">
-          Reference ID: <code className="rounded bg-white px-1.5 py-0.5 text-xs text-ink-950">{account.user_id}</code>.
-          Include it when you email{" "}
+          {tr("Reference ID:")}{" "}
+          <code className="rounded bg-white px-1.5 py-0.5 text-xs text-ink-950">{account.user_id}</code>.{" "}
+          {tr("Include it when you email")}{" "}
           <a href={`mailto:${SUPPORT_EMAIL}`} className="font-medium text-brand-700 hover:underline">
             {SUPPORT_EMAIL}
           </a>{" "}
-          about your files or to ask us to delete them.
+          {tr("about your files or to ask us to delete them.")}
         </p>
       )}
     </div>
@@ -58,14 +64,14 @@ function daysLeft(item: TaskView, nowMs: number): number {
   return Math.max(0, FILE_RETENTION_DAYS - Math.floor((nowMs / 1000 - item.created_at) / DAY_S));
 }
 
-function dayLabel(seconds: number, nowMs: number): string {
+function dayLabel(seconds: number, nowMs: number, locale: string, tr: Tr): string {
   const date = new Date(seconds * 1000);
   const today = new Date(nowMs);
   const sameDay = (a: Date, b: Date) => a.toDateString() === b.toDateString();
-  if (sameDay(date, today)) return "Today";
+  if (sameDay(date, today)) return tr("Today");
   const yesterday = new Date(nowMs - DAY_S * 1000);
-  if (sameDay(date, yesterday)) return "Yesterday";
-  return date.toLocaleDateString(LOCALE, {
+  if (sameDay(date, yesterday)) return tr("Yesterday");
+  return date.toLocaleDateString(locale, {
     month: "short",
     day: "numeric",
     year: date.getFullYear() === today.getFullYear() ? undefined : "numeric",
@@ -85,6 +91,7 @@ function DownloadIcon() {
  * run out (the list is asked for again, at most now and then) or the file is gone, and a placeholder says so.
  */
 function Thumb({ item, onDead }: { item: TaskView; onDead: () => void }) {
+  const tr = useTr();
   const sources = [item.thumb_url, item.preview_url].filter((url): url is string => Boolean(url));
   const key = sources.join("|");
   // Which sources failed is remembered against the links it was learned for, so fresh links start over.
@@ -99,7 +106,7 @@ function Thumb({ item, onDead }: { item: TaskView; onDead: () => void }) {
           <rect x="3" y="4" width="18" height="16" rx="2.5" />
           <path d="m4 18 5.5-5.5L13 16l3-3 4 4.5" strokeLinecap="round" strokeLinejoin="round" />
         </svg>
-        Preview unavailable
+        {tr("Preview unavailable")}
       </span>
     );
   }
@@ -140,6 +147,8 @@ function Viewer({
   /** An enlarged or cut-out copy was made in the window: it is a new design in the list. */
   onNewVersion: () => void;
 }) {
+  const tr = useTr();
+  const locale = dateLocale(useLocale());
   const dialog = useRef<HTMLDialogElement>(null);
   const left = daysLeft(item, nowMs);
 
@@ -158,7 +167,7 @@ function Viewer({
   return (
     <dialog
       ref={dialog}
-      aria-label={scene?.name ?? "Design"}
+      aria-label={scene?.name ?? tr("Design")}
       onClose={() => {
         // A close that was queued before the window was opened again (React's double run in development) is stale.
         if (!dialog.current?.open) onClose();
@@ -182,14 +191,16 @@ function Viewer({
             <p className="truncate font-semibold text-ink-950">{item.scene}</p>
           )}
           <p className="text-xs text-ink-500">
-            {new Date(item.created_at * 1000).toLocaleString(LOCALE)} · deleted automatically in {left}{" "}
-            {left === 1 ? "day" : "days"}
+            {new Date(item.created_at * 1000).toLocaleString(locale)} ·{" "}
+            {left === 1
+              ? tr("deleted automatically in {left} day", { left })
+              : tr("deleted automatically in {left} days", { left })}
           </p>
         </div>
         <button
           type="button"
           onClick={onClose}
-          aria-label="Close"
+          aria-label={tr("Close")}
           className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full text-xl leading-none text-ink-500 hover:bg-ink-100 hover:text-ink-900"
         >
           ×
@@ -213,18 +224,16 @@ function Viewer({
             disabled={position === 0}
             className="rounded-lg px-3 py-1.5 font-medium text-ink-700 hover:bg-ink-100 disabled:opacity-30 disabled:hover:bg-transparent"
           >
-            ← Newer
+            {tr("← Newer")}
           </button>
-          <span className="text-xs text-ink-500">
-            {position + 1} of {total}
-          </span>
+          <span className="text-xs text-ink-500">{tr("{current} of {total}", { current: position + 1, total })}</span>
           <button
             type="button"
             onClick={() => onStep(1)}
             disabled={position === total - 1}
             className="rounded-lg px-3 py-1.5 font-medium text-ink-700 hover:bg-ink-100 disabled:opacity-30 disabled:hover:bg-transparent"
           >
-            Older →
+            {tr("Older →")}
           </button>
         </div>
       )}
@@ -233,6 +242,8 @@ function Viewer({
 }
 
 export function HistoryList({ scenes }: { scenes: Record<string, SceneInfo> }) {
+  const tr = useTr();
+  const locale = dateLocale(useLocale());
   const { ready, account } = useSession();
   const userId = account?.user_id;
   const [state, setState] = useState<{ items: TaskView[]; loadedAt: number } | null>(null);
@@ -287,7 +298,7 @@ export function HistoryList({ scenes }: { scenes: Record<string, SceneInfo> }) {
     return (
       <ul
         className="grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5"
-        aria-label="Loading your files"
+        aria-label={tr("Loading your files")}
       >
         {Array.from({ length: 10 }, (_, index) => (
           <li key={index} className="aspect-square animate-pulse rounded-xl bg-ink-100" />
@@ -300,9 +311,9 @@ export function HistoryList({ scenes }: { scenes: Record<string, SceneInfo> }) {
   if (items.length === 0) {
     return (
       <p className="text-sm text-ink-700">
-        Nothing here yet.{" "}
+        {tr("Nothing here yet.")}{" "}
         <Link href="/create" className="font-medium text-brand-700 hover:underline">
-          Make something
+          {tr("Make something")}
         </Link>
         .
       </p>
@@ -320,7 +331,7 @@ export function HistoryList({ scenes }: { scenes: Record<string, SceneInfo> }) {
 
   const groups: { label: string; items: TaskView[] }[] = [];
   for (const item of visible) {
-    const label = dayLabel(item.created_at, loadedAt);
+    const label = dayLabel(item.created_at, loadedAt, locale, tr);
     const last = groups[groups.length - 1];
     if (last && last.label === label) last.items.push(item);
     else groups.push({ label, items: [item] });
@@ -332,7 +343,7 @@ export function HistoryList({ scenes }: { scenes: Record<string, SceneInfo> }) {
         <div
           className="-mx-4 flex gap-2 overflow-x-auto px-4 pb-1 sm:mx-0 sm:flex-wrap sm:px-0"
           role="group"
-          aria-label="Filter by maker"
+          aria-label={tr("Filter by maker")}
         >
           {[["all", shown.length] as const, ...[...counts.entries()].sort((a, b) => b[1] - a[1])].map(
             ([scene, count]) => (
@@ -347,7 +358,7 @@ export function HistoryList({ scenes }: { scenes: Record<string, SceneInfo> }) {
                     : "border-ink-200 bg-white text-ink-700 hover:border-ink-400"
                 }`}
               >
-                {scene === "all" ? "All" : (scenes[scene]?.name ?? scene)} <span className="opacity-60">{count}</span>
+                {scene === "all" ? tr("All") : (scenes[scene]?.name ?? scene)} <span className="opacity-60">{count}</span>
               </button>
             ),
           )}
@@ -371,7 +382,7 @@ export function HistoryList({ scenes }: { scenes: Record<string, SceneInfo> }) {
                     className="flex aspect-square flex-col items-center justify-center gap-2 rounded-xl border border-dashed border-ink-300 bg-ink-50 text-center text-xs text-ink-500"
                   >
                     <span className="h-6 w-6 animate-spin rounded-full border-2 border-brand-200 border-t-brand-600" />
-                    Still designing…
+                    {tr("Still designing…")}
                   </li>
                 );
               }
@@ -383,14 +394,17 @@ export function HistoryList({ scenes }: { scenes: Record<string, SceneInfo> }) {
                   <button
                     type="button"
                     onClick={() => setOpenId(item.task_id)}
-                    aria-label={`Open ${scene?.name ?? item.scene}, ${new Date(item.created_at * 1000).toLocaleString(LOCALE)}`}
+                    aria-label={tr("Open {name}, {when}", {
+                      name: scene?.name ?? item.scene,
+                      when: new Date(item.created_at * 1000).toLocaleString(locale),
+                    })}
                     className="absolute inset-0 block h-full w-full focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-500"
                   >
                     <Thumb item={item} onDead={onDead} />
                     <span className="pointer-events-none absolute inset-x-0 bottom-0 bg-gradient-to-t from-ink-950/70 to-transparent px-2.5 pb-2 pt-8 text-left text-white">
                       <span className="block truncate text-xs font-semibold">{scene?.name ?? item.scene}</span>
                       <span className="block text-[11px] opacity-80">
-                        {new Date(item.created_at * 1000).toLocaleTimeString(LOCALE, {
+                        {new Date(item.created_at * 1000).toLocaleTimeString(locale, {
                           hour: "numeric",
                           minute: "2-digit",
                         })}
@@ -399,15 +413,17 @@ export function HistoryList({ scenes }: { scenes: Record<string, SceneInfo> }) {
                   </button>
                   {left <= SHOW_DAYS_LEFT && (
                     <span className="pointer-events-none absolute left-2 top-2 rounded-full bg-amber-100 px-2 py-0.5 text-[11px] font-medium text-amber-900">
-                      {left} {left === 1 ? "day" : "days"} left
+                      {left === 1
+                        ? tr("{left} day left", { left })
+                        : tr("{left} days left", { left })}
                     </span>
                   )}
                   {first && (
                     <a
                       href={first.url}
                       download
-                      aria-label={`Download ${first.label}`}
-                      title={`Download ${first.label}`}
+                      aria-label={tr("Download {label}", { label: first.label })}
+                      title={tr("Download {label}", { label: first.label })}
                       className="absolute right-2 top-2 flex h-8 w-8 items-center justify-center rounded-full bg-white/90 text-ink-800 shadow-sm backdrop-blur transition hover:bg-white hover:text-brand-700"
                     >
                       <DownloadIcon />
@@ -423,14 +439,16 @@ export function HistoryList({ scenes }: { scenes: Record<string, SceneInfo> }) {
       {failed.length > 0 && (
         <details className="mt-8 text-sm text-ink-500">
           <summary className="cursor-pointer select-none hover:text-ink-800">
-            {failed.length} {failed.length === 1 ? "attempt" : "attempts"} that didn&apos;t finish
+            {failed.length === 1
+              ? tr("{n} attempt that didn't finish", { n: failed.length })
+              : tr("{n} attempts that didn't finish", { n: failed.length })}
           </summary>
           <ul className="mt-2 space-y-1.5">
             {failed.map((item) => (
               <li key={item.task_id}>
                 <span className="font-medium text-ink-700">{scenes[item.scene]?.name ?? item.scene}</span>
                 {" · "}
-                {new Date(item.created_at * 1000).toLocaleString(LOCALE)}
+                {new Date(item.created_at * 1000).toLocaleString(locale)}
                 {item.error ? ` · ${item.error}` : ""}
               </li>
             ))}

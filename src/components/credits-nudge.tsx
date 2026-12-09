@@ -3,7 +3,10 @@
 import { useEffect } from "react";
 
 import { trackEvent } from "@/lib/analytics";
+import { plural } from "@/lib/i18n";
 import { CREDIT_PACKS, formatPrice } from "@/lib/pricing";
+
+import { useT } from "./locale-provider";
 
 /**
  * Tells a visitor who has too few credits left that more can be bought, where they are looking: above the form when they
@@ -25,6 +28,7 @@ export function CreditsNudge({
   credits: number;
   onOpen: () => void;
 }) {
+  const t = useT();
   const pack = CREDIT_PACKS[0];
 
   useEffect(() => {
@@ -35,14 +39,14 @@ export function CreditsNudge({
     <div className="rounded-xl border border-brand-200 bg-brand-50 p-3 text-sm text-ink-800" role="status">
       <p className="font-medium text-ink-950">
         {credits > 0
-          ? `You have ${credits} ${credits === 1 ? "credit" : "credits"} left, which isn't enough ${placement === "result" ? "for another" : "for this"}.`
+          ? t(placement === "result" ? "nudge.few.result" : "nudge.few.form", { credits: plural(t, "credits", credits) })
           : placement === "result"
-            ? "That was your last credit."
-            : "You're out of credits."}
+            ? t("nudge.last")
+            : t("nudge.out")}
       </p>
       <p className="mt-0.5 text-ink-700">
-        {pack.credits} credits are {formatPrice(pack.priceCents)}: one payment, they never expire.{" "}
-        {placement === "form" ? "What you entered stays here." : "Your image above stays yours to download."}
+        {t("nudge.pack", { n: pack.credits, price: formatPrice(pack.priceCents) })}{" "}
+        {placement === "form" ? t("nudge.stays.form") : t("nudge.stays.result")}
       </p>
       <button
         type="button"
@@ -52,7 +56,7 @@ export function CreditsNudge({
         }}
         className="btn-primary mt-2.5 w-full sm:w-auto"
       >
-        Get credits
+        {t("nudge.button")}
       </button>
     </div>
   );

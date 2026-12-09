@@ -2,7 +2,9 @@
 
 import { useEffect, useMemo, useRef, useState } from "react";
 
+import { useTr } from "@/components/locale-provider";
 import { trackEvent } from "@/lib/analytics";
+import { msg } from "@/lib/i18n";
 import {
   type Adjustments,
   type ExportFormat,
@@ -30,18 +32,18 @@ type Tab = "crop" | "rotate" | "resize" | "adjust" | "frame";
 type Corner = "nw" | "ne" | "sw" | "se";
 
 const TABS: { id: Tab; label: string }[] = [
-  { id: "crop", label: "Crop" },
-  { id: "rotate", label: "Rotate" },
-  { id: "resize", label: "Resize" },
-  { id: "adjust", label: "Adjust" },
-  { id: "frame", label: "Frame" },
+  { id: "crop", label: msg("Crop") },
+  { id: "rotate", label: msg("Rotate") },
+  { id: "resize", label: msg("Resize") },
+  { id: "adjust", label: msg("Adjust") },
+  { id: "frame", label: msg("Frame") },
 ];
 
 const RATIOS: { id: string; label: string; ratio: number | null }[] = [
-  { id: "free", label: "Free", ratio: null },
+  { id: "free", label: msg("Free"), ratio: null },
   { id: "1:1", label: "1:1", ratio: 1 },
   { id: "4:5", label: "4:5", ratio: 4 / 5 },
-  { id: "2:3", label: "2:3 Pin", ratio: 2 / 3 },
+  { id: "2:3", label: msg("2:3 Pin"), ratio: 2 / 3 },
   { id: "3:4", label: "3:4", ratio: 3 / 4 },
   { id: "9:16", label: "9:16", ratio: 9 / 16 },
   { id: "16:9", label: "16:9", ratio: 16 / 9 },
@@ -148,6 +150,7 @@ export function ImageEditor({
   startFormat: ExportFormat;
   onClose: () => void;
 }) {
+  const tr = useTr();
   const dialog = useRef<HTMLDialogElement>(null);
   const view = useRef<HTMLCanvasElement>(null);
   const box = useRef<HTMLDivElement>(null);
@@ -336,16 +339,16 @@ export function ImageEditor({
     >
       <div className="flex items-start justify-between gap-3">
         <div>
-          <p className="eyebrow">Free · in your browser</p>
+          <p className="eyebrow">{tr("Free · in your browser")}</p>
           <h2 id="editor-title" className="mt-0.5 text-lg font-bold tracking-tight text-ink-950">
-            Edit this image
+            {tr("Edit this image")}
           </h2>
-          <p className="text-xs text-ink-500">Nothing is uploaded and it costs no credits. Your design stays as it is.</p>
+          <p className="text-xs text-ink-500">{tr("Nothing is uploaded and it costs no credits. Your design stays as it is.")}</p>
         </div>
         <button
           type="button"
           onClick={onClose}
-          aria-label="Close"
+          aria-label={tr("Close")}
           className="-mr-2 -mt-1 flex h-9 w-9 shrink-0 items-center justify-center rounded-full text-xl leading-none text-ink-500 hover:bg-ink-100 hover:text-ink-900"
         >
           ×
@@ -357,12 +360,12 @@ export function ImageEditor({
           {loadError ? (
             <p className="max-w-xs text-center text-sm text-brand-700">{loadError}</p>
           ) : !shown ? (
-            <span className="h-7 w-7 animate-spin rounded-full border-2 border-brand-200 border-t-brand-600" aria-label="Loading" />
+            <span className="h-7 w-7 animate-spin rounded-full border-2 border-brand-200 border-t-brand-600" aria-label={tr("Loading")} />
           ) : (
             <div ref={box} className="relative inline-block select-none leading-[0]">
               <canvas
                 ref={view}
-                aria-label="Preview of your edits"
+                aria-label={tr("Preview of your edits")}
                 className="checkerboard block h-auto max-h-[46vh] w-auto max-w-full lg:max-h-[58vh]"
               />
               {tab === "crop" && (
@@ -426,7 +429,7 @@ export function ImageEditor({
         </div>
 
         <div className="space-y-4">
-          <div role="tablist" aria-label="Tools" className="flex gap-1 overflow-x-auto rounded-xl bg-ink-100 p-1">
+          <div role="tablist" aria-label={tr("Tools")} className="flex gap-1 overflow-x-auto rounded-xl bg-ink-100 p-1">
             {TABS.map((item) => (
               <button
                 key={item.id}
@@ -438,7 +441,7 @@ export function ImageEditor({
                   tab === item.id ? "bg-white text-ink-950 shadow-sm" : "text-ink-600 hover:text-ink-900"
                 }`}
               >
-                {item.label}
+                {tr(item.label)}
               </button>
             ))}
           </div>
@@ -449,18 +452,18 @@ export function ImageEditor({
                 <div className="flex flex-wrap gap-1.5">
                   {RATIOS.map((item) => (
                     <button key={item.id} type="button" onClick={() => pickRatio(item.id)} className={chip(ratioId === item.id)}>
-                      {item.label}
+                      {item.id === "free" || item.id === "2:3" ? tr(item.label) : item.label}
                     </button>
                   ))}
                 </div>
-                <p className="text-xs text-ink-500">Drag the box or its corners on the picture.</p>
+                <p className="text-xs text-ink-500">{tr("Drag the box or its corners on the picture.")}</p>
                 <button
                   type="button"
                   disabled={!cropped || !current}
                   onClick={() => current && push(crop(current, cropRect))}
                   className="btn-secondary w-full !py-2"
                 >
-                  Apply crop
+                  {tr("Apply crop")}
                 </button>
               </>
             )}
@@ -469,14 +472,14 @@ export function ImageEditor({
               <div className="grid grid-cols-2 gap-2">
                 {(
                   [
-                    ["Rotate left", () => current && push(rotate(current, "left"))],
-                    ["Rotate right", () => current && push(rotate(current, "right"))],
-                    ["Flip horizontally", () => current && push(flip(current, "horizontal"))],
-                    ["Flip vertically", () => current && push(flip(current, "vertical"))],
+                    { id: "left", label: msg("Rotate left"), action: () => current && push(rotate(current, "left")) },
+                    { id: "right", label: msg("Rotate right"), action: () => current && push(rotate(current, "right")) },
+                    { id: "hflip", label: msg("Flip horizontally"), action: () => current && push(flip(current, "horizontal")) },
+                    { id: "vflip", label: msg("Flip vertically"), action: () => current && push(flip(current, "vertical")) },
                   ] as const
-                ).map(([label, action]) => (
-                  <button key={label} type="button" onClick={action} disabled={!current} className="btn-secondary !px-2 !py-2">
-                    {label}
+                ).map((item) => (
+                  <button key={item.id} type="button" onClick={item.action} disabled={!current} className="btn-secondary !px-2 !py-2">
+                    {tr(item.label)}
                   </button>
                 ))}
               </div>
@@ -486,7 +489,7 @@ export function ImageEditor({
               <>
                 <div className="grid grid-cols-2 gap-2">
                   <label className="block text-xs text-ink-600">
-                    Width (px)
+                    {tr("Width (px)")}
                     <input
                       className="field mt-1 !py-2"
                       inputMode="numeric"
@@ -495,7 +498,7 @@ export function ImageEditor({
                     />
                   </label>
                   <label className="block text-xs text-ink-600">
-                    Height (px)
+                    {tr("Height (px)")}
                     <input
                       className="field mt-1 !py-2"
                       inputMode="numeric"
@@ -506,10 +509,10 @@ export function ImageEditor({
                 </div>
                 <label className="flex items-center gap-2 text-sm text-ink-800">
                   <input type="checkbox" checked={lock} onChange={(event) => setLock(event.target.checked)} className="accent-brand-600" />
-                  Keep the proportions
+                  {tr("Keep the proportions")}
                 </label>
                 <div className="flex flex-wrap items-center gap-1.5">
-                  <span className="text-xs text-ink-500">Longest side:</span>
+                  <span className="text-xs text-ink-500">{tr("Longest side:")}</span>
                   {RESIZE_PRESETS.map((side) => (
                     <button key={side} type="button" onClick={() => longestSide(side)} className={chip(false)}>
                       {side}
@@ -522,35 +525,63 @@ export function ImageEditor({
                   disabled={!Number(resizeW) || !Number(resizeH) || (Number(resizeW) === current.width && Number(resizeH) === current.height)}
                   className="btn-secondary w-full !py-2"
                 >
-                  Apply size
+                  {tr("Apply size")}
                 </button>
                 <p className="text-xs text-ink-500">
-                  Up to {MAX_SIDE} px. Making a picture larger here only stretches it; use Enlarge (AI) for a sharper result.
+                  {tr("Up to {n} px. Making a picture larger here only stretches it; use Enlarge (AI) for a sharper result.", {
+                    n: MAX_SIDE,
+                  })}
                 </p>
               </>
             )}
 
             {tab === "adjust" && (
               <>
-                <Slider label="Brightness" value={adj.brightness} min={-100} max={100} onChange={(brightness) => setAdj({ ...adj, brightness })} />
-                <Slider label="Contrast" value={adj.contrast} min={-100} max={100} onChange={(contrast) => setAdj({ ...adj, contrast })} />
-                <Slider label="Saturation" value={adj.saturation} min={-100} max={100} onChange={(saturation) => setAdj({ ...adj, saturation })} />
+                <Slider
+                  label={tr("Brightness")}
+                  value={adj.brightness}
+                  min={-100}
+                  max={100}
+                  onChange={(brightness) => setAdj({ ...adj, brightness })}
+                />
+                <Slider label={tr("Contrast")} value={adj.contrast} min={-100} max={100} onChange={(contrast) => setAdj({ ...adj, contrast })} />
+                <Slider
+                  label={tr("Saturation")}
+                  value={adj.saturation}
+                  min={-100}
+                  max={100}
+                  onChange={(saturation) => setAdj({ ...adj, saturation })}
+                />
                 <button type="button" disabled={isNeutral(adj)} onClick={() => setAdj(NO_ADJUSTMENTS)} className="text-sm text-ink-600 underline disabled:opacity-40">
-                  Reset
+                  {tr("Reset")}
                 </button>
               </>
             )}
 
             {tab === "frame" && (
               <>
-                <Slider label="Space around" value={fr.padding} min={0} max={20} suffix="%" onChange={(padding) => setFr({ ...fr, padding })} />
-                <Slider label="Round the corners" value={fr.radius} min={0} max={100} suffix="%" onChange={(radius) => setFr({ ...fr, radius })} />
+                <Slider
+                  label={tr("Space around")}
+                  value={fr.padding}
+                  min={0}
+                  max={20}
+                  suffix="%"
+                  onChange={(padding) => setFr({ ...fr, padding })}
+                />
+                <Slider
+                  label={tr("Round the corners")}
+                  value={fr.radius}
+                  min={0}
+                  max={100}
+                  suffix="%"
+                  onChange={(radius) => setFr({ ...fr, radius })}
+                />
                 <div>
-                  <p className="text-sm text-ink-800">Background</p>
+                  <p className="text-sm text-ink-800">{tr("Background")}</p>
                   <div className="mt-1.5 flex flex-wrap items-center gap-2">
                     <button
                       type="button"
-                      aria-label="Transparent"
+                      aria-label={tr("Transparent")}
                       aria-pressed={fr.color === "transparent"}
                       onClick={() => setFr({ ...fr, color: "transparent" })}
                       className={`checkerboard h-8 w-8 rounded-full border-2 ${fr.color === "transparent" ? "border-brand-600" : "border-ink-300"}`}
@@ -559,7 +590,7 @@ export function ImageEditor({
                       <button
                         key={color}
                         type="button"
-                        aria-label={color === "#ffffff" ? "White" : "Black"}
+                        aria-label={color === "#ffffff" ? tr("White") : tr("Black")}
                         aria-pressed={fr.color === color}
                         onClick={() => setFr({ ...fr, color })}
                         style={{ backgroundColor: color }}
@@ -569,12 +600,12 @@ export function ImageEditor({
                     <label className="flex items-center gap-1.5 text-xs text-ink-600">
                       <input
                         type="color"
-                        aria-label="Pick a color"
+                        aria-label={tr("Pick a color")}
                         value={/^#[0-9a-f]{6}$/i.test(fr.color) ? fr.color : "#ffffff"}
                         onChange={(event) => setFr({ ...fr, color: event.target.value })}
                         className="h-8 w-8 cursor-pointer rounded-full border border-ink-300 bg-white p-0.5"
                       />
-                      Any color
+                      {tr("Any color")}
                     </label>
                   </div>
                 </div>
@@ -584,17 +615,17 @@ export function ImageEditor({
 
           <div className="space-y-3 border-t border-ink-100 pt-3">
             <div className="flex items-center justify-between gap-2">
-              <p className="text-sm font-semibold text-ink-950">Save</p>
+              <p className="text-sm font-semibold text-ink-950">{tr("Save")}</p>
               <div className="flex gap-3 text-xs">
                 <button type="button" onClick={undo} disabled={stack.length < 2} className="text-ink-600 underline disabled:opacity-40">
-                  Undo
+                  {tr("Undo")}
                 </button>
                 <button type="button" onClick={startOver} disabled={!changed} className="text-ink-600 underline disabled:opacity-40">
-                  Start over
+                  {tr("Start over")}
                 </button>
               </div>
             </div>
-            <div role="radiogroup" aria-label="File type" className="flex gap-1.5">
+            <div role="radiogroup" aria-label={tr("File type")} className="flex gap-1.5">
               {(["png", "jpg", "webp"] as const).map((item) => (
                 <button
                   key={item}
@@ -608,13 +639,21 @@ export function ImageEditor({
                 </button>
               ))}
             </div>
-            {format !== "png" && <Slider label="Quality" value={quality} min={40} max={100} suffix="%" onChange={setQuality} />}
+            {format !== "png" && <Slider label={tr("Quality")} value={quality} min={40} max={100} suffix="%" onChange={setQuality} />}
             {format === "jpg" && fr.color === "transparent" && (
-              <p className="text-xs text-ink-500">A JPG can&apos;t be transparent: transparent parts become white.</p>
+              <p className="text-xs text-ink-500">{tr("A JPG can't be transparent: transparent parts become white.")}</p>
             )}
             {saveError && <p className="text-sm text-brand-700">{saveError}</p>}
             <button type="button" onClick={() => void save()} disabled={!current || saving} className="btn-primary w-full">
-              {saving ? "Preparing…" : `Download ${format.toUpperCase()}${outputSize ? ` · ${outputSize.width}×${outputSize.height}` : ""}`}
+              {saving
+                ? tr("Preparing…")
+                : outputSize
+                  ? tr("Download {format} · {w}×{h}", {
+                      format: format.toUpperCase(),
+                      w: outputSize.width,
+                      h: outputSize.height,
+                    })
+                  : tr("Download {format}", { format: format.toUpperCase() })}
             </button>
           </div>
         </div>

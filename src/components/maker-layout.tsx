@@ -1,5 +1,7 @@
 import type { ReactNode } from "react";
 
+import { makeT, type Locale } from "@/lib/i18n";
+
 import { RichText } from "./rich-text";
 
 /**
@@ -15,6 +17,7 @@ export function MakerLayout({
   steps,
   intro,
   note,
+  locale = "en",
 }: {
   badges: ReactNode;
   title: string;
@@ -27,7 +30,9 @@ export function MakerLayout({
   intro?: string[];
   /** A line under the intro, for pages that need to say where they sit in a family of pages. */
   note?: ReactNode;
+  locale?: Locale;
 }) {
+  const t = makeT(locale);
   return (
     <div className="mt-4 sm:mt-6">
       <header className="max-w-3xl">
@@ -45,7 +50,7 @@ export function MakerLayout({
         {steps && steps.length > 0 && (
           <section aria-labelledby="how-it-works" className="lg:order-2">
             <h2 id="how-it-works" className="text-xs font-semibold uppercase tracking-wide text-ink-500">
-              How it works
+              {t("page.howItWorks")}
             </h2>
             <ol className="mt-3 space-y-3">
               {steps.map((step, index) => (

@@ -3,6 +3,7 @@ import "server-only";
 import fs from "node:fs";
 import path from "node:path";
 
+import { localizePath, type Locale } from "./i18n";
 import { stripInline } from "./inline";
 import { getScene } from "./scenes";
 
@@ -70,6 +71,8 @@ export interface Guide {
   hero?: GuideImage;
   published: string;
   updated: string;
+  /** The language of a translated guide (see lib/localized.ts); the English guides leave it out. */
+  locale?: Locale;
   /** The maker this page leads to. */
   scene: string;
   relatedScenes?: string[];
@@ -116,8 +119,9 @@ export function getGuide(kind: GuideKind, slug: string): Guide | undefined {
   return getGuides(kind).find((guide) => guide.slug === slug);
 }
 
-export function guidePath(guide: Pick<Guide, "kind" | "slug">): string {
-  return `${GUIDE_BASE[guide.kind]}/${guide.slug}`;
+export function guidePath(guide: Pick<Guide, "kind" | "slug" | "locale">): string {
+  const path = `${GUIDE_BASE[guide.kind]}/${guide.slug}`;
+  return guide.locale ? localizePath(path, guide.locale) : path;
 }
 
 /** Guides about one maker: the ones that lead to it first, then the ones that mention it. */

@@ -1,5 +1,7 @@
 "use client";
 
+import { fill, type Tr } from "./i18n";
+
 /**
  * The free edits: everything here runs in the visitor's browser on a canvas, nothing is uploaded and nothing costs
  * credits. The editor (components/image-editor.tsx) keeps a stack of canvases, one per step, so every step can be undone.
@@ -44,9 +46,9 @@ export function createCanvas(width: number, height: number): HTMLCanvasElement {
   return canvas;
 }
 
-function context(canvas: HTMLCanvasElement): CanvasRenderingContext2D {
+function context(canvas: HTMLCanvasElement, tr: Tr = (text, vars) => fill(text, vars)): CanvasRenderingContext2D {
   const ctx = canvas.getContext("2d");
-  if (!ctx) throw new Error("Your browser couldn't process this image.");
+  if (!ctx) throw new Error(tr("Your browser couldn't process this image."));
   ctx.imageSmoothingEnabled = true;
   ctx.imageSmoothingQuality = "high";
   return ctx;
@@ -59,18 +61,18 @@ export function fitWithinLimits(width: number, height: number): { width: number;
 }
 
 /** Loads a picture from this site into a canvas, turned upright and shrunk to the limits if it is larger. */
-export async function loadPicture(url: string): Promise<HTMLCanvasElement> {
+export async function loadPicture(url: string, tr: Tr = (text, vars) => fill(text, vars)): Promise<HTMLCanvasElement> {
   const res = await fetch(url, { cache: "no-store" });
-  if (!res.ok) throw new Error("This picture can't be loaded any more. Files are deleted after a while.");
+  if (!res.ok) throw new Error(tr("This picture can't be loaded any more. Files are deleted after a while."));
   let bitmap: ImageBitmap;
   try {
     bitmap = await createImageBitmap(await res.blob(), { imageOrientation: "from-image" });
   } catch {
-    throw new Error("Your browser couldn't read this picture.");
+    throw new Error(tr("Your browser couldn't read this picture."));
   }
   const size = fitWithinLimits(bitmap.width, bitmap.height);
   const canvas = createCanvas(size.width, size.height);
-  context(canvas).drawImage(bitmap, 0, 0, canvas.width, canvas.height);
+  context(canvas, tr).drawImage(bitmap, 0, 0, canvas.width, canvas.height);
   bitmap.close();
   return canvas;
 }
@@ -193,18 +195,23 @@ export function frame(source: HTMLCanvasElement, values: Frame): HTMLCanvasEleme
 const MIME: Record<ExportFormat, string> = { png: "image/png", jpg: "image/jpeg", webp: "image/webp" };
 
 /** The picture as a file. A JPG cannot be transparent, so what is transparent becomes white. */
-export function encode(source: HTMLCanvasElement, format: ExportFormat, quality: number): Promise<Blob> {
+export function encode(
+  source: HTMLCanvasElement,
+  format: ExportFormat,
+  quality: number,
+  tr: Tr = (text, vars) => fill(text, vars),
+): Promise<Blob> {
   let canvas = source;
   if (format === "jpg") {
     canvas = createCanvas(source.width, source.height);
-    const ctx = context(canvas);
+    const ctx = context(canvas, tr);
     ctx.fillStyle = "#ffffff";
     ctx.fillRect(0, 0, canvas.width, canvas.height);
     ctx.drawImage(source, 0, 0);
   }
   return new Promise((resolve, reject) => {
     canvas.toBlob(
-      (blob) => (blob ? resolve(blob) : reject(new Error("Your browser couldn't save this image."))),
+      (blob) => (blob ? resolve(blob) : reject(new Error(tr("Your browser couldn't save this image.")))),
       MIME[format],
       quality,
     );

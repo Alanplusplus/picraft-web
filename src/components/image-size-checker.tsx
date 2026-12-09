@@ -2,7 +2,9 @@
 
 import { useEffect, useId, useMemo, useRef, useState } from "react";
 
+import { useTr } from "@/components/locale-provider";
 import { trackEvent } from "@/lib/analytics";
+import type { Tr } from "@/lib/i18n";
 import {
   MAX_TEMPLATE_PIXELS,
   buildTemplateSvg,
@@ -131,11 +133,17 @@ function overall(checks: Check[]): CheckStatus {
   return "pass";
 }
 
-const STATUS_STYLE: Record<CheckStatus, { box: string; badge: string; symbol: string; word: string }> = {
-  pass: { box: "border-emerald-200 bg-emerald-50", badge: "bg-emerald-600 text-white", symbol: "✓", word: "Pass" },
-  warn: { box: "border-amber-200 bg-amber-50", badge: "bg-amber-500 text-white", symbol: "!", word: "Check" },
-  fail: { box: "border-red-200 bg-red-50", badge: "bg-red-600 text-white", symbol: "✕", word: "Fix" },
+const STATUS_STYLE: Record<CheckStatus, { box: string; badge: string; symbol: string }> = {
+  pass: { box: "border-emerald-200 bg-emerald-50", badge: "bg-emerald-600 text-white", symbol: "✓" },
+  warn: { box: "border-amber-200 bg-amber-50", badge: "bg-amber-500 text-white", symbol: "!" },
+  fail: { box: "border-red-200 bg-red-50", badge: "bg-red-600 text-white", symbol: "✕" },
 };
+
+function statusWord(tr: Tr, status: CheckStatus) {
+  if (status === "pass") return tr("Pass");
+  if (status === "warn") return tr("Check");
+  return tr("Fix");
+}
 
 function saveBlob(blob: Blob, filename: string) {
   const url = URL.createObjectURL(blob);
@@ -148,8 +156,8 @@ function saveBlob(blob: Blob, filename: string) {
   setTimeout(() => URL.revokeObjectURL(url), 2000);
 }
 
-async function downloadTemplate(preset: SizePreset, kind: "png" | "svg") {
-  const svg = buildTemplateSvg(preset);
+async function downloadTemplate(preset: SizePreset, kind: "png" | "svg", tr: Tr) {
+  const svg = buildTemplateSvg(preset, tr);
   const target = presetTarget(preset);
   if (!svg || !target) return;
   const base = `picraft-${preset.id}-${target.width}x${target.height}-guide`;
@@ -219,19 +227,20 @@ function Overlay({ preset }: { preset: SizePreset }) {
 }
 
 function Legend({ preset }: { preset: SizePreset }) {
+  const tr = useTr();
   const item = "inline-flex items-center gap-1.5";
   if (preset.print) {
     return (
       <p className="mt-3 flex flex-wrap gap-x-4 gap-y-1 text-xs text-ink-700">
         <span className={item}>
-          <span className="h-2.5 w-2.5 rounded-sm bg-rose-300" /> Bleed
+          <span className="h-2.5 w-2.5 rounded-sm bg-rose-300" /> {tr("Bleed")}
         </span>
         <span className={item}>
-          <span className="h-2.5 w-2.5 rounded-sm border-2 border-black/80" /> Trim (final cut)
+          <span className="h-2.5 w-2.5 rounded-sm border-2 border-black/80" /> {tr("Trim (final cut)")}
         </span>
         {(preset.print.safe ?? 0) > 0 && (
           <span className={item}>
-            <span className="h-2.5 w-2.5 rounded-sm border-2 border-dashed border-blue-600" /> Safe area
+            <span className="h-2.5 w-2.5 rounded-sm border-2 border-dashed border-blue-600" /> {tr("Safe area")}
           </span>
         )}
       </p>
@@ -269,6 +278,7 @@ export function ImageSizeChecker({
   /** Slug to name, for the link to the maker that exports the chosen file. */
   makerNames: Record<string, string>;
 }) {
+  const tr = useTr();
   const labelId = useId();
   const selectId = useId();
   const [presetId, setPresetId] = useState(presets[0].id);
@@ -283,11 +293,11 @@ export function ImageSizeChecker({
   const exampleShown = loaded?.example === true;
 
   const preset = presets.find((item) => item.id === presetId) ?? presets[0];
-  const checks = useMemo(() => (loaded ? runChecks(preset, loaded.info) : []), [preset, loaded]);
+  const checks = useMemo(() => (loaded ? runChecks(preset, loaded.info, tr) : []), [preset, loaded, tr]);
   const verdict = overall(checks);
   const target = presetTarget(preset);
-  const rules = presetRules(preset);
-  const template = target ? buildTemplateSvg(preset) !== null : false;
+  const rules = presetRules(preset, tr);
+  const template = target ? buildTemplateSvg(preset, tr) !== null : false;
   const pngAllowed = target ? target.width * target.height <= MAX_TEMPLATE_PIXELS : false;
 
   useEffect(
@@ -312,10 +322,12 @@ export function ImageSizeChecker({
       if (urlRef.current) URL.revokeObjectURL(urlRef.current);
       urlRef.current = next.url;
       setLoaded(next);
-      trackEvent("tool_check", { tool: TOOL_ID, preset: using.id, result: overall(runChecks(using, next.info)) });
+      trackEvent("tool_check", { tool: TOOL_ID, preset: using.id, result: overall(runChecks(using, next.info, tr)) });
     } catch {
       setError(
-        "This browser could not open that file. JPG, PNG, WebP and GIF files work everywhere; TIFF and HEIC files often do not, so convert them first.",
+        tr(
+          "This browser could not open that file. JPG, PNG, WebP and GIF files work everywhere; TIFF and HEIC files often do not, so convert them first.",
+        ),
       );
     } finally {
       setBusy(false);
@@ -326,7 +338,7 @@ export function ImageSizeChecker({
     if (!file) return;
     setError(null);
     if (file.type && !file.type.startsWith("image/")) {
-      setError("That file is not an image. Choose a JPG, PNG, WebP or GIF file.");
+      setError(tr("That file is not an image. Choose a JPG, PNG, WebP or GIF file."));
       return;
     }
     await show(file, preset);
@@ -345,7 +357,7 @@ export function ImageSizeChecker({
       const blob = await response.blob();
       await show(new File([blob], sample.file.replace(/^checker-/, ""), { type: blob.type || "image/jpeg" }), using, true);
     } catch {
-      setError("The example could not be loaded. Try again, or drop your own image.");
+      setError(tr("The example could not be loaded. Try again, or drop your own image."));
     }
   }
 
@@ -353,7 +365,7 @@ export function ImageSizeChecker({
     setPresetId(id);
     const next = presets.find((item) => item.id === id);
     if (next && loaded) {
-      trackEvent("tool_check", { tool: TOOL_ID, preset: next.id, result: overall(runChecks(next, loaded.info)) });
+      trackEvent("tool_check", { tool: TOOL_ID, preset: next.id, result: overall(runChecks(next, loaded.info, tr)) });
     }
   }
 
@@ -367,10 +379,10 @@ export function ImageSizeChecker({
   async function handleTemplate(kind: "png" | "svg") {
     setDownloading(kind);
     try {
-      await downloadTemplate(preset, kind);
+      await downloadTemplate(preset, kind, tr);
       trackEvent("tool_template_download", { tool: TOOL_ID, preset: preset.id, format: kind });
     } catch {
-      setError("The template could not be created in this browser. Try the SVG file instead.");
+      setError(tr("The template could not be created in this browser. Try the SVG file instead."));
     } finally {
       setDownloading(null);
     }
@@ -386,7 +398,7 @@ export function ImageSizeChecker({
             bare
             ratio={4 / 3}
             cols={3}
-            note="No upload needed"
+            note={tr("No upload needed")}
             onPick={(id) => {
               const sample = samples.find((item) => item.id === id);
               if (sample) void playExample(sample);
@@ -412,7 +424,7 @@ export function ImageSizeChecker({
       )}
 
       <p id={labelId} className="text-sm font-semibold text-ink-950">
-        1. Where is the image going?
+        {tr("1. Where is the image going?")}
       </p>
       <div className="mt-2 max-w-md">
         <Select id={selectId} labelledBy={labelId} value={preset.id} options={options} onChange={changePreset} />
@@ -420,12 +432,12 @@ export function ImageSizeChecker({
 
       <div className="mt-3 rounded-xl bg-ink-50 p-3 text-sm text-ink-700 sm:p-4">
         <p>
-          <span className="font-semibold text-ink-950">{presetTargetLabel(preset)}</span>
+          <span className="font-semibold text-ink-950">{presetTargetLabel(preset, tr)}</span>
           {rules.length > 0 && <span>{` · ${rules.join(" · ")}`}</span>}
         </p>
         {preset.notes && preset.notes.length > 0 && (
           <details className="mt-2">
-            <summary className="cursor-pointer font-medium text-ink-900">More about this size</summary>
+            <summary className="cursor-pointer font-medium text-ink-900">{tr("More about this size")}</summary>
             {preset.notes.map((note) => (
               <p key={note} className="mt-2">
                 {note}
@@ -440,7 +452,7 @@ export function ImageSizeChecker({
             eventParams={{ tool: TOOL_ID, target: "guide", preset: preset.id }}
             className="font-medium text-brand-700 underline underline-offset-2 hover:text-brand-800"
           >
-            {guideNames[preset.guide] ?? "Size guide"}
+            {guideNames[preset.guide] ?? tr("Size guide")}
           </TrackedLink>
           <TrackedLink
             href={`/create/${preset.maker}`}
@@ -448,12 +460,12 @@ export function ImageSizeChecker({
             eventParams={{ tool: TOOL_ID, target: "maker", preset: preset.id }}
             className="font-medium text-brand-700 underline underline-offset-2 hover:text-brand-800"
           >
-            {makerNames[preset.maker] ?? "Make it with PiCraft"}
+            {makerNames[preset.maker] ?? tr("Make it with PiCraft")}
           </TrackedLink>
         </p>
       </div>
 
-      <p className="mt-5 text-sm font-semibold text-ink-950">2. Drop your image</p>
+      <p className="mt-5 text-sm font-semibold text-ink-950">{tr("2. Drop your image")}</p>
       <label
         onDragOver={(event) => {
           event.preventDefault();
@@ -478,8 +490,10 @@ export function ImageSizeChecker({
             event.target.value = "";
           }}
         />
-        <span className="text-base font-medium text-ink-900">{busy ? "Reading the image…" : "Drop an image here or click to choose one"}</span>
-        <span className="mt-1 text-sm text-ink-500">The file stays on your device. Nothing is uploaded.</span>
+        <span className="text-base font-medium text-ink-900">
+          {busy ? tr("Reading the image…") : tr("Drop an image here or click to choose one")}
+        </span>
+        <span className="mt-1 text-sm text-ink-500">{tr("The file stays on your device. Nothing is uploaded.")}</span>
       </label>
 
       <div aria-live="polite">
@@ -496,24 +510,29 @@ export function ImageSizeChecker({
                 <div className="min-w-0">
                   <p className="truncate text-sm font-semibold text-ink-950" title={loaded.name}>
                     {loaded.example && (
-                      <span className="mr-2 rounded-full bg-brand-50 px-2 py-0.5 text-xs font-semibold text-brand-700">Example</span>
+                      <span className="mr-2 rounded-full bg-brand-50 px-2 py-0.5 text-xs font-semibold text-brand-700">{tr("Example")}</span>
                     )}
                     {loaded.name}
                   </p>
                   <p className="text-sm text-ink-500">
                     {loaded.info.width}×{loaded.info.height} px · {ratioLabel(loaded.info.width, loaded.info.height)} ·{" "}
-                    {formatBytes(loaded.info.bytes)} · {loaded.info.format === "other" ? "other type" : loaded.info.format.toUpperCase()}
+                    {formatBytes(loaded.info.bytes, tr)} ·{" "}
+                    {loaded.info.format === "other" ? tr("other type") : loaded.info.format.toUpperCase()}
                   </p>
                 </div>
                 <button type="button" onClick={clearImage} className={BUTTON}>
-                  Remove
+                  {tr("Remove")}
                 </button>
               </div>
 
               <div className="mt-3 flex justify-center rounded-xl bg-[repeating-conic-gradient(#f3f4f6_0%_25%,#ffffff_0%_50%)] bg-[length:16px_16px] p-3">
                 <div className="relative inline-block max-w-full">
                   {/* eslint-disable-next-line @next/next/no-img-element */}
-                  <img src={loaded.url} alt="Preview of the image you chose" className="block h-auto max-h-[420px] w-auto max-w-full" />
+                  <img
+                    src={loaded.url}
+                    alt={tr("Preview of the image you chose")}
+                    className="block h-auto max-h-[420px] w-auto max-w-full"
+                  />
                   {showGuides && <Overlay preset={preset} />}
                 </div>
               </div>
@@ -522,12 +541,12 @@ export function ImageSizeChecker({
                 <>
                   <label className="mt-3 flex items-center gap-2 text-sm text-ink-700">
                     <input type="checkbox" checked={showGuides} onChange={(event) => setShowGuides(event.target.checked)} />
-                    Show guides on the preview
+                    {tr("Show guides on the preview")}
                   </label>
                   {showGuides && <Legend preset={preset} />}
                   {preset.print && (
                     <p className="mt-2 text-xs text-ink-500">
-                      The guides assume your image is the whole print file, bleed included.
+                      {tr("The guides assume your image is the whole print file, bleed included.")}
                     </p>
                   )}
                 </>
@@ -537,12 +556,15 @@ export function ImageSizeChecker({
             <div>
               <div className={`rounded-xl border p-4 ${STATUS_STYLE[verdict].box}`}>
                 <p className="font-semibold text-ink-950">
-                  {verdict === "pass" && `Looks right for ${preset.label}`}
-                  {verdict === "warn" && "Passes, with something to check"}
-                  {verdict === "fail" && "Needs a fix before you use it"}
+                  {verdict === "pass" && tr("Looks right for {label}", { label: preset.label })}
+                  {verdict === "warn" && tr("Passes, with something to check")}
+                  {verdict === "fail" && tr("Needs a fix before you use it")}
                 </p>
                 <p className="mt-1 text-sm text-ink-700">
-                  {checks.filter((check) => check.status === "pass").length} of {checks.length} checks pass.
+                  {tr("{pass} of {total} checks pass.", {
+                    pass: checks.filter((check) => check.status === "pass").length,
+                    total: checks.length,
+                  })}
                 </p>
               </div>
               <ul className="mt-3 space-y-2">
@@ -558,7 +580,7 @@ export function ImageSizeChecker({
                       </span>
                       <div className="min-w-0 text-sm">
                         <p className="font-semibold text-ink-950">
-                          {check.title} <span className="sr-only">: {style.word}</span>
+                          {check.title} <span className="sr-only">: {statusWord(tr, check.status)}</span>
                         </p>
                         <p className="mt-0.5 leading-relaxed text-ink-700">{check.detail}</p>
                       </div>
@@ -573,20 +595,27 @@ export function ImageSizeChecker({
 
       {template && target && (
         <div className="mt-8 border-t border-ink-200 pt-6">
-          <p className="text-sm font-semibold text-ink-950">Need a blank guide at this size?</p>
+          <p className="text-sm font-semibold text-ink-950">{tr("Need a blank guide at this size?")}</p>
           <p className="mt-1 text-sm text-ink-700">
-            A {target.width}×{target.height} px layer with the lines drawn on it. Put it under your artwork and hide it before you export.
+            {tr("A {w}×{h} px layer with the lines drawn on it. Put it under your artwork and hide it before you export.", {
+              w: target.width,
+              h: target.height,
+            })}
           </p>
           <div className="mt-3 flex flex-wrap items-center gap-3">
             {pngAllowed && (
               <button type="button" onClick={() => void handleTemplate("png")} disabled={downloading !== null} className={BUTTON}>
-                {downloading === "png" ? "Preparing…" : "Download PNG"}
+                {downloading === "png" ? tr("Preparing…") : tr("Download PNG")}
               </button>
             )}
             <button type="button" onClick={() => void handleTemplate("svg")} disabled={downloading !== null} className={BUTTON}>
-              Download SVG
+              {tr("Download SVG")}
             </button>
-            {!pngAllowed && <span className="text-xs text-ink-500">This size is too large for a PNG in a browser, so it comes as SVG only.</span>}
+            {!pngAllowed && (
+              <span className="text-xs text-ink-500">
+                {tr("This size is too large for a PNG in a browser, so it comes as SVG only.")}
+              </span>
+            )}
           </div>
         </div>
       )}

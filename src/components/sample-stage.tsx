@@ -5,6 +5,7 @@ import { useEffect, useState, type ReactNode } from "react";
 import type { ClientSample } from "@/lib/types";
 
 import { CompareSlider } from "./compare-slider";
+import { useT } from "./locale-provider";
 import { SiteImage } from "./site-image";
 
 /**
@@ -94,7 +95,7 @@ export function TileStrip({
   ratio,
   onPick,
   downloads = [],
-  note = "No upload, no credits",
+  note,
   bare = false,
   cols,
 }: {
@@ -109,6 +110,7 @@ export function TileStrip({
   /** How many tiles to a row on a wide screen, when the picture's shape alone should not decide. */
   cols?: 2 | 3;
 }) {
+  const t = useT();
   // Only a very wide picture (a banner) would be too small to read at two and a half to a row, so it gets bigger tiles.
   const shape =
     ratio >= 2.5
@@ -120,8 +122,8 @@ export function TileStrip({
   return (
     <div className={bare ? "min-w-0" : "panel min-w-0 p-4 sm:p-5"}>
       <div className="flex items-baseline justify-between gap-3">
-        <h2 className="text-sm font-semibold text-ink-950">Try a free example</h2>
-        <p className="text-right text-xs text-ink-500">{note}</p>
+        <h2 className="text-sm font-semibold text-ink-950">{t("sample.title")}</h2>
+        <p className="text-right text-xs text-ink-500">{note ?? t("sample.noUpload")}</p>
       </div>
       <ul
         className={`-mx-4 mt-3 flex snap-x snap-mandatory scroll-pl-4 gap-3 overflow-x-auto px-4 pb-1 sm:mx-0 sm:grid sm:snap-none sm:overflow-visible sm:px-0 sm:pb-0 ${grid}`}
@@ -131,7 +133,7 @@ export function TileStrip({
             <button
               type="button"
               onClick={() => onPick(tile.id)}
-              aria-label={`Try the free example: ${tile.label}`}
+              aria-label={t("sample.tryAria", { label: tile.label })}
               className="group block w-full text-left"
             >
               <span
@@ -152,7 +154,7 @@ export function TileStrip({
       </ul>
       {downloads.length > 0 && (
         <p className="mt-3 hidden text-xs leading-relaxed text-ink-500 lg:block">
-          You&apos;ll download: {downloads.join(" · ")}
+          {t("gen.downloads", { list: downloads.join(" · ") })}
         </p>
       )}
     </div>
@@ -206,12 +208,13 @@ export function SampleStrip({
 export function SampleWorking({
   sample,
   ms,
-  note = "Free example, no credits used",
+  note,
 }: {
   sample: ClientSample;
   ms: number;
   note?: string;
 }) {
+  const t = useT();
   const [started, setStarted] = useState(false);
   useEffect(() => {
     const frame = requestAnimationFrame(() => setStarted(true));
@@ -247,17 +250,17 @@ export function SampleWorking({
         <div className="absolute inset-0 animate-pulse bg-gradient-to-br from-white/10 via-white/60 to-white/10" />
         <div className="absolute inset-0 flex flex-col items-center justify-center gap-3 text-center">
           <span className="h-9 w-9 animate-spin rounded-full border-[3px] border-brand-200 border-t-brand-600" />
-          <p className="text-base font-semibold text-ink-900">Making the example…</p>
+          <p className="text-base font-semibold text-ink-900">{t("sample.making")}</p>
         </div>
       </div>
       <div className="mx-auto mt-4 max-w-md">
-        <div className="h-1.5 overflow-hidden rounded-full bg-ink-100" role="progressbar" aria-label="Making the example">
+        <div className="h-1.5 overflow-hidden rounded-full bg-ink-100" role="progressbar" aria-label={t("sample.makingAria")}>
           <div
             className="h-full rounded-full bg-brand-600 transition-[width] ease-out"
             style={{ width: started ? "96%" : "4%", transitionDuration: `${ms}ms` }}
           />
         </div>
-        <p className="mt-2 text-center text-xs text-ink-500">{note}</p>
+        <p className="mt-2 text-center text-xs text-ink-500">{note ?? t("sample.workingNote")}</p>
       </div>
     </div>
   );
@@ -268,7 +271,7 @@ export function SampleResult({
   sample,
   onMakeOwn,
   onAnother,
-  note = "No credits used",
+  note,
   own,
 }: {
   sample: ClientSample;
@@ -278,14 +281,15 @@ export function SampleResult({
   /** The label of the main button. */
   own?: string;
 }) {
+  const t = useT();
   const { result, photo } = sample;
   const ratio = result.width / result.height;
 
   return (
     <div className="panel p-4 sm:p-5">
       <div className="mb-3 flex items-center justify-between gap-2">
-        <span className="rounded-full bg-brand-50 px-2.5 py-0.5 text-xs font-semibold text-brand-700">Example</span>
-        <span className="text-xs text-ink-500">{note}</span>
+        <span className="rounded-full bg-brand-50 px-2.5 py-0.5 text-xs font-semibold text-brand-700">{t("sample.badge")}</span>
+        <span className="text-xs text-ink-500">{note ?? t("sample.noCredits")}</span>
       </div>
       <div
         className="mx-auto overflow-hidden rounded-xl border border-ink-200 bg-ink-100"
@@ -310,10 +314,10 @@ export function SampleResult({
       </div>
       <div className="mt-4 flex flex-col gap-2 sm:flex-row">
         <button type="button" onClick={onMakeOwn} className="btn-primary flex-1">
-          {own ?? (photo ? "Use my own photo" : "Make my own")}
+          {own ?? (photo ? t("sample.ownPhoto") : t("sample.makeOwn"))}
         </button>
         <button type="button" onClick={onAnother} className="btn-secondary">
-          Try another
+          {t("sample.another")}
         </button>
       </div>
     </div>

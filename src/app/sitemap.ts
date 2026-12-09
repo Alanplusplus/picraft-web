@@ -4,6 +4,8 @@ import hub from "@/data/hubs/ai-photoshoot.json";
 import { getCategoryPage } from "@/lib/categories";
 import { cdn } from "@/lib/cdn";
 import { getGuides, guideImages, guidePath, isGuideIndexable } from "@/lib/guides";
+import { LOCALES, DEFAULT_LOCALE, localizePath } from "@/lib/i18n";
+import { hreflangFor, isPageIndexable } from "@/lib/localized";
 import { getContent, getExamples, getScenes, isIndexable } from "@/lib/scenes";
 import { absoluteUrl, CATEGORIES, categoryPath, LEGAL_UPDATED_ISO } from "@/lib/site";
 import { getStylePages, isStyleIndexable, styleExamples, stylePath } from "@/lib/styles";
@@ -12,6 +14,27 @@ import { getTools, isToolIndexable, toolPath } from "@/lib/tools";
 type Entry = MetadataRoute.Sitemap[number];
 
 const newest = (dates: (string | undefined)[]) => dates.filter((date) => date !== undefined).sort().at(-1);
+
+/**
+ * Every page that is indexable in English is also listed in each other language it is indexable in (all pages are mirrored;
+ * a page whose words are not all translated yet is left out), and each version lists its `hreflang` alternates.
+ */
+function withTranslations(entries: Entry[]): Entry[] {
+  const out: Entry[] = [];
+  for (const entry of entries) {
+    const path = new URL(entry.url).pathname;
+    const languages = hreflangFor(path);
+    const alternates = languages
+      ? { alternates: { languages: Object.fromEntries(Object.entries(languages).map(([language, page]) => [language, absoluteUrl(page)])) } }
+      : {};
+    out.push({ ...entry, ...alternates });
+    for (const locale of LOCALES) {
+      if (locale === DEFAULT_LOCALE || !isPageIndexable(path, locale)) continue;
+      out.push({ ...entry, url: absoluteUrl(localizePath(path, locale)), ...alternates });
+    }
+  }
+  return out;
+}
 
 /**
  * `lastModified` is only set where the site knows a real date: the "Last updated" date of a maker's
@@ -95,5 +118,5 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: absoluteUrl("/report"), changeFrequency: "yearly", priority: 0.2 },
   ];
 
-  return entries;
+  return withTranslations(entries);
 }

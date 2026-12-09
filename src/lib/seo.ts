@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
 
+import { DEFAULT_LOCALE, localizePath, OG_LOCALES, type Locale } from "./i18n";
+import { hreflangFor, isPageIndexable } from "./localized";
 import { SITE_NAME, TAGLINE } from "./site";
 
 export const DEFAULT_TITLE = `${SITE_NAME} – AI Image Generator for Photos, Invites & Stickers`;
@@ -19,8 +21,10 @@ interface PageMeta {
   /** Use instead of `title` when the page title must not get the site-name suffix. */
   absoluteTitle?: string;
   description: string;
-  /** Path of the page, used for the canonical URL and `og:url`. */
+  /** The English path of the page (for example `/create/book-cover-maker`), also when `locale` is another language: the canonical URL and `og:url` get the prefix. */
   path: string;
+  /** The language the page is shown in. Default: English. */
+  locale?: Locale;
   noindex?: boolean;
   /**
    * Set it on pages whose route segment has its own `opengraph-image` file. An explicit `images`
@@ -37,20 +41,30 @@ interface PageMeta {
  * so every page goes through this helper to keep `siteName`, `type` and `locale`.
  * The share image comes from the `opengraph-image` file of the nearest route segment.
  */
-export function pageMetadata({ title, absoluteTitle, description, path, noindex, ownShareImage, feed }: PageMeta): Metadata {
+export function pageMetadata({ title, absoluteTitle, description, path: englishPath, locale = DEFAULT_LOCALE, noindex: forcedNoindex, ownShareImage, feed }: PageMeta): Metadata {
+  const path = localizePath(englishPath, locale);
+  // A page is held back when its own rules say so, or when its words are not all translated yet.
+  const noindex = forcedNoindex || !isPageIndexable(englishPath, locale);
   const socialTitle = absoluteTitle ?? (title ? `${title} | ${SITE_NAME}` : DEFAULT_TITLE);
   // Next.js checks whether the `images` key exists, so with `ownShareImage` the key must be left out
   // entirely. `images: undefined` would still count as set and hide the segment's `opengraph-image` file.
-  const images = ownShareImage ? {} : { images: DEFAULT_SHARE_IMAGE };
+  // Translated pages are served by one shared route that has no share image of its own, so they use the default one.
+  const images = ownShareImage && locale === DEFAULT_LOCALE ? {} : { images: DEFAULT_SHARE_IMAGE };
+  // The same page in other languages, told to search engines from both sides (each version lists all of them).
+  const languages = noindex ? undefined : hreflangFor(englishPath);
   return {
     title: absoluteTitle ? { absolute: absoluteTitle } : title,
     description,
-    alternates: { canonical: path, ...(feed ? { types: { "application/rss+xml": feed } } : {}) },
+    alternates: {
+      canonical: path,
+      ...(languages ? { languages } : {}),
+      ...(feed ? { types: { "application/rss+xml": feed } } : {}),
+    },
     robots: noindex ? { index: false, follow: true } : undefined,
     openGraph: {
       type: "website",
       siteName: SITE_NAME,
-      locale: "en_US",
+      locale: OG_LOCALES[locale],
       title: socialTitle,
       description,
       url: path,

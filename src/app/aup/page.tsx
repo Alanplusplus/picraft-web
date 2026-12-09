@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/link";
 
 import { ProsePage, type ProseSection } from "@/components/prose-page";
 import { pageMetadata } from "@/lib/seo";

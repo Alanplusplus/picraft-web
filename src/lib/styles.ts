@@ -24,6 +24,8 @@ export interface StyleEntry {
   value: string;
   /** URL segment, for example "art-deco". */
   slug: string;
+  /** What the page calls the look, when the form's option label does not read well in a sentence ("Translate to Spanish"). */
+  label?: string;
   seo: { title: string; description: string; h1: string };
   /**
    * Optional. The one line under the page title. When it is left out, the first sentence of `seo.description`
@@ -96,7 +98,7 @@ export function stylePath(sceneSlug: string, style: StyleEntry): string {
 /** The label the form shows for this option, for example "Unicorn & rainbow". */
 export function styleLabel(scene: Scene, file: StyleFile, style: StyleEntry): string {
   const field = scene.fields.find((f) => f.key === file.field);
-  return field?.options?.find((option) => option.value === style.value)?.label ?? style.slug;
+  return style.label ?? field?.options?.find((option) => option.value === style.value)?.label ?? style.slug;
 }
 
 /**
@@ -129,14 +131,19 @@ export function styleWordCount(style: StyleEntry): number {
 }
 
 export function styleIssues(file: StyleFile, style: StyleEntry): string[] {
-  const issues: string[] = [];
   const scene = getScene(file.scene);
   if (!scene) return [`unknown maker "${file.scene}"`];
+  return styleIssuesFor(scene, isIndexable(scene), file, style, styleExamples(file.scene, style));
+}
+
+/** The same check on the maker, text and examples given, so a translated style page is judged by its own. */
+export function styleIssuesFor(scene: Scene, sceneIndexable: boolean, file: StyleFile, style: StyleEntry, matching: Example[]): string[] {
+  const issues: string[] = [];
   if (!scene.fields.some((f) => f.key === file.field && f.options?.some((o) => o.value === style.value))) {
     issues.push(`the maker has no option "${style.value}" in field "${file.field}"`);
   }
-  if (!isIndexable(scene)) issues.push("the maker page is not indexable");
-  const examples = styleExamples(file.scene, style).length;
+  if (!sceneIndexable) issues.push("the maker page is not indexable");
+  const examples = matching.length;
   if (examples < MIN_STYLE_EXAMPLES) issues.push(`needs ${MIN_STYLE_EXAMPLES} approved examples (has ${examples})`);
   const words = styleWordCount(style);
   if (words < MIN_STYLE_WORDS) issues.push(`needs ${MIN_STYLE_WORDS} words of style text (has ${words})`);

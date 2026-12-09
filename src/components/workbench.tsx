@@ -2,6 +2,8 @@
 
 import { useEffect, useRef, useState, type ReactNode } from "react";
 
+import { useT } from "./locale-provider";
+
 export type Phase = "idle" | "submitting" | "processing" | "done" | "failed";
 
 /**
@@ -22,7 +24,7 @@ export function Workbench({
   input,
   output,
   showStage = false,
-  againLabel = "Change something and create again",
+  againLabel,
 }: {
   phase: Phase;
   run: number;
@@ -33,11 +35,14 @@ export function Workbench({
   /** The button that brings the form back on a phone once a design is done; null when the result area has its own. */
   againLabel?: string | null;
 }) {
+  const t = useT();
   const inputRef = useRef<HTMLDivElement>(null);
   const outputRef = useRef<HTMLDivElement>(null);
   const [editingRun, setEditingRun] = useState<number | null>(null);
   const focusOutput = phase === "submitting" || phase === "processing" || phase === "done";
   const editing = editingRun === run;
+  // `undefined` is the standard button; `null` means the result area has its own.
+  const again = againLabel === undefined ? t("workbench.again") : againLabel;
   const outputFirst = focusOutput && !editing;
 
   // On a phone, bring the result area to the top of the screen when a design is started.
@@ -66,7 +71,7 @@ export function Workbench({
             onClick={() => setEditingRun(null)}
             className="mb-3 text-sm font-medium text-brand-700 hover:underline lg:hidden"
           >
-            ← Back to the result
+            {t("workbench.back")}
           </button>
         )}
         {input}
@@ -78,9 +83,9 @@ export function Workbench({
         }`}
       >
         {output}
-        {phase === "done" && !editing && againLabel && (
+        {phase === "done" && !editing && again && (
           <button type="button" onClick={reopenForm} className="btn-secondary mt-3 w-full lg:hidden">
-            {againLabel}
+            {again}
           </button>
         )}
       </div>
@@ -100,6 +105,7 @@ function ImageIcon() {
 
 /** Before anything is made: a quiet frame where the result will appear, and what the visitor will get. */
 export function StageEmpty({ ratio, downloads }: { ratio: string; downloads: string[] }) {
+  const t = useT();
   return (
     <div className="panel p-5">
       <div
@@ -107,11 +113,11 @@ export function StageEmpty({ ratio, downloads }: { ratio: string; downloads: str
         style={{ aspectRatio: ratio, maxHeight: "50vh" }}
       >
         <ImageIcon />
-        <p className="mt-3 text-sm font-medium text-ink-700">Your design will appear here</p>
+        <p className="mt-3 text-sm font-medium text-ink-700">{t("stage.empty.title")}</p>
       </div>
       {downloads.length > 0 && (
         <div className="mx-auto mt-4 max-w-md">
-          <p className="text-xs font-semibold uppercase tracking-wide text-ink-500">You&apos;ll download</p>
+          <p className="text-xs font-semibold uppercase tracking-wide text-ink-500">{t("stage.empty.downloads")}</p>
           <ul className="mt-1 space-y-0.5 text-sm text-ink-800">
             {downloads.map((label) => (
               <li key={label}>{label}</li>
@@ -185,14 +191,13 @@ export function StageWorking({
 
 /** After a failed run. The reason is shown next to the Create button; this only says what happened to the credits. */
 export function StageFailed({ refunded }: { refunded: boolean }) {
+  const t = useT();
   return (
     <div className="panel p-5 text-center">
       <div className="mx-auto flex w-full max-w-md flex-col items-center justify-center rounded-xl bg-ink-50 px-4 py-14">
-        <p className="text-sm font-semibold text-ink-900">Nothing was made this time</p>
+        <p className="text-sm font-semibold text-ink-900">{t("stage.failed.title")}</p>
         <p className="mt-1 text-sm text-ink-500">
-          {refunded
-            ? "Your credits are back. Change something and try again."
-            : "If it finishes, the file will be waiting in My files."}
+          {refunded ? t("stage.failed.refunded") : t("stage.failed.pending")}
         </p>
       </div>
     </div>

@@ -1,3 +1,4 @@
+import { makeT, msg, type Translate } from "./i18n";
 import type { TaskFile, TaskView } from "./types";
 
 /**
@@ -20,27 +21,27 @@ export interface EditInfo {
 export const EDITS: Record<EditOp, EditInfo> = {
   enhance: {
     op: "enhance",
-    label: "Enhance",
-    doing: "Enhancing",
-    hint: "Sharpens a soft picture and cleans noise and compression damage. Same size.",
+    label: msg("Enhance"),
+    doing: msg("Enhancing"),
+    hint: msg("Sharpens a soft picture and cleans noise and compression damage. Same size."),
   },
   upscale2: {
     op: "upscale2",
-    label: "Enlarge 2×",
-    doing: "Enlarging 2×",
-    hint: "Twice the width and height. A JPG and a lossless PNG.",
+    label: msg("Enlarge 2×"),
+    doing: msg("Enlarging 2×"),
+    hint: msg("Twice the width and height. A JPG and a lossless PNG."),
   },
   upscale4: {
     op: "upscale4",
-    label: "Enlarge 4×",
-    doing: "Enlarging 4×",
-    hint: "Four times the width and height. A JPG.",
+    label: msg("Enlarge 4×"),
+    doing: msg("Enlarging 4×"),
+    hint: msg("Four times the width and height. A JPG."),
   },
   cutout: {
     op: "cutout",
-    label: "Remove background",
-    doing: "Removing the background",
-    hint: "A transparent PNG of the subject.",
+    label: msg("Remove background"),
+    doing: msg("Removing the background"),
+    hint: msg("A transparent PNG of the subject."),
   },
 };
 
@@ -60,11 +61,11 @@ export const FIX_TARGET_MAX = 40;
 
 /** Languages of Latin script, the ones that were tried; kept in step with LANGUAGES in backend/app/services/fixes.py. */
 export const FIX_LANGUAGES: { value: string; label: string }[] = [
-  { value: "es", label: "Spanish" },
-  { value: "fr", label: "French" },
-  { value: "de", label: "German" },
-  { value: "pt", label: "Portuguese" },
-  { value: "it", label: "Italian" },
+  { value: "es", label: msg("Spanish") },
+  { value: "fr", label: msg("French") },
+  { value: "de", label: msg("German") },
+  { value: "pt", label: msg("Portuguese") },
+  { value: "it", label: msg("Italian") },
 ];
 
 export interface FixInfo {
@@ -82,31 +83,31 @@ export interface FixInfo {
 export const FIXES: Record<FixKind, FixInfo> = {
   text: {
     kind: "text",
-    label: "Change a text",
-    doing: "Changing the text",
-    version: "Text changed",
-    hint: "Say what it says now and what it should say instead. Everything else stays.",
+    label: msg("Change a text"),
+    doing: msg("Changing the text"),
+    version: msg("Text changed"),
+    hint: msg("Say what it says now and what it should say instead. Everything else stays."),
   },
   translate: {
     kind: "translate",
-    label: "Translate",
-    doing: "Translating the design",
-    version: "Translated",
-    hint: "Writes all the text of the design in another language, in the same style.",
+    label: msg("Translate"),
+    doing: msg("Translating the design"),
+    version: msg("Translated"),
+    hint: msg("Writes all the text of the design in another language, in the same style."),
   },
   recolor: {
     kind: "recolor",
-    label: "Change a color",
-    doing: "Changing the color",
-    version: "Recolored",
-    hint: "Pick a color for one part of the design.",
+    label: msg("Change a color"),
+    doing: msg("Changing the color"),
+    version: msg("Recolored"),
+    hint: msg("Pick a color for one part of the design."),
   },
   remove: {
     kind: "remove",
-    label: "Remove something",
-    doing: "Removing it",
-    version: "Removed something",
-    hint: "Takes one thing out of the design and fills the space.",
+    label: msg("Remove something"),
+    doing: msg("Removing it"),
+    version: msg("Removed something"),
+    hint: msg("Takes one thing out of the design and fills the space."),
   },
 };
 
@@ -136,31 +137,25 @@ export function primaryImage(task: TaskView): TaskFile | null {
 }
 
 /** Why an edit cannot be done on this picture, or null when it can. */
-export function whyNot(op: EditOp, file: Pick<TaskFile, "width" | "height">): string | null {
+export function whyNot(op: EditOp, file: Pick<TaskFile, "width" | "height">, t: Translate = makeT("en")): string | null {
   const short = Math.min(file.width, file.height);
   const long = Math.max(file.width, file.height);
   if (op === "cutout") {
-    if (short < MIN_CUTOUT_SIDE || long > MIN_CUTOUT_SIDE * short) return "This image is too small or too narrow to cut a subject out of.";
-    if (file.width * file.height > MAX_CUTOUT_PIXELS) {
-      return `This image is too large to cut a subject out of (at most ${MAX_CUTOUT_PIXELS / 1_000_000} megapixels).`;
-    }
+    if (short < MIN_CUTOUT_SIDE || long > MIN_CUTOUT_SIDE * short) return t("whyNot.cutoutSmall");
+    if (file.width * file.height > MAX_CUTOUT_PIXELS) return t("whyNot.cutoutLarge", { max: MAX_CUTOUT_PIXELS / 1_000_000 });
     return null;
   }
   if (op === "enhance") {
-    if (short < MIN_ENHANCE_SIDE) {
-      return `This image is too small to enhance (at least ${MIN_ENHANCE_SIDE} px on the shorter side).`;
-    }
+    if (short < MIN_ENHANCE_SIDE) return t("whyNot.enhanceSmall", { min: MIN_ENHANCE_SIDE });
     if (short > MAX_ENHANCE_SHORT_SIDE || long > MAX_ENHANCE_LONG_SIDE) {
-      return `This image is too large to enhance (at most ${MAX_ENHANCE_SHORT_SIDE} × ${MAX_ENHANCE_LONG_SIDE} px).`;
+      return t("whyNot.enhanceLarge", { short: MAX_ENHANCE_SHORT_SIDE, long: MAX_ENHANCE_LONG_SIDE });
     }
     return null;
   }
-  if (short < MIN_ENLARGE_SIDE) {
-    return `This image is too small to enlarge (at least ${MIN_ENLARGE_SIDE} px on the shorter side).`;
-  }
+  if (short < MIN_ENLARGE_SIDE) return t("whyNot.enlargeSmall", { min: MIN_ENLARGE_SIDE });
   const scale = op === "upscale4" ? 4 : 2;
   if (file.width * file.height * scale * scale > MAX_ENLARGED_PIXELS) {
-    return "This image is already large; the enlarged copy would be too big.";
+    return t("whyNot.enlargeLarge");
   }
   return null;
 }
@@ -174,15 +169,15 @@ export function isEditTask(task: Pick<TaskView, "scene">): boolean {
  * What a version of a design is called in the row of versions: the first one, or the edit that made it. A picture
  * made by a free tool starts the row with an edit, so only a design that was not made by an edit is "First version".
  */
-export function versionLabel(task: TaskView, index: number): string {
-  if (index === 0 && !isEditTask(task)) return "First version";
+export function versionLabel(task: TaskView, index: number, t: Translate = makeT("en")): string {
+  if (index === 0 && !isEditTask(task)) return t("version.first");
   const fix = FIX_KINDS.find((kind) => kind === task.fix);
-  if (fix) return FIXES[fix].version;
-  if (task.scene === "cutout") return "No background";
-  if (task.scene === "enhance") return "Enhanced";
+  if (fix) return t(`fix.${fix}.version`);
+  if (task.scene === "cutout") return t("version.cutout");
+  if (task.scene === "enhance") return t("version.enhance");
   if (task.scene === "upscale") {
     const factor = task.files[0]?.label.match(/^(\d)×/)?.[1];
-    return factor ? `Enlarged ${factor}×` : "Enlarged";
+    return factor ? t("version.upscaleBy", { factor }) : t("version.upscale");
   }
-  return "Edited";
+  return t("version.edited");
 }

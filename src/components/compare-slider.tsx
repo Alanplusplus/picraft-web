@@ -5,6 +5,8 @@ import { useRef, useState, type KeyboardEvent, type PointerEvent } from "react";
 import { SiteImage } from "@/components/site-image";
 import { trackEvent } from "@/lib/analytics";
 
+import { useT } from "./locale-provider";
+
 interface CompareSliderProps {
   before: string;
   beforeAlt: string;
@@ -22,6 +24,7 @@ interface CompareSliderProps {
 
 /** Before / after viewer: drag the handle (or use the arrow keys) to reveal the original photo over the result. */
 export function CompareSlider({ before, beforeAlt, after, afterAlt, width, height, sizes, unoptimized, checker }: CompareSliderProps) {
+  const t = useT();
   const [position, setPosition] = useState(50);
   const frame = useRef<HTMLDivElement>(null);
   const dragging = useRef(false);
@@ -73,12 +76,12 @@ export function CompareSlider({ before, beforeAlt, after, afterAlt, width, heigh
       ref={frame}
       role="slider"
       tabIndex={0}
-      aria-label="Compare the original photo with the result"
+      aria-label={t("compare.aria")}
       aria-orientation="horizontal"
       aria-valuemin={0}
       aria-valuemax={100}
       aria-valuenow={Math.round(position)}
-      aria-valuetext={`${Math.round(position)}% original photo`}
+      aria-valuetext={t("compare.valuetext", { n: Math.round(position) })}
       onPointerDown={onPointerDown}
       onPointerMove={onPointerMove}
       onPointerUp={stopDragging}
@@ -93,10 +96,10 @@ export function CompareSlider({ before, beforeAlt, after, afterAlt, width, heigh
       </div>
 
       <span className="pointer-events-none absolute left-2 top-2 rounded bg-ink-900/80 px-1.5 py-0.5 text-[10px] font-medium text-white">
-        Original
+        {t("compare.original")}
       </span>
       <span className="pointer-events-none absolute right-2 top-2 rounded bg-brand-800/90 px-1.5 py-0.5 text-[10px] font-medium text-white">
-        Result
+        {t("compare.result")}
       </span>
 
       <div

@@ -1,5 +1,6 @@
 "use client";
 
+import { fill, type Tr } from "./i18n";
 import { createCanvas, MAX_PIXELS, MAX_SIDE } from "./image-edit";
 
 /**
@@ -99,13 +100,18 @@ function layOut(images: HTMLCanvasElement[], o: CombineOptions): { width: number
  * The pictures as one canvas. The result is shrunk to `maxSide` on its longer side (and to the working pixel limit) when
  * it would be larger, so a preview can be small and the download full size.
  */
-export function renderCombine(images: HTMLCanvasElement[], options: CombineOptions, maxSide = MAX_SIDE): HTMLCanvasElement {
-  if (images.length === 0) throw new Error("Add at least one picture.");
+export function renderCombine(
+  images: HTMLCanvasElement[],
+  options: CombineOptions,
+  maxSide = MAX_SIDE,
+  tr: Tr = (text, vars) => fill(text, vars),
+): HTMLCanvasElement {
+  if (images.length === 0) throw new Error(tr("Add at least one picture."));
   const { width, height, places } = layOut(images, options);
   const scale = Math.min(1, maxSide / Math.max(width, height), Math.sqrt(MAX_PIXELS / (width * height)));
   const out = createCanvas(width * scale, height * scale);
   const ctx = out.getContext("2d");
-  if (!ctx) throw new Error("Your browser couldn't process these pictures.");
+  if (!ctx) throw new Error(tr("Your browser couldn't process these pictures."));
   ctx.imageSmoothingEnabled = true;
   ctx.imageSmoothingQuality = "high";
   if (options.background !== "transparent") {

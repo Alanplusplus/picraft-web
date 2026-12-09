@@ -2,10 +2,12 @@
 
 import { useEffect, useRef, useState } from "react";
 
+import { useTr } from "@/components/locale-provider";
 import { trackEvent } from "@/lib/analytics";
+import { msg } from "@/lib/i18n";
 import { canvasFromFile, saveBlob } from "@/lib/browser-picture";
 import { autoColumns, DEFAULT_COMBINE, MAX_COMBINE_PICTURES, renderCombine, type CombineLayout, type CombineOptions } from "@/lib/combine";
-import { encode } from "@/lib/image-edit";
+import { encode, MAX_SIDE } from "@/lib/image-edit";
 import type { CombineSample } from "@/lib/types";
 
 import { Collage } from "./collage";
@@ -27,15 +29,20 @@ interface Item {
 }
 
 const LAYOUTS: { id: CombineLayout; label: string }[] = [
-  { id: "row", label: "Side by side" },
-  { id: "column", label: "Stacked" },
-  { id: "grid", label: "Grid" },
+  { id: "row", label: msg("Side by side") },
+  { id: "column", label: msg("Stacked") },
+  { id: "grid", label: msg("Grid") },
 ];
 
 const BACKGROUNDS: { value: string; label: string }[] = [
-  { value: "#ffffff", label: "White" },
-  { value: "#000000", label: "Black" },
-  { value: "transparent", label: "Transparent" },
+  { value: "#ffffff", label: msg("White") },
+  { value: "#000000", label: msg("Black") },
+  { value: "transparent", label: msg("Transparent") },
+];
+
+const FIT_OPTIONS = [
+  { id: "fill" as const, label: msg("Crop to fill") },
+  { id: "fit" as const, label: msg("Fit inside") },
 ];
 
 let nextId = 1;
@@ -45,6 +52,7 @@ let nextId = 1;
  * device (lib/combine.ts). Nothing is uploaded and nothing is limited.
  */
 export function CombineTool({ slug, prompt, samples = [] }: { slug: string; prompt: string; samples?: CombineSample[] }) {
+  const tr = useTr();
   const [items, setItems] = useState<Item[]>([]);
   const [options, setOptions] = useState<CombineOptions>(DEFAULT_COMBINE);
   const [reading, setReading] = useState(false);
@@ -64,21 +72,26 @@ export function CombineTool({ slug, prompt, samples = [] }: { slug: string; prom
     const own = items.filter((item) => !item.sample);
     const room = MAX_COMBINE_PICTURES - own.length;
     if (room <= 0) {
-      setError(`You can combine up to ${MAX_COMBINE_PICTURES} pictures. Remove one to add another.`);
+      setError(tr("You can combine up to {max} pictures. Remove one to add another.", { max: MAX_COMBINE_PICTURES }));
       return;
     }
     setError(null);
     setReading(true);
     const added: Item[] = [];
-    let problem: string | null = files.length > room ? `Only the first ${room} picture${room === 1 ? "" : "s"} were added: the limit is ${MAX_COMBINE_PICTURES}.` : null;
+    let problem: string | null =
+      files.length > room
+        ? room === 1
+          ? tr("Only the first {room} picture was added: the limit is {max}.", { room, max: MAX_COMBINE_PICTURES })
+          : tr("Only the first {room} pictures were added: the limit is {max}.", { room, max: MAX_COMBINE_PICTURES })
+        : null;
     for (const file of files.slice(0, room)) {
       try {
-        const canvas = await canvasFromFile(file);
+        const canvas = await canvasFromFile(file, tr);
         const url = URL.createObjectURL(file);
         urls.current.push(url);
         added.push({ id: nextId++, name: file.name, canvas, url });
       } catch (e) {
-        problem = `${file.name}: ${e instanceof Error ? e.message : "This image could not be read."}`;
+        problem = `${file.name}: ${e instanceof Error ? e.message : tr("This image could not be read.")}`;
       }
     }
     if (added.length > 0) dropSamples();
@@ -107,9 +120,9 @@ export function CombineTool({ slug, prompt, samples = [] }: { slug: string; prom
       const loaded = await Promise.all(
         sample.images.map(async (image) => {
           const response = await fetch(`/tool-samples/combine-${image.file}.webp`);
-          if (!response.ok) throw new Error("The example could not be loaded. Try again, or add your own pictures.");
+          if (!response.ok) throw new Error(tr("The example could not be loaded. Try again, or add your own pictures."));
           const blob = await response.blob();
-          const canvas = await canvasFromFile(new File([blob], `${image.file}.webp`, { type: "image/webp" }));
+          const canvas = await canvasFromFile(new File([blob], `${image.file}.webp`, { type: "image/webp" }), tr);
           const url = URL.createObjectURL(blob);
           urls.current.push(url);
           return { id: nextId++, name: `${image.file}.webp`, canvas, url, sample: true } satisfies Item;
@@ -118,7 +131,7 @@ export function CombineTool({ slug, prompt, samples = [] }: { slug: string; prom
       setOptions((current) => ({ ...current, layout: sample.layout }));
       setItems(loaded);
     } catch (e) {
-      setError(e instanceof Error ? e.message : "The example could not be loaded.");
+      setError(e instanceof Error ? e.message : tr("The example could not be loaded."));
     } finally {
       setReading(false);
     }
@@ -163,17 +176,18 @@ export function CombineTool({ slug, prompt, samples = [] }: { slug: string; prom
           items.map((item) => item.canvas),
           options,
           PREVIEW_SIDE,
+          tr,
         );
         canvas.width = shown.width;
         canvas.height = shown.height;
         canvas.getContext("2d")?.clearRect(0, 0, canvas.width, canvas.height);
         canvas.getContext("2d")?.drawImage(shown, 0, 0);
       } catch (e) {
-        setError(e instanceof Error ? e.message : "Your browser couldn't process these pictures.");
+        setError(e instanceof Error ? e.message : tr("Your browser couldn't process these pictures."));
       }
     }, 40);
     return () => clearTimeout(timer);
-  }, [items, options]);
+  }, [items, options, tr]);
 
   async function download(format: "png" | "jpg") {
     if (items.length < 2 || saving) return;
@@ -184,12 +198,14 @@ export function CombineTool({ slug, prompt, samples = [] }: { slug: string; prom
       const whole = renderCombine(
         items.map((item) => item.canvas),
         options,
+        MAX_SIDE,
+        tr,
       );
-      const blob = await encode(whole, format, 0.92);
+      const blob = await encode(whole, format, 0.92, tr);
       saveBlob(blob, `combined-images.${format}`);
       trackEvent("tool_success", { tool: slug, op: format, count: items.length });
     } catch (e) {
-      setError(e instanceof Error ? e.message : "Your browser couldn't save this image.");
+      setError(e instanceof Error ? e.message : tr("Your browser couldn't save this image."));
       trackEvent("tool_fail", { tool: slug, op: format });
     } finally {
       setSaving(null);
@@ -204,7 +220,7 @@ export function CombineTool({ slug, prompt, samples = [] }: { slug: string; prom
   const drop = (
     <PhotoDrop
       prompt={prompt}
-      hint={`Two or more at once, or one by one. Up to ${MAX_COMBINE_PICTURES}. JPG, PNG or WebP, up to 12 MB each.`}
+      hint={tr("Two or more at once, or one by one. Up to {max}. JPG, PNG or WebP, up to 12 MB each.", { max: MAX_COMBINE_PICTURES })}
       multiple
       busy={reading}
       onFiles={(files) => void add(files)}
@@ -218,14 +234,16 @@ export function CombineTool({ slug, prompt, samples = [] }: { slug: string; prom
         </div>
       )}
       <UploadNotice />
-      <p className="mt-3 text-xs text-ink-500">Runs in your browser: nothing is uploaded, and there is no limit and no sign-up.</p>
+      <p className="mt-3 text-xs text-ink-500">
+        {tr("Runs in your browser: nothing is uploaded, and there is no limit and no sign-up.")}
+      </p>
     </>
   );
 
   // Nothing chosen yet: the drop box next to finished examples (above it on a phone), like the makers' pages.
   if (items.length === 0) {
     return (
-      <section aria-label="Tool" className="mt-6">
+      <section aria-label={tr("Tool")} className="mt-6">
         <Workbench
           phase="idle"
           run={0}
@@ -239,7 +257,7 @@ export function CombineTool({ slug, prompt, samples = [] }: { slug: string; prom
           output={
             <TileStrip
               ratio={1}
-              note="No upload needed"
+              note={tr("No upload needed")}
               onPick={(id) => {
                 const sample = samples.find((item) => item.id === id);
                 if (sample) void playExample(sample);
@@ -257,35 +275,41 @@ export function CombineTool({ slug, prompt, samples = [] }: { slug: string; prom
   }
 
   return (
-    <section aria-label="Tool" className="panel mt-6 p-4 sm:p-6">
+    <section aria-label={tr("Tool")} className="panel mt-6 p-4 sm:p-6">
       {hasSamples && (
         <div className="mb-4 flex flex-wrap items-center justify-between gap-2 rounded-lg bg-brand-50 px-3 py-2 text-sm text-brand-800">
           <span>
-            <span className="font-semibold">Example loaded.</span> Add your own pictures to replace it.
+            <span className="font-semibold">{tr("Example loaded.")}</span> {tr("Add your own pictures to replace it.")}
           </span>
           <button type="button" onClick={startOver} className="font-medium underline underline-offset-2 hover:text-brand-900">
-            Start over
+            {tr("Start over")}
           </button>
         </div>
       )}
       <div className="grid gap-6 lg:grid-cols-[minmax(0,1fr)_19rem] lg:items-start">
         <div className="min-w-0">
           <div className="checkerboard mx-auto w-fit max-w-full overflow-hidden rounded-xl border border-ink-200">
-            <canvas ref={display} role="img" aria-label="The combined picture" className="block max-h-[32rem] w-auto max-w-full" />
+            <canvas ref={display} role="img" aria-label={tr("The combined picture")} className="block max-h-[32rem] w-auto max-w-full" />
           </div>
-          {items.length < 2 && <p className="mt-2 text-center text-sm text-brand-700">Add at least one more picture to combine.</p>}
+          {items.length < 2 && (
+            <p className="mt-2 text-center text-sm text-brand-700">{tr("Add at least one more picture to combine.")}</p>
+          )}
 
-          <ul className="mt-4 flex flex-wrap gap-3" aria-label="Your pictures, in order">
+          <ul className="mt-4 flex flex-wrap gap-3" aria-label={tr("Your pictures, in order")}>
             {items.map((item, index) => (
               <li key={item.id} className="w-24">
                 {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img src={item.url} alt={`Picture ${index + 1}: ${item.name}`} className="h-24 w-24 rounded-lg border border-ink-200 object-cover" />
+                <img
+                  src={item.url}
+                  alt={tr("Picture {n}: {name}", { n: index + 1, name: item.name })}
+                  className="h-24 w-24 rounded-lg border border-ink-200 object-cover"
+                />
                 <div className="mt-1 flex items-center justify-between text-xs">
                   <button
                     type="button"
                     onClick={() => move(item.id, -1)}
                     disabled={index === 0}
-                    aria-label={`Move picture ${index + 1} earlier`}
+                    aria-label={tr("Move picture {n} earlier", { n: index + 1 })}
                     className="rounded px-1.5 py-0.5 font-medium text-ink-700 hover:bg-ink-100 disabled:opacity-30"
                   >
                     ←
@@ -293,16 +317,16 @@ export function CombineTool({ slug, prompt, samples = [] }: { slug: string; prom
                   <button
                     type="button"
                     onClick={() => remove(item.id)}
-                    aria-label={`Remove picture ${index + 1}`}
+                    aria-label={tr("Remove picture {n}", { n: index + 1 })}
                     className="rounded px-1.5 py-0.5 font-medium text-brand-700 hover:bg-ink-100"
                   >
-                    Remove
+                    {tr("Remove")}
                   </button>
                   <button
                     type="button"
                     onClick={() => move(item.id, 1)}
                     disabled={index === items.length - 1}
-                    aria-label={`Move picture ${index + 1} later`}
+                    aria-label={tr("Move picture {n} later", { n: index + 1 })}
                     className="rounded px-1.5 py-0.5 font-medium text-ink-700 hover:bg-ink-100 disabled:opacity-30"
                   >
                     →
@@ -313,8 +337,8 @@ export function CombineTool({ slug, prompt, samples = [] }: { slug: string; prom
             {items.length < MAX_COMBINE_PICTURES && (
               <li className="w-40">
                 <PhotoDrop
-                  prompt="Add pictures"
-                  hint="or drop them here"
+                  prompt={tr("Add pictures")}
+                  hint={tr("or drop them here")}
                   multiple
                   compact
                   busy={reading}
@@ -327,8 +351,8 @@ export function CombineTool({ slug, prompt, samples = [] }: { slug: string; prom
 
         <div className="min-w-0 space-y-5">
           <div>
-            <p className="text-sm font-semibold text-ink-950">Layout</p>
-            <div role="radiogroup" aria-label="Layout" className="mt-2 flex flex-wrap gap-2">
+            <p className="text-sm font-semibold text-ink-950">{tr("Layout")}</p>
+            <div role="radiogroup" aria-label={tr("Layout")} className="mt-2 flex flex-wrap gap-2">
               {LAYOUTS.map((item) => (
                 <button
                   key={item.id}
@@ -342,7 +366,7 @@ export function CombineTool({ slug, prompt, samples = [] }: { slug: string; prom
                       : "border-ink-300 bg-white text-ink-900 hover:border-ink-500"
                   }`}
                 >
-                  {item.label}
+                  {tr(item.label)}
                 </button>
               ))}
             </div>
@@ -351,13 +375,13 @@ export function CombineTool({ slug, prompt, samples = [] }: { slug: string; prom
           {options.layout === "grid" && (
             <>
               <label className="block">
-                <span className="text-sm font-semibold text-ink-950">Columns</span>
+                <span className="text-sm font-semibold text-ink-950">{tr("Columns")}</span>
                 <select
                   value={options.columns}
                   onChange={(event) => set({ columns: Number(event.target.value) })}
                   className="mt-2 block w-full rounded-lg border border-ink-300 bg-white px-3 py-2 text-sm text-ink-900"
                 >
-                  <option value={0}>Automatic ({columns})</option>
+                  <option value={0}>{tr("Automatic ({columns})", { columns })}</option>
                   {[2, 3, 4].map((n) => (
                     <option key={n} value={n}>
                       {n}
@@ -366,14 +390,9 @@ export function CombineTool({ slug, prompt, samples = [] }: { slug: string; prom
                 </select>
               </label>
               <div>
-                <p className="text-sm font-semibold text-ink-950">Each picture</p>
-                <div role="radiogroup" aria-label="How a picture fills its cell" className="mt-2 flex flex-wrap gap-2">
-                  {(
-                    [
-                      { id: "fill", label: "Crop to fill" },
-                      { id: "fit", label: "Fit inside" },
-                    ] as const
-                  ).map((item) => (
+                <p className="text-sm font-semibold text-ink-950">{tr("Each picture")}</p>
+                <div role="radiogroup" aria-label={tr("How a picture fills its cell")} className="mt-2 flex flex-wrap gap-2">
+                  {FIT_OPTIONS.map((item) => (
                     <button
                       key={item.id}
                       type="button"
@@ -386,7 +405,7 @@ export function CombineTool({ slug, prompt, samples = [] }: { slug: string; prom
                           : "border-ink-300 bg-white text-ink-900 hover:border-ink-500"
                       }`}
                     >
-                      {item.label}
+                      {tr(item.label)}
                     </button>
                   ))}
                 </div>
@@ -396,7 +415,7 @@ export function CombineTool({ slug, prompt, samples = [] }: { slug: string; prom
 
           <label className="block">
             <span className="flex justify-between text-sm font-semibold text-ink-950">
-              Gap <span className="font-normal text-ink-500">{options.gap}%</span>
+              {tr("Gap")} <span className="font-normal text-ink-500">{options.gap}%</span>
             </span>
             <input
               type="range"
@@ -409,8 +428,8 @@ export function CombineTool({ slug, prompt, samples = [] }: { slug: string; prom
           </label>
 
           <div>
-            <p className="text-sm font-semibold text-ink-950">Background</p>
-            <div role="radiogroup" aria-label="Background" className="mt-2 flex flex-wrap items-center gap-2">
+            <p className="text-sm font-semibold text-ink-950">{tr("Background")}</p>
+            <div role="radiogroup" aria-label={tr("Background")} className="mt-2 flex flex-wrap items-center gap-2">
               {BACKGROUNDS.map((item) => (
                 <button
                   key={item.value}
@@ -424,11 +443,11 @@ export function CombineTool({ slug, prompt, samples = [] }: { slug: string; prom
                       : "border-ink-300 bg-white text-ink-900 hover:border-ink-500"
                   }`}
                 >
-                  {item.label}
+                  {tr(item.label)}
                 </button>
               ))}
               <label className={`flex items-center gap-2 rounded-lg border px-3 py-1.5 text-sm font-medium ${customColor ? "border-ink-950" : "border-ink-300"}`}>
-                Color
+                {tr("Color")}
                 <input
                   type="color"
                   value={customColor ? options.background : "#f3e8d8"}
@@ -437,12 +456,14 @@ export function CombineTool({ slug, prompt, samples = [] }: { slug: string; prom
                 />
               </label>
             </div>
-            {options.background === "transparent" && <p className="mt-2 text-xs text-ink-500">Transparent needs PNG; a JPG fills it with white.</p>}
+            {options.background === "transparent" && (
+              <p className="mt-2 text-xs text-ink-500">{tr("Transparent needs PNG; a JPG fills it with white.")}</p>
+            )}
           </div>
 
           <div className="flex flex-wrap gap-2">
             <button type="button" disabled={items.length < 2 || saving !== null} onClick={() => void download("png")} className="btn-primary">
-              {saving === "png" ? "Preparing…" : "Download PNG"}
+              {saving === "png" ? tr("Preparing…") : tr("Download PNG")}
             </button>
             <button
               type="button"
@@ -450,7 +471,7 @@ export function CombineTool({ slug, prompt, samples = [] }: { slug: string; prom
               onClick={() => void download("jpg")}
               className="btn-secondary !px-4 !py-2"
             >
-              {saving === "jpg" ? "Preparing…" : "Download JPG"}
+              {saving === "jpg" ? tr("Preparing…") : tr("Download JPG")}
             </button>
           </div>
         </div>

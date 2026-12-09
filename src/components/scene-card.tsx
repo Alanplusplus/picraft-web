@@ -4,12 +4,13 @@ import type { Scene } from "@/lib/scenes";
 
 import { TrackedLink } from "./tracked-link";
 
-export function SceneCard({ scene }: { scene: Scene }) {
+/** `href` is the page of the maker in the language of the page it is shown on (default: the English page). */
+export function SceneCard({ scene, href }: { scene: Scene; href?: string }) {
   const coverSrc = `/images/scenes/${scene.slug}.webp`;
 
   return (
     <TrackedLink
-      href={`/create/${scene.slug}`}
+      href={href ?? `/create/${scene.slug}`}
       event="maker_select"
       eventParams={{ scene: scene.slug }}
       className="group card-link flex h-full flex-col overflow-hidden"

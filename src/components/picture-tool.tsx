@@ -1,6 +1,6 @@
 "use client";
 
-import Link from "next/link";
+import Link from "@/components/link";
 import { useEffect, useId, useRef, useState } from "react";
 
 import { api } from "@/lib/api-client";
@@ -11,6 +11,8 @@ import { inspectPicture, typedPicture } from "@/lib/image-file";
 import { pollTask } from "@/lib/poll-task";
 import { TOOL_ALLOWANCE } from "@/lib/pricing";
 import type { ClientSample, TaskView } from "@/lib/types";
+
+import { useTr, useT } from "@/components/locale-provider";
 
 import { ResultFiles } from "./result-files";
 import { SampleResult, SampleStrip, SampleWorking } from "./sample-stage";
@@ -53,6 +55,8 @@ export function PictureTool({
   prompt: string;
   samples?: ClientSample[];
 }) {
+  const tr = useTr();
+  const t = useT();
   const { account, ready, setAccount, refresh } = useSession();
   const { enabled: canBuy } = usePacks();
   const [picked, setPicked] = useState<Picked | null>(null);
@@ -121,7 +125,7 @@ export function PictureTool({
       trackEvent("tool_pick", { tool: slug });
     } catch (e) {
       setPicked(null);
-      setError({ message: e instanceof Error ? e.message : "This image could not be read.", quota: false });
+      setError({ message: e instanceof Error ? e.message : tr("This image could not be read."), quota: false });
     } finally {
       setReading(false);
     }
@@ -147,7 +151,7 @@ export function PictureTool({
 
   const quota = account?.tools;
   const usedUp = quota !== undefined && quota.remaining <= 0;
-  const reason = picked ? whyNot(op, picked) : null;
+  const reason = picked ? whyNot(op, picked, t) : null;
 
   async function start() {
     if (!picked || phase) return;
@@ -233,15 +237,15 @@ export function PictureTool({
             dragging ? "border-brand-500 bg-brand-50" : "border-ink-300 bg-white hover:border-ink-500"
           }`}
         >
-          <span className="text-base font-semibold text-ink-900">{reading ? "Reading the image…" : prompt}</span>
-          <span className="mt-1 text-sm text-ink-500">Drop it here or click. JPG, PNG or WebP, up to 12 MB.</span>
+          <span className="text-base font-semibold text-ink-900">{reading ? tr("Reading the image…") : prompt}</span>
+          <span className="mt-1 text-sm text-ink-500">{tr("Drop it here or click. JPG, PNG or WebP, up to 12 MB.")}</span>
         </label>
       ) : (
         <div className="flex items-center gap-3">
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
             src={picked.url}
-            alt="The picture you chose"
+            alt={tr("The picture you chose")}
             className="checkerboard h-20 w-20 shrink-0 rounded-lg border border-ink-200 object-cover"
           />
           <div className="min-w-0">
@@ -257,7 +261,7 @@ export function PictureTool({
               onClick={() => fileRef.current?.click()}
               className="mt-0.5 text-sm font-medium text-brand-700 underline underline-offset-2 hover:text-brand-800 disabled:opacity-50"
             >
-              Choose another
+              {tr("Choose another")}
             </button>
           </div>
         </div>
@@ -267,9 +271,9 @@ export function PictureTool({
         <div className="mt-4 space-y-4">
           {ops.length > 1 && (
             <div>
-              <div role="radiogroup" aria-label="What to do" className="flex flex-wrap gap-2">
+              <div role="radiogroup" aria-label={tr("What to do")} className="flex flex-wrap gap-2">
                 {ops.map((item) => {
-                  const why = whyNot(item, picked);
+                  const why = whyNot(item, picked, t);
                   return (
                     <button
                       key={item}
@@ -277,7 +281,7 @@ export function PictureTool({
                       role="radio"
                       aria-checked={op === item}
                       disabled={busy || why !== null}
-                      title={why ?? EDITS[item].hint}
+                      title={why ?? tr(EDITS[item].hint)}
                       onClick={() => setOp(item)}
                       className={`rounded-lg border px-3.5 py-2 text-sm font-medium transition disabled:cursor-not-allowed disabled:opacity-50 ${
                         op === item
@@ -285,16 +289,16 @@ export function PictureTool({
                           : "border-ink-300 bg-white text-ink-900 hover:border-ink-500"
                       }`}
                     >
-                      {EDITS[item].label}
+                      {tr(EDITS[item].label)}
                     </button>
                   );
                 })}
               </div>
               {ops.map((item) => {
-                const why = whyNot(item, picked);
+                const why = whyNot(item, picked, t);
                 return why ? (
                   <p key={item} className="mt-2 text-xs text-ink-500">
-                    {EDITS[item].label}: {why}
+                    {tr(EDITS[item].label)}: {why}
                   </p>
                 ) : null;
               })}
@@ -308,10 +312,10 @@ export function PictureTool({
               onClick={() => void start()}
               className="btn-primary w-full sm:w-auto"
             >
-              {busy ? `${info.doing}…` : info.label}
+              {busy ? `${tr(info.doing)}…` : tr(info.label)}
             </button>
             {reason && <p className="mt-2 text-sm text-brand-700">{reason}</p>}
-            {!reason && <p className="mt-2 text-xs text-ink-500">{info.hint}</p>}
+            {!reason && <p className="mt-2 text-xs text-ink-500">{tr(info.hint)}</p>}
           </div>
         </div>
       )}
@@ -322,7 +326,7 @@ export function PictureTool({
           {error.quota && canBuy && (
             <p className="mt-1">
               <Link href="/pricing" className="font-semibold underline underline-offset-2">
-                See credits and plans
+                {tr("See credits and plans")}
               </Link>
             </p>
           )}
@@ -333,17 +337,19 @@ export function PictureTool({
 
       <p className={`mt-3 text-xs ${usedUp ? "font-medium text-brand-700" : "text-ink-500"}`}>
         {quota ? (
-          <>
-            {quota.remaining} of {quota.limit} {quota.buyer ? "" : "free "}uses left today
-          </>
+          quota.buyer ? (
+            tr("{remaining} of {limit} uses left today", { remaining: quota.remaining, limit: quota.limit })
+          ) : (
+            tr("{remaining} of {limit} free uses left today", { remaining: quota.remaining, limit: quota.limit })
+          )
         ) : (
-          <>{TOOL_ALLOWANCE.free} free uses a day</>
+          tr("{count} free uses a day", { count: TOOL_ALLOWANCE.free })
         )}
         {!quota?.buyer && canBuy && (
           <>
             {" · "}
             <Link href="/pricing" className="underline underline-offset-2 hover:text-ink-900">
-              {TOOL_ALLOWANCE.buyer} with credits or a plan
+              {tr("{count} with credits or a plan", { count: TOOL_ALLOWANCE.buyer })}
             </Link>
           </>
         )}
@@ -356,11 +362,11 @@ export function PictureTool({
       <ResultFiles key={result.task.task_id} task={result.task} source="tool" before={result.before} layout="dialog" />
       <div className="flex flex-wrap items-center justify-between gap-3 border-t border-ink-100 pt-4">
         <p className="text-sm text-ink-500">
-          Also in{" "}
+          {tr("Also in")}{" "}
           <Link href="/history" className="font-medium text-brand-700 underline underline-offset-2">
-            My files
+            {tr("My files")}
           </Link>{" "}
-          for a while.
+          {tr("for a while.")}
         </p>
         <button
           type="button"
@@ -370,7 +376,7 @@ export function PictureTool({
           }}
           className="btn-secondary !px-4 !py-2"
         >
-          Do another picture
+          {tr("Do another picture")}
         </button>
       </div>
     </div>
@@ -378,46 +384,50 @@ export function PictureTool({
     <StageWorking
       ratio={`${picked.width} / ${picked.height}`}
       elapsed={elapsed}
-      label={`${info.doing}…`}
-      hint={`${op === "upscale4" ? "Can take up to a minute. " : "Usually under half a minute. "}Keep this page open.`}
+      label={`${tr(info.doing)}…`}
+      hint={
+        op === "upscale4"
+          ? tr("Can take up to a minute. Keep this page open.")
+          : tr("Usually under half a minute. Keep this page open.")
+      }
       backdrop={picked.url}
       expectedSeconds={op === "upscale4" ? 60 : 30}
     />
   ) : example?.status === "working" ? (
-    <SampleWorking key={example.sample.id} sample={example.sample} ms={EXAMPLE_MS} note="Free example, no use counted" />
+    <SampleWorking key={example.sample.id} sample={example.sample} ms={EXAMPLE_MS} note={tr("Free example, no use counted")} />
   ) : example ? (
     <SampleResult
       key={example.sample.id}
       sample={example.sample}
       onMakeOwn={makeOwn}
       onAnother={() => setExample(null)}
-      note="No use counted"
-      own="Use my own picture"
+      note={tr("No use counted")}
+      own={tr("Use my own picture")}
     />
   ) : picked ? (
     // On a phone this is not shown: the picture is already beside the button, so the button stays in reach.
     <div className="panel p-4 sm:p-5">
       <div className="checkerboard mx-auto flex w-fit max-w-full justify-center overflow-hidden rounded-xl border border-ink-200">
         {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img src={picked.url} alt="The picture you chose" className="block h-auto max-h-[50vh] w-auto max-w-full" />
+        <img src={picked.url} alt={tr("The picture you chose")} className="block h-auto max-h-[50vh] w-auto max-w-full" />
       </div>
-      <p className="mt-3 text-center text-xs text-ink-500">Press &ldquo;{info.label}&rdquo; to start.</p>
+      <p className="mt-3 text-center text-xs text-ink-500">{tr("Press “{label}” to start.", { label: tr(info.label) })}</p>
     </div>
   ) : samples.length > 0 ? (
-    <SampleStrip samples={samples} split note="No upload needed" onPlay={playExample} />
+    <SampleStrip samples={samples} split note={tr("No upload needed")} onPlay={playExample} />
   ) : (
     <StageEmpty ratio="4 / 3" downloads={[]} />
   );
 
   return (
-    <section aria-label="Tool" className="mt-6">
+    <section aria-label={tr("Tool")} className="mt-6">
       <Workbench
         phase={stagePhase}
         run={run}
         input={input}
         output={output}
         showStage={samples.length > 0 && !picked}
-        againLabel={ops.length > 1 ? "Change the option and run again" : null}
+        againLabel={ops.length > 1 ? tr("Change the option and run again") : null}
       />
     </section>
   );

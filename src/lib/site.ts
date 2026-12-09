@@ -1,3 +1,5 @@
+import { msg } from "./i18n";
+
 export const SITE_NAME = "PiCraft";
 /**
  * Public origin of the site. It must be the host that actually serves pages (www.picraft.ai):
@@ -6,7 +8,7 @@ export const SITE_NAME = "PiCraft";
  */
 export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || "https://www.picraft.ai").replace(/\/$/, "");
 export const SUPPORT_EMAIL = "support@picraft.ai";
-export const TAGLINE = "AI image tools for real jobs.";
+export const TAGLINE = msg("AI image tools for real jobs.");
 /** Year the site launched, shown in the footer. A fixed year avoids a value frozen at build time. */
 export const COPYRIGHT_YEAR = 2026;
 
@@ -83,38 +85,38 @@ export const CATEGORIES: Category[] = [
   {
     id: "trends",
     slug: "photo-trends",
-    name: "Photo trends",
-    description: "Turn one photo into a trending look, sized for full-screen vertical, Pinterest and feed posts.",
+    name: msg("Photo trends"),
+    description: msg("Turn one photo into a trending look, sized for full-screen vertical, Pinterest and feed posts."),
   },
   {
     id: "photos",
     slug: "product-and-listing-photos",
-    name: "Photos to spec",
-    description: "Product shots and listing photos that follow marketplace and MLS rules.",
+    name: msg("Photos to spec"),
+    description: msg("Product shots and listing photos that follow marketplace and MLS rules."),
   },
   {
     id: "edits",
     slug: "edit-text-in-pictures",
-    name: "Text in pictures",
-    description: "Change, translate or remove the words in a picture you already have, in the same style.",
+    name: msg("Text in pictures"),
+    description: msg("Change, translate or remove the words in a picture you already have, in the same style."),
   },
   {
     id: "print",
     slug: "invitations-and-print",
-    name: "Invitations & print",
-    description: "Invitations, menus, flyers and business cards with your details typeset and print files ready.",
+    name: msg("Invitations & print"),
+    description: msg("Invitations, menus, flyers and business cards with your details typeset and print files ready."),
   },
   {
     id: "creators",
     slug: "creator-graphics",
-    name: "Creators & social",
-    description: "Thumbnails, banners and covers at the exact size each platform expects.",
+    name: msg("Creators & social"),
+    description: msg("Thumbnails, banners and covers at the exact size each platform expects."),
   },
   {
     id: "merch",
     slug: "stickers-and-merch",
-    name: "Stickers & merch",
-    description: "Transparent, print-ready artwork for stickers and print-on-demand shirts.",
+    name: msg("Stickers & merch"),
+    description: msg("Transparent, print-ready artwork for stickers and print-on-demand shirts."),
   },
 ];
 
@@ -124,8 +126,8 @@ export function categoryPath(id: CategoryId): string {
 }
 
 /** Date format used for "Updated" lines on guides and posts. */
-export function formatDate(iso: string): string {
-  return new Date(`${iso}T00:00:00Z`).toLocaleDateString("en-US", {
+export function formatDate(iso: string, locale = "en"): string {
+  return new Date(`${iso}T00:00:00Z`).toLocaleDateString(locale === "en" ? "en-US" : locale, {
     year: "numeric",
     month: "long",
     day: "numeric",

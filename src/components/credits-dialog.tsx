@@ -4,7 +4,9 @@ import { useEffect, useRef, useState } from "react";
 
 import { trackEvent } from "@/lib/analytics";
 import { usePacks } from "@/lib/checkout";
+import { plural } from "@/lib/i18n";
 
+import { useT } from "./locale-provider";
 import { PurchasePanel } from "./purchase-panel";
 import { useSession } from "./session-provider";
 
@@ -20,10 +22,6 @@ export interface PendingTask {
   downloads: string[];
   /** Credits this task costs. */
   cost: number;
-}
-
-function creditsLabel(count: number): string {
-  return `${count} ${count === 1 ? "credit" : "credits"}`;
 }
 
 /**
@@ -48,6 +46,7 @@ export function CreditsDialog({
   enough: boolean;
   onCreate: () => void;
 }) {
+  const t = useT();
   const { account } = useSession();
   const catalog = usePacks();
   const dialog = useRef<HTMLDialogElement>(null);
@@ -75,6 +74,7 @@ export function CreditsDialog({
   }, [open, catalog.loaded, catalog.enabled, source]);
 
   const credits = account?.credits ?? 0;
+  const creditsLabel = (count: number) => plural(t, "credits", count);
 
   return (
     <dialog
@@ -92,15 +92,15 @@ export function CreditsDialog({
         <>
           <div className="flex items-start justify-between gap-3">
             <div>
-              <p className="eyebrow">{enough ? "Credits added" : "One step left"}</p>
+              <p className="eyebrow">{enough ? t("creditsDialog.added") : t("dialog.oneStep")}</p>
               <h2 id="credits-dialog-title" className="mt-1 text-xl font-bold tracking-tight text-ink-950">
-                {enough ? "You're all set" : "Get credits to make this"}
+                {enough ? t("creditsDialog.ready") : t("creditsDialog.need")}
               </h2>
             </div>
             <button
               type="button"
               onClick={onClose}
-              aria-label="Close"
+              aria-label={t("common.close")}
               className="-mr-2 -mt-1 flex h-9 w-9 shrink-0 items-center justify-center rounded-full text-xl leading-none text-ink-500 hover:bg-ink-100 hover:text-ink-900"
             >
               ×
@@ -135,19 +135,19 @@ export function CreditsDialog({
             </span>
           </div>
           {task.downloads.length > 0 && (
-            <p className="mt-2 text-xs text-ink-500">You&apos;ll download: {task.downloads.join(" · ")}</p>
+            <p className="mt-2 text-xs text-ink-500">{t("creditsDialog.downloads", { list: task.downloads.join(" · ") })}</p>
           )}
 
           {enough && (
             <div className="mt-5 space-y-2 text-center">
               <p className="text-sm text-ink-700">
-                You have {creditsLabel(credits)}. Everything you entered is still here.
+                {t("creditsDialog.have", { credits: creditsLabel(credits) })}
               </p>
               <button type="button" onClick={onCreate} className="btn-primary w-full">
-                Create now · {creditsLabel(task.cost)}
+                {t("creditsDialog.create", { credits: creditsLabel(task.cost) })}
               </button>
               <button type="button" onClick={onClose} className="text-sm text-ink-500 underline">
-                Not now
+                {t("creditsDialog.notNow")}
               </button>
             </div>
           )}

@@ -1,21 +1,38 @@
 import Image from "next/image";
-import Link from "next/link";
+import Link from "@/components/link";
 
-import { getScenesByCategory } from "@/lib/scenes";
-import { CATEGORIES, categoryPath, COPYRIGHT_YEAR, SITE_NAME, SOCIAL_PROFILES, TAGLINE } from "@/lib/site";
+import { makeT, type Locale, type MessageKey } from "@/lib/i18n";
+import { getLocalizedScenes } from "@/lib/localized";
+import { CATEGORIES, categoryPath, COPYRIGHT_YEAR, SITE_NAME, SOCIAL_PROFILES } from "@/lib/site";
+import { getTr } from "@/lib/tm";
 
-const RESOURCES = [
-  { href: "/sizes", label: "Size guides" },
-  { href: "/ai-photoshoot", label: "AI photoshoot" },
-  { href: "/tools", label: "Free tools" },
-  { href: "/tools/remove-background", label: "Remove background" },
-  { href: "/tools/image-upscaler", label: "Image upscaler" },
-  { href: "/tools/photo-enhancer", label: "Photo enhancer" },
-  { href: "/tools/combine-images", label: "Combine images" },
-  { href: "/tools/image-size-checker", label: "Image size checker" },
-  { href: "/blog", label: "Blog" },
-  { href: "/gallery", label: "Design gallery" },
-  { href: "/create", label: "All makers" },
+import { LanguageLink } from "./language-link";
+
+/** The links of the Resources column. */
+const RESOURCES: { href: string; label: MessageKey }[] = [
+  { href: "/sizes", label: "nav.sizes" },
+  { href: "/ai-photoshoot", label: "footer.photoshoot" },
+  { href: "/tools", label: "nav.freeTools" },
+  { href: "/tools/remove-background", label: "footer.removeBg" },
+  { href: "/tools/image-upscaler", label: "footer.upscaler" },
+  { href: "/tools/photo-enhancer", label: "footer.enhancer" },
+  { href: "/tools/combine-images", label: "footer.combine" },
+  { href: "/tools/image-size-checker", label: "footer.sizeChecker" },
+  { href: "/blog", label: "nav.blog" },
+  { href: "/gallery", label: "footer.gallery" },
+  { href: "/create", label: "nav.allMakers" },
+];
+
+/** The company links at the bottom. The legal pages are in English only; their labels say so in another language. */
+const COMPANY: { href: string; label: MessageKey }[] = [
+  { href: "/pricing", label: "nav.pricing" },
+  { href: "/about", label: "footer.about" },
+  { href: "/press", label: "footer.press" },
+  { href: "/contact", label: "footer.contact" },
+  { href: "/privacy", label: "footer.privacy" },
+  { href: "/terms", label: "footer.terms" },
+  { href: "/aup", label: "footer.aup" },
+  { href: "/report", label: "footer.report" },
 ];
 
 function ExternalIcon() {
@@ -37,7 +54,15 @@ function ExternalIcon() {
   );
 }
 
-export function SiteFooter() {
+const COLUMN_LINK = "text-sm text-ink-500 transition hover:text-brand-700";
+
+/** The footer in one language. */
+export function SiteFooter({ locale }: { locale: Locale }) {
+  const t = makeT(locale);
+  const tr = getTr(locale);
+  const english = locale === "en";
+  const scenes = getLocalizedScenes(locale);
+
   return (
     <footer className="mt-24 border-t border-ink-200 bg-white">
       <div className="mx-auto grid max-w-6xl gap-10 px-4 py-12 sm:grid-cols-2 sm:px-6 md:grid-cols-3 lg:grid-cols-4">
@@ -46,9 +71,9 @@ export function SiteFooter() {
             <Image src="/images/logo-64.png" alt="" width={24} height={24} className="h-6 w-6" />
             <Image src="/images/wordmark.png" alt={SITE_NAME} width={100} height={22} className="h-[18px] w-auto" />
           </div>
-          <p className="mt-3 text-sm text-ink-500">{TAGLINE}</p>
+          <p className="mt-3 text-sm text-ink-500">{t("footer.tagline")}</p>
           {SOCIAL_PROFILES.length > 0 && (
-            <ul className="mt-4 flex flex-wrap gap-2" aria-label="PiCraft elsewhere on the web">
+            <ul className="mt-4 flex flex-wrap gap-2" aria-label={t("footer.social")}>
               {SOCIAL_PROFILES.map((profile) => (
                 <li key={profile.name}>
                   <a
@@ -59,38 +84,43 @@ export function SiteFooter() {
                   >
                     {profile.name}
                     <ExternalIcon />
-                    <span className="sr-only">(opens in a new tab)</span>
+                    <span className="sr-only">{t("footer.newTab")}</span>
                   </a>
                 </li>
               ))}
             </ul>
           )}
+          <p className="mt-4 text-sm">
+            <LanguageLink className="font-medium text-ink-700 transition hover:text-brand-700" />
+          </p>
         </div>
         {CATEGORIES.map((category) => (
           <div key={category.id}>
             <p className="text-sm font-semibold text-ink-900">
               <Link href={categoryPath(category.id)} className="hover:text-brand-700">
-                {category.name}
+                {tr(category.name)}
               </Link>
             </p>
             <ul className="mt-3 space-y-2">
-              {getScenesByCategory(category.id).map((scene) => (
-                <li key={scene.slug}>
-                  <Link href={`/create/${scene.slug}`} className="text-sm text-ink-500 transition hover:text-brand-700">
-                    {scene.name}
-                  </Link>
-                </li>
-              ))}
+              {scenes
+                .filter((scene) => scene.category === category.id)
+                .map((scene) => (
+                  <li key={scene.slug}>
+                    <Link href={`/create/${scene.slug}`} className={COLUMN_LINK}>
+                      {scene.name}
+                    </Link>
+                  </li>
+                ))}
             </ul>
           </div>
         ))}
         <div>
-          <p className="text-sm font-semibold text-ink-900">Resources</p>
+          <p className="text-sm font-semibold text-ink-900">{t("footer.resources")}</p>
           <ul className="mt-3 space-y-2">
             {RESOURCES.map((item) => (
               <li key={item.href}>
-                <Link href={item.href} className="text-sm text-ink-500 transition hover:text-brand-700">
-                  {item.label}
+                <Link href={item.href} className={COLUMN_LINK}>
+                  {t(item.label)}
                 </Link>
               </li>
             ))}
@@ -100,34 +130,16 @@ export function SiteFooter() {
       <div className="border-t border-ink-200 bg-ink-50">
         <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-3 px-4 py-6 text-sm text-ink-500 sm:px-6">
           <p>© {COPYRIGHT_YEAR} {SITE_NAME}</p>
-          <nav aria-label="Company" className="flex flex-wrap gap-5">
-            <Link href="/pricing" className="transition hover:text-brand-700">
-              Pricing
-            </Link>
-            <Link href="/about" className="transition hover:text-brand-700">
-              About
-            </Link>
-            <Link href="/press" className="transition hover:text-brand-700">
-              Press kit
-            </Link>
-            <Link href="/contact" className="transition hover:text-brand-700">
-              Contact
-            </Link>
-            <Link href="/privacy" className="transition hover:text-brand-700">
-              Privacy
-            </Link>
-            <Link href="/terms" className="transition hover:text-brand-700">
-              Terms
-            </Link>
-            <Link href="/aup" className="transition hover:text-brand-700">
-              Acceptable use
-            </Link>
-            <Link href="/report" className="transition hover:text-brand-700">
-              Report abuse
-            </Link>
+          <nav aria-label={t("footer.company")} className="flex flex-wrap gap-5">
+            {COMPANY.map((item) => (
+              <Link key={item.href} href={item.href} className="transition hover:text-brand-700">
+                {t(item.label)}
+              </Link>
+            ))}
           </nav>
         </div>
       </div>
+      {!english && <p className="border-t border-ink-100 bg-ink-50 px-4 pb-6 text-center text-xs text-ink-500">{t("footer.enNote")}</p>}
     </footer>
   );
 }

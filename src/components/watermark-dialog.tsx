@@ -6,6 +6,7 @@ import { trackEvent } from "@/lib/analytics";
 import { usePacks } from "@/lib/checkout";
 import type { TaskView } from "@/lib/types";
 
+import { useT } from "./locale-provider";
 import { PurchasePanel } from "./purchase-panel";
 
 /**
@@ -31,6 +32,7 @@ export function WatermarkDialog({
   /** Where the design is shown: right after a generation, or from My files. */
   source: "generator" | "history";
 }) {
+  const t = useT();
   const dialog = useRef<HTMLDialogElement>(null);
   const catalog = usePacks();
   const picture = task.thumb_url ?? task.preview_url;
@@ -66,15 +68,15 @@ export function WatermarkDialog({
     >
       <div className="flex items-start justify-between gap-3">
         <div>
-          <p className="eyebrow">One step left</p>
+          <p className="eyebrow">{t("dialog.oneStep")}</p>
           <h2 id="watermark-dialog-title" className="mt-1 text-xl font-bold tracking-tight text-ink-950">
-            Remove the watermark
+            {t("watermark.dialog.title")}
           </h2>
         </div>
         <button
           type="button"
           onClick={onClose}
-          aria-label="Close"
+          aria-label={t("common.close")}
           className="-mr-2 -mt-1 flex h-9 w-9 shrink-0 items-center justify-center rounded-full text-xl leading-none text-ink-500 hover:bg-ink-100 hover:text-ink-900"
         >
           ×
@@ -90,10 +92,10 @@ export function WatermarkDialog({
         </span>
         <div className="min-w-0 flex-1">
           <p className="truncate text-sm font-semibold text-ink-950">{sceneName}</p>
-          <p className="text-xs text-ink-600">Your design, as it is now: with the picraft.ai watermark</p>
+          <p className="text-xs text-ink-600">{t("watermark.dialog.now")}</p>
         </div>
         <span className="shrink-0 rounded-full border border-ink-200 bg-white px-2.5 py-1 text-xs font-semibold text-ink-900">
-          No watermark
+          {t("watermark.dialog.badge")}
         </span>
       </div>
 

@@ -1,0 +1,19 @@
+{
+  "scene": {
+    "translate-text-in-image": "traducir-imagen",
+    "edit-text-in-image": "editar-texto-en-imagen",
+    "remove-text-from-image": "quitar-texto-de-imagen"
+  },
+  "style": {
+    "translate-text-in-image/to-english": "al-ingles",
+    "translate-text-in-image/to-spanish": "al-espanol",
+    "translate-text-in-image/to-french": "al-frances",
+    "translate-text-in-image/to-german": "al-aleman",
+    "translate-text-in-image/to-japanese": "al-japones"
+  },
+  "blog": {
+    "how-to-translate-text-in-an-image": "como-traducir-el-texto-de-una-imagen",
+    "how-to-remove-text-from-an-image": "como-quitar-el-texto-de-una-imagen",
+    "how-to-edit-text-in-an-image": "como-editar-el-texto-de-una-imagen"
+  }
+}

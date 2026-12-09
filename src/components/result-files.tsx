@@ -11,6 +11,7 @@ import type { TaskView } from "@/lib/types";
 
 import { CompareSlider } from "./compare-slider";
 import { ImageActions } from "./image-actions";
+import { useT } from "./locale-provider";
 import { useSession } from "./session-provider";
 import { WatermarkDialog } from "./watermark-dialog";
 
@@ -42,6 +43,7 @@ export function ResultFiles({
   share,
   before,
   layout = "stage",
+  fileLabels,
   onNewVersion,
 }: {
   task: TaskView;
@@ -51,8 +53,11 @@ export function ResultFiles({
   share?: PinShare;
   before?: string | null;
   layout?: "stage" | "dialog";
+  /** What a file is called, by file id, when the page is in another language than the server's file labels. */
+  fileLabels?: Record<string, string>;
   onNewVersion?: (task: TaskView) => void;
 }) {
+  const t = useT();
   const [view, setView] = useState<"result" | "compare">("result");
   // The preview link can be dead: past its expiry on a tab left open for days, or the file was already deleted.
   const [broken, setBroken] = useState(false);
@@ -101,7 +106,7 @@ export function ResultFiles({
       {canCompare && (
         <div
           role="group"
-          aria-label="What to show"
+          aria-label={t("result.show")}
           className="mx-auto flex w-fit rounded-full bg-ink-100 p-0.5 text-xs font-medium"
         >
           {(["result", "compare"] as const).map((item) => (
@@ -114,7 +119,7 @@ export function ResultFiles({
                 view === item ? "bg-white text-ink-950 shadow-sm" : "text-ink-500 hover:text-ink-800"
               }`}
             >
-              {item === "result" ? "Result" : "Compare with original"}
+              {item === "result" ? t("result.view.result") : t("result.view.compare")}
             </button>
           ))}
         </div>
@@ -125,9 +130,9 @@ export function ResultFiles({
           <div className="mx-auto max-w-xl overflow-hidden rounded-xl border border-ink-200">
             <CompareSlider
               before={before}
-              beforeAlt="Your original photo"
+              beforeAlt={t("result.beforeAlt")}
               after={task.preview_url}
-              afterAlt="The result"
+              afterAlt={t("result.afterAlt")}
               width={task.files[0].width}
               height={task.files[0].height}
               sizes="(min-width: 640px) 576px, 100vw"
@@ -135,21 +140,20 @@ export function ResultFiles({
             />
           </div>
           <p className="text-center text-xs text-ink-500">
-            Drag to compare. The original is cropped to the shape of the result.
+            {t("result.compareHint")}
           </p>
         </>
       ) : broken ? (
         <p className="rounded-xl bg-ink-50 px-4 py-10 text-center text-sm text-ink-500">
-          This preview can&apos;t be loaded any more. Reload the page to get a fresh link. Files are deleted after a
-          while.
+          {t("result.broken")}
         </p>
       ) : (
         task.preview_url && (
-          <a href={task.preview_url} target="_blank" rel="noopener noreferrer" className="block" title="Open full size">
+          <a href={task.preview_url} target="_blank" rel="noopener noreferrer" className="block" title={t("result.openFull")}>
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
               src={task.preview_url}
-              alt={isEditTask(task) ? "The edited picture" : "Your generated design"}
+              alt={isEditTask(task) ? t("result.alt.edited") : t("result.alt.generated")}
               onError={() => setBroken(true)}
               className={`mx-auto ${pictureHeight} w-auto max-w-full rounded-xl border border-ink-200 transition-opacity ${transparent ? "checkerboard" : ""} ${editing ? "opacity-40" : ""}`}
             />
@@ -158,7 +162,7 @@ export function ResultFiles({
       )}
 
       {versions.length > 1 && (
-        <div role="group" aria-label="Versions of this image" className="flex flex-wrap items-center justify-center gap-1.5 text-xs">
+        <div role="group" aria-label={t("result.versions")} className="flex flex-wrap items-center justify-center gap-1.5 text-xs">
           {versions.map((item, index) => (
             <button
               key={item.task_id}
@@ -173,7 +177,7 @@ export function ResultFiles({
                 item === task ? "border-ink-950 bg-ink-950 text-white" : "border-ink-300 bg-white text-ink-700 hover:border-ink-500"
               }`}
             >
-              {versionLabel(item, index)}
+              {versionLabel(item, index, t)}
             </button>
           ))}
         </div>
@@ -181,11 +185,9 @@ export function ResultFiles({
 
       {watermarked && (
         <div className="rounded-xl border border-brand-200 bg-brand-50 p-3 text-sm text-ink-800" role="status">
-          <p className="font-medium text-ink-950">This design carries the picraft.ai watermark.</p>
+          <p className="font-medium text-ink-950">{t("result.watermark.title")}</p>
           <p className="mt-0.5 text-ink-700">
-            {canBuy
-              ? "Buy credits or a plan and it comes without, along with everything you make next."
-              : "Designs made with free credits carry it. Buying credits and plans opens very soon."}
+            {canBuy ? t("result.watermark.buy") : t("result.watermark.soon")}
           </p>
           {canBuy && (
             <button
@@ -196,7 +198,7 @@ export function ResultFiles({
               }}
               className="btn-primary mt-2.5 w-full sm:w-auto"
             >
-              Remove watermark
+              {t("result.watermark.remove")}
             </button>
           )}
         </div>
@@ -206,7 +208,7 @@ export function ResultFiles({
         {task.files.map((file, index) => (
           <li key={`${file.id}-${file.format}`} className="flex items-center justify-between gap-3 px-3 py-2">
             <div className="min-w-0">
-              <p className="truncate text-sm text-ink-900">{file.label}</p>
+              <p className="truncate text-sm text-ink-900">{fileLabels?.[file.id] ?? file.label}</p>
               <p className="text-xs text-ink-500">
                 {file.format.toUpperCase()} · {file.width}×{file.height} · {formatBytes(file.bytes)}
               </p>
@@ -229,7 +231,7 @@ export function ResultFiles({
                   : "border border-ink-300 bg-white text-ink-900 hover:bg-ink-50"
               }`}
             >
-              Download
+              {t("result.download")}
             </a>
           </li>
         ))}
@@ -251,18 +253,18 @@ export function ResultFiles({
       />
 
       <p className="flex flex-wrap items-center justify-center gap-x-4 gap-y-1 text-xs text-ink-500">
-        <span>Made with AI</span>
+        <span>{t("result.madeWithAi")}</span>
         {task.preview_url && share && (
           <a
             href={pinterestSaveUrl(task.preview_url, share)}
             target="_blank"
             rel="noopener noreferrer"
-            title="Opens Pinterest with a description and a link to this page. You can edit both before you save."
+            title={t("result.pin.title")}
             onClick={() => trackEvent("result_save_pin", { scene: task.scene, style: share.styleLabel, source })}
             className="inline-flex items-center gap-1 underline-offset-2 hover:text-ink-800 hover:underline"
           >
             <PinterestIcon />
-            Save to Pinterest
+            {t("result.pin.save")}
           </a>
         )}
       </p>
@@ -272,7 +274,7 @@ export function ResultFiles({
           open={unlocking}
           onClose={() => setUnlocking(false)}
           task={task}
-          sceneName={share?.sceneName ?? "Your design"}
+          sceneName={share?.sceneName ?? t("result.defaultName")}
           source={source === "history" ? "history" : "generator"}
         />
       )}

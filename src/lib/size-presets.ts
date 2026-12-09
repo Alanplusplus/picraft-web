@@ -6,6 +6,8 @@
  * size guide that cites the official page for it.
  */
 
+import { fill, type Tr } from "@/lib/i18n";
+
 export type ImageFormat = "jpg" | "png" | "webp" | "gif" | "tiff" | "other";
 
 /** Print resolution used for every print preset. */
@@ -91,15 +93,15 @@ export interface Check {
 
 const MB = 1024 * 1024;
 
-export function formatBytes(bytes: number): string {
-  if (bytes < 1024) return `${bytes} B`;
-  if (bytes < MB) return `${(bytes / 1024).toFixed(bytes < 10 * 1024 ? 1 : 0)} KB`;
-  return `${(bytes / MB).toFixed(bytes < 10 * MB ? 2 : 1)} MB`;
+export function formatBytes(bytes: number, tr: Tr = fill): string {
+  if (bytes < 1024) return tr("{n} B", { n: bytes });
+  if (bytes < MB) return tr("{n} KB", { n: (bytes / 1024).toFixed(bytes < 10 * 1024 ? 1 : 0) });
+  return tr("{n} MB", { n: (bytes / MB).toFixed(bytes < 10 * MB ? 2 : 1) });
 }
 
 /** A size limit as a person would write it: "2 MB", not "2.00 MB". */
-function formatLimit(bytes: number): string {
-  return bytes % MB === 0 ? `${bytes / MB} MB` : formatBytes(bytes);
+function formatLimit(bytes: number, tr: Tr = fill): string {
+  return bytes % MB === 0 ? tr("{n} MB", { n: bytes / MB }) : formatBytes(bytes, tr);
 }
 
 const FORMAT_LABEL: Record<ImageFormat, string> = {
@@ -111,9 +113,11 @@ const FORMAT_LABEL: Record<ImageFormat, string> = {
   other: "this format",
 };
 
-function formatList(formats: readonly string[]): string {
+function formatList(formats: readonly string[], tr: Tr = fill): string {
   const labels = formats.map((format) => FORMAT_LABEL[format as ImageFormat] ?? format.toUpperCase());
-  return labels.length <= 2 ? labels.join(" or ") : `${labels.slice(0, -1).join(", ")} or ${labels.at(-1)}`;
+  if (labels.length <= 1) return labels[0] ?? "";
+  if (labels.length === 2) return tr("{a} or {b}", { a: labels[0], b: labels[1] });
+  return tr("{list} or {last}", { list: labels.slice(0, -1).join(", "), last: labels.at(-1)! });
 }
 
 function gcd(a: number, b: number): number {
@@ -167,78 +171,107 @@ const frameLabel = (print: PrintSpec) => {
 };
 
 /** One-line description of the target size, for the preset table. */
-export function presetTargetLabel(preset: SizePreset): string {
+export function presetTargetLabel(preset: SizePreset, tr: Tr = fill): string {
   const target = presetTarget(preset);
   if (preset.print && target) {
-    return `${target.width}×${target.height} px at ${PRINT_DPI} DPI (${frameLabel(preset.print)} with bleed)`;
+    return tr("{w}×{h} px at {dpi} DPI ({frame} with bleed)", {
+      w: target.width,
+      h: target.height,
+      dpi: PRINT_DPI,
+      frame: frameLabel(preset.print),
+    });
   }
-  if (target) return `${target.width}×${target.height} px`;
-  if (preset.minLongSide) return `Longest side ${preset.minLongSide} px or more`;
-  return "See notes";
+  if (target) return tr("{w}×{h} px", { w: target.width, h: target.height });
+  if (preset.minLongSide) return tr("Longest side {n} px or more", { n: preset.minLongSide });
+  return tr("See notes");
 }
 
 /** The other rules of a preset, as short phrases for the preset table. */
-export function presetRules(preset: SizePreset): string[] {
+export function presetRules(preset: SizePreset, tr: Tr = fill): string[] {
   const rules: string[] = [];
   const aspect = expectedAspect(preset);
-  if (preset.minHeightToWidth) rules.push(`Height at least ${preset.minHeightToWidth}× the width`);
-  else if (aspect && !preset.print) rules.push(`Ratio ${aspect[0]}:${aspect[1]}`);
-  if (preset.minWidth && preset.minHeight) rules.push(`Minimum ${preset.minWidth}×${preset.minHeight} px`);
-  else if (preset.minWidth) rules.push(`At least ${preset.minWidth} px wide`);
-  else if (preset.minHeight) rules.push(`At least ${preset.minHeight} px tall`);
-  if (preset.recLongSide) rules.push(`${preset.recLongSide} px or more recommended`);
-  if (preset.maxSide) rules.push(`Up to ${preset.maxSide.toLocaleString("en-US")} px`);
-  if (preset.formats) rules.push(formatList(preset.formats));
+  if (preset.minHeightToWidth) rules.push(tr("Height at least {n}× the width", { n: preset.minHeightToWidth }));
+  else if (aspect && !preset.print) rules.push(tr("Ratio {w}:{h}", { w: aspect[0], h: aspect[1] }));
+  if (preset.minWidth && preset.minHeight) rules.push(tr("Minimum {w}×{h} px", { w: preset.minWidth, h: preset.minHeight }));
+  else if (preset.minWidth) rules.push(tr("At least {n} px wide", { n: preset.minWidth }));
+  else if (preset.minHeight) rules.push(tr("At least {n} px tall", { n: preset.minHeight }));
+  if (preset.recLongSide) rules.push(tr("{n} px or more recommended", { n: preset.recLongSide }));
+  if (preset.maxSide) rules.push(tr("Up to {n} px", { n: preset.maxSide.toLocaleString("en-US") }));
+  if (preset.formats) rules.push(formatList(preset.formats, tr));
   if (preset.warnBytes && preset.maxBytes) {
-    rules.push(`${formatLimit(preset.warnBytes)} or less is safest, ${formatLimit(preset.maxBytes)} at most`);
-  } else if (preset.maxBytes) rules.push(`Under ${formatLimit(preset.maxBytes)}`);
+    rules.push(
+      tr("{warn} or less is safest, {max} at most", {
+        warn: formatLimit(preset.warnBytes, tr),
+        max: formatLimit(preset.maxBytes, tr),
+      }),
+    );
+  } else if (preset.maxBytes) rules.push(tr("Under {limit}", { limit: formatLimit(preset.maxBytes, tr) }));
   if (preset.print) {
     const { bleed, safe, unit } = preset.print;
-    rules.push(`${bleed} ${unit} bleed on every edge`);
-    if (safe) rules.push(`Keep text ${safe} ${unit} inside the trim`);
+    rules.push(tr("{n} {unit} bleed on every edge", { n: bleed, unit }));
+    if (safe) rules.push(tr("Keep text {n} {unit} inside the trim", { n: safe, unit }));
   }
-  if (preset.transparent) rules.push("Transparent background");
-  if (preset.whiteBackground) rules.push("Pure white background");
-  if (preset.minFill) rules.push(`Product fills ${Math.round(preset.minFill * 100)}% or more`);
+  if (preset.transparent) rules.push(tr("Transparent background"));
+  if (preset.whiteBackground) rules.push(tr("Pure white background"));
+  if (preset.minFill) rules.push(tr("Product fills {n}% or more", { n: Math.round(preset.minFill * 100) }));
   return rules;
 }
 
 /** Runs every check that applies to the preset. The order is the order shown on the page. */
-export function runChecks(preset: SizePreset, image: ImageInfo): Check[] {
+export function runChecks(preset: SizePreset, image: ImageInfo, tr: Tr = fill): Check[] {
   const checks: Check[] = [];
   const { width, height, bytes, format } = image;
   const longSide = Math.max(width, height);
   const target = presetTarget(preset);
+  const formatName = format === "other" ? tr("this format") : FORMAT_LABEL[format];
 
   // Pixel size, or resolution at print size.
   if (preset.print && target) {
     const frame = printFrameInches(preset.print);
     const dpi = Math.min(width / frame.width, height / frame.height);
-    const detail = `Printed at ${frameLabel(preset.print)} (trim plus bleed), this image is ${Math.round(dpi)} DPI. The target is ${target.width}×${target.height} px at ${PRINT_DPI} DPI.`;
+    const detail = tr(
+      "Printed at {frame} (trim plus bleed), this image is {dpi} DPI. The target is {tw}×{th} px at {targetDpi} DPI.",
+      {
+        frame: frameLabel(preset.print),
+        dpi: Math.round(dpi),
+        tw: target.width,
+        th: target.height,
+        targetDpi: PRINT_DPI,
+      },
+    );
     const status: CheckStatus = dpi >= PRINT_DPI - 1 ? "pass" : dpi >= 150 ? "warn" : "fail";
     checks.push({
       id: "resolution",
       status,
-      title: "Resolution at print size",
+      title: tr("Resolution at print size"),
       detail:
         status === "pass"
           ? detail
-          : `${detail} Most print shops ask for ${PRINT_DPI} DPI; below about 150 DPI print looks soft.`,
+          : tr("{detail} Most print shops ask for {dpi} DPI; below about 150 DPI print looks soft.", {
+              detail,
+              dpi: PRINT_DPI,
+            }),
     });
   } else if (preset.minLongSide) {
     let status: CheckStatus = "pass";
-    let detail = `Longest side is ${longSide} px.`;
+    let detail = tr("Longest side is {n} px.", { n: longSide });
     if (longSide < preset.minLongSide) {
       status = "fail";
-      detail = `Longest side is ${longSide} px; the minimum is ${preset.minLongSide} px.`;
+      detail = tr("Longest side is {n} px; the minimum is {min} px.", { n: longSide, min: preset.minLongSide });
     } else if (preset.recLongSide && longSide < preset.recLongSide) {
       status = "warn";
-      detail = `Longest side is ${longSide} px. That meets the ${preset.minLongSide} px minimum, but ${preset.recLongSide} px or more is recommended.`;
+      detail = tr(
+        "Longest side is {n} px. That meets the {min} px minimum, but {rec} px or more is recommended.",
+        { n: longSide, min: preset.minLongSide, rec: preset.recLongSide },
+      );
     } else if (preset.maxSide && longSide > preset.maxSide) {
       status = "fail";
-      detail = `Longest side is ${longSide} px; the maximum is ${preset.maxSide.toLocaleString("en-US")} px.`;
+      detail = tr("Longest side is {n} px; the maximum is {max} px.", {
+        n: longSide,
+        max: preset.maxSide.toLocaleString("en-US"),
+      });
     }
-    checks.push({ id: "pixels", status, title: "Pixel size", detail });
+    checks.push({ id: "pixels", status, title: tr("Pixel size"), detail });
   } else if (target) {
     const belowMin = (preset.minWidth && width < preset.minWidth) || (preset.minHeight && height < preset.minHeight);
     const hasMin = Boolean(preset.minWidth || preset.minHeight);
@@ -246,27 +279,48 @@ export function runChecks(preset: SizePreset, image: ImageInfo): Check[] {
     let detail: string;
     if (belowMin) {
       status = "fail";
-      const need = [preset.minWidth && `${preset.minWidth} px wide`, preset.minHeight && `${preset.minHeight} px tall`]
-        .filter(Boolean)
-        .join(" and ");
-      detail = `${width}×${height} px is below the minimum of ${need}.`;
+      const need =
+        preset.minWidth && preset.minHeight
+          ? tr("{w} px wide and {h} px tall", { w: preset.minWidth, h: preset.minHeight })
+          : preset.minWidth
+            ? tr("{w} px wide", { w: preset.minWidth })
+            : tr("{h} px tall", { h: preset.minHeight! });
+      detail = tr("{w}×{h} px is below the minimum of {need}.", { w: width, h: height, need });
     } else if (width >= target.width && height >= target.height) {
       status = "pass";
       detail =
         width === target.width && height === target.height
-          ? `${width}×${height} px, exactly the target.`
-          : `${width}×${height} px, at or above the ${target.width}×${target.height} px target.`;
+          ? tr("{w}×{h} px, exactly the target.", { w: width, h: height })
+          : tr("{w}×{h} px, at or above the {tw}×{th} px target.", {
+              w: width,
+              h: height,
+              tw: target.width,
+              th: target.height,
+            });
     } else {
       status = "warn";
       detail = hasMin
-        ? `${width}×${height} px meets the minimum but is smaller than the ${target.width}×${target.height} px target.`
-        : `${width}×${height} px is smaller than the ${target.width}×${target.height} px target, so it would be scaled up and look soft.`;
+        ? tr("{w}×{h} px meets the minimum but is smaller than the {tw}×{th} px target.", {
+            w: width,
+            h: height,
+            tw: target.width,
+            th: target.height,
+          })
+        : tr("{w}×{h} px is smaller than the {tw}×{th} px target, so it would be scaled up and look soft.", {
+            w: width,
+            h: height,
+            tw: target.width,
+            th: target.height,
+          });
     }
     if (status !== "fail" && preset.maxSide && longSide > preset.maxSide) {
       status = "fail";
-      detail = `Longest side is ${longSide} px; the maximum is ${preset.maxSide.toLocaleString("en-US")} px.`;
+      detail = tr("Longest side is {n} px; the maximum is {max} px.", {
+        n: longSide,
+        max: preset.maxSide.toLocaleString("en-US"),
+      });
     }
-    checks.push({ id: "pixels", status, title: "Pixel size", detail });
+    checks.push({ id: "pixels", status, title: tr("Pixel size"), detail });
   }
 
   // Aspect ratio.
@@ -278,42 +332,63 @@ export function runChecks(preset: SizePreset, image: ImageInfo): Check[] {
     checks.push({
       id: "aspect",
       status: ok ? "pass" : "fail",
-      title: "Aspect ratio",
+      title: tr("Aspect ratio"),
       detail: ok
-        ? `Height is ${ratio.toFixed(2)}× the width, at least the ${preset.minHeightToWidth}:1 that is required.`
-        : `Height is only ${ratio.toFixed(2)}× the width; at least ${preset.minHeightToWidth}:1 is required. Make the image taller or crop the sides.`,
+        ? tr("Height is {ratio}× the width, at least the {min}:1 that is required.", {
+            ratio: ratio.toFixed(2),
+            min: preset.minHeightToWidth,
+          })
+        : tr(
+            "Height is only {ratio}× the width; at least {min}:1 is required. Make the image taller or crop the sides.",
+            { ratio: ratio.toFixed(2), min: preset.minHeightToWidth },
+          ),
     });
   } else if (aspect) {
     const expected = aspect[0] / aspect[1];
     const off = Math.abs(actual - expected) / expected;
     const expectedText = preset.aspect ? `${aspect[0]}:${aspect[1]}` : ratioLabel(aspect[0], aspect[1]);
     const cropPercent = Math.round((actual > expected ? 1 - expected / actual : 1 - actual / expected) * 100);
-    const edge = actual > expected ? "sides" : "top and bottom";
+    const edge = actual > expected ? tr("sides") : tr("top and bottom");
+    const actualRatio = ratioLabel(width, height);
     let status: CheckStatus = "pass";
-    let detail = `${ratioLabel(width, height)} matches ${expectedText}.`;
+    let detail = tr("{actual} matches {expected}.", { actual: actualRatio, expected: expectedText });
     if (off > 0.05) {
       status = "fail";
-      detail = `${ratioLabel(width, height)} is not ${expectedText}. Crop about ${cropPercent}% from the ${edge}, or the platform or printer will crop for you.`;
+      detail = tr("{actual} is not {expected}. Crop about {percent}% from the {edge}, or the platform or printer will crop for you.", {
+        actual: actualRatio,
+        expected: expectedText,
+        percent: cropPercent,
+        edge,
+      });
     } else if (off > 0.01) {
       status = "warn";
-      detail = `${ratioLabel(width, height)} is close to ${expectedText} (off by ${(off * 100).toFixed(1)}%). A small crop of about ${cropPercent}% from the ${edge} fixes it.`;
+      detail = tr(
+        "{actual} is close to {expected} (off by {off}%). A small crop of about {percent}% from the {edge} fixes it.",
+        {
+          actual: actualRatio,
+          expected: expectedText,
+          off: (off * 100).toFixed(1),
+          percent: cropPercent,
+          edge,
+        },
+      );
     }
-    checks.push({ id: "aspect", status, title: "Aspect ratio", detail });
+    checks.push({ id: "aspect", status, title: tr("Aspect ratio"), detail });
   }
 
   // File size.
   if (preset.maxBytes || preset.warnBytes) {
     const note = preset.bytesNote ? ` ${preset.bytesNote}` : "";
     let status: CheckStatus = "pass";
-    let detail = `${formatBytes(bytes)}, within the limit.`;
+    let detail = tr("{size}, within the limit.", { size: formatBytes(bytes, tr) });
     if (preset.maxBytes && bytes > preset.maxBytes) {
       status = "fail";
-      detail = `${formatBytes(bytes)} is over the ${formatLimit(preset.maxBytes)} limit.`;
+      detail = tr("{size} is over the {limit} limit.", { size: formatBytes(bytes, tr), limit: formatLimit(preset.maxBytes, tr) });
     } else if (preset.warnBytes && bytes > preset.warnBytes) {
       status = "warn";
-      detail = `${formatBytes(bytes)} is over ${formatLimit(preset.warnBytes)}.`;
+      detail = tr("{size} is over {limit}.", { size: formatBytes(bytes, tr), limit: formatLimit(preset.warnBytes, tr) });
     }
-    checks.push({ id: "bytes", status, title: "File size", detail: `${detail}${note}` });
+    checks.push({ id: "bytes", status, title: tr("File size"), detail: `${detail}${note}` });
   }
 
   // File type.
@@ -322,10 +397,13 @@ export function runChecks(preset: SizePreset, image: ImageInfo): Check[] {
     checks.push({
       id: "format",
       status: ok ? "pass" : "fail",
-      title: "File type",
+      title: tr("File type"),
       detail: ok
-        ? `${FORMAT_LABEL[format]} is accepted.`
-        : `${FORMAT_LABEL[format] === "this format" ? "This file type" : FORMAT_LABEL[format]} is not on the accepted list: ${formatList(preset.formats)}.`,
+        ? tr("{format} is accepted.", { format: formatName })
+        : tr("{format} is not on the accepted list: {list}.", {
+            format: format === "other" ? tr("This file type") : formatName,
+            list: formatList(preset.formats, tr),
+          }),
     });
   }
 
@@ -335,10 +413,10 @@ export function runChecks(preset: SizePreset, image: ImageInfo): Check[] {
     checks.push({
       id: "transparent",
       status: ok ? "pass" : "fail",
-      title: "Transparent background",
+      title: tr("Transparent background"),
       detail: ok
-        ? `${Math.round(image.transparentShare * 100)}% of the pixels are transparent.`
-        : "No transparent pixels found, so the background is solid. Export a PNG with the background removed.",
+        ? tr("{n}% of the pixels are transparent.", { n: Math.round(image.transparentShare * 100) })
+        : tr("No transparent pixels found, so the background is solid. Export a PNG with the background removed."),
     });
   }
 
@@ -349,11 +427,14 @@ export function runChecks(preset: SizePreset, image: ImageInfo): Check[] {
     checks.push({
       id: "white",
       status,
-      title: "Pure white background (estimate)",
+      title: tr("Pure white background (estimate)"),
       detail:
         status === "pass"
-          ? `${Math.round(share * 100)}% of the border pixels are pure white (RGB 255, 255, 255 within JPEG noise).`
-          : `Only ${Math.round(share * 100)}% of the border pixels are pure white. Marketplace main images need RGB 255, 255, 255; off-white and shadows at the edge fail.`,
+          ? tr("{n}% of the border pixels are pure white (RGB 255, 255, 255 within JPEG noise).", { n: Math.round(share * 100) })
+          : tr(
+              "Only {n}% of the border pixels are pure white. Marketplace main images need RGB 255, 255, 255; off-white and shadows at the edge fail.",
+              { n: Math.round(share * 100) },
+            ),
     });
   }
   if (preset.minFill) {
@@ -361,10 +442,13 @@ export function runChecks(preset: SizePreset, image: ImageInfo): Check[] {
     checks.push({
       id: "fill",
       status: ok ? "pass" : "warn",
-      title: "Product fill (estimate)",
+      title: tr("Product fill (estimate)"),
       detail: ok
-        ? `The product spans about ${Math.round(image.fill * 100)}% of the frame.`
-        : `The product spans about ${Math.round(image.fill * 100)}% of the frame; ${Math.round(preset.minFill * 100)}% or more is asked for. The marketplace does not publish how it measures this, so treat it as a guide.`,
+        ? tr("The product spans about {n}% of the frame.", { n: Math.round(image.fill * 100) })
+        : tr(
+            "The product spans about {n}% of the frame; {min}% or more is asked for. The marketplace does not publish how it measures this, so treat it as a guide.",
+            { n: Math.round(image.fill * 100), min: Math.round(preset.minFill * 100) },
+          ),
     });
   }
 
@@ -380,7 +464,7 @@ export const MAX_TEMPLATE_PIXELS = 16_000_000;
  * An SVG guide layer at the exact pixel size of the preset: bleed band, trim line and safe area for print,
  * and the keep-clear or text zones for platform presets. Put it under the artwork and hide it before export.
  */
-export function buildTemplateSvg(preset: SizePreset): string | null {
+export function buildTemplateSvg(preset: SizePreset, tr: Tr = fill): string | null {
   const target = presetTarget(preset);
   if (!target) return null;
   const { width: w, height: h } = target;
@@ -407,9 +491,11 @@ export function buildTemplateSvg(preset: SizePreset): string | null {
     }
     const inner = bleed + Math.max(safe, 0) + font * 0.6;
     parts.push(label(inner, inner + font, title, "#111111"));
-    parts.push(label(inner, inner + font * 2.4, "Black line: trim (final cut)", "#111111"));
-    if (safe > 0) parts.push(label(inner, inner + font * 3.8, "Blue dashes: safe area, keep text inside", "#2563eb"));
-    parts.push(label(inner, inner + font * (safe > 0 ? 5.2 : 3.8), "Pink band: bleed, extend the background to the edge", "#b4381f"));
+    parts.push(label(inner, inner + font * 2.4, tr("Black line: trim (final cut)"), "#111111"));
+    if (safe > 0) parts.push(label(inner, inner + font * 3.8, tr("Blue dashes: safe area, keep text inside"), "#2563eb"));
+    parts.push(
+      label(inner, inner + font * (safe > 0 ? 5.2 : 3.8), tr("Pink band: bleed, extend the background to the edge"), "#b4381f"),
+    );
   } else {
     parts.push(`<rect width="${w}" height="${h}" fill="#ffffff" stroke="#111111" stroke-width="${stroke * 2}"/>`);
     for (const zone of preset.zones ?? []) {

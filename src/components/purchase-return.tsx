@@ -5,7 +5,9 @@ import { useEffect, useRef, useState } from "react";
 import { api } from "@/lib/api-client";
 import { trackEvent } from "@/lib/analytics";
 import { consumeCheckoutContext, type CheckoutContext } from "@/lib/checkout";
+import type { MessageKey } from "@/lib/i18n";
 
+import { useT } from "./locale-provider";
 import { useSession } from "./session-provider";
 
 const CHECK_EVERY_MS = 5000;
@@ -14,10 +16,10 @@ const MAX_CHECKS = 24;
 type Notice = { tone: "ok" | "wait" | "bad"; text: string };
 type Arrival = { kind: "purchase"; context: CheckoutContext | null } | { kind: "restore"; outcome: string };
 
-const RESTORE_NOTICES: Record<string, Notice> = {
-  ok: { tone: "ok", text: "Your credits and files are back on this device." },
-  none: { tone: "bad", text: "We couldn't find credits for that email. Contact support if you think this is a mistake." },
-  expired: { tone: "bad", text: "That link has expired. Request a new one and open it within 30 minutes." },
+const RESTORE_NOTICES: Record<string, { tone: Notice["tone"]; key: MessageKey }> = {
+  ok: { tone: "ok", key: "return.restore.ok" },
+  none: { tone: "bad", key: "return.restore.none" },
+  expired: { tone: "bad", key: "return.restore.expired" },
 };
 
 /** What the visitor came back with, taken out of the address so a reload does not repeat it. */
@@ -47,6 +49,7 @@ function takeArrival(): Arrival | null {
  *   ?restore=ok|none|expired   from the restore-by-email link: say what happened.
  */
 export function PurchaseReturn() {
+  const t = useT();
   const { ready, refresh } = useSession();
   const [notice, setNotice] = useState<Notice | null>(null);
   // Read once: React runs effects twice in development, and the second run must not find the address already clean.
@@ -61,12 +64,12 @@ export function PurchaseReturn() {
     let stop = false;
     void (async () => {
       if (current.kind === "restore") {
-        setNotice(RESTORE_NOTICES[current.outcome]);
+        setNotice({ tone: RESTORE_NOTICES[current.outcome].tone, text: t(RESTORE_NOTICES[current.outcome].key) });
         trackEvent("restore_return", { result: current.outcome });
         await refresh();
         return;
       }
-      setNotice({ tone: "wait", text: "Thank you! We're confirming your payment…" });
+      setNotice({ tone: "wait", text: t("return.confirming") });
       for (let attempt = 0; attempt < MAX_CHECKS && !stop; attempt += 1) {
         const res = await api.confirmPayment();
         if (stop) return;
@@ -77,8 +80,8 @@ export function PurchaseReturn() {
           setNotice({
             tone: "ok",
             text: current.context
-              ? `Payment confirmed. ${current.context.credits} credits have been added.`
-              : "Payment confirmed. Your credits have been added.",
+              ? t("return.confirmedN", { n: current.context.credits })
+              : t("return.confirmed"),
           });
           trackEvent("purchase_return", { result: status, pack: current.context?.pack, kind: current.context?.kind });
           return;
@@ -89,7 +92,7 @@ export function PurchaseReturn() {
       if (!stop) {
         setNotice({
           tone: "wait",
-          text: "Your payment is still processing. Credits are added the moment it clears; reload this page in a minute.",
+          text: t("return.pending"),
         });
         trackEvent("purchase_return", { result: "pending" });
       }
@@ -97,7 +100,7 @@ export function PurchaseReturn() {
     return () => {
       stop = true;
     };
-  }, [ready, refresh]);
+  }, [ready, refresh, t]);
 
   if (!notice) return null;
   const tone =
@@ -110,7 +113,7 @@ export function PurchaseReturn() {
     <div className={`border-b px-4 py-2.5 text-center text-sm font-medium ${tone}`} role="status">
       {notice.text}{" "}
       <button type="button" onClick={() => setNotice(null)} className="ml-2 underline">
-        Dismiss
+        {t("return.dismiss")}
       </button>
     </div>
   );

@@ -1,11 +1,12 @@
 "use client";
 
-import Link from "next/link";
+import Link from "@/components/link";
 import { useEffect, useRef, useState } from "react";
 
 import { api } from "@/lib/api-client";
 import { trackEvent } from "@/lib/analytics";
 import { isPlan, startCheckout, usePacks } from "@/lib/checkout";
+import type { Locale, MessageKey, Translate } from "@/lib/i18n";
 import {
   CREDIT_PACKS,
   SUBSCRIPTION_PLANS,
@@ -20,6 +21,7 @@ import {
 import { SUPPORT_EMAIL } from "@/lib/site";
 import type { Account } from "@/lib/types";
 
+import { useLocale, useT } from "./locale-provider";
 import { useSession } from "./session-provider";
 
 /** How long the buttons stay busy after the visitor was sent to the payment page, if the browser never left. */
@@ -28,12 +30,32 @@ const REDIRECT_PATIENCE_MS = 20_000;
 type Offer = ClientPack | ClientPlan;
 
 /** "Nov 19, 2026" from a Unix time. */
-function formatDay(seconds: number): string {
-  return new Date(seconds * 1000).toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric" });
+function formatDay(seconds: number, locale: Locale): string {
+  return new Date(seconds * 1000).toLocaleDateString(locale === "en" ? "en-US" : locale, {
+    month: "short",
+    day: "numeric",
+    year: "numeric",
+  });
 }
 
-function planName(id: string): string {
-  return SUBSCRIPTION_PLANS.find((plan) => plan.id === id)?.name ?? id;
+const OFFER_NAMES: Record<string, MessageKey> = {
+  starter: "offer.starter.name",
+  creator: "offer.creator.name",
+  studio: "offer.studio.name",
+  weekly: "offer.weekly.name",
+  monthly: "offer.monthly.name",
+};
+const OFFER_TAGS: Record<string, MessageKey> = { "Most popular": "offer.tag.popular", "Best value": "offer.tag.best" };
+
+/** The name of a pack or plan in the language of the page; a name this table does not know is shown as it is. */
+function offerName(offer: { id: string; name: string }, t: Translate): string {
+  const key = OFFER_NAMES[offer.id];
+  return key ? t(key) : offer.name;
+}
+
+function planName(id: string, t: Translate): string {
+  const plan = SUBSCRIPTION_PLANS.find((item) => item.id === id);
+  return plan ? offerName(plan, t) : id;
 }
 
 function OfferCard({
@@ -53,8 +75,11 @@ function OfferCard({
   current: boolean;
   onBuy: () => void;
 }) {
+  const t = useT();
   const plan = isPlan(offer);
-  const price = plan ? planPriceLabel(offer) : formatPrice(offer.priceCents);
+  const price = plan ? planPriceLabel(offer, t) : formatPrice(offer.priceCents);
+  const name = offerName(offer, t);
+  const tag = offer.tag ? t(OFFER_TAGS[offer.tag] ?? "offer.tag.popular") : null;
   // What the offer is, said once on the card: the credits first, then what they cost. How a pack or a plan works (never
   // expires, renews until cancelled) is said once above the cards, and the button only says what pressing it does.
   return (
@@ -65,27 +90,27 @@ function OfferCard({
     >
       {offer.tag && (
         <span className="absolute -top-2.5 left-4 rounded-full bg-brand-600 px-2.5 py-0.5 text-xs font-semibold text-white">
-          {offer.tag}
+          {OFFER_TAGS[offer.tag] ? tag : offer.tag}
         </span>
       )}
       <div className="min-w-0">
-        <h3 className="text-sm font-medium text-ink-600">{offer.name}</h3>
+        <h3 className="text-sm font-medium text-ink-600">{name}</h3>
         <p className="text-2xl font-bold leading-tight text-ink-950 sm:text-3xl">
-          {offer.credits} <span className="text-sm font-semibold text-ink-600 sm:text-base">credits</span>
+          {offer.credits} <span className="text-sm font-semibold text-ink-600 sm:text-base">{t("offer.creditsWord")}</span>
         </p>
         <p className="mt-0.5 flex flex-wrap items-baseline gap-x-1.5 text-sm">
           <span className="whitespace-nowrap font-semibold text-ink-900">{price}</span>
-          <span className="whitespace-nowrap text-xs text-ink-500">{pricePerCredit(offer)} each</span>
+          <span className="whitespace-nowrap text-xs text-ink-500">{t("offer.each", { price: pricePerCredit(offer) })}</span>
         </p>
       </div>
       <button
         type="button"
         onClick={onBuy}
         disabled={disabled || current}
-        aria-label={`${plan ? "Subscribe to" : "Buy"} ${offer.name}: ${offer.credits} credits, ${price}`}
+        aria-label={t(plan ? "offer.aria.subscribe" : "offer.aria.buy", { name, credits: offer.credits, price })}
         className={`shrink-0 whitespace-nowrap sm:mt-4 ${offer.tag ? "btn-primary" : "btn-secondary"}`}
       >
-        {busy ? "Opening…" : current ? "Current plan" : closed ? "Opening soon" : plan ? "Subscribe" : "Buy"}
+        {busy ? t("offer.opening") : current ? t("offer.current") : closed ? t("offer.soon") : plan ? t("offer.subscribe") : t("offer.buy")}
       </button>
     </li>
   );
@@ -101,22 +126,22 @@ function CheckIcon() {
 
 /** The thing most buyers are after, said in one line where they pay: any purchase takes the watermark off every design. */
 function WatermarkPerk() {
+  const t = useT();
   return (
     <p className="flex items-start gap-2 rounded-xl border border-emerald-200 bg-emerald-50 px-3 py-2 text-sm text-emerald-900">
       <CheckIcon />
       <span>
-        <strong className="font-semibold">Removes the picraft.ai watermark</strong> from every design you&apos;ve made, and from the
-        ones to come.
+        <strong className="font-semibold">{t("perk.strong")}</strong>
+        {t("perk.rest")}
       </span>
     </p>
   );
 }
 
-const PACKS_NOTE = "One-time payment. Credits never expire.";
-const PLANS_NOTE = "Renews automatically until you cancel. Each period's credits expire with it.";
-
 /** What the visitor's subscription is doing, and the way to manage it (cancel, change the card, receipts). */
 export function SubscriptionStatus({ account }: { account: Account }) {
+  const t = useT();
+  const locale = useLocale();
   const [opening, setOpening] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const sub = account.subscription;
@@ -136,34 +161,38 @@ export function SubscriptionStatus({ account }: { account: Account }) {
     setOpening(false);
     if (res.code !== 200 || !res.data?.url) {
       popup?.close();
-      setError(res.message || "Couldn't open the subscription page. Please try again.");
+      setError(res.message || t("sub.portalError"));
       return;
     }
     if (popup && !popup.closed) popup.location.href = res.data.url;
     else window.location.href = res.data.url;
   }
 
-  const name = planName(sub.plan);
-  const end = sub.period_end ? formatDay(sub.period_end) : null;
+  const name = planName(sub.plan, t);
+  const end = sub.period_end ? formatDay(sub.period_end, locale) : null;
   const text =
     sub.status === "canceling"
-      ? `Your ${name} plan has been cancelled${end ? ` and ends on ${end}` : ""}. Nothing more will be charged.`
+      ? end
+        ? t("sub.canceling.end", { name, end })
+        : t("sub.canceling", { name })
       : sub.status === "past_due"
-        ? `Your last ${name} payment didn't go through. Update your payment method to keep your plan.`
-        : `Your ${name} plan is active${end ? ` and renews on ${end}` : ""}.`;
+        ? t("sub.pastDue", { name })
+        : end
+          ? t("sub.active.end", { name, end })
+          : t("sub.active", { name });
   return (
     <div className="rounded-xl border border-ink-200 bg-ink-50 p-3 text-sm text-ink-800">
       <p className="font-medium">{text}</p>
       {account.sub_credits > 0 && account.sub_expires_at && (
         <p className="mt-0.5 text-xs text-ink-700">
-          {account.sub_credits} plan credits left, valid until {formatDay(account.sub_expires_at)}.
+          {t("sub.credits", { n: account.sub_credits, date: formatDay(account.sub_expires_at, locale) })}
         </p>
       )}
       <p className="mt-2">
         <button type="button" onClick={() => void manage()} disabled={opening} className="text-xs font-semibold underline">
-          {opening ? "Opening…" : "Manage subscription"}
+          {opening ? t("offer.opening") : t("sub.manage")}
         </button>
-        <span className="text-xs text-ink-500"> · cancel any time, change your card, see receipts</span>
+        <span className="text-xs text-ink-500">{t("sub.manageHint")}</span>
       </p>
       {error && <p className="mt-1 text-xs text-brand-700">{error}</p>}
     </div>
@@ -171,6 +200,7 @@ export function SubscriptionStatus({ account }: { account: Account }) {
 }
 
 function RestoreForm() {
+  const t = useT();
   const [open, setOpen] = useState(false);
   const [email, setEmail] = useState("");
   const [sending, setSending] = useState(false);
@@ -189,14 +219,14 @@ function RestoreForm() {
   if (!open) {
     return (
       <button type="button" onClick={() => setOpen(true)} className="text-xs font-medium text-ink-700 underline">
-        Bought credits before? Restore them by email
+        {t("restore.open")}
       </button>
     );
   }
   return (
     <form onSubmit={onSubmit} className="space-y-2">
       <label htmlFor="restore-email" className="block text-xs font-medium text-ink-800">
-        The email you used at checkout
+        {t("restore.label")}
       </label>
       <div className="flex gap-2">
         <input
@@ -209,7 +239,7 @@ function RestoreForm() {
           className="field min-w-0 flex-1"
         />
         <button type="submit" disabled={sending} className="btn-primary shrink-0 px-4 py-2.5">
-          {sending ? "Sending…" : "Send link"}
+          {sending ? t("restore.sending") : t("restore.send")}
         </button>
       </div>
       {message && (
@@ -239,6 +269,7 @@ export function PurchasePanel({
   /** Say that buying removes the watermark. Left out where the page says it in its own way, and for an account that has paid. */
   perk?: boolean;
 }) {
+  const t = useT();
   const { account } = useSession();
   const catalog = usePacks();
   const [buying, setBuying] = useState<string | null>(null);
@@ -306,11 +337,11 @@ export function PurchasePanel({
       {perk && !buyer && <WatermarkPerk />}
 
       {compact && (
-        <div role="tablist" aria-label="How to buy credits" className="flex gap-1 rounded-full bg-ink-100 p-1 text-sm font-medium">
+        <div role="tablist" aria-label={t("buy.howTo")} className="flex gap-1 rounded-full bg-ink-100 p-1 text-sm font-medium">
           {(
             [
-              ["packs", "Credit packs"],
-              ["plans", "Subscriptions"],
+              ["packs", t("buy.packs")],
+              ["plans", t("buy.plans")],
             ] as const
           ).map(([id, label]) => (
             <button
@@ -333,10 +364,10 @@ export function PurchasePanel({
         <section aria-labelledby={compact ? undefined : "packs-heading"}>
           {!compact && (
             <h2 id="packs-heading" className="text-lg font-semibold text-ink-950">
-              Credit packs
+              {t("buy.packs")}
             </h2>
           )}
-          <p className="text-sm text-ink-700">{PACKS_NOTE}</p>
+          <p className="text-sm text-ink-700">{t("buy.packsNote")}</p>
           {renderOffers(packs)}
         </section>
       )}
@@ -345,21 +376,21 @@ export function PurchasePanel({
         <section aria-labelledby={compact ? undefined : "plans-heading"}>
           {!compact && (
             <h2 id="plans-heading" className="text-lg font-semibold text-ink-950">
-              Subscriptions
+              {t("buy.plans")}
             </h2>
           )}
-          <p className="text-sm text-ink-700">{PLANS_NOTE}</p>
+          <p className="text-sm text-ink-700">{t("buy.plansNote")}</p>
           {renderOffers(plans)}
         </section>
       )}
 
       {closed && (
         <p className="rounded-lg border border-ink-200 bg-ink-50 p-3 text-sm text-ink-700">
-          Credit packs and subscriptions open very soon. Email{" "}
+          {t("buy.closed.a")}{" "}
           <a className="underline" href={`mailto:${SUPPORT_EMAIL}?subject=PiCraft%20credits`}>
             {SUPPORT_EMAIL}
           </a>{" "}
-          and we&apos;ll tell you the day they open.
+          {t("buy.closed.b")}
         </p>
       )}
 
@@ -367,18 +398,16 @@ export function PurchasePanel({
 
       <p className="text-xs text-ink-500">
         {compact ? (
-          <>Prices in USD. Payments are handled by Waffo, our merchant of record. </>
+          <>{t("buy.footer.compact")}</>
         ) : (
           <>
-            Prices in USD. Subscriptions renew until you cancel them in{" "}
-            <strong className="font-medium text-ink-700">Manage subscription</strong> (one click, effective at the end of the period
-            you paid for), and their credits last for that period only. Payments are handled by Waffo, our merchant of record;
-            refunds follow Waffo&apos;s policy.{" "}
+            {t("buy.footer.a")} <strong className="font-medium text-ink-700">{t("sub.manage")}</strong>
+            {t("buy.footer.c")}{" "}
           </>
         )}
-        See{" "}
+        {t("buy.see")}{" "}
         <Link href="/terms#purchases" className="underline">
-          the terms
+          {t("buy.terms")}
         </Link>
         .
       </p>

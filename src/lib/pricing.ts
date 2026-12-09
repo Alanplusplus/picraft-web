@@ -60,6 +60,8 @@
  *      under /tools (remove background, enlarge, enhance) upload a picture and belong to tier 2.
  * A new tool goes in the tier that matches where its cost is.
  */
+import { makeT, msg, type Translate } from "./i18n";
+
 export type PackId = "starter" | "creator" | "studio";
 export type PlanId = "weekly" | "monthly";
 
@@ -92,20 +94,20 @@ export interface SubscriptionPlan {
 export const CREDIT_PACKS: readonly CreditPack[] = [
   {
     id: "starter",
-    name: "Starter",
+    name: msg("Starter"),
     credits: 20,
     priceCents: 299,
   },
   {
     id: "creator",
-    name: "Creator",
+    name: msg("Creator"),
     credits: 65,
     priceCents: 899,
-    tag: "Most popular",
+    tag: msg("Most popular"),
   },
   {
     id: "studio",
-    name: "Studio",
+    name: msg("Studio"),
     credits: 190,
     priceCents: 2499,
   },
@@ -114,7 +116,7 @@ export const CREDIT_PACKS: readonly CreditPack[] = [
 export const SUBSCRIPTION_PLANS: readonly SubscriptionPlan[] = [
   {
     id: "weekly",
-    name: "Weekly",
+    name: msg("Weekly"),
     credits: 35,
     priceCents: 499,
     interval: "week",
@@ -122,13 +124,13 @@ export const SUBSCRIPTION_PLANS: readonly SubscriptionPlan[] = [
   },
   {
     id: "monthly",
-    name: "Monthly",
+    name: msg("Monthly"),
     credits: 80,
     priceCents: 999,
     interval: "month",
     // A month is 28 to 31 days; the next renewal replaces what is left, so this only matters after a cancellation.
     validHours: 31 * 24 + 12,
-    tag: "Best value",
+    tag: msg("Best value"),
   },
 ];
 
@@ -156,8 +158,8 @@ export function pricePerCredit(item: { priceCents: number; credits: number }): s
 }
 
 /** "$4.99 / week". */
-export function planPriceLabel(plan: Pick<SubscriptionPlan, "priceCents" | "interval">): string {
-  return `${formatPrice(plan.priceCents)} / ${plan.interval}`;
+export function planPriceLabel(plan: Pick<SubscriptionPlan, "priceCents" | "interval">, t: Translate = makeT("en")): string {
+  return `${formatPrice(plan.priceCents)} / ${t(plan.interval === "week" ? "unit.week" : "unit.month")}`;
 }
 
 /** What the browser needs to draw a pack or a plan. */

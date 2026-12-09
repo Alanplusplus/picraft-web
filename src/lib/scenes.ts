@@ -151,10 +151,15 @@ export function pageWordCount(scene: Scene, content: SceneContent | undefined): 
 
 /** Why a scene page is not indexable yet. An empty list means it is. */
 export function indexabilityIssues(scene: Scene): string[] {
+  return sceneIssues(scene, getContent(scene.slug), getExamples(scene.slug));
+}
+
+/** The same check on the text and examples given, so a translated page is judged by what a visitor of that language reads. */
+export function sceneIssues(scene: Scene, content: SceneContent | undefined, approvedExamples: Example[]): string[] {
   const issues: string[] = [];
   if (!scene.indexable) issues.push("disabled with indexable=false in the scene file");
 
-  const examples = getExamples(scene.slug).length;
+  const examples = approvedExamples.length;
   if (examples < MIN_EXAMPLES_TO_INDEX) {
     issues.push(`needs ${MIN_EXAMPLES_TO_INDEX} approved examples (has ${examples})`);
   }
@@ -162,7 +167,6 @@ export function indexabilityIssues(scene: Scene): string[] {
     issues.push(`needs ${MIN_FAQ_TO_INDEX} FAQ entries (has ${scene.faq.length})`);
   }
 
-  const content = getContent(scene.slug);
   if (!content) {
     issues.push(`needs a content-${scene.slug}.json file`);
   } else {

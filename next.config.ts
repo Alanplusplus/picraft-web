@@ -49,6 +49,9 @@ const nextConfig: NextConfig = {
       { source: "/:path*", headers: securityHeaders },
       // Generated API responses are per visitor and must never be stored by a shared cache.
       { source: "/api/:path*", headers: [{ key: "Cache-Control", value: "no-store" }] },
+      // The Spanish pages say so in the header too: the root <html> tag stays "en" because the layout is shared.
+      { source: "/es/:path*", headers: [{ key: "Content-Language", value: "es" }] },
+      { source: "/es", headers: [{ key: "Content-Language", value: "es" }] },
       // Logos and maker covers keep their file names, so they get a shorter cache with background refresh.
       {
         source: "/images/:path*",

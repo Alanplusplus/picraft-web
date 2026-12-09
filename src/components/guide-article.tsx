@@ -1,9 +1,10 @@
 import Image from "next/image";
-import Link from "next/link";
+import Link from "@/components/link";
 import { Fragment } from "react";
 
-import { getScene } from "@/lib/scenes";
-import { getRelatedGuides, GUIDE_BASE, sectionId, type Guide, type GuideImage } from "@/lib/guides";
+import { GUIDE_BASE, sectionId, type Guide, type GuideImage } from "@/lib/guides";
+import { makeT, type Locale } from "@/lib/i18n";
+import { getLocalizedRelatedGuides, getLocalizedScene, scenePath } from "@/lib/localized";
 import type { Crumb } from "@/lib/schema";
 import { formatDate, SITE_NAME } from "@/lib/site";
 
@@ -66,12 +67,22 @@ function Figures({ images }: { images: GuideImage[] }) {
   );
 }
 
-function MakerCta({ sceneSlug, lead, position }: { sceneSlug: string; lead: string; position: "guide_top" | "guide_bottom" }) {
-  const scene = getScene(sceneSlug);
+function MakerCta({
+  sceneSlug,
+  lead,
+  position,
+  locale,
+}: {
+  sceneSlug: string;
+  lead: string;
+  position: "guide_top" | "guide_bottom";
+  locale: Locale;
+}) {
+  const scene = getLocalizedScene(sceneSlug, locale);
   if (!scene) return null;
   return (
     <TrackedLink
-      href={`/create/${scene.slug}`}
+      href={scenePath(scene.slug, locale)}
       event="cta_click"
       eventParams={{ location: position, target: scene.slug }}
       className="group mt-8 flex items-center gap-4 rounded-2xl border border-ink-200 bg-brand-50 p-4 transition hover:border-brand-500 sm:gap-6 sm:p-5"
@@ -93,23 +104,25 @@ function MakerCta({ sceneSlug, lead, position }: { sceneSlug: string; lead: stri
 
 /** The page body shared by size guides and blog posts. */
 export function GuideArticle({ guide, crumbs }: { guide: Guide; crumbs: Crumb[] }) {
-  const related = getRelatedGuides(guide);
+  const locale: Locale = guide.locale ?? "en";
+  const t = makeT(locale);
+  const related = getLocalizedRelatedGuides(guide, locale);
   const sceneSlugs = [guide.scene, ...(guide.relatedScenes ?? [])].filter((slug, i, all) => all.indexOf(slug) === i);
-  const scenes = sceneSlugs.map((slug) => getScene(slug)).filter((scene) => scene !== undefined);
+  const scenes = sceneSlugs.map((slug) => getLocalizedScene(slug, locale)).filter((scene) => scene !== undefined);
   const hasToc = guide.sections.length >= 4;
 
   return (
     <article className="mx-auto max-w-3xl px-4 pt-8 sm:px-6">
-      <Breadcrumb crumbs={crumbs} />
+      <Breadcrumb crumbs={crumbs} locale={locale} />
 
       <header className="mt-6">
         <p className="text-sm font-semibold uppercase tracking-wide text-brand-700">
-          {guide.kind === "size" ? "Size guide" : (guide.topic ?? "Guide")}
+          {guide.kind === "size" ? t("guide.sizeGuide") : (guide.topic ?? t("guide.guide"))}
         </p>
         <h1 className="mt-2 text-3xl font-bold tracking-tight text-ink-950 sm:text-4xl">{guide.h1}</h1>
         <p className="mt-3 text-sm text-ink-500">
-          {guide.kind === "blog" ? `By the ${SITE_NAME} team · ` : ""}
-          Updated <time dateTime={guide.updated}>{formatDate(guide.updated)}</time>
+          {guide.kind === "blog" ? t("guide.by", { site: SITE_NAME }) : ""}
+          {t("guide.updatedOn")} <time dateTime={guide.updated}>{formatDate(guide.updated, locale)}</time>
         </p>
       </header>
 
@@ -121,18 +134,18 @@ export function GuideArticle({ guide, crumbs }: { guide: Guide; crumbs: Crumb[] 
 
       <div className="mt-6 rounded-2xl border-l-4 border-brand-500 bg-ink-50 p-5">
         <p className="text-xs font-semibold uppercase tracking-wide text-ink-500">
-          {guide.kind === "size" ? "Short answer" : "In short"}
+          {guide.kind === "size" ? t("guide.shortAnswer") : t("guide.inShort")}
         </p>
         <p className="mt-2 text-base leading-relaxed text-ink-900">
           <RichText text={guide.summary} />
         </p>
       </div>
 
-      <MakerCta sceneSlug={guide.scene} lead="Make it with PiCraft" position="guide_top" />
+      <MakerCta sceneSlug={guide.scene} lead={t("guide.makeIt")} position="guide_top" locale={locale} />
 
       {hasToc && (
-        <nav aria-label="On this page" className="mt-10 rounded-2xl border border-ink-200 p-5">
-          <p className="text-sm font-semibold text-ink-950">On this page</p>
+        <nav aria-label={t("guide.toc")} className="mt-10 rounded-2xl border border-ink-200 p-5">
+          <p className="text-sm font-semibold text-ink-950">{t("guide.toc")}</p>
           <ol className="mt-3 list-decimal space-y-1.5 pl-5 text-sm text-ink-700">
             {guide.sections.map((section) => (
               <li key={section.heading}>
@@ -144,7 +157,7 @@ export function GuideArticle({ guide, crumbs }: { guide: Guide; crumbs: Crumb[] 
             {guide.faq && guide.faq.length > 0 && (
               <li>
                 <a href="#faq" className="hover:text-brand-700 hover:underline">
-                  Frequently asked questions
+                  {t("page.faq")}
                 </a>
               </li>
             )}
@@ -238,16 +251,16 @@ export function GuideArticle({ guide, crumbs }: { guide: Guide; crumbs: Crumb[] 
 
       {guide.faq && guide.faq.length > 0 && (
         <section id="faq" className="mt-12 scroll-mt-20">
-          <h2 className={H2}>Frequently asked questions</h2>
+          <h2 className={H2}>{t("page.faq")}</h2>
           <FaqList items={guide.faq} />
         </section>
       )}
 
       {guide.sources && guide.sources.length > 0 && (
         <section className="mt-12">
-          <h2 className={H2}>Sources</h2>
+          <h2 className={H2}>{t("guide.sources")}</h2>
           <p className="mt-3 text-sm leading-relaxed text-ink-700">
-            Platforms change their requirements, so check the official page before you submit a file.
+            {t("guide.sourcesNote")}
           </p>
           <ul className="mt-3 space-y-2 text-sm">
             {guide.sources.map((source) => (
@@ -266,11 +279,11 @@ export function GuideArticle({ guide, crumbs }: { guide: Guide; crumbs: Crumb[] 
         </section>
       )}
 
-      <MakerCta sceneSlug={guide.scene} lead="Ready to make one?" position="guide_bottom" />
+      <MakerCta sceneSlug={guide.scene} lead={t("guide.ready")} position="guide_bottom" locale={locale} />
 
       {related.length > 0 && (
         <section className="mt-16">
-          <h2 className={H2}>Related guides</h2>
+          <h2 className={H2}>{t("guide.related")}</h2>
           <div className="mt-6 grid gap-4 sm:grid-cols-2">
             {related.map((item) => (
               <GuideCard key={`${item.kind}-${item.slug}`} guide={item} />
@@ -281,10 +294,10 @@ export function GuideArticle({ guide, crumbs }: { guide: Guide; crumbs: Crumb[] 
 
       {scenes.length > 1 && (
         <section className="mt-16">
-          <h2 className={H2}>Makers that help</h2>
+          <h2 className={H2}>{t("guide.makersThatHelp")}</h2>
           <div className="mt-6 grid gap-4 sm:grid-cols-2">
             {scenes.slice(0, 4).map((scene) => (
-              <SceneCard key={scene.slug} scene={scene} />
+              <SceneCard key={scene.slug} scene={scene} href={scenePath(scene.slug, locale)} />
             ))}
           </div>
         </section>
@@ -292,7 +305,7 @@ export function GuideArticle({ guide, crumbs }: { guide: Guide; crumbs: Crumb[] 
 
       <p className="mt-12 text-sm text-ink-500">
         <Link href={GUIDE_BASE[guide.kind]} className="font-medium text-brand-700 hover:underline">
-          ← {guide.kind === "size" ? "All size guides" : "All posts"}
+          ← {guide.kind === "size" ? t("guide.allSize") : t("guide.allPosts")}
         </Link>
       </p>
     </article>

@@ -1,3 +1,4 @@
+import { makeT, type Locale } from "@/lib/i18n";
 import type { ContentItem, SceneContent } from "@/lib/scenes";
 
 import { RichText } from "./rich-text";
@@ -28,7 +29,8 @@ function CheckIcon() {
 }
 
 /** What the maker produces and how it works. Shown right after the examples. */
-export function SceneOverview({ name, content }: { name: string; content: SceneContent }) {
+export function SceneOverview({ name, content, locale = "en" }: { name: string; content: SceneContent; locale?: Locale }) {
+  const t = makeT(locale);
   return (
     <>
       <section className="mt-16 max-w-3xl">
@@ -43,7 +45,7 @@ export function SceneOverview({ name, content }: { name: string; content: SceneC
       </section>
 
       <section className="mt-16">
-        <h2 className={H2}>What you get with the {name}</h2>
+        <h2 className={H2}>{t("sec.whatYouGet", { name })}</h2>
         <Cards items={content.whatYouGet} />
       </section>
     </>
@@ -51,16 +53,17 @@ export function SceneOverview({ name, content }: { name: string; content: SceneC
 }
 
 /** Use cases, tips, style guide, checklist, limits and sources. Shown after the spec table. */
-export function SceneGuide({ name, content }: { name: string; content: SceneContent }) {
+export function SceneGuide({ name, content, locale = "en" }: { name: string; content: SceneContent; locale?: Locale }) {
+  const t = makeT(locale);
   return (
     <>
       <section className="mt-16">
-        <h2 className={H2}>What people use the {name} for</h2>
+        <h2 className={H2}>{t("sec.useCases", { name })}</h2>
         <Cards items={content.useCases} />
       </section>
 
       <section className="mt-16 max-w-3xl">
-        <h2 className={H2}>Tips for better results</h2>
+        <h2 className={H2}>{t("sec.tips")}</h2>
         <ol className="mt-6 space-y-5">
           {content.tips.map((tip, index) => (
             <li key={tip.title} className="flex gap-4">
@@ -114,7 +117,7 @@ export function SceneGuide({ name, content }: { name: string; content: SceneCont
       </section>
 
       <section className="mt-16 max-w-3xl">
-        <h2 className={H2}>What the {name} can&apos;t do</h2>
+        <h2 className={H2}>{t("sec.limits", { name })}</h2>
         <ul className="mt-6 list-disc space-y-3 pl-5 text-sm leading-relaxed text-ink-700">
           {content.limits.map((limit) => (
             <li key={limit}>
@@ -126,9 +129,9 @@ export function SceneGuide({ name, content }: { name: string; content: SceneCont
 
       {content.sources && content.sources.length > 0 && (
         <section className="mt-16 max-w-3xl">
-          <h2 className={H2}>Official guidelines</h2>
+          <h2 className={H2}>{t("sec.official")}</h2>
           <p className="mt-4 text-sm leading-relaxed text-ink-700">
-            Platforms change their rules, so check the source before you submit.
+            {t("sec.officialNote")}
           </p>
           <ul className="mt-4 space-y-2 text-sm">
             {content.sources.map((source) => (

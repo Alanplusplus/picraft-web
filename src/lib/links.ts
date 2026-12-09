@@ -122,6 +122,9 @@ export function validateInternalLinks(): void {
     checkText(`src/data/scenes/content-${scene.slug}.json`, getContent(scene.slug));
   }
 
+  // Translated pages need no check of their own: a translation keeps the addresses of the links of its English text
+  // (the translation pipeline rejects one that changes them), and the site adds the prefix of the language when it draws a link.
+
   for (const warning of warnings) console.warn(`[seo] ${warning}`);
   if (errors.length === 0) return;
 

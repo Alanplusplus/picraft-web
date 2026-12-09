@@ -1,19 +1,24 @@
-import Link from "next/link";
+import Link from "@/components/link";
 
 import type { Guide } from "@/lib/guides";
+import { DEFAULT_LOCALE, msg, type Locale } from "@/lib/i18n";
+import { getLocalizedTool } from "@/lib/localized";
 import { getTools, isToolIndexable, toolPath, type ToolFile } from "@/lib/tools";
+import { getTr } from "@/lib/tm";
 
 import { TrackedLink } from "./tracked-link";
 
 /** The free tools that can be linked to: the ones whose page is live. */
-function liveTools(slugs?: string[]): ToolFile[] {
-  const tools = getTools().filter(isToolIndexable);
+function liveTools(slugs: string[] | undefined, locale: Locale): ToolFile[] {
+  const tools = getTools()
+    .filter(isToolIndexable)
+    .map((tool) => getLocalizedTool(tool.slug, locale) ?? tool);
   return slugs ? slugs.flatMap((slug) => tools.filter((tool) => tool.slug === slug)) : tools;
 }
 
 /** Small links to the picture tools, for the hero: people who have a picture to fix rather than a design to make. */
-export function ToolPills({ location }: { location: string }) {
-  const tools = liveTools().filter((tool) => tool.kind !== "checker");
+export function ToolPills({ location, locale = DEFAULT_LOCALE }: { location: string; locale?: Locale }) {
+  const tools = liveTools(undefined, locale).filter((tool) => tool.kind !== "checker");
   if (tools.length === 0) return null;
   return (
     <ul className="mt-2 flex flex-wrap gap-2">
@@ -34,8 +39,9 @@ export function ToolPills({ location }: { location: string }) {
 }
 
 /** A row of cards for every free tool, for the home page. */
-export function ToolStrip({ location }: { location: string }) {
-  const tools = liveTools();
+export function ToolStrip({ location, locale = DEFAULT_LOCALE }: { location: string; locale?: Locale }) {
+  const tr = getTr(locale);
+  const tools = liveTools(undefined, locale);
   if (tools.length === 0) return null;
   return (
     <section className="mt-16">
@@ -43,13 +49,13 @@ export function ToolStrip({ location }: { location: string }) {
         <div>
           <h2 className="text-2xl font-bold tracking-tight text-ink-950 sm:text-3xl">
             <Link href="/tools" className="hover:text-brand-700">
-              Free tools for your pictures
+              {tr("Free tools for your pictures")}
             </Link>
           </h2>
-          <p className="mt-2 text-sm text-ink-500">Already have a picture? Fix it first. No sign-up, no credits.</p>
+          <p className="mt-2 text-sm text-ink-500">{tr("Already have a picture? Fix it first. No sign-up, no credits.")}</p>
         </div>
         <Link href="/tools" className="hidden shrink-0 text-sm font-medium text-brand-700 hover:underline sm:block">
-          All free tools →
+          {tr("All free tools →")}
         </Link>
       </div>
       <ul className="mt-6 grid gap-3 sm:grid-cols-2 lg:grid-cols-5">
@@ -61,7 +67,7 @@ export function ToolStrip({ location }: { location: string }) {
               eventParams={{ location, target: tool.slug }}
               className="group card-link flex h-full flex-col p-4"
             >
-              <span className="w-fit rounded-full bg-brand-50 px-2.5 py-0.5 text-xs font-medium text-brand-700">Free</span>
+              <span className="w-fit rounded-full bg-brand-50 px-2.5 py-0.5 text-xs font-medium text-brand-700">{tr("Free")}</span>
               <span className="mt-3 font-semibold text-ink-950 group-hover:text-brand-700">{tool.h1}</span>
               <span className="mt-1 text-sm leading-relaxed text-ink-500">{tool.blurb}</span>
             </TrackedLink>
@@ -96,13 +102,19 @@ const TOOLS_FOR_KIND: Record<Guide["kind"], string[]> = {
   blog: ["image-upscaler", "photo-enhancer", "remove-background"],
 };
 
+const GUIDE_TOOLS_ARIA = msg("Free tools");
+
 /** Three free tools worth a click while reading an article: a short box that sits between two of its sections. */
 export function GuideTools({ guide }: { guide: Guide }) {
-  const tools = liveTools(TOOLS_FOR_SCENE[guide.scene] ?? TOOLS_FOR_KIND[guide.kind]);
+  const locale = guide.locale ?? DEFAULT_LOCALE;
+  const tr = getTr(locale);
+  const tools = liveTools(TOOLS_FOR_SCENE[guide.scene] ?? TOOLS_FOR_KIND[guide.kind], locale);
   if (tools.length === 0) return null;
   return (
-    <aside aria-label="Free tools" className="mt-12 rounded-2xl border border-ink-200 bg-ink-50 p-5">
-      <p className="text-xs font-semibold uppercase tracking-wide text-ink-500">Free tools for your picture · no sign-up</p>
+    <aside aria-label={tr(GUIDE_TOOLS_ARIA)} className="mt-12 rounded-2xl border border-ink-200 bg-ink-50 p-5">
+      <p className="text-xs font-semibold uppercase tracking-wide text-ink-500">
+        {tr("Free tools for your picture · no sign-up")}
+      </p>
       <ul className="mt-2 divide-y divide-ink-200">
         {tools.map((tool) => (
           <li key={tool.slug}>

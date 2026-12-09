@@ -1,6 +1,14 @@
 import hub from "@/data/hubs/ai-photoshoot.json";
 import { getGuides, guidePath, isGuideIndexable, type GuideSection } from "@/lib/guides";
 import { CREDIT_PACKS, formatPrice, SUBSCRIPTION_PLANS, planPriceLabel, TOOL_ALLOWANCE } from "@/lib/pricing";
+import { localizePath } from "@/lib/i18n";
+import {
+  getLocalizedGuides,
+  getLocalizedScenes,
+  isLocalizedGuideIndexable,
+  isLocalizedSceneIndexable,
+  OTHER_LOCALES,
+} from "@/lib/localized";
 import { getScenes, getScenesByCategory, isIndexable } from "@/lib/scenes";
 import {
   absoluteUrl,
@@ -110,6 +118,20 @@ export function buildLlmsTxt(): string {
   if (posts.length) {
     add("## Guides", "");
     for (const post of posts) add(link(post.h1, guidePath(post), post.summary));
+    add("");
+  }
+
+  // The site in other languages: every page has a twin under the prefix of the language. The languages are named in themselves
+  // so that a reader of that language finds them; the pages listed are the ones that sell, the rest follows the same addresses.
+  const NAMES = { es: "Español (Spanish)" } as Record<string, string>;
+  for (const locale of OTHER_LOCALES) {
+    const makers = getLocalizedScenes(locale).filter((scene) => isLocalizedSceneIndexable(scene, locale));
+    const guides = getLocalizedGuides("blog", locale).filter((guide) => isLocalizedGuideIndexable(guide, locale));
+    if (!makers.length && !guides.length) continue;
+    add(`## ${NAMES[locale] ?? locale}`, "");
+    add(link(NAMES[locale] ?? locale, localizePath("/", locale), "The whole site, every page of it, in this language."));
+    for (const scene of makers) add(link(scene.seo.h1, localizePath(`/create/${scene.slug}`, locale), scene.summary));
+    for (const guide of guides) add(link(guide.h1, localizePath(`/blog/${guide.slug}`, locale), guide.summary));
     add("");
   }
 

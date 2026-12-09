@@ -2,13 +2,18 @@
 
 import { useState } from "react";
 
+import { useTr } from "@/components/locale-provider";
+import { msg } from "@/lib/i18n";
+
+const DEFAULT_HINT = msg("Drop it here or click to choose. JPG, PNG or WebP, up to 12 MB.");
+
 /**
  * The drop box of the in-browser tools: drag pictures in or click to choose. It only hands the files on; checking and
  * reading them is up to the tool. `multiple` lets the visitor pick several at once.
  */
 export function PhotoDrop({
   prompt,
-  hint = "Drop it here or click to choose. JPG, PNG or WebP, up to 12 MB.",
+  hint = DEFAULT_HINT,
   multiple = false,
   busy = false,
   compact = false,
@@ -22,6 +27,7 @@ export function PhotoDrop({
   compact?: boolean;
   onFiles: (files: File[]) => void;
 }) {
+  const tr = useTr();
   const [dragging, setDragging] = useState(false);
 
   function take(list: FileList | null) {
@@ -56,8 +62,8 @@ export function PhotoDrop({
           event.target.value = "";
         }}
       />
-      <span className="text-base font-semibold text-ink-900">{busy ? "Reading the picture…" : prompt}</span>
-      <span className="mt-1 text-sm text-ink-500">{hint}</span>
+      <span className="text-base font-semibold text-ink-900">{busy ? tr("Reading the picture…") : prompt}</span>
+      <span className="mt-1 text-sm text-ink-500">{hint === DEFAULT_HINT ? tr(hint) : hint}</span>
     </label>
   );
 }

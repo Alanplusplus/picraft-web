@@ -1,4 +1,6 @@
+import type { Locale } from "@/lib/i18n";
 import { LEGAL_UPDATED } from "@/lib/site";
+import { getTr } from "@/lib/tm";
 
 export interface ProseSection {
   /** Makes the section a link target (`/terms#purchases`). */
@@ -15,6 +17,7 @@ export function ProsePage({
   sections,
   numbered = true,
   showUpdated = true,
+  locale = "en",
   children,
 }: {
   title: string;
@@ -22,12 +25,18 @@ export function ProsePage({
   sections: ProseSection[];
   numbered?: boolean;
   showUpdated?: boolean;
+  locale?: Locale;
   children?: React.ReactNode;
 }) {
+  const tr = getTr(locale);
   return (
     <article className="mx-auto max-w-3xl px-4 pt-12 sm:px-6">
       <h1 className="text-3xl font-bold tracking-tight text-ink-950">{title}</h1>
-      {showUpdated && <p className="mt-2 text-sm text-ink-500">Last updated: {LEGAL_UPDATED}</p>}
+      {showUpdated && (
+        <p className="mt-2 text-sm text-ink-500">
+          {tr("Last updated:")} {LEGAL_UPDATED}
+        </p>
+      )}
       <div className="mt-6 space-y-3 text-sm leading-relaxed text-ink-700">
         {intro.map((paragraph) => (
           <p key={paragraph}>{paragraph}</p>

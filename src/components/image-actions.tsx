@@ -1,12 +1,13 @@
 "use client";
 
-import Link from "next/link";
+import Link from "@/components/link";
 import { useEffect, useRef, useState } from "react";
 
 import { api } from "@/lib/api-client";
 import { trackEvent } from "@/lib/analytics";
 import { usePacks } from "@/lib/checkout";
-import { EDITS, FIX_COST, FIX_LANGUAGES, FIXES, type EditOp, type FixKind, fixKinds, primaryImage, whyNot } from "@/lib/edits";
+import { FIX_COST, FIX_LANGUAGES, type EditOp, type FixKind, fixKinds, primaryImage, whyNot } from "@/lib/edits";
+import type { Translate } from "@/lib/i18n";
 import { pollTask } from "@/lib/poll-task";
 import { TOOL_ALLOWANCE } from "@/lib/pricing";
 import { describeRefusal } from "@/lib/refusal";
@@ -15,6 +16,7 @@ import type { TaskView } from "@/lib/types";
 import { CreditsDialog } from "./credits-dialog";
 import { FixDialog } from "./fix-dialog";
 import { ImageEditor } from "./image-editor";
+import { useT } from "./locale-provider";
 import { RefusalHelp } from "./refusal-help";
 import { useSession } from "./session-provider";
 
@@ -24,11 +26,14 @@ const button =
   "inline-flex items-center gap-1.5 rounded-lg border border-ink-300 bg-white px-3 py-1.5 text-sm font-medium text-ink-900 shadow-sm transition hover:border-ink-400 hover:bg-ink-50 disabled:cursor-not-allowed disabled:opacity-50 disabled:hover:border-ink-300 disabled:hover:bg-white";
 
 /** The words that say what a fix will do, for the credits window. */
-function fixSummary(kind: FixKind, fields: Record<string, string>): string {
+function fixSummary(kind: FixKind, fields: Record<string, string>, t: Translate): string {
   if (kind === "text") return `“${fields.from}” → “${fields.to}”`;
-  if (kind === "translate") return `Into ${FIX_LANGUAGES.find((item) => item.value === fields.language)?.label ?? "another language"}`;
+  if (kind === "translate") {
+    const language = FIX_LANGUAGES.find((item) => item.value === fields.language);
+    return t("actions.fixInto", { language: language ? t(`lang.${language.value as "es"}`) : t("actions.fixAnother") });
+  }
   if (kind === "recolor") return `${fields.target} → ${fields.color}`;
-  return `Remove ${fields.target}`;
+  return t("actions.fixRemove", { target: fields.target });
 }
 
 /** What is running now: the line that names it and a note on how long it takes. */
@@ -60,6 +65,7 @@ export function ImageActions({
   onResult: (task: TaskView) => void;
   onBusyChange: (busy: boolean) => void;
 }) {
+  const t = useT();
   const { account, ready, setAccount, refresh } = useSession();
   const { enabled: canBuy } = usePacks();
   const [job, setJob] = useState<Job | null>(null);
@@ -101,8 +107,8 @@ export function ImageActions({
     setAppeal(null);
     setElapsed(0);
     setJob({
-      doing: EDITS[op].doing,
-      note: op === "upscale4" ? "Can take up to a minute. " : "Usually under half a minute. ",
+      doing: t(`edit.${op}.doing`),
+      note: op === "upscale4" ? t("actions.noteLong") : t("actions.noteShort"),
       phase: "submitting",
     });
     onBusyChange(true);
@@ -150,7 +156,7 @@ export function ImageActions({
     setError(null);
     setAppeal(null);
     setElapsed(0);
-    setJob({ doing: FIXES[kind].doing, note: "Usually under a minute. ", phase: "submitting" });
+    setJob({ doing: t(`fix.${kind}.doing`), note: t("actions.noteFix"), phase: "submitting" });
     onBusyChange(true);
     const params = { kind, scene: task.scene, source };
     trackEvent("fix_submit", params);
@@ -196,9 +202,9 @@ export function ImageActions({
       {fixes.length > 0 && (
         <div className="mb-3 border-b border-ink-200 pb-3">
           <div className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-0.5">
-            <p className="text-xs font-semibold uppercase tracking-[0.1em] text-ink-500">Fix something</p>
+            <p className="text-xs font-semibold uppercase tracking-[0.1em] text-ink-500">{t("actions.fixTitle")}</p>
             <p className="text-xs text-ink-500">
-              The AI redraws it with one change · {FIX_COST} {FIX_COST === 1 ? "credit" : "credits"} each
+              {t(FIX_COST === 1 ? "actions.fixCost.one" : "actions.fixCost.other", { n: FIX_COST })}
             </p>
           </div>
           <div className="mt-2 flex flex-wrap gap-2">
@@ -207,29 +213,29 @@ export function ImageActions({
                 key={kind}
                 type="button"
                 disabled={!ready || busy}
-                title={FIXES[kind].hint}
+                title={t(`fix.${kind}.hint`)}
                 onClick={() => {
                   trackEvent("fix_open", { kind, scene: task.scene, source });
                   setFixing(kind);
                 }}
                 className={button}
               >
-                {FIXES[kind].label}
+                {t(`fix.${kind}.label`)}
               </button>
             ))}
           </div>
         </div>
       )}
       <div className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-0.5">
-        <p className="text-xs font-semibold uppercase tracking-[0.1em] text-ink-500">Edit this image</p>
+        <p className="text-xs font-semibold uppercase tracking-[0.1em] text-ink-500">{t("actions.editTitle")}</p>
         {quota && !locked && (
           <p className={`text-xs ${usedUp ? "font-medium text-brand-700" : "text-ink-500"}`}>
-            {quota.remaining} of {quota.limit} {quota.buyer ? "" : "free "}edits left today
+            {t(quota.buyer ? "actions.quota.paid" : "actions.quota.free", { remaining: quota.remaining, limit: quota.limit })}
             {!quota.buyer && canBuy && (
               <>
                 {" · "}
                 <Link href="/pricing" className="underline underline-offset-2 hover:text-ink-900">
-                  {TOOL_ALLOWANCE.buyer} a day with credits or a plan
+                  {t("actions.quota.more", { n: TOOL_ALLOWANCE.buyer })}
                 </Link>
               </>
             )}
@@ -237,21 +243,21 @@ export function ImageActions({
         )}
       </div>
       {locked && (
-        <p className="mt-1 text-xs text-ink-500">Enhance, enlarge and remove background work once the watermark is removed.</p>
+        <p className="mt-1 text-xs text-ink-500">{t("actions.locked")}</p>
       )}
       <div className="mt-2 flex flex-wrap gap-2">
         {(locked ? [] : OPS).map((op) => {
-          const reason = whyNot(op, file) ?? (usedUp ? "You have used today's edits. They come back within 24 hours." : null);
+          const reason = whyNot(op, file, t) ?? (usedUp ? t("actions.usedUp") : null);
           return (
             <button
               key={op}
               type="button"
               disabled={!ready || busy || reason !== null}
-              title={reason ?? EDITS[op].hint}
+              title={reason ?? t(`edit.${op}.hint`)}
               onClick={() => void run(op)}
               className={button}
             >
-              {EDITS[op].label}
+              {t(`edit.${op}.label`)}
             </button>
           );
         })}
@@ -264,8 +270,8 @@ export function ImageActions({
           }}
           className={button}
         >
-          Free editor
-          <span className="text-xs font-normal text-ink-500">crop, resize, adjust…</span>
+          {t("actions.editor")}
+          <span className="text-xs font-normal text-ink-500">{t("actions.editorHint")}</span>
         </button>
       </div>
 
@@ -275,7 +281,8 @@ export function ImageActions({
           <div className="text-sm text-ink-800">
             {job.doing}… {elapsed}s
             <p className="text-xs text-ink-500">
-              {job.note}Your current picture stays as it is.
+              {job.note}
+              {t("actions.stays")}
             </p>
           </div>
         </div>
@@ -294,9 +301,9 @@ export function ImageActions({
           onClose={() => setPending(null)}
           source="fix"
           task={{
-            title: FIXES[pending.kind].label,
+            title: t(`fix.${pending.kind}.label`),
             image: task.thumb_url ?? task.preview_url,
-            details: [fixSummary(pending.kind, pending.fields)],
+            details: [fixSummary(pending.kind, pending.fields, t)],
             downloads: [],
             cost: FIX_COST,
           }}

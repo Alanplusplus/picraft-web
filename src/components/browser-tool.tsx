@@ -2,13 +2,15 @@
 
 import dynamic from "next/dynamic";
 
+import { useTr } from "@/components/locale-provider";
 import type { BrowserEngine } from "@/lib/browser-tools";
 import type { CombineSample } from "@/lib/types";
 
 function Loading() {
+  const tr = useTr();
   return (
-    <section aria-label="Tool" className="panel mt-6 p-6 text-sm text-ink-500">
-      Loading the tool…
+    <section aria-label={tr("Tool")} className="panel mt-6 p-6 text-sm text-ink-500">
+      {tr("Loading the tool…")}
     </section>
   );
 }

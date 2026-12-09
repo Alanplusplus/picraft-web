@@ -1,9 +1,10 @@
 "use client";
 
-import Link from "next/link";
+import Link from "@/components/link";
 
 import { usePacks } from "@/lib/checkout";
 
+import { useLocale, useT } from "./locale-provider";
 import { useSession } from "./session-provider";
 
 function SparkIcon() {
@@ -28,6 +29,8 @@ function PlusIcon() {
  * place in the bar, and buying is the one thing a balance is for.
  */
 export function AccountMenu() {
+  const t = useT();
+  const locale = useLocale();
   const { account, ready } = useSession();
   const { enabled } = usePacks();
 
@@ -35,15 +38,18 @@ export function AccountMenu() {
     return <div className="h-10 w-28 animate-pulse rounded-full bg-ink-100" aria-hidden />;
   }
 
-  const unit = account.credits === 1 ? "credit" : "credits";
+  const unit = t(account.credits === 1 ? "account.credit.one" : "account.credit.other");
   // Once credits can be bought the balance is no longer "free" credits.
-  const text = enabled ? unit : `free ${unit}`;
+  const text = enabled ? unit : t("account.freePrefix", { unit });
   const expiring =
     account.sub_credits > 0 && account.sub_expires_at
-      ? `${account.sub_credits} of them come from your plan and expire on ${new Date(account.sub_expires_at * 1000).toLocaleDateString("en-US", { month: "short", day: "numeric" })}.`
+      ? t("account.expiring", {
+          n: account.sub_credits,
+          date: new Date(account.sub_expires_at * 1000).toLocaleDateString(locale === "en" ? "en-US" : locale, { month: "short", day: "numeric" }),
+        })
       : null;
-  const action = account.subscription ? "Your plan and credits" : enabled ? "Buy credits" : "Pricing and credits";
-  const title = [`You have ${account.credits} ${text}.`, expiring, `${action}.`].filter(Boolean).join(" ");
+  const action = account.subscription ? t("account.action.plan") : enabled ? t("account.action.buy") : t("account.action.pricing");
+  const title = [t("account.have", { n: account.credits, text }), expiring, `${action}.`].filter(Boolean).join(" ");
 
   return (
     <Link
@@ -60,7 +66,7 @@ export function AccountMenu() {
       {enabled && (
         <span className="flex h-7 items-center gap-1 rounded-full bg-brand-600 px-2 text-xs font-semibold text-white sm:px-2.5">
           <PlusIcon />
-          <span className="hidden sm:inline">Buy</span>
+          <span className="hidden sm:inline">{t("account.buy")}</span>
         </span>
       )}
     </Link>

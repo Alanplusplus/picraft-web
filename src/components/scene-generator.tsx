@@ -6,6 +6,7 @@ import { api } from "@/lib/api-client";
 import { trackEvent } from "@/lib/analytics";
 import { cdn, ossResize } from "@/lib/cdn";
 import { useCheckoutDraft } from "@/lib/checkout-draft";
+import { plural } from "@/lib/i18n";
 import { dataUrlToBlob, prepareUpload } from "@/lib/image-file";
 import type { PinShare } from "@/lib/pinterest-save";
 import { describeRefusal } from "@/lib/refusal";
@@ -13,6 +14,7 @@ import type { ClientSample, ClientScene, SceneField, TaskView } from "@/lib/type
 
 import { CreditsDialog, type PendingTask } from "./credits-dialog";
 import { CreditsNudge } from "./credits-nudge";
+import { useT } from "./locale-provider";
 import { RefusalHelp } from "./refusal-help";
 import { ResultFiles } from "./result-files";
 import { SampleResult, SampleStrip, SampleWorking } from "./sample-stage";
@@ -72,12 +74,16 @@ export function SceneGenerator({
   scene,
   styleLinks,
   samples = [],
+  pagePath,
 }: {
   scene: ClientScene;
   styleLinks?: StyleLinks;
+  /** The page of the maker, which a pin saved from a result links to (default: the English page). */
+  pagePath?: string;
   /** Finished examples to play back for free (see lib/samples.ts). Without any, the result area starts empty. */
   samples?: ClientSample[];
 }) {
+  const t = useT();
   const { account, ready, setAccount, refresh } = useSession();
   const [values, setValues] = useState(() => initialValues(scene));
   // The free example on show: "working" for a moment, then "done". It is never a real design and uses no credits.
@@ -228,7 +234,7 @@ export function SceneGenerator({
       }
     }
     if (!cancelled.current) {
-      setError("This is taking longer than usual. Your file will appear in My files when it's ready.");
+      setError(t("gen.timeout"));
       setPhase("failed");
       trackEvent("generate_fail", eventParams({ reason: "timeout" }));
     }
@@ -302,7 +308,7 @@ export function SceneGenerator({
       const img = images[field.key];
       if (img?.url) imageUrls[field.key] = img.url;
       else if (field.required) {
-        setError(img?.sample ? "That photo belongs to the example. Add your own to make yours." : `Please add "${field.label}".`);
+        setError(img?.sample ? t("gen.sampleOwn") : t("gen.addPhoto", { label: field.label }));
         return;
       }
     }
@@ -344,11 +350,12 @@ export function SceneGenerator({
   const share: PinShare = {
     sceneName: scene.name,
     summary: scene.summary,
-    path: (madeWith && styleLinks?.paths[madeWith]) || `/create/${scene.slug}`,
+    path: (madeWith && styleLinks?.paths[madeWith]) || pagePath || `/create/${scene.slug}`,
     styleLabel: madeWithOption?.label,
   };
 
   const downloads = outputs.map((o) => o.label);
+  const fileLabels = useMemo(() => Object.fromEntries(scene.outputs.map((o) => [o.id, o.label])), [scene.outputs]);
 
   const pending: PendingTask = {
     title: scene.name,
@@ -407,12 +414,12 @@ export function SceneGenerator({
                         )}
                         <span className="text-sm text-ink-700">
                           {images[field.key]?.uploading
-                            ? "Uploading…"
+                            ? t("gen.uploading")
                             : images[field.key]?.sample
-                              ? "Example photo. Tap to use yours"
+                              ? t("gen.sampleTap")
                               : images[field.key]
-                                ? "Tap to replace"
-                                : "Upload a JPG, PNG or WebP photo"}
+                                ? t("gen.replace")
+                                : t("gen.upload")}
                         </span>
                         <input
                           id={`f-${field.key}`}
@@ -467,15 +474,18 @@ export function SceneGenerator({
                 className={`${phase === "done" ? "btn-secondary" : "btn-primary"} w-full`}
               >
                 {phase === "submitting"
-                  ? "Starting…"
+                  ? t("gen.starting")
                   : phase === "processing"
-                    ? `Designing… ${elapsed}s`
-                    : `${refunded && phase === "failed" ? "Try again" : phase === "done" ? "Create another" : "Create"} · ${scene.cost} ${scene.cost === 1 ? "credit" : "credits"}`}
+                    ? t("gen.designing", { n: elapsed })
+                    : t("gen.button", {
+                        action: refunded && phase === "failed" ? t("gen.retry") : phase === "done" ? t("gen.another") : t("gen.create"),
+                        credits: plural(t, "credits", scene.cost),
+                      })}
               </button>
               {/* On a phone the examples above the form do not list the files, so they are named here. */}
               {!busy && outputs.length > 0 && (
                 <p className="text-xs leading-relaxed text-ink-500 lg:hidden">
-                  You&apos;ll download: {outputs.map((o) => o.label).join(" · ")}
+                  {t("gen.downloads", { list: outputs.map((o) => o.label).join(" · ") })}
                 </p>
               )}
             </form>
@@ -484,7 +494,7 @@ export function SceneGenerator({
         output={
           phase === "done" && task ? (
             <>
-              <ResultFiles key={task.task_id} task={task} source="generator" share={share} />
+              <ResultFiles key={task.task_id} task={task} source="generator" share={share} fileLabels={fileLabels} />
               {/* A watermarked design has its own offer (the same packs, one step from the picture), so only one is shown. */}
               {outOfCredits && !task.watermarked && (
                 <div className="mt-4">
@@ -501,9 +511,9 @@ export function SceneGenerator({
             <StageWorking
               ratio="4 / 3"
               elapsed={elapsed}
-              label="Designing…"
+              label={t("gen.workingLabel")}
               expectedSeconds={40}
-              hint="Most designs take 10–40 seconds. You can keep this tab open."
+              hint={t("gen.workingHint")}
               backdrop={Object.values(images)[0]?.preview}
             />
           ) : phase === "failed" ? (

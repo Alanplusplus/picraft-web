@@ -92,8 +92,8 @@ function toSample(scene: Scene, example: Example, values: Record<string, string>
  * the strip shows as many different looks as it can before it repeats one. On a look's own page (`only`) it is that
  * look's examples.
  */
-export function getSamples(scene: Scene, only?: { field: string; value: string }): ClientSample[] {
-  const playable = getExamples(scene.slug).flatMap((example) => {
+export function getSamples(scene: Scene, only?: { field: string; value: string }, examples: Example[] = getExamples(scene.slug)): ClientSample[] {
+  const playable = examples.flatMap((example) => {
     const values = sampleValues(scene, example);
     return values ? [{ example, values }] : [];
   });
