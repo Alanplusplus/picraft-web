@@ -5,8 +5,11 @@ import type { TaskFile, TaskView } from "./types";
  * The edits of a finished design that run on the server (backend/app/services/edits.py). They cost no credits: each
  * one uses one of the account's daily allowance (see TOOL_ALLOWANCE in pricing.ts). The edits that need no server (crop,
  * rotate, resize, adjust, convert) run in the browser and are free without a limit, see lib/image-edit.ts.
+ *
+ * Enlarging (2× and 4×, by AI super-resolution) was removed on 2026-12-10 because it needed too much memory on the server.
+ * Tasks of the scene "upscale" that were made before that are still in the My files lists; see isEditTask and versionLabel.
  */
-export type EditOp = "enhance" | "upscale2" | "upscale4" | "cutout";
+export type EditOp = "enhance" | "cutout";
 
 export interface EditInfo {
   op: EditOp;
@@ -24,18 +27,6 @@ export const EDITS: Record<EditOp, EditInfo> = {
     label: msg("Enhance"),
     doing: msg("Enhancing"),
     hint: msg("Sharpens a soft picture and cleans noise and compression damage. Same size."),
-  },
-  upscale2: {
-    op: "upscale2",
-    label: msg("Enlarge 2×"),
-    doing: msg("Enlarging 2×"),
-    hint: msg("Twice the width and height. A JPG and a lossless PNG."),
-  },
-  upscale4: {
-    op: "upscale4",
-    label: msg("Enlarge 4×"),
-    doing: msg("Enlarging 4×"),
-    hint: msg("Four times the width and height. A JPG."),
   },
   cutout: {
     op: "cutout",
@@ -122,8 +113,6 @@ export function fixKinds(task: Pick<TaskView, "fixes">): FixKind[] {
 /** Kept in step with the limits in backend/app/services/edits.py. */
 const MIN_CUTOUT_SIDE = 32;
 const MAX_CUTOUT_PIXELS = 40_000_000;
-const MIN_ENLARGE_SIDE = 256;
-const MAX_ENLARGED_PIXELS = 36_000_000;
 const MIN_ENHANCE_SIDE = 256;
 const MAX_ENHANCE_SHORT_SIDE = 2128;
 const MAX_ENHANCE_LONG_SIDE = 4046;
@@ -145,22 +134,14 @@ export function whyNot(op: EditOp, file: Pick<TaskFile, "width" | "height">, t: 
     if (file.width * file.height > MAX_CUTOUT_PIXELS) return t("whyNot.cutoutLarge", { max: MAX_CUTOUT_PIXELS / 1_000_000 });
     return null;
   }
-  if (op === "enhance") {
-    if (short < MIN_ENHANCE_SIDE) return t("whyNot.enhanceSmall", { min: MIN_ENHANCE_SIDE });
-    if (short > MAX_ENHANCE_SHORT_SIDE || long > MAX_ENHANCE_LONG_SIDE) {
-      return t("whyNot.enhanceLarge", { short: MAX_ENHANCE_SHORT_SIDE, long: MAX_ENHANCE_LONG_SIDE });
-    }
-    return null;
-  }
-  if (short < MIN_ENLARGE_SIDE) return t("whyNot.enlargeSmall", { min: MIN_ENLARGE_SIDE });
-  const scale = op === "upscale4" ? 4 : 2;
-  if (file.width * file.height * scale * scale > MAX_ENLARGED_PIXELS) {
-    return t("whyNot.enlargeLarge");
+  if (short < MIN_ENHANCE_SIDE) return t("whyNot.enhanceSmall", { min: MIN_ENHANCE_SIDE });
+  if (short > MAX_ENHANCE_SHORT_SIDE || long > MAX_ENHANCE_LONG_SIDE) {
+    return t("whyNot.enhanceLarge", { short: MAX_ENHANCE_SHORT_SIDE, long: MAX_ENHANCE_LONG_SIDE });
   }
   return null;
 }
 
-/** The scenes of the tasks that edits make (see EDIT_SCENES in backend/app/services/edits.py). */
+/** The scenes of the tasks that edits make (see SCENES in backend/app/services/edits.py; "upscale" is only in old lists). */
 export function isEditTask(task: Pick<TaskView, "scene">): boolean {
   return task.scene === "cutout" || task.scene === "enhance" || task.scene === "upscale";
 }

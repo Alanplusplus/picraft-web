@@ -48,16 +48,14 @@
     "cutout"
   ],
   "related": [
-    "image-upscaler",
     "photo-enhancer",
     "combine-images"
   ],
   "published": "2026-12-01",
-  "updated": "2026-12-04",
+  "updated": "2026-12-10",
   "order": 1,
   "featuredMakers": [
     "sticker-maker",
-    "t-shirt-design-maker",
     "amazon-product-photo",
     "youtube-thumbnail-maker"
   ],
@@ -100,7 +98,7 @@
     {
       "heading": "Where a transparent cutout helps",
       "paragraphs": [
-        "Stickers, print-on-demand shirts and product photos all start from a subject with nothing behind it. For stickers, a transparent PNG is the file the printer or cutter expects; see [sticker size and file requirements](/sizes/sticker-size) and [how to prepare sticker artwork for print and cutting](/blog/sticker-artwork-print-and-cut). For shirts, [how to prepare a t-shirt design file](/blog/t-shirt-design-file-requirements) lists the size and format that print-on-demand shops ask for.",
+        "Stickers and product photos both start from a subject with nothing behind it. For stickers, a transparent PNG is the file the printer or cutter expects; see [sticker size and file requirements](/sizes/sticker-size) and [how to prepare sticker artwork for print and cutting](/blog/sticker-artwork-print-and-cut).",
         "A marketplace main image is different: [Amazon's product image rules](/sizes/amazon-product-image-requirements) ask for a pure white background, so a cutout is only the first step. The [Amazon Product Photo Maker](/create/amazon-product-photo) makes the white-background version directly. Not sure whether your final file meets a spec? Run it through the [image size checker](/tools/image-size-checker)."
       ]
     },

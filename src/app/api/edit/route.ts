@@ -6,7 +6,7 @@ import { clientIp } from "@/lib/route-helpers";
 import { rateLimited } from "@/lib/server-rate-limit";
 
 /**
- * An edit of a picture the visitor uploaded (enlarge, enhance, cut out the subject), for the free tools under /tools. It
+ * An edit of a picture the visitor uploaded (enhance, cut out the subject), for the free tools under /tools. It
  * uses the account's daily allowance, not credits. The backend only accepts a link /api/upload/sign (or the older /api/upload) handed out to this visitor.
  */
 export async function POST(request: Request) {

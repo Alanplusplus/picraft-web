@@ -42,6 +42,16 @@ const nextConfig: NextConfig = {
       { source: "/create/text-to-image", destination: "/create", permanent: true },
       { source: "/create/image-to-image", destination: "/create", permanent: true },
       { source: "/categories/ai-image-generator", destination: "/create", permanent: true },
+      // The T-shirt maker, the image upscaler tool and the two T-shirt guides were removed on 2026-12-10 (the 2× / 4× AI
+      // enlarging and the 4500×5400 px print file needed too much memory on the server). The pages, and everything under them
+      // (styles, share images), go to the closest list: the makers, the free tools, the size guides, the blog. The translated
+      // pages are covered too.
+      ...["", "/es", "/de", "/fr", "/ja"].flatMap((prefix) => [
+        { source: `${prefix}/create/t-shirt-design-maker/:path*`, destination: `${prefix}/create`, permanent: true },
+        { source: `${prefix}/tools/image-upscaler/:path*`, destination: `${prefix}/tools`, permanent: true },
+        { source: `${prefix}/sizes/t-shirt-design-size/:path*`, destination: `${prefix}/sizes`, permanent: true },
+        { source: `${prefix}/blog/t-shirt-design-file-requirements/:path*`, destination: `${prefix}/blog`, permanent: true },
+      ]),
     ];
   },
   async headers() {
@@ -49,9 +59,11 @@ const nextConfig: NextConfig = {
       { source: "/:path*", headers: securityHeaders },
       // Generated API responses are per visitor and must never be stored by a shared cache.
       { source: "/api/:path*", headers: [{ key: "Cache-Control", value: "no-store" }] },
-      // The Spanish pages say so in the header too: the root <html> tag stays "en" because the layout is shared.
-      { source: "/es/:path*", headers: [{ key: "Content-Language", value: "es" }] },
-      { source: "/es", headers: [{ key: "Content-Language", value: "es" }] },
+      // The translated pages say their language in the header too: the root <html> tag stays "en" because the layout is shared.
+      ...["es", "de", "fr", "ja"].flatMap((code) => [
+        { source: `/${code}/:path*`, headers: [{ key: "Content-Language", value: code }] },
+        { source: `/${code}`, headers: [{ key: "Content-Language", value: code }] },
+      ]),
       // Logos and maker covers keep their file names, so they get a shorter cache with background refresh.
       {
         source: "/images/:path*",

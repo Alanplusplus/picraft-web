@@ -28,7 +28,7 @@ const COSTS: readonly [string, string][] = [[msg("A design from a maker"), msg("
 
 const TOOLS: readonly [string, string][] = [
   [
-    msg("Enhance, enlarge 2× or 4×, and remove the background"),
+    msg("Enhance and remove the background"),
     msg("{free} a day free, {buyer} a day with credits or a plan"),
   ],
   [msg("Crop, rotate, resize, adjust and convert in the free editor"), msg("Free, no limit")],
@@ -38,7 +38,7 @@ const FAQ_SRC = [
   {
     q: msg("Do designs made with free credits have a watermark?"),
     a: msg(
-      "Yes. A design from a maker that you make before buying anything carries a tiled picraft.ai watermark, on the picture and in every file you download. As soon as you have bought a credit pack or a subscription, the same design comes without it, and so does every design you make from then on. If a payment is refunded, designs made before it show the watermark again. The free tools (remove background, enlarge, enhance, the free editor and the others under Free tools) never add one.",
+      "Yes. A design from a maker that you make before buying anything carries a tiled picraft.ai watermark, on the picture and in every file you download. As soon as you have bought a credit pack or a subscription, the same design comes without it, and so does every design you make from then on. If a payment is refunded, designs made before it show the watermark again. The free tools (remove background, enhance, the free editor and the others under Free tools) never add one.",
     ),
   },
   {
@@ -50,7 +50,7 @@ const FAQ_SRC = [
   {
     q: msg("Do the picture tools use credits?"),
     a: msg(
-      "No. Under every finished picture you can enhance it (sharpen and clean it up), enlarge it 2× or 4×, or remove its background without spending a credit. Everybody can do {free} of these a day for free, and an account that has bought a credit pack or a subscription can do {buyer} a day. The count covers the last 24 hours, and one that fails does not count. The free editor in your browser (crop, rotate, resize, adjust, convert) has no limit at all.",
+      "No. Under every finished picture you can enhance it (sharpen and clean it up) or remove its background without spending a credit. Everybody can do {free} of these a day for free, and an account that has bought a credit pack or a subscription can do {buyer} a day. The count covers the last 24 hours, and one that fails does not count. The free editor in your browser (crop, rotate, resize, adjust, convert) has no limit at all.",
     ),
   },
   {

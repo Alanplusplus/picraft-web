@@ -15,7 +15,7 @@ import { getStyleFile, isStyleIndexable, styleLabel } from "@/lib/styles";
 
 const TITLE = msg("Design Gallery – Invitations, Thumbnails, Stickers & More Made with PiCraft");
 const DESCRIPTION = msg(
-  "Browse real designs made with PiCraft: wedding and birthday invitations, menus, flyers, YouTube thumbnails, book covers, stickers, t-shirt graphics and product photos.",
+  "Browse real designs made with PiCraft: wedding and birthday invitations, menus, flyers, YouTube thumbnails, book covers, stickers and product photos.",
 );
 
 export function galleryMetadata(locale: Locale): Metadata {

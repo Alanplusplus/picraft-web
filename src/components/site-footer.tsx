@@ -6,7 +6,7 @@ import { getLocalizedScenes } from "@/lib/localized";
 import { CATEGORIES, categoryPath, COPYRIGHT_YEAR, SITE_NAME, SOCIAL_PROFILES } from "@/lib/site";
 import { getTr } from "@/lib/tm";
 
-import { LanguageLink } from "./language-link";
+import { LanguageLinks } from "./language-link";
 
 /** The links of the Resources column. */
 const RESOURCES: { href: string; label: MessageKey }[] = [
@@ -14,7 +14,6 @@ const RESOURCES: { href: string; label: MessageKey }[] = [
   { href: "/ai-photoshoot", label: "footer.photoshoot" },
   { href: "/tools", label: "nav.freeTools" },
   { href: "/tools/remove-background", label: "footer.removeBg" },
-  { href: "/tools/image-upscaler", label: "footer.upscaler" },
   { href: "/tools/photo-enhancer", label: "footer.enhancer" },
   { href: "/tools/combine-images", label: "footer.combine" },
   { href: "/tools/image-size-checker", label: "footer.sizeChecker" },
@@ -90,9 +89,9 @@ export function SiteFooter({ locale }: { locale: Locale }) {
               ))}
             </ul>
           )}
-          <p className="mt-4 text-sm">
-            <LanguageLink className="font-medium text-ink-700 transition hover:text-brand-700" />
-          </p>
+          <nav aria-label="Language" className="mt-4 text-sm">
+            <LanguageLinks className="font-medium text-ink-700 transition hover:text-brand-700" />
+          </nav>
         </div>
         {CATEGORIES.map((category) => (
           <div key={category.id}>

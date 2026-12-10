@@ -1,10 +1,13 @@
+import deSlugs from "../data/i18n/de/slugs.json";
 import esSlugs from "../data/i18n/es/slugs.json";
-import { MESSAGES } from "./messages";
+import frSlugs from "../data/i18n/fr/slugs.json";
+import jaSlugs from "../data/i18n/ja/slugs.json";
+import { MESSAGES, type MessageKey } from "./messages";
 import { hashText } from "./tm-core";
 
 /**
- * Languages of the site. English is the default and lives at the root (`/create/...`); every other language is a full
- * mirror of the site under its own prefix (`/es/create/...`). A page has the same address in every language except for the
+ * Languages of the site. English is the default and lives at the root (`/create/...`); every other language (Spanish, German,
+ * French, Japanese) is a full mirror of the site under its own prefix (`/es/create/...`). A page has the same address in every language except for the
  * few slugs listed in `src/data/i18n/<locale>/slugs.json` (a keyword in the address of a page, for example `/es/create/traducir-imagen`).
  *
  * Words come from two places:
@@ -14,20 +17,20 @@ import { hashText } from "./tm-core";
  *
  * This module is safe to import from server and client code.
  */
-export const LOCALES = ["en", "es"] as const;
+export const LOCALES = ["en", "es", "de", "fr", "ja"] as const;
 export type Locale = (typeof LOCALES)[number];
 export const DEFAULT_LOCALE: Locale = "en";
 
 /** Prefix of the URLs of a language; the default language has none. */
-export const LOCALE_PREFIX: Record<Locale, string> = { en: "", es: "/es" };
+export const LOCALE_PREFIX: Record<Locale, string> = { en: "", es: "/es", de: "/de", fr: "/fr", ja: "/ja" };
 /** The name of a language in that language, for the language switch. */
-export const LOCALE_NAMES: Record<Locale, string> = { en: "English", es: "Español" };
+export const LOCALE_NAMES: Record<Locale, string> = { en: "English", es: "Español", de: "Deutsch", fr: "Français", ja: "日本語" };
 /** `og:locale` value. */
-export const OG_LOCALES: Record<Locale, string> = { en: "en_US", es: "es_ES" };
+export const OG_LOCALES: Record<Locale, string> = { en: "en_US", es: "es_ES", de: "de_DE", fr: "fr_FR", ja: "ja_JP" };
 /** The `hreflang` value of a language. */
-export const HREFLANG: Record<Locale, string> = { en: "en", es: "es" };
+export const HREFLANG: Record<Locale, string> = { en: "en", es: "es", de: "de", fr: "fr", ja: "ja" };
 
-export type MessageKey = keyof typeof MESSAGES;
+export type { MessageKey };
 export type Vars = Record<string, string | number>;
 export type Translate = (key: MessageKey, vars?: Vars) => string;
 /** Translates an English text (`{name}` placeholders are filled from `vars`). */
@@ -37,7 +40,7 @@ export function isLocale(value: string): value is Locale {
   return (LOCALES as readonly string[]).includes(value);
 }
 
-/** The language a URL path belongs to: `/es` and everything under it is Spanish, all else English. */
+/** The language a URL path belongs to: `/es` and everything under it is Spanish, `/de` German, and so on; all else is English. */
 export function localeFromPathname(pathname: string | null | undefined): Locale {
   if (!pathname) return DEFAULT_LOCALE;
   for (const locale of LOCALES) {
@@ -59,7 +62,7 @@ export function fill(text: string, vars?: Vars): string {
 }
 
 export function translate(locale: Locale, key: MessageKey, vars?: Vars): string {
-  return fill(MESSAGES[key][locale], vars);
+  return fill(MESSAGES[locale][key], vars);
 }
 
 export function makeT(locale: Locale): Translate {
@@ -99,7 +102,7 @@ interface SlugMaps {
   blog?: Record<string, string>;
 }
 
-const SLUGS: Record<Locale, SlugMaps> = { en: {}, es: esSlugs };
+const SLUGS: Record<Locale, SlugMaps> = { en: {}, es: esSlugs, de: deSlugs, fr: frSlugs, ja: jaSlugs };
 
 /** Reverse of a slug map: the English slug of a slug in a language (`style` keys are `<maker>/<slug>`). */
 function reverse(map: Record<string, string> | undefined): Record<string, string> {

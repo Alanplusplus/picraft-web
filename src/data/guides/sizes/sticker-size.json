@@ -6,8 +6,8 @@
   "published": "2026-10-09",
   "updated": "2026-10-20",
   "scene": "sticker-maker",
-  "relatedScenes": ["t-shirt-design-maker", "birthday-invitation-maker"],
-  "relatedGuides": ["blog:sticker-artwork-print-and-cut", "blog:kiss-cut-vs-die-cut-stickers", "t-shirt-design-size"],
+  "relatedScenes": ["birthday-invitation-maker"],
+  "relatedGuides": ["blog:sticker-artwork-print-and-cut", "blog:kiss-cut-vs-die-cut-stickers"],
   "sections": [
     {
       "heading": "Sticker file specs at a glance",

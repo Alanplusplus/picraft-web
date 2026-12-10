@@ -634,7 +634,7 @@
         },
         {
           "q": "Is pop art good for T-shirts too?",
-          "a": "Yes, the graphic look suits shirts. The [T-shirt design maker](/create/t-shirt-design-maker) has its own set of styles and exports a large 15×18 in print file."
+          "a": "The graphic look suits shirts, but the Sticker Maker makes sticker files: a 2048×2048 px transparent PNG and a 900×900 px print file at 3 inches. A shirt print needs a much larger file, so check the size your print-on-demand provider asks for before you use one."
         },
         {
           "q": "Can I use brand names in the subject?",

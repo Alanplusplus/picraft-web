@@ -15,7 +15,7 @@ import type { CheckerSample, ClientSample, CombineSample } from "./types";
  * A free tool. Its page text lives as JSON under `src/data/tools/<slug>.json`; the file name is the slug and the page
  * is `/tools/<slug>`. There are three kinds:
  *  - "checker": runs in the browser and never uploads the file (the image size checker); it carries size presets
- *  - "picture": the visitor uploads a picture, the server enlarges, enhances or cuts out it, and no credits are spent;
+ *  - "picture": the visitor uploads a picture, the server enhances it or cuts the subject out, and no credits are spent;
  *    each use counts against the daily allowance (backend/app/services/tool_quota.py). `ops` are the edits it offers.
  *  - "browser": a tool that does its work on the visitor's device (combine images): no
  *    upload, no credits, no daily limit. `engine` names the component that runs it (lib/browser-tools.ts).

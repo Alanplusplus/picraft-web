@@ -20,7 +20,7 @@ import { useT } from "./locale-provider";
 import { RefusalHelp } from "./refusal-help";
 import { useSession } from "./session-provider";
 
-const OPS: EditOp[] = ["enhance", "upscale2", "upscale4", "cutout"];
+const OPS: EditOp[] = ["enhance", "cutout"];
 
 const button =
   "inline-flex items-center gap-1.5 rounded-lg border border-ink-300 bg-white px-3 py-1.5 text-sm font-medium text-ink-900 shadow-sm transition hover:border-ink-400 hover:bg-ink-50 disabled:cursor-not-allowed disabled:opacity-50 disabled:hover:border-ink-300 disabled:hover:bg-white";
@@ -46,7 +46,7 @@ interface Job {
 /**
  * What can be done with a finished picture. A design from a maker that offers them first gets the fixes (change a text,
  * translate, recolor, remove something): the AI draws it again with that one change, which costs a credit. Then come
- * enhance, enlarge and cut the subject out, which run on the server, cost no credits and use one of the day's allowance
+ * enhance and cut the subject out, which run on the server, cost no credits and use one of the day's allowance
  * (a small one for everybody, a larger one once the account has bought credits or a plan), and the free editor, which
  * never leaves the browser and has no limit. Each of the server's results comes back as a new design of its own, which
  * is handed to `onResult` and also appears in My files.
@@ -60,7 +60,7 @@ export function ImageActions({
 }: {
   task: TaskView;
   source: "generator" | "history" | "tool";
-  /** The design still has the watermark: the server refuses to enhance, enlarge or cut it out until the account has paid. */
+  /** The design still has the watermark: the server refuses to enhance or cut it out until the account has paid. */
   locked?: boolean;
   onResult: (task: TaskView) => void;
   onBusyChange: (busy: boolean) => void;
@@ -108,7 +108,7 @@ export function ImageActions({
     setElapsed(0);
     setJob({
       doing: t(`edit.${op}.doing`),
-      note: op === "upscale4" ? t("actions.noteLong") : t("actions.noteShort"),
+      note: t("actions.noteShort"),
       phase: "submitting",
     });
     onBusyChange(true);

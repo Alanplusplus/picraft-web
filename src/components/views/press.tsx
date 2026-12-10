@@ -110,11 +110,11 @@ export function PressView({ locale }: { locale: Locale }) {
   );
   const long = [
     tr(
-      "{site} (picraft.ai) is an AI image site with {makers} makers, each for a design job that comes with a spec. Each maker is a short form instead of a prompt box: you enter the names, dates, prices or product details that matter, and {site} returns finished files in the sizes and formats you will use them in. Examples are print-ready PDFs with bleed for invitations, menus, flyers and business cards, YouTube thumbnails and LinkedIn banners at the exact upload size, book covers, transparent PNGs for stickers and print-on-demand shirts, and pure white marketplace product photos.",
+      "{site} (picraft.ai) is an AI image site with {makers} makers, each for a design job that comes with a spec. Each maker is a short form instead of a prompt box: you enter the names, dates, prices or product details that matter, and {site} returns finished files in the sizes and formats you will use them in. Examples are print-ready PDFs with bleed for invitations, menus, flyers and business cards, YouTube thumbnails and LinkedIn banners at the exact upload size, book covers, transparent PNGs for stickers, and pure white marketplace product photos.",
       { site: SITE_NAME, makers },
     ),
     tr(
-      "{site} uses third-party AI image models for the artwork and handles the rest: background removal, bleed, resizing and PDF export. The site also publishes size guides that link the official requirement behind every number, a free image size checker that runs in the browser, and free picture tools that remove a background, enlarge or enhance a picture you upload. New visitors get free credits and do not need an account.",
+      "{site} uses third-party AI image models for the artwork and handles the rest: background removal, bleed, resizing and PDF export. The site also publishes size guides that link the official requirement behind every number, a free image size checker that runs in the browser, and free picture tools that remove a background or enhance a picture you upload. New visitors get free credits and do not need an account.",
       { site: SITE_NAME },
     ),
   ];

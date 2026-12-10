@@ -34,7 +34,7 @@ type Phase = "uploading" | "processing";
 const EXAMPLE_MS = 1800;
 
 /**
- * A free tool for any picture: the visitor drops in a JPG, PNG or WebP, the server enlarges, enhances or cuts out it
+ * A free tool for any picture: the visitor drops in a JPG, PNG or WebP, the server enhances it or cuts the subject out
  * (backend/app/services/edits.py), and the result comes back with its download links. No credits are spent: each use
  * counts against the account's daily allowance, a small one for everybody and a larger one once the account has
  * bought credits or a plan. The result is a design of its own and also reaches My files.
@@ -385,13 +385,9 @@ export function PictureTool({
       ratio={`${picked.width} / ${picked.height}`}
       elapsed={elapsed}
       label={`${tr(info.doing)}…`}
-      hint={
-        op === "upscale4"
-          ? tr("Can take up to a minute. Keep this page open.")
-          : tr("Usually under half a minute. Keep this page open.")
-      }
+      hint={tr("Usually under half a minute. Keep this page open.")}
       backdrop={picked.url}
-      expectedSeconds={op === "upscale4" ? 60 : 30}
+      expectedSeconds={30}
     />
   ) : example?.status === "working" ? (
     <SampleWorking key={example.sample.id} sample={example.sample} ms={EXAMPLE_MS} note={tr("Free example, no use counted")} />

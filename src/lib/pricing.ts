@@ -9,8 +9,9 @@
  *     roll over, the next payment replaces what is left, and spending takes the expiring credits first.
  *
  * How the prices were set. A credit costs what the image model charges for one image: about $0.046 to $0.051 for a
- * 1K design (measured 2026-11-30, see below), up to about $0.07 for a 2K Nano Banana design, plus roughly $0.002 of
- * super-resolution, so $0.055 is used as the cost of a credit and $0.07 as the bad case. Waffo Pancake (merchant of
+ * 1K design (measured 2026-11-30, see below), up to about $0.07 for a 2K Nano Banana design (the roughly $0.002 of
+ * super-resolution that used to come on top is gone since 2026-12-10), so $0.055 is used as the cost of a credit and
+ * $0.07 as the bad case. Waffo Pancake (merchant of
  * record) keeps 3.9% + $0.50 of every card payment and 1% of what is paid out, and the listed price includes sales tax
  * or VAT (up to about 20% for buyers in the EU). The fixed $0.50 is why small payments are poor, and why a margin
  * counted on the model cost alone would be misleading.
@@ -53,11 +54,11 @@
  *
  * What costs credits and what does not (2026-12-01). Tools come in three tiers, by what running them costs:
  *   1. makes a picture with an AI model: credits (the makers, and later the higher-priced generation tools);
- *   2. runs on our servers without an AI model (enlarge, remove background, enhance; backend/app/services/edits.py, about
+ *   2. runs on our servers without an AI model (remove background, enhance; backend/app/services/edits.py, about
  *      a cent or less per call): no credits, but a number of uses per rolling 24 hours, `TOOL_ALLOWANCE` below,
  *      with the larger number for an account that has bought a credit pack or a subscription;
  *   3. runs in the browser (the free editor, the image size checker under /tools): free and unlimited. The other pages
- *      under /tools (remove background, enlarge, enhance) upload a picture and belong to tier 2.
+ *      under /tools (remove background, enhance) upload a picture and belong to tier 2.
  * A new tool goes in the tier that matches where its cost is.
  */
 import { makeT, msg, type Translate } from "./i18n";

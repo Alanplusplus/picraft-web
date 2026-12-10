@@ -64,7 +64,7 @@ export interface AccountSubscription {
 }
 
 /**
- * The daily allowance of the tools that cost no credits (enlarge, remove the background, enhance), counted over a rolling
+ * The daily allowance of the tools that cost no credits (remove the background, enhance), counted over a rolling
  * 24 hours. `buyer` is true once the account has bought a credit pack or a subscription, which gives the larger number.
  */
 export interface ToolQuota {
@@ -107,7 +107,7 @@ export interface TaskView {
   /**
    * True while the files carry the picraft.ai watermark, which is the case for a maker's design made by an account that
    * has not paid. The clean files replace them as soon as the account has bought credits or a plan. Missing on tasks from
-   * an older server and on the results of the enlarge, cut out and enhance tools.
+   * an older server and on the results of the cut out and enhance tools.
    */
   watermarked?: boolean;
   /** The fixes the page may offer on this finished design (see lib/edits.ts): empty when the maker has none or they are off. */

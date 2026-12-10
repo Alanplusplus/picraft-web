@@ -1503,43 +1503,6 @@
       "height": 1536
     },
     {
-      "id": "vintage-t-shirt-design-form-to-print",
-      "kind": "demo",
-      "category": "merch",
-      "release": "2026-10-20",
-      "title": "Vintage badge T-shirt design from an idea and a slogan: transparent 4500x5400 PNG",
-      "description": "A vintage badge T-shirt design made from a design idea, a slogan, a style and a shirt color. Download a 4500x5400 px transparent PNG (15x18 in at 300 DPI) for print-on-demand services.",
-      "link": "/create/t-shirt-design-maker",
-      "demo": {
-        "heading": "Type an idea, get a print-ready T-shirt design",
-        "scene": "t-shirt-design-maker",
-        "example": "/examples/t-shirt-design-maker_1791452755917_0.webp",
-        "inputs": [
-          {
-            "label": "Design idea",
-            "value": "A mountain range inside a circle with a camper van driving toward sunset"
-          },
-          {
-            "label": "Slogan",
-            "value": "Adventure Awaits"
-          },
-          {
-            "label": "Style",
-            "value": "Vintage badge"
-          },
-          {
-            "label": "Shirt color",
-            "value": "Dark shirt"
-          }
-        ],
-        "chips": [
-          "Transparent PNG",
-          "4500×5400 px print file",
-          "Dark or light shirt"
-        ]
-      }
-    },
-    {
       "id": "sticker-styles-to-try",
       "kind": "collage",
       "category": "merch",
@@ -1616,39 +1579,6 @@
       "link": "/create/sticker-maker/watercolor",
       "width": 1024,
       "height": 1536
-    },
-    {
-      "id": "streetwear-t-shirt-design-form-to-print",
-      "kind": "demo",
-      "category": "merch",
-      "release": "2026-10-24",
-      "title": "Streetwear T-shirt design from one idea: skull with roses, transparent print PNG",
-      "description": "A streetwear T-shirt design made from one idea (a skull wearing a crown of roses), a style and a dark shirt color. Download a 4500x5400 px transparent PNG (15x18 in at 300 DPI) for print-on-demand.",
-      "link": "/create/t-shirt-design-maker",
-      "demo": {
-        "heading": "Type an idea, get a print-ready T-shirt design",
-        "scene": "t-shirt-design-maker",
-        "example": "/examples/t-shirt-design-maker_1791452755918_2.webp",
-        "inputs": [
-          {
-            "label": "Design idea",
-            "value": "A skull wearing a crown of roses"
-          },
-          {
-            "label": "Style",
-            "value": "Streetwear"
-          },
-          {
-            "label": "Shirt color",
-            "value": "Dark shirt"
-          }
-        ],
-        "chips": [
-          "Transparent PNG",
-          "4500×5400 px print file",
-          "Dark or light shirt"
-        ]
-      }
     },
     {
       "id": "chibi-sticker-form-to-png",
@@ -1729,43 +1659,6 @@
       "height": 1536
     },
     {
-      "id": "cute-t-shirt-design-form-to-print",
-      "kind": "demo",
-      "category": "merch",
-      "release": "2026-10-28",
-      "title": "Cute T-shirt design from one idea: cat in a teacup with donuts, transparent PNG",
-      "description": "A cute illustrated T-shirt design made from one idea (a cat in a teacup surrounded by donuts), a slogan and a dark shirt color. Download a 4500x5400 px transparent PNG (15x18 in at 300 DPI).",
-      "link": "/create/t-shirt-design-maker",
-      "demo": {
-        "heading": "Type an idea, get a print-ready T-shirt design",
-        "scene": "t-shirt-design-maker",
-        "example": "/examples/t-shirt-design-maker_1791296979568_7.webp",
-        "inputs": [
-          {
-            "label": "Design idea",
-            "value": "A cat sitting in a teacup surrounded by donuts"
-          },
-          {
-            "label": "Slogan",
-            "value": "Living my best life"
-          },
-          {
-            "label": "Style",
-            "value": "Cute illustration"
-          },
-          {
-            "label": "Shirt color",
-            "value": "Dark shirt"
-          }
-        ],
-        "chips": [
-          "Transparent PNG",
-          "4500×5400 px print file",
-          "Dark or light shirt"
-        ]
-      }
-    },
-    {
       "id": "pop-art-sticker-form-to-png",
       "kind": "demo",
       "category": "merch",
@@ -1810,39 +1703,6 @@
       "height": 1536
     },
     {
-      "id": "japanese-ink-t-shirt-design-form-to-print",
-      "kind": "demo",
-      "category": "merch",
-      "release": "2026-10-31",
-      "title": "Japanese ink T-shirt design from one idea: koi fish and swirling water, print PNG",
-      "description": "A Japanese ink T-shirt design made from one idea (a koi fish swimming upstream through swirling water), a style and a dark shirt color. Download a 4500x5400 px transparent PNG (15x18 in at 300 DPI).",
-      "link": "/create/t-shirt-design-maker",
-      "demo": {
-        "heading": "Type an idea, get a print-ready T-shirt design",
-        "scene": "t-shirt-design-maker",
-        "example": "/examples/t-shirt-design-maker_1791297047621_10.webp",
-        "inputs": [
-          {
-            "label": "Design idea",
-            "value": "A koi fish swimming upstream through swirling water"
-          },
-          {
-            "label": "Style",
-            "value": "Japanese ink"
-          },
-          {
-            "label": "Shirt color",
-            "value": "Dark shirt"
-          }
-        ],
-        "chips": [
-          "Transparent PNG",
-          "4500×5400 px print file",
-          "Dark or light shirt"
-        ]
-      }
-    },
-    {
       "id": "retro-christmas-sticker-ideas",
       "kind": "image",
       "category": "merch",
@@ -1852,43 +1712,6 @@
       "link": "/create/sticker-maker/retro",
       "width": 1024,
       "height": 1536
-    },
-    {
-      "id": "retro-sports-t-shirt-design-form-to-print",
-      "kind": "demo",
-      "category": "merch",
-      "release": "2026-11-02",
-      "title": "Retro sports T-shirt design from one idea: crossed bats and home plate, print PNG",
-      "description": "A retro sports T-shirt design made from one idea (crossed baseball bats behind home plate), the slogan Sluggers and a light shirt color. Download a 4500x5400 px transparent PNG (15x18 in at 300 DPI).",
-      "link": "/create/t-shirt-design-maker",
-      "demo": {
-        "heading": "Type an idea, get a print-ready T-shirt design",
-        "scene": "t-shirt-design-maker",
-        "example": "/examples/t-shirt-design-maker_1791297179460_16.webp",
-        "inputs": [
-          {
-            "label": "Design idea",
-            "value": "Crossed baseball bats behind a home plate with stars"
-          },
-          {
-            "label": "Slogan",
-            "value": "Sluggers"
-          },
-          {
-            "label": "Style",
-            "value": "Retro sports"
-          },
-          {
-            "label": "Shirt color",
-            "value": "Light shirt"
-          }
-        ],
-        "chips": [
-          "Transparent PNG",
-          "4500×5400 px print file",
-          "Dark or light shirt"
-        ]
-      }
     },
     {
       "id": "claymation-portrait-before-after",
@@ -2606,17 +2429,6 @@
           "1000×1500 px JPG"
         ]
       }
-    },
-    {
-      "id": "christmas-t-shirt-graphic-ideas",
-      "kind": "image",
-      "category": "merch",
-      "release": "2026-11-26",
-      "title": "6 Christmas T-shirt graphic ideas: snowy pine, reindeer, gingerbread house, cocoa mug and more",
-      "description": "Six Christmas graphic ideas for print-on-demand shirts: a snowy pine, a reindeer under stars, a gingerbread house, a cocoa mug, a candy cane wreath and sleigh bells. Describe one idea and a slogan in PiCraft's T-shirt design maker, pick a shirt color and download a 4500x5400 px transparent PNG (15x18 in at 300 DPI).",
-      "link": "/create/t-shirt-design-maker",
-      "width": 1024,
-      "height": 1536
     },
     {
       "id": "christmas-party-invitation-ideas",

@@ -14,7 +14,7 @@ import { CATEGORIES, categoryPath } from "@/lib/site";
 
 const TITLE = msg("All PiCraft AI Image Tools – Photos, Invitations & More");
 const DESCRIPTION = msg(
-  "All PiCraft AI image tools: photo trends, product photos, invitations, menus, thumbnails, book covers, stickers and t-shirt designs.",
+  "All PiCraft AI image tools: photo trends, product photos, invitations, menus, thumbnails, book covers and stickers.",
 );
 
 export function createMetadata(locale: Locale): Metadata {
@@ -50,7 +50,6 @@ const GUIDE = [
   { need: msg("Update a LinkedIn profile"), slug: "linkedin-banner-maker", name: msg("LinkedIn Banner Maker") },
   { need: msg("Publish a book"), slug: "book-cover-maker", name: msg("Book Cover Maker") },
   { need: msg("Make stickers"), slug: "sticker-maker", name: msg("Sticker Maker") },
-  { need: msg("Sell t-shirts"), slug: "t-shirt-design-maker", name: msg("T-Shirt Design Maker") },
 ];
 
 function scenesInCategory(categoryId: (typeof CATEGORIES)[number]["id"], locale: Locale) {

@@ -11,11 +11,11 @@ import { RichText } from "@/components/rich-text";
 import { SceneCard } from "@/components/scene-card";
 import { sectionId } from "@/lib/guides";
 import { localizePath, msg, type Locale } from "@/lib/i18n";
-import { getLocalizedScene, getLocalizedToolPage, toolGaps } from "@/lib/localized";
+import { getLocalizedScene, getLocalizedToolPage, isLocalizedToolIndexable } from "@/lib/localized";
 import { breadcrumbLd, faqLd, webApplicationLd, type Crumb } from "@/lib/schema";
 import { pageMetadata } from "@/lib/seo";
 import { formatDate } from "@/lib/site";
-import { isToolIndexable, pictureClientSamples, toolPath } from "@/lib/tools";
+import { pictureClientSamples, toolPath } from "@/lib/tools";
 import { getTr } from "@/lib/tm";
 
 const H2 = "text-2xl font-bold tracking-tight text-ink-950 sm:text-3xl";
@@ -24,20 +24,18 @@ const FAQ_HEADING = msg("Frequently asked questions");
 const MORE_TOOLS = msg("More free tools");
 const FEATURED_HEADING = msg("Start from a finished design");
 const FEATURED_INTRO = msg(
-  "These PiCraft makers create the picture for you, and every result can be cut out, enlarged or enhanced with the same tools.",
+  "These PiCraft makers create the picture for you, and every result can be cut out or enhanced with the same tools.",
 );
 
 export function toolMetadata(locale: Locale, slug: string): Metadata {
   const tool = getLocalizedToolPage(slug, locale);
   if (!tool) return {};
-  const indexable =
-    locale === "en" ? isToolIndexable(tool) : toolGaps(slug, locale).length === 0 && isToolIndexable(tool);
   return pageMetadata({
     absoluteTitle: tool.title,
     description: tool.description,
     path: toolPath(tool),
     locale,
-    noindex: !indexable,
+    noindex: !isLocalizedToolIndexable(slug, locale),
   });
 }
 
@@ -57,9 +55,7 @@ export function ToolView({ locale, slug }: { locale: Locale; slug: string }) {
     .filter((scene) => scene !== undefined);
   const related = tool.related.flatMap((relatedSlug) => {
     const other = getLocalizedToolPage(relatedSlug, locale);
-    const indexable =
-      other && (locale === "en" ? isToolIndexable(other) : toolGaps(relatedSlug, locale).length === 0 && isToolIndexable(other));
-    return indexable ? [other] : [];
+    return other && isLocalizedToolIndexable(relatedSlug, locale) ? [other] : [];
   });
 
   return (

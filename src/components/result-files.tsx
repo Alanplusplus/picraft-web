@@ -30,11 +30,11 @@ function PinterestIcon() {
 
 /**
  * A finished design: the picture, the files to download (the first one is the main one), what can be done with the
- * picture next (AI edit, enlarge, cut out, free editor) and, quietly underneath, the report link and Save to
+ * picture next (AI edit, enhance, cut out, free editor) and, quietly underneath, the report link and Save to
  * Pinterest. `before` is the visitor's own photo, which adds a Result / Compare switch.
  * `layout` only changes how tall the picture may be: next to the form, or on its own in the My files window.
  *
- * An enlarged or cut-out picture is a new design. It is added to a row of versions under the picture, so the
+ * An enhanced or cut-out picture is a new design. It is added to a row of versions under the picture, so the
  * visitor can go back to the one before; the new design also reaches My files, and `onNewVersion` tells the page.
  */
 export function ResultFiles({

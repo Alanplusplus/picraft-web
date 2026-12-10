@@ -57,7 +57,15 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
               <SiteHeader makerMenu={getMakerMenus()} />
               <PurchaseReturn />
               <main>{children}</main>
-              <ByLocale by={{ en: <SiteFooter locale="en" />, es: <SiteFooter locale="es" /> }} />
+              <ByLocale
+                by={{
+                  en: <SiteFooter locale="en" />,
+                  es: <SiteFooter locale="es" />,
+                  de: <SiteFooter locale="de" />,
+                  fr: <SiteFooter locale="fr" />,
+                  ja: <SiteFooter locale="ja" />,
+                }}
+              />
             </LocaleFrame>
           </LocaleProvider>
         </SessionProvider>

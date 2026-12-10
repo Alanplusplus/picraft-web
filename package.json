@@ -15,7 +15,9 @@
     "i18n:units": "node --experimental-strip-types --disable-warning=ExperimentalWarning --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/i18n/hand.mjs units",
     "i18n:export": "node --experimental-strip-types --disable-warning=ExperimentalWarning --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/i18n/hand.mjs export",
     "i18n:apply": "node --experimental-strip-types --disable-warning=ExperimentalWarning --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/i18n/hand.mjs apply",
-    "i18n:glossary": "node --experimental-strip-types --disable-warning=ExperimentalWarning --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/i18n/hand.mjs glossary"
+    "i18n:glossary": "node --experimental-strip-types --disable-warning=ExperimentalWarning --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/i18n/hand.mjs glossary",
+    "i18n:msg-export": "node --experimental-strip-types --disable-warning=ExperimentalWarning --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/i18n/hand.mjs msg-export",
+    "i18n:msg-apply": "node --experimental-strip-types --disable-warning=ExperimentalWarning --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/i18n/hand.mjs msg-apply"
   },
   "dependencies": {
     "@fingerprintjs/fingerprintjs": "^5.2.0",

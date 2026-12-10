@@ -6,7 +6,7 @@
   "published": "2026-10-09",
   "updated": "2026-10-09",
   "scene": "amazon-product-photo",
-  "relatedScenes": ["real-estate-listing-photo", "sticker-maker", "t-shirt-design-maker"],
+  "relatedScenes": ["real-estate-listing-photo", "sticker-maker"],
   "relatedGuides": ["blog:product-photo-checklist-for-online-stores", "real-estate-photo-size"],
   "sections": [
     {

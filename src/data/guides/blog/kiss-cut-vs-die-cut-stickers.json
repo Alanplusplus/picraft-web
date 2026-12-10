@@ -7,8 +7,8 @@
   "published": "2026-10-20",
   "updated": "2026-10-20",
   "scene": "sticker-maker",
-  "relatedScenes": ["t-shirt-design-maker", "photo-trend-maker"],
-  "relatedGuides": ["blog:sticker-artwork-print-and-cut", "size:sticker-size", "blog:t-shirt-design-file-requirements"],
+  "relatedScenes": ["photo-trend-maker"],
+  "relatedGuides": ["blog:sticker-artwork-print-and-cut", "size:sticker-size"],
   "sections": [
     {
       "heading": "Die-cut vs kiss-cut: where the blade stops",

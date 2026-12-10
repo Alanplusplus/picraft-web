@@ -259,36 +259,35 @@
     ]
   },
   "merch": {
-    "updated": "2026-10-20",
+    "updated": "2026-12-10",
     "seo": {
-      "title": "Sticker & T-Shirt Design Makers with Transparent PNG Files",
-      "description": "Make die-cut sticker designs and print-on-demand t-shirt graphics as transparent PNG files, ready for Cricut, print shops and print-on-demand stores.",
-      "h1": "Sticker and T-Shirt Design Makers"
+      "title": "Sticker Design Maker with Transparent PNG Files",
+      "description": "Make die-cut sticker designs as transparent PNG files with a white border, ready for Cricut, cutting machines, print shops and print-on-demand stores.",
+      "h1": "Sticker Design Maker"
     },
     "intro": [
-      "Stickers and shirts need artwork with a clean edge. A background left in the file shows up as a colored box on a sticker or a patch on a shirt. The makers in this group remove the background for you and export transparent PNG files at the size a cutting machine, a print shop or a print-on-demand store expects.",
+      "Stickers need artwork with a clean edge. A background left in the file shows up as a colored box on the sticker. The Sticker Maker removes the background for you and exports a transparent PNG at the size a cutting machine, a print shop or a print-on-demand store expects.",
       "You describe the idea in a sentence, choose one of ten styles and download the file. Each generation is one finished design, so you can try several ideas quickly."
     ],
     "sections": [
       {
         "heading": "What you can make",
         "items": [
-          "[Sticker Maker](/create/sticker-maker): a die-cut design with a white border, as a 2048×2048 px transparent PNG and a 3×3 in print file at 300 DPI.",
-          "[T-Shirt Design Maker](/create/t-shirt-design-maker): a 4500×5400 px transparent PNG for print-on-demand, with a palette that suits dark or light shirts."
+          "[Sticker Maker](/create/sticker-maker): a die-cut design with a white border, as a 2048×2048 px transparent PNG and a 3×3 in print file at 300 DPI."
         ]
       },
       {
         "heading": "Know the rules before you sell",
         "paragraphs": [
-          "Print-on-demand services and marketplaces have their own file rules and their own policies on trademarks and copyrighted characters. Read [how to prepare t-shirt design files for print-on-demand](/blog/t-shirt-design-file-requirements) and [how to prepare sticker artwork for print](/blog/sticker-artwork-print-and-cut) before you upload. If you order stickers from a printer, [kiss-cut vs die-cut stickers](/blog/kiss-cut-vs-die-cut-stickers) shows which file each one asks for.",
-          "For the exact numbers, see the size guides for [sticker sizes](/sizes/sticker-size) and [t-shirt design sizes](/sizes/t-shirt-design-size). Only sell designs that do not use trademarked names, logos or characters you do not own."
+          "Print-on-demand services and marketplaces have their own file rules and their own policies on trademarks and copyrighted characters. Read [how to prepare sticker artwork for print](/blog/sticker-artwork-print-and-cut) before you upload. If you order stickers from a printer, [kiss-cut vs die-cut stickers](/blog/kiss-cut-vs-die-cut-stickers) shows which file each one asks for.",
+          "For the exact numbers, see the size guide for [sticker sizes](/sizes/sticker-size). Only sell designs that do not use trademarked names, logos or characters you do not own."
         ]
       }
     ],
     "faq": [
       {
         "q": "Is the background really transparent?",
-        "a": "Yes. Both makers export PNG files with a transparent background. Very pale grey areas that touch the edge of the image can be lost in the cut-out, so regenerate if that happens."
+        "a": "Yes. The Sticker Maker exports PNG files with a transparent background. Very pale grey areas that touch the edge of the image can be lost in the cut-out, so regenerate if that happens."
       },
       {
         "q": "Can I sell products made with these designs?",
@@ -297,10 +296,6 @@
       {
         "q": "Does it make a full sticker sheet?",
         "a": "Each generation is one sticker. Place several PNG files on a page in your print software or in your cutting machine's app."
-      },
-      {
-        "q": "How sharp is a large shirt print?",
-        "a": "The 4500×5400 px file is upscaled from the generated design. Bold shapes and flat colors print sharpest, while very fine detail will not look like vector art."
       }
     ]
   }

@@ -25,7 +25,7 @@ export function sizeGuideMetadata(locale: Locale, slug: string): Metadata {
     description: guide.description,
     path: `/sizes/${english.slug}`,
     locale,
-    noindex: !isGuideIndexable(guide),
+    noindex: !isGuideIndexable(english),
   });
 }
 

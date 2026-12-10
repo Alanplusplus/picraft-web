@@ -151,7 +151,7 @@
     ],
     "notes": [
       "The drawing is made at the shape you pick and then cut to the exact pixel size, so a landscape photo is redrawn for a wide frame rather than squeezed into a portrait one.",
-      "At 300 dpi a 1080×1440 px file prints at about 3.6 × 4.8 inches. For a bigger print, enlarge the file first with the free [image upscaler](/tools/image-upscaler)."
+      "At 300 dpi a 1080×1440 px file prints at about 3.6 × 4.8 inches. That suits a small print."
     ]
   },
   "steps": [
@@ -171,7 +171,7 @@
   "faq": [
     {
       "q": "Is the photo to sketch maker free?",
-      "a": "You can try it free. New visitors get free credits and no account is needed. One credit makes one drawing, whichever style and size you choose, and a failed run returns the credit. If you only need a quick edit of a photo, such as removing the background or enlarging it, the [free tools](/tools) do not use credits."
+      "a": "You can try it free. New visitors get free credits and no account is needed. One credit makes one drawing, whichever style and size you choose, and a failed run returns the credit. If you only need a quick edit of a photo, such as removing the background or cleaning it up, the [free tools](/tools) do not use credits."
     },
     {
       "q": "Is this an AI drawing or a photo filter?",
@@ -203,7 +203,7 @@
     },
     {
       "q": "Can I print the drawing?",
-      "a": "Yes, as a small print. A 1080×1440 px file prints at about 3.6 × 4.8 inches at 300 dpi. For a larger print, enlarge the JPG first with the free [image upscaler](/tools/image-upscaler), which makes it 2× or 4× bigger without using credits."
+      "a": "Yes, as a small print. A 1080×1440 px file prints at about 3.6 × 4.8 inches at 300 dpi. A larger print will look softer, because the drawing is not made at a bigger size."
     },
     {
       "q": "Can I use the drawing commercially?",

@@ -78,17 +78,16 @@ export function ToolStrip({ location, locale = DEFAULT_LOCALE }: { location: str
   );
 }
 
-const PRINT = ["image-size-checker", "image-upscaler", "photo-enhancer"];
-const CUTOUT = ["remove-background", "image-upscaler", "combine-images"];
+const PRINT = ["image-size-checker", "photo-enhancer", "remove-background"];
+const CUTOUT = ["remove-background", "photo-enhancer", "combine-images"];
 
 /** Which tools suit the pictures a guide's readers work with, by the maker the guide leads to. */
 const TOOLS_FOR_SCENE: Record<string, string[]> = {
   "sticker-maker": CUTOUT,
-  "t-shirt-design-maker": CUTOUT,
-  "amazon-product-photo": ["remove-background", "image-size-checker", "image-upscaler"],
-  "real-estate-listing-photo": ["image-size-checker", "photo-enhancer", "image-upscaler"],
-  "youtube-thumbnail-maker": ["image-size-checker", "image-upscaler", "combine-images"],
-  "photo-trend-maker": ["photo-enhancer", "image-upscaler", "remove-background"],
+  "amazon-product-photo": ["remove-background", "image-size-checker", "photo-enhancer"],
+  "real-estate-listing-photo": ["image-size-checker", "photo-enhancer", "combine-images"],
+  "youtube-thumbnail-maker": ["image-size-checker", "photo-enhancer", "combine-images"],
+  "photo-trend-maker": ["photo-enhancer", "remove-background", "combine-images"],
   "business-card-maker": PRINT,
   "wedding-invitation-maker": PRINT,
   "birthday-invitation-maker": PRINT,
@@ -98,8 +97,8 @@ const TOOLS_FOR_SCENE: Record<string, string[]> = {
 };
 
 const TOOLS_FOR_KIND: Record<Guide["kind"], string[]> = {
-  size: ["image-size-checker", "image-upscaler", "remove-background"],
-  blog: ["image-upscaler", "photo-enhancer", "remove-background"],
+  size: ["image-size-checker", "photo-enhancer", "remove-background"],
+  blog: ["photo-enhancer", "remove-background", "combine-images"],
 };
 
 const GUIDE_TOOLS_ARIA = msg("Free tools");

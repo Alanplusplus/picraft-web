@@ -45,12 +45,11 @@
     "enhance"
   ],
   "related": [
-    "image-upscaler",
     "remove-background",
     "combine-images"
   ],
   "published": "2026-12-01",
-  "updated": "2026-12-04",
+  "updated": "2026-12-10",
   "order": 3,
   "featuredMakers": [
     "photo-trend-maker",
@@ -80,7 +79,7 @@
         "Dull, flat detail in an old scan or a photo of a printed picture."
       ],
       "after": [
-        "The picture comes back at the same width and height. If you also need a bigger file, use the [image upscaler](/tools/image-upscaler) afterwards."
+        "The picture comes back at the same width and height."
       ]
     },
     {
@@ -90,7 +89,7 @@
       ],
       "items": [
         "It is not made to change colours, crop the picture or remove objects.",
-        "It does not make a very small picture bigger; use the upscaler for that."
+        "It does not make a picture bigger: the width and height stay as they were."
       ]
     },
     {
@@ -127,12 +126,12 @@
       "a": "It can. The model redraws fine detail, so a face may look slightly different from the original. Compare the two at full size, and keep the original file if the person's likeness matters."
     },
     {
-      "q": "What is the difference between enhancing and upscaling?",
-      "a": "Enhancing keeps the size and cleans the picture. Upscaling makes it 2× or 4× larger. For a small and noisy photo, enhance it first and then enlarge the cleaner version with the image upscaler."
+      "q": "Does it make my picture bigger?",
+      "a": "No. The picture comes back at the same width and height, so a small picture stays small. Enhancing cleans up noise, blur and compression damage; it does not add pixels."
     },
     {
       "q": "Why was my picture refused as too large?",
-      "a": "The enhancer accepts at most 2128 px on the shorter side and 4046 px on the longer side. Shrink the picture to fit, or use the image upscaler or a photo editor for larger files."
+      "a": "The enhancer accepts at most 2128 px on the shorter side and 4046 px on the longer side. Shrink the picture to fit, or use a photo editor for larger files."
     },
     {
       "q": "Do you keep my photo?",

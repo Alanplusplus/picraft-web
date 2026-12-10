@@ -123,7 +123,7 @@ const MORE_LINKS = [
   msg("Try a new haircut or hair color on your own photo with the [Hairstyle Try-On Maker](/create/hairstyle-try-on-maker)."),
   msg("Redraw a photo as a pencil sketch, charcoal drawing or ink line art with the [Photo to Sketch Maker](/create/photo-to-sketch-maker)."),
   msg("Put your portrait in the middle of a board of your own goals with the [Vision Board Maker](/create/vision-board-maker)."),
-  msg("Cut out the background or enlarge a picture with the free [image tools](/tools)."),
+  msg("Cut out the background or sharpen a picture with the free [image tools](/tools)."),
   msg("See which looks people are posting right now in [AI photo trends right now](/blog/ai-photo-trends-right-now)."),
 ];
 

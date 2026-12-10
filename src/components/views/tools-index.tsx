@@ -16,9 +16,9 @@ import { getTr } from "@/lib/tm";
 
 import { RichText } from "@/components/rich-text";
 
-const TITLE = msg("Free Image Tools: Remove Background, Upscale, Check Size");
+const TITLE = msg("Free Image Tools: Remove Background, Enhance Photos, Check Size");
 const DESCRIPTION = msg(
-  "Free PiCraft tools: remove a background, enlarge or enhance a photo, combine images, check sizes. No sign-up.",
+  "Free PiCraft tools: remove a background, enhance a photo, combine images, check sizes. No sign-up.",
 );
 
 const THUMB_SIZES = "(min-width: 1024px) 360px, (min-width: 640px) 45vw, 90vw";
@@ -141,7 +141,7 @@ export function ToolsIndexView({ locale }: { locale: Locale }) {
         {tr("Free tools for images and design files")}
       </h1>
       <p className="mt-2 max-w-3xl text-base leading-relaxed text-ink-700">
-        {tr("Cut out a background, enlarge or clean up a photo, combine pictures, check a file's size. No sign-up, no credits.")}
+        {tr("Cut out a background, clean up a photo, combine pictures, check a file's size. No sign-up, no credits.")}
       </p>
 
       <section className="mt-6">

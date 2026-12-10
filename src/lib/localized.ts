@@ -115,8 +115,13 @@ export function sceneGaps(slug: string, locale: Locale): string[] {
   return [...localizedScene(base, locale).gaps, ...localizedContent(slug, locale).gaps, ...localizedExamples(slug, locale).gaps];
 }
 
+/**
+ * The thin-content gates (words, FAQ, examples) are measured on the English page, which is the source of every translation: a
+ * language that does not separate words with spaces (Japanese) or builds long compounds (German) would otherwise fail a
+ * word count that has no meaning there. A translated page is held back only while it has untranslated texts.
+ */
 export function localizedSceneIssues(scene: Scene, locale: Locale): string[] {
-  const issues = sceneIssues(scene, getLocalizedContent(scene.slug, locale), getLocalizedExamples(scene.slug, locale));
+  const issues = sceneIssues(getScene(scene.slug) ?? scene, getContent(scene.slug), getExamples(scene.slug));
   const gaps = sceneGaps(scene.slug, locale);
   return gaps.length > 0 ? [...issues, `${gaps.length} texts have no ${locale} translation yet`] : issues;
 }
@@ -167,12 +172,14 @@ export function localizedStylePath(slug: string, style: StyleEntry, locale: Loca
 }
 
 export function localizedStyleIssues(scene: Scene, file: StyleFile, style: StyleEntry, locale: Locale): string[] {
+  const englishFile = getStyleFile(scene.slug) ?? file;
+  const englishStyle = englishFile.styles.find((entry) => entry.value === style.value) ?? style;
   const issues = styleIssuesFor(
-    scene,
+    getScene(scene.slug) ?? scene,
     isLocalizedSceneIndexable(scene, locale),
-    file,
-    style,
-    localizedStyleExamples(scene.slug, style, locale),
+    englishFile,
+    englishStyle,
+    getExamples(scene.slug).filter((example) => example.style === style.value),
   );
   const gaps = [...sceneGaps(scene.slug, locale), ...styleGaps(scene.slug, style, locale)];
   return gaps.length > 0 ? [...issues, `${gaps.length} texts have no ${locale} translation yet`] : issues;
@@ -235,13 +242,19 @@ export function guideGaps(kind: GuideKind, slug: string, locale: Locale): string
   return base ? localizedGuide(base, locale).gaps : [];
 }
 
+/** The English guide a translated guide comes from; the gates are measured on it (see `localizedSceneIssues`). */
+function englishGuide(guide: Guide): Guide {
+  return getGuide(guide.kind, guide.slug) ?? guide;
+}
+
 export function isLocalizedGuideIndexable(guide: Guide, locale: Locale): boolean {
-  return guideGaps(guide.kind, guide.slug, locale).length === 0 && isGuideIndexable(guide);
+  return guideGaps(guide.kind, guide.slug, locale).length === 0 && isGuideIndexable(englishGuide(guide));
 }
 
 export function localizedGuideIssues(guide: Guide, locale: Locale): string[] {
   const gaps = guideGaps(guide.kind, guide.slug, locale);
-  return gaps.length > 0 ? [...guideIssues(guide), `${gaps.length} texts have no ${locale} translation yet`] : guideIssues(guide);
+  const issues = guideIssues(englishGuide(guide));
+  return gaps.length > 0 ? [...issues, `${gaps.length} texts have no ${locale} translation yet`] : issues;
 }
 
 /** The guides a guide points at with `relatedGuides` that exist and are indexable, in the language of the guide. */
@@ -252,7 +265,7 @@ export function getLocalizedRelatedGuides(guide: Guide, locale: Locale): Guide[]
     const kinds: GuideKind[] = kindPart === "size" || kindPart === "blog" ? [kindPart] : [guide.kind, guide.kind === "blog" ? "size" : "blog"];
     for (const kind of kinds) {
       const related = getLocalizedGuide(kind, slugPart, locale);
-      if (related && related.slug !== guide.slug && isGuideIndexable(related)) {
+      if (related && related.slug !== guide.slug && isGuideIndexable(englishGuide(related))) {
         out.push(related);
         break;
       }
@@ -297,6 +310,12 @@ export function getLocalizedToolPage(slug: string, locale: Locale): ReturnType<t
 export function toolGaps(slug: string, locale: Locale): string[] {
   const base = getTool(slug);
   return base ? localizedTool(base, locale).gaps : [];
+}
+
+/** A tool page is indexable in a language when the English page is (the gates are measured on it) and every text is translated. */
+export function isLocalizedToolIndexable(slug: string, locale: Locale): boolean {
+  const base = getTool(slug);
+  return Boolean(base && isToolIndexable(base) && (locale === DEFAULT_LOCALE || toolGaps(slug, locale).length === 0));
 }
 
 const categoryCache = new Map<string, { page: CategoryPage; gaps: string[] }>();
@@ -351,8 +370,7 @@ export function isPageIndexable(englishPath: string, locale: Locale): boolean {
     return Boolean(guide && isLocalizedGuideIndexable(guide, locale));
   }
   if (first === TOOLS_BASE.slice(1) && second) {
-    const tool = getLocalizedTool(second, locale);
-    return Boolean(tool && toolGaps(second, locale).length === 0 && isToolIndexable(tool));
+    return isLocalizedToolIndexable(second, locale);
   }
   if (first === "categories" && second) {
     const category = CATEGORIES.find((entry) => entry.slug === second);

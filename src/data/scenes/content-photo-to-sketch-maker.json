@@ -27,7 +27,7 @@
     },
     {
       "title": "A drawing, not a filter",
-      "description": "The picture is redrawn by an AI image model, so it simplifies the way a hand drawing does. For a plain photo edit with no AI redrawing, such as a cutout or an enlargement, use the free [remove background](/tools/remove-background) or [image upscaler](/tools/image-upscaler) tools."
+      "description": "The picture is redrawn by an AI image model, so it simplifies the way a hand drawing does. For a plain photo edit with no AI redrawing, such as a cutout or a clean-up, use the free [remove background](/tools/remove-background) or [photo enhancer](/tools/photo-enhancer) tools."
     }
   ],
   "useCases": [
@@ -119,7 +119,7 @@
       "Zoom in on eyes, hands and small details such as jewelry, buttons and windows. These are the places where an AI drawing most often goes wrong.",
       "Check that the drawing contains no text, a signature or a frame you did not ask for, and crop it out if it does.",
       "Check that the size matches where you will use it: 3:4 for portraits and prints, 1:1 for profile pictures and 4:3 for landscapes.",
-      "For a print, work out the size you need first. A 1080×1440 px file is about 3.6 × 4.8 inches at 300 dpi, so enlarge it before printing anything bigger.",
+      "For a print, work out the size you need first. A 1080×1440 px file is about 3.6 × 4.8 inches at 300 dpi, so keep the print small, because anything bigger will look softer.",
       "Look at the background of the original for personal details such as house numbers or license plates before you share a drawing of your home.",
       "Get permission from anyone who can be recognized in the drawing before you publish it."
     ]

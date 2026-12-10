@@ -116,7 +116,7 @@ export const CATEGORIES: Category[] = [
     id: "merch",
     slug: "stickers-and-merch",
     name: msg("Stickers & merch"),
-    description: msg("Transparent, print-ready artwork for stickers and print-on-demand shirts."),
+    description: msg("Transparent, print-ready artwork for stickers and print-on-demand products."),
   },
 ];
 

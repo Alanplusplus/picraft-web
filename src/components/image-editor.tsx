@@ -528,9 +528,7 @@ export function ImageEditor({
                   {tr("Apply size")}
                 </button>
                 <p className="text-xs text-ink-500">
-                  {tr("Up to {n} px. Making a picture larger here only stretches it; use Enlarge (AI) for a sharper result.", {
-                    n: MAX_SIDE,
-                  })}
+                  {tr("Up to {n} px. Making a picture larger here only stretches it.", { n: MAX_SIDE })}
                 </p>
               </>
             )}

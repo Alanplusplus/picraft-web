@@ -63,12 +63,11 @@
   ],
   "prompt": "Drop in two or more pictures to combine",
   "related": [
-    "image-upscaler",
     "remove-background",
     "photo-enhancer"
   ],
   "published": "2026-12-01",
-  "updated": "2026-12-04",
+  "updated": "2026-12-10",
   "order": 6,
   "featuredMakers": [
     "photo-trend-maker",
@@ -115,7 +114,7 @@
     {
       "heading": "Size limits and file formats",
       "paragraphs": [
-        "The combined picture is made at the size of the smallest picture in the set, and it is shrunk if it would be more than 4096 px on its longest side or more than 16 megapixels, which is the most a browser can reliably draw. If you need a larger file, run the result through the [image upscaler](/tools/image-upscaler). The [image size checker](/tools/image-size-checker) tells you whether the final file meets a platform's size and format rules."
+        "The combined picture is made at the size of the smallest picture in the set, and it is shrunk if it would be more than 4096 px on its longest side or more than 16 megapixels, which is the most a browser can reliably draw. The [image size checker](/tools/image-size-checker) tells you whether the final file meets a platform's size and format rules."
       ]
     },
     {

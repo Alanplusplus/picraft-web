@@ -52,7 +52,7 @@
         "Aspect ratio: shows how far the shape is from the one required and how much to crop to fix it.",
         "File size and file type: for example the 2 MB thumbnail limit in the YouTube mobile app, or the 8 MB limit for a LinkedIn banner.",
         "Resolution at print size: for print presets the tool divides the pixels by the inches of the file, bleed included, and reports the DPI.",
-        "Transparency: for sticker and shirt files it looks for transparent pixels and the PNG format.",
+        "Transparency: for sticker files it looks for transparent pixels and the PNG format.",
         "Amazon main images: it estimates how white the border is and how much of the frame the product fills. Amazon does not say how it measures either, so treat both numbers as estimates."
       ]
     },
@@ -67,7 +67,7 @@
       "heading": "Download a guide template",
       "paragraphs": [
         "Every preset with a fixed size can export a blank guide at the exact pixel size, with the same lines drawn on it. Put the file on its own layer under your artwork and hide that layer before you export. Any editor that opens PNG or SVG files will do.",
-        "The PNG is offered up to about 16 megapixels. Larger sizes, such as the 4500×5400 px shirt graphic, are offered as SVG only, drawn at the exact pixel size."
+        "The PNG is offered up to about 16 megapixels. A larger size would be offered as SVG only, drawn at the exact pixel size."
       ]
     },
     {
@@ -398,26 +398,6 @@
       "transparent": true,
       "notes": [
         "3×3 in at 300 DPI is 900×900 px. Leave the pixels outside the artwork transparent, with the cut line just outside the white border."
-      ]
-    },
-    {
-      "id": "tshirt-front",
-      "group": "Transparent print files",
-      "label": "T-shirt front graphic (15×18 in)",
-      "guide": "t-shirt-design-size",
-      "maker": "t-shirt-design-maker",
-      "width": 4500,
-      "height": 5400,
-      "aspect": [
-        5,
-        6
-      ],
-      "formats": [
-        "png"
-      ],
-      "transparent": true,
-      "notes": [
-        "15×18 in at 300 DPI is 4500×5400 px. Printful asks for at least 150 DPI at print size; Printify and Redbubble list their own minimums."
       ]
     }
   ]

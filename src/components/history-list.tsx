@@ -144,7 +144,7 @@ function Viewer({
   nowMs: number;
   onStep: (delta: -1 | 1) => void;
   onClose: () => void;
-  /** An enlarged or cut-out copy was made in the window: it is a new design in the list. */
+  /** An enhanced or cut-out copy was made in the window: it is a new design in the list. */
   onNewVersion: () => void;
 }) {
   const tr = useTr();

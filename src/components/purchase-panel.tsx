@@ -409,7 +409,7 @@ export function PurchasePanel({
         <Link href="/terms#purchases" className="underline">
           {t("buy.terms")}
         </Link>
-        .
+        {t("buy.end")}
       </p>
       {catalog.canRestore && <RestoreForm />}
     </div>

@@ -36,7 +36,7 @@ function factLines(makerCosts: number[], tools: ToolFile[]): string[] {
     "",
     `- Start: every visitor gets free credits and needs no account. More credits are bought on ${absoluteUrl("/pricing")}. Designs from the makers made before anything is bought carry a picraft.ai watermark, which is removed once a credit pack or subscription has been bought; the free tools add none.`,
     `- Price: ${CREDIT_PACKS.map((pack) => `${pack.name} ${pack.credits} credits for ${formatPrice(pack.priceCents)} (one payment, never expire)`).join("; ")}. Subscriptions: ${SUBSCRIPTION_PLANS.map((plan) => `${plan.name} ${plan.credits} credits, ${planPriceLabel(plan)}`).join("; ")}.`,
-    `- Credits: one design from a maker costs ${makerCosts.join(" or ")} ${makerCosts.at(-1) === 1 ? "credit" : "credits"}. The tools under a finished picture (Enhance, Enlarge 2× or 4×, Remove background) cost no credits, and the same three work on any picture you upload on the free tool pages: ${TOOL_ALLOWANCE.free} a day are free and ${TOOL_ALLOWANCE.buyer} a day once a credit pack or subscription has been bought. The free editor (crop, rotate, resize, adjust, convert) and the free tools that run in the browser (${inBrowser.join(", ")}) upload nothing, cost no credits and have no limit.`,
+    `- Credits: one design from a maker costs ${makerCosts.join(" or ")} ${makerCosts.at(-1) === 1 ? "credit" : "credits"}. The tools under a finished picture (Enhance, Remove background) cost no credits, and the same two work on any picture you upload on the free tool pages: ${TOOL_ALLOWANCE.free} a day are free and ${TOOL_ALLOWANCE.buyer} a day once a credit pack or subscription has been bought. The free editor (crop, rotate, resize, adjust, convert) and the free tools that run in the browser (${inBrowser.join(", ")}) upload nothing, cost no credits and have no limit.`,
     `- A generation that fails is refunded automatically. Prompts are checked by an automated safety check first; a request it stops makes no image and uses no credit.`,
     `- Time: a design usually takes 30 to 90 seconds, and every file of it is ready at the same time.`,
     `- Files: generated files are kept for ${FILE_RETENTION_DAYS} days, uploaded reference photos for ${UPLOAD_RETENTION_DAYS} days, and pictures uploaded to the free picture tools are deleted as soon as they are processed. Users must be ${MIN_AGE} or older.`,
@@ -65,7 +65,7 @@ export function buildLlmsTxt(): string {
   add(
     `# ${SITE_NAME}`,
     "",
-    `> ${SITE_NAME} is a website of AI image tools for specific jobs. Its makers turn a photo or a few details into a file with the right size and format for a thumbnail, a listing photo, an invitation, a sticker or a print-on-demand shirt. It works in the browser with no account.`,
+    `> ${SITE_NAME} is a website of AI image tools for specific jobs. Its makers turn a photo or a few details into a file with the right size and format for a thumbnail, a listing photo, an invitation or a sticker. It works in the browser with no account.`,
     "",
     `The images are made by ${MODEL_DISCLOSURE}. ${SITE_NAME} is an independent site and is not affiliated with either company.`,
     "",
@@ -123,7 +123,7 @@ export function buildLlmsTxt(): string {
 
   // The site in other languages: every page has a twin under the prefix of the language. The languages are named in themselves
   // so that a reader of that language finds them; the pages listed are the ones that sell, the rest follows the same addresses.
-  const NAMES = { es: "Español (Spanish)" } as Record<string, string>;
+  const NAMES = { es: "Español (Spanish)", de: "Deutsch (German)", fr: "Français (French)", ja: "日本語 (Japanese)" } as Record<string, string>;
   for (const locale of OTHER_LOCALES) {
     const makers = getLocalizedScenes(locale).filter((scene) => isLocalizedSceneIndexable(scene, locale));
     const guides = getLocalizedGuides("blog", locale).filter((guide) => isLocalizedGuideIndexable(guide, locale));

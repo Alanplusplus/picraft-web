@@ -13,7 +13,7 @@ import { getTr } from "@/lib/tm";
 
 const TITLE = msg("PiCraft Blog: Print, Platform and Design File Guides");
 const DESCRIPTION = msg(
-  "Practical guides on bleed and print files, YouTube thumbnails, product photos, stickers, t-shirt files and invitations, from the team behind PiCraft.",
+  "Practical guides on bleed and print files, YouTube thumbnails, product photos, stickers and invitations, from the team behind PiCraft.",
 );
 
 export function blogIndexMetadata(locale: Locale): Metadata {
