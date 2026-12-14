@@ -8,12 +8,17 @@ import { getTr } from "@/lib/tm";
 
 import { TrackedLink } from "./tracked-link";
 
-/** The free tools that can be linked to: the ones whose page is live. */
+/**
+ * The free tools that can be linked to: the ones whose page is live. Without `slugs` it is the tools the home page
+ * shows (the ones marked `home`), so the list of tools can grow without filling the home page.
+ */
 function liveTools(slugs: string[] | undefined, locale: Locale): ToolFile[] {
   const tools = getTools()
     .filter(isToolIndexable)
     .map((tool) => getLocalizedTool(tool.slug, locale) ?? tool);
-  return slugs ? slugs.flatMap((slug) => tools.filter((tool) => tool.slug === slug)) : tools;
+  if (slugs) return slugs.flatMap((slug) => tools.filter((tool) => tool.slug === slug));
+  const featured = tools.filter((tool) => tool.home);
+  return featured.length > 0 ? featured : tools;
 }
 
 /** Small links to the picture tools, for the hero: people who have a picture to fix rather than a design to make. */

@@ -4,6 +4,7 @@ import { useEffect, useMemo, useRef, useState } from "react";
 
 import { useTr } from "@/components/locale-provider";
 import { trackEvent } from "@/lib/analytics";
+import { type Corner, moveRect, resizeRect } from "@/lib/crop-box";
 import { msg } from "@/lib/i18n";
 import {
   type Adjustments,
@@ -29,7 +30,6 @@ import {
 } from "@/lib/image-edit";
 
 type Tab = "crop" | "rotate" | "resize" | "adjust" | "frame";
-type Corner = "nw" | "ne" | "sw" | "se";
 
 const TABS: { id: Tab; label: string }[] = [
   { id: "crop", label: msg("Crop") },
@@ -55,43 +55,7 @@ const SWATCHES = ["#ffffff", "#000000"];
 const RESIZE_PRESETS = [1080, 1600, 2048, MAX_SIDE];
 const PREVIEW_SIDE = 900;
 const MAX_STEPS = 12;
-const MIN_CROP = 0.05;
 const FULL: Rect = { x: 0, y: 0, w: 1, h: 1 };
-
-const clamp = (value: number, low: number, high: number) => Math.min(high, Math.max(low, value));
-
-function moveRect(start: Rect, dx: number, dy: number): Rect {
-  return {
-    ...start,
-    x: clamp(start.x + dx, 0, 1 - start.w),
-    y: clamp(start.y + dy, 0, 1 - start.h),
-  };
-}
-
-/** Drags one corner of the crop box; the opposite corner stays where it is. `ratio` is width over height in pixels. */
-function resizeRect(start: Rect, corner: Corner, dx: number, dy: number, ratio: number | null, width: number, height: number): Rect {
-  const east = corner === "ne" || corner === "se";
-  const south = corner === "sw" || corner === "se";
-  const ax = east ? start.x : start.x + start.w;
-  const ay = south ? start.y : start.y + start.h;
-  const cx = clamp((east ? start.x + start.w : start.x) + dx, 0, 1);
-  const cy = clamp((south ? start.y + start.h : start.y) + dy, 0, 1);
-
-  // The corner cannot be dragged past the opposite one.
-  let w = Math.max(MIN_CROP, east ? cx - ax : ax - cx);
-  let h = Math.max(MIN_CROP, south ? cy - ay : ay - cy);
-  const roomW = east ? 1 - ax : ax;
-  const roomH = south ? 1 - ay : ay;
-  if (ratio) {
-    // Width and height are tied together: follow the width, then pull both in until they fit.
-    w = Math.min(w, roomW, (roomH * ratio * height) / width);
-    h = (w * width) / (ratio * height);
-  } else {
-    w = Math.min(w, roomW);
-    h = Math.min(h, roomH);
-  }
-  return { x: east ? ax : ax - w, y: south ? ay : ay - h, w, h };
-}
 
 function Slider({
   label,

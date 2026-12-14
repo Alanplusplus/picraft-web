@@ -201,6 +201,23 @@ export interface ReadingSample {
   result: Pick<TaskText, "language" | "summary" | "points" | "text">;
 }
 
+/**
+ * An example of an in-browser tool that takes one picture (crop, resize, flip, convert, colors, effects). It is a small
+ * file in `public/tool-samples/` on the site's own address, because the tool draws it on a canvas.
+ */
+export interface FileSample {
+  id: string;
+  /** A few words on the tile: what kind of picture it is, or what the example shows. */
+  label: string;
+  /** The file name inside `public/tool-samples/`, with its extension. */
+  file: string;
+  alt: string;
+  width: number;
+  height: number;
+  /** What the example sets up in the tool, by the tool's own option names (for instance `{ "size": 12 }` for pixelate). */
+  options?: Record<string, string | number>;
+}
+
 export interface CheckerSample {
   id: string;
   /** What the example shows, in a few words: a fit, or what is wrong. */

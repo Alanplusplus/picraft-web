@@ -1,0 +1,124 @@
+{
+  "kind": "browser",
+  "engine": "convert",
+  "title": "AVIF to JPG Converter: Free, in Your Browser",
+  "h1": "AVIF to JPG converter",
+  "group": "convert",
+  "description": "Convert AVIF to JPG online for free. Open AVIF files your software won't, set the quality and convert up to 20 at once. No sign-up, no upload.",
+  "blurb": "Convert AVIF pictures to JPG",
+  "summary": "Convert AVIF pictures to JPG in your browser: set the quality, convert up to 20 files at once and download them one by one or as a ZIP. Nothing is uploaded.",
+  "config": {
+    "from": "avif",
+    "to": "jpg"
+  },
+  "samples": [
+    {
+      "id": "lake",
+      "label": "Mountain lake",
+      "file": "convert-lake.avif",
+      "alt": "A calm mountain lake with pine trees",
+      "width": 600,
+      "height": 450
+    },
+    {
+      "id": "dog",
+      "label": "Golden retriever",
+      "file": "convert-dog.avif",
+      "alt": "A golden retriever sitting on a rug",
+      "width": 600,
+      "height": 800
+    }
+  ],
+  "prompt": "Drop in AVIF pictures to convert to JPG",
+  "related": [
+    "webp-to-jpg",
+    "webp-to-png",
+    "image-converter",
+    "resize-image"
+  ],
+  "published": "2026-12-14",
+  "updated": "2026-12-14",
+  "order": 17,
+  "featuredMakers": [
+    "photo-trend-maker",
+    "sticker-maker",
+    "youtube-thumbnail-maker",
+    "amazon-product-photo"
+  ],
+  "nextStep": {
+    "maker": "photo-trend-maker",
+    "text": "Got your JPG? Turn the photo into a trend look, such as an 80s snapshot or a claymation scene, with the Photo Trend Maker."
+  },
+  "sections": [
+    {
+      "heading": "How to convert AVIF to JPG",
+      "ordered": true,
+      "paragraphs": [
+        "AVIF to JPG is a free converter for pictures saved as AVIF that your photo program, email or upload form will not open. It runs in your browser, so your pictures are never uploaded, and it has no sign-up, no watermark and no limit."
+      ],
+      "items": [
+        "Drop up to 20 AVIF files of up to 12 MB each into the box above, or click it to choose them.",
+        "Set the quality. The box starts at 92 percent, which keeps photos looking the same at a modest size.",
+        "Click Download JPG next to one picture, or Download all (ZIP) to get every JPG in one archive."
+      ]
+    },
+    {
+      "heading": "What is AVIF, and why convert it?",
+      "paragraphs": [
+        "AVIF is an image format from the Alliance for Open Media, built on the AV1 video codec. It does lossy and lossless compression, transparency and HDR ([Wikipedia: AVIF](https://en.wikipedia.org/wiki/AVIF)), and it makes small files, which is why websites and some apps now serve it.",
+        "The problem is the other end: many photo programs, document tools and upload forms cannot open an AVIF file yet, so a picture you saved from a website will not open or will not upload. JPG, the most widely used image format in the world ([Wikipedia: JPEG](https://en.wikipedia.org/wiki/JPEG)), works nearly everywhere."
+      ]
+    },
+    {
+      "heading": "If your browser cannot open AVIF",
+      "paragraphs": [
+        "The converter uses your browser to read the file, so it needs a browser that supports AVIF. All major browsers have done so since 2024, and Chrome has done so since version 85 in 2020 ([Wikipedia: AVIF](https://en.wikipedia.org/wiki/AVIF)). If yours is older, the tool tells you the file could not be opened, and updating the browser fixes it."
+      ]
+    },
+    {
+      "heading": "Transparency and quality",
+      "paragraphs": [
+        "JPG cannot be transparent. If your AVIF has a see-through background, it turns white in the JPG; to keep it, convert to PNG with the [image converter](/tools/image-converter).",
+        "AVIF and JPG are both lossy for photos, so converting compresses the picture a second time. Keep the AVIF as your original, and choose 90 to 95 percent when the JPG will be edited or printed. Reduce the pixels with [resize image](/tools/resize-image) if the file is still too large."
+      ]
+    },
+    {
+      "heading": "Convert many files at once",
+      "paragraphs": [
+        "You can add up to 20 files at a time, one by one or all together. Each file gets its own Download button, and when there is more than one, Download all (ZIP) packs the converted files into a single archive. Files that share a name get a number added, so none is overwritten. A picture larger than 4096 px on its longest side or more than 16 megapixels is shrunk first, which is the most a browser can reliably handle."
+      ]
+    },
+    {
+      "heading": "Privacy",
+      "paragraphs": [
+        "Your files stay on your device. Your browser opens each one, converts it on a canvas and saves the result, nothing is sent to our servers, and there is no limit on how many you convert. Only use pictures you own or may use."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "How do I convert AVIF to JPG?",
+      "a": "Drop the AVIF files into the box above, set the quality if you like, then click Download JPG for one picture or Download all (ZIP) for several. The conversion happens in your browser."
+    },
+    {
+      "q": "Why won't my AVIF file open?",
+      "a": "Many programs and upload forms do not support AVIF yet. Converting it to JPG makes it work everywhere."
+    },
+    {
+      "q": "Why does the converter say it can't open the AVIF?",
+      "a": "Your browser must support AVIF to read the file. All major browsers do since 2024, so update yours if it is older."
+    },
+    {
+      "q": "Does converting AVIF to JPG lower the quality?",
+      "a": "A little, because the picture is compressed again. At 90 to 95 percent the difference is hard to see. Keep the AVIF if you may need it."
+    },
+    {
+      "q": "What happens to a transparent background?",
+      "a": "It turns white, because JPG has no transparency. Convert to PNG with the image converter to keep it."
+    },
+    {
+      "q": "Is the converter free, and are my files uploaded?",
+      "a": "It is free, with no account and no limit, and nothing is uploaded: your browser does the conversion."
+    }
+  ]
+}

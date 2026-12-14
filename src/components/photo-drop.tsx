@@ -17,6 +17,7 @@ export function PhotoDrop({
   multiple = false,
   busy = false,
   compact = false,
+  accept = "image/jpeg,image/png,image/webp",
   onFiles,
 }: {
   prompt: string;
@@ -25,6 +26,8 @@ export function PhotoDrop({
   busy?: boolean;
   /** A smaller box, for adding more pictures next to the ones already chosen. */
   compact?: boolean;
+  /** The file types the box offers in the file chooser. */
+  accept?: string;
   onFiles: (files: File[]) => void;
 }) {
   const tr = useTr();
@@ -54,7 +57,7 @@ export function PhotoDrop({
     >
       <input
         type="file"
-        accept="image/jpeg,image/png,image/webp"
+        accept={accept}
         multiple={multiple}
         className="sr-only"
         onChange={(event) => {

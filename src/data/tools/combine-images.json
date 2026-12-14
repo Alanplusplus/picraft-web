@@ -3,6 +3,8 @@
   "engine": "combine",
   "title": "Combine Images: Merge Two Photos Side by Side or in a Grid",
   "h1": "Combine images",
+  "group": "layout",
+  "home": true,
   "description": "Combine images and merge two photos into one, side by side, stacked or in a grid. Choose the gap and background. Free, no sign-up, nothing is uploaded.",
   "blurb": "Join pictures side by side, stacked or in a grid",
   "summary": "Put two to nine pictures side by side, stacked or in a grid. It runs in your browser: nothing is uploaded.",
@@ -65,7 +67,8 @@
   "related": [
     "image-splitter",
     "remove-background",
-    "photo-enhancer"
+    "photo-enhancer",
+    "resize-image"
   ],
   "published": "2026-12-01",
   "updated": "2026-12-14",

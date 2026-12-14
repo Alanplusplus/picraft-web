@@ -1,0 +1,159 @@
+{
+  "kind": "browser",
+  "engine": "filter",
+  "title": "Black and White Photo Converter: Free Online",
+  "h1": "Black and white photo converter",
+  "group": "effects",
+  "description": "Turn a color photo black and white with four looks, from soft gray to film noir, and adjust the strength, grain and dark edges. Free, no upload.",
+  "blurb": "Turn a color photo black and white",
+  "summary": "Turn a color photo black and white with a classic, high contrast, soft gray or film noir look, then adjust the strength, the film grain and the dark edges, and download it as PNG, JPG or WebP. It runs in your browser: nothing is uploaded.",
+  "config": {
+    "looks": [
+      "classic",
+      "contrast",
+      "soft",
+      "noir"
+    ]
+  },
+  "samples": [
+    {
+      "id": "man-classic",
+      "label": "Black and white",
+      "file": "combine-man.webp",
+      "alt": "A bearded man in a grey hoodie",
+      "width": 600,
+      "height": 800,
+      "options": {
+        "look": "classic"
+      }
+    },
+    {
+      "id": "senior-contrast",
+      "label": "High contrast",
+      "file": "combine-senior.webp",
+      "alt": "A silver-haired woman in round glasses",
+      "width": 600,
+      "height": 800,
+      "options": {
+        "look": "contrast"
+      }
+    },
+    {
+      "id": "street-noir",
+      "label": "Film noir",
+      "file": "combine-street.webp",
+      "alt": "A bakery on a street corner",
+      "width": 600,
+      "height": 800,
+      "options": {
+        "look": "noir"
+      }
+    }
+  ],
+  "prompt": "Drop in a photo to make black and white",
+  "related": [
+    "sepia-filter",
+    "pixelate-image",
+    "image-converter",
+    "crop-image"
+  ],
+  "published": "2026-12-14",
+  "updated": "2026-12-14",
+  "order": 32,
+  "featuredMakers": [
+    "photo-trend-maker",
+    "photo-to-sketch-maker",
+    "sticker-maker",
+    "amazon-product-photo"
+  ],
+  "nextStep": {
+    "maker": "photo-to-sketch-maker",
+    "text": "Want more than a filter? Turn the photo into a pencil, charcoal or ink drawing with the Photo to Sketch Maker."
+  },
+  "sections": [
+    {
+      "heading": "How to make a photo black and white",
+      "ordered": true,
+      "paragraphs": [
+        "Black and white photo converter is a free tool that takes the color out of a picture and lets you shape the look of what is left. It runs in your browser, so your picture is never uploaded, and it has no sign-up, no watermark and no limit."
+      ],
+      "items": [
+        "Drop a JPG, PNG or WebP picture of up to 12 MB into the box above, or click it to choose one.",
+        "Pick a look: Black and white, High contrast, Soft gray or Film noir. Tick Show the original to compare.",
+        "Adjust Strength (how much color is taken out), Grain and Dark edges until it looks right.",
+        "Choose PNG, JPG or WebP and click Download. Your original file is not changed."
+      ]
+    },
+    {
+      "heading": "The four looks",
+      "items": [
+        "Black and white: every color becomes the gray of the same brightness, with nothing else added. It is the plain conversion.",
+        "High contrast: the same gray with the darks pushed darker and the lights lighter, for a punchy, graphic result.",
+        "Soft gray: lower contrast and slightly lifted blacks, which gives a gentler, airier gray that suits portraits.",
+        "Film noir: strong contrast, a little grain and dark edges, for a moody, cinematic look."
+      ],
+      "after": [
+        "Strength blends the look with your original: at 100 percent the picture is fully black and white, at 50 percent half the color is left. Grain adds fine texture like film, and Dark edges darkens the corners so the eye goes to the middle."
+      ]
+    },
+    {
+      "heading": "How the gray is worked out",
+      "paragraphs": [
+        "Human vision is most sensitive to green and least sensitive to blue, so a good conversion does not average red, green and blue evenly. The tool weighs them with the coefficients of the HDTV standard, 0.2126 for red, 0.7152 for green and 0.0722 for blue ([Wikipedia: Grayscale](https://en.wikipedia.org/wiki/Grayscale)). Applied directly to the pixel values like this, the weights give the luma of the picture, which Wikipedia describes as a quick approximation of true luminance rather than a perfect one.",
+        "Because the gray depends on brightness, two colors of similar brightness, such as a red and a green, turn into almost the same gray, and a picture that relied on color to separate things can look flat. If that happens, choose High contrast or raise the contrast in another way, such as with Film noir."
+      ]
+    },
+    {
+      "heading": "Tips for better black and white photos",
+      "items": [
+        "Look for contrast in light and shape: strong side light, textures and clear outlines all work well without color.",
+        "For portraits, try Soft gray; for streets and buildings, High contrast or Film noir.",
+        "Use Strength below 100 percent for a muted look that keeps a hint of color.",
+        "Save as PNG to keep every detail, or as JPG for a smaller file to share. A see-through PNG stays see-through if you save it as PNG or WebP; JPG fills it with white."
+      ],
+      "after": [
+        "A picture larger than 4096 px on its longest side or more than 16 megapixels is shrunk first, which is the most a browser can reliably handle. For another classic look, try the [sepia filter](/tools/sepia-filter), and to get the picture to the right shape first, use [crop image](/tools/crop-image)."
+      ]
+    },
+    {
+      "heading": "Privacy",
+      "paragraphs": [
+        "Your picture stays on your device. The preview is drawn from a reduced copy so that it moves smoothly, and the download is made from your full-size picture. Nothing is sent to our servers, and there is no limit on how many pictures you convert."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "How do I convert a photo to black and white?",
+      "a": "Drop the photo into the box above, choose a look such as Black and white, and click Download. You can save it as PNG, JPG or WebP."
+    },
+    {
+      "q": "What is the difference between black and white and grayscale?",
+      "a": "In everyday use they mean the same: a picture with no color, only shades of gray. A strict black and white picture has only pure black and pure white, with no grays. This tool makes the first kind: many shades of gray."
+    },
+    {
+      "q": "Which look is best?",
+      "a": "It depends on the photo. Black and white is the plain conversion, Soft gray is gentle and works for portraits, High contrast suits streets, buildings and strong light, and Film noir is the most dramatic. Use Show the original and try each."
+    },
+    {
+      "q": "Can I keep some color in the picture?",
+      "a": "You can keep a little of it by lowering Strength: at 50 percent half the color stays. You cannot keep one object in color and the rest in gray, because the tool works on the whole picture."
+    },
+    {
+      "q": "Why does the download look a little different from the preview?",
+      "a": "The preview is drawn from a reduced copy so that the sliders respond at once. The grain is added pixel by pixel, so on a large picture it looks finer in the download than in the preview."
+    },
+    {
+      "q": "Does it change my original file?",
+      "a": "No. Your original is never touched. The result is saved as a new file in the format you choose."
+    },
+    {
+      "q": "Is it free? Do I need an account?",
+      "a": "It is free and needs no account. It adds no watermark and has no daily limit, because it runs in your browser and costs us nothing per picture."
+    },
+    {
+      "q": "Is my picture uploaded?",
+      "a": "No. Your browser opens the picture, works on it on your device and saves the result. Nothing is sent to our servers. Only use pictures you own or may use."
+    }
+  ]
+}

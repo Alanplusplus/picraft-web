@@ -1,0 +1,137 @@
+{
+  "kind": "browser",
+  "engine": "resize",
+  "title": "Resize Image Online: Free Resize to Any Pixel Size",
+  "h1": "Resize image",
+  "group": "edit",
+  "description": "Resize an image to exact pixels or a percentage and keep the aspect ratio. Download PNG, JPG or WebP. Free, no sign-up, nothing is uploaded.",
+  "blurb": "Resize a picture to exact pixels or a percentage",
+  "summary": "Resize a picture to a width and height in pixels or to a percentage of its size, keep the aspect ratio, and download it as PNG, JPG or WebP. It runs in your browser: nothing is uploaded.",
+  "samples": [
+    {
+      "id": "narrow",
+      "label": "600 px wide",
+      "file": "split-grid.webp",
+      "alt": "A flat lay of pancakes with berries, a latte, orange juice, a croissant and yellow flowers on a pale wooden table",
+      "width": 900,
+      "height": 1200,
+      "options": { "by": "pixels", "width": 600, "height": 800 }
+    },
+    {
+      "id": "half",
+      "label": "Half the size",
+      "file": "split-puzzle.webp",
+      "alt": "A white bowl of pastel macarons on a marble table",
+      "width": 800,
+      "height": 800,
+      "options": { "by": "percent", "percent": 50 }
+    },
+    {
+      "id": "web",
+      "label": "1080 px wide",
+      "file": "split-carousel.webp",
+      "alt": "A pastel seaside town at sunset with small boats in the harbor",
+      "width": 1200,
+      "height": 686,
+      "options": { "by": "pixels", "width": 1080, "height": 617 }
+    }
+  ],
+  "prompt": "Drop in a picture to resize",
+  "related": [
+    "crop-image",
+    "aspect-ratio-calculator",
+    "pixels-to-inches",
+    "image-converter"
+  ],
+  "published": "2026-12-14",
+  "updated": "2026-12-14",
+  "order": 10,
+  "featuredMakers": [
+    "photo-trend-maker",
+    "amazon-product-photo",
+    "real-estate-listing-photo",
+    "youtube-thumbnail-maker"
+  ],
+  "nextStep": {
+    "maker": "amazon-product-photo",
+    "text": "Selling online? Make a pure-white main image or a lifestyle shot of your product with the Amazon Product Photo maker."
+  },
+  "sections": [
+    {
+      "heading": "How to resize an image",
+      "ordered": true,
+      "paragraphs": [
+        "Resize image is a free tool that changes how many pixels a picture has: to an exact width and height, to a percentage of its size, or to a longest side such as 1080 px. It runs in your browser, so your picture is never uploaded, and it has no sign-up, no watermark and no limit."
+      ],
+      "items": [
+        "Drop a JPG, PNG or WebP picture of up to 12 MB into the box above, or click it to choose one.",
+        "Choose Pixels and type the new width or height, or tap a longest side such as 1080 px. Choose Percent to scale by a share of the original, such as 50%.",
+        "Keep Keep the aspect ratio ticked so the picture does not stretch: when you type one side, the other follows.",
+        "Choose PNG, JPG or WebP, set the quality for JPG and WebP, and download the resized picture."
+      ]
+    },
+    {
+      "heading": "Keep the aspect ratio",
+      "paragraphs": [
+        "The aspect ratio is the width divided by the height. If you change only one side of a picture, it looks stretched or squashed, so the tool works out the other side for you: new height = new width × height ÷ width. A 900 × 1200 px picture resized to 600 px wide becomes 600 × 800 px.",
+        "Untick Keep the aspect ratio to set both sides yourself, for example to fill a space with a fixed size. The [aspect ratio calculator](/tools/aspect-ratio-calculator) shows the ratio of a size and the sizes that keep it. If you need a different shape, cut the picture with [crop image](/tools/crop-image) first."
+      ]
+    },
+    {
+      "heading": "Make a picture smaller or larger",
+      "paragraphs": [
+        "Making a picture smaller is safe: the tool reduces it in steps, so the result stays smooth, and the file gets smaller too. It is the quickest way to fit a photo into an upload limit or a page that loads fast.",
+        "Making a picture larger only stretches the pixels it has. Edges get soft, and no detail is added, so use a larger original when you can. Pictures are kept within 4096 px on the longest side and 16 megapixels, which is the most a browser can reliably handle."
+      ]
+    },
+    {
+      "heading": "Pixels, inches and print",
+      "paragraphs": [
+        "The size in pixels decides how large a picture prints: divide each side by the pixels per inch. A picture of 1500 × 2100 px prints at 5 × 7 in at 300 PPI. The [pixels to inches converter](/tools/pixels-to-inches) does the math and shows the print size at several PPI values."
+      ]
+    },
+    {
+      "heading": "File format and quality",
+      "paragraphs": [
+        "PNG is lossless and keeps see-through areas, so a PNG stays a PNG here. JPG makes smaller files but cannot be transparent: see-through areas turn white. WebP makes small files and can be transparent, but not every browser can save it; if yours cannot, the tool saves a PNG and says so. To change a picture to another format without resizing it, use the [image converter](/tools/image-converter).",
+        "A quality of 90 to 95 percent is a good start for photos. Lower numbers make smaller files with more visible compression. To check a finished picture against the size and file rules of a platform, use the [image size checker](/tools/image-size-checker)."
+      ]
+    },
+    {
+      "heading": "Privacy",
+      "paragraphs": [
+        "Your picture stays on your device. It is resized on a canvas by your browser, nothing is sent to our servers, and there is no limit on how many you resize. Only use pictures you own or may use."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is the image resizer free?",
+      "a": "Yes. It is free, needs no account, adds no watermark and has no daily limit, because it runs in your browser and costs us nothing per picture."
+    },
+    {
+      "q": "How do I resize an image without losing quality?",
+      "a": "Make it smaller rather than larger, keep the aspect ratio, and save as PNG for a lossless copy. Resizing always changes the pixels, so a smaller picture has less detail, but the tool reduces it in steps to keep it smooth."
+    },
+    {
+      "q": "How do I resize an image to an exact size in pixels?",
+      "a": "Choose Pixels, untick Keep the aspect ratio and type the width and the height. With the ratio kept, type one side and the other follows, so the exact size you want must have the shape of the picture."
+    },
+    {
+      "q": "How do I make an image smaller in file size?",
+      "a": "Reduce its pixels, for example to a longest side of 1600 px, and save it as JPG or WebP at a quality of 80 to 90 percent. Fewer pixels and a lower quality both make the file smaller."
+    },
+    {
+      "q": "Can I make an image bigger?",
+      "a": "Yes, up to 4096 px on the longest side and 16 megapixels, but the picture only gets bigger: no detail is added, so it looks softer. Start from a larger original when you can."
+    },
+    {
+      "q": "Which files can I resize?",
+      "a": "JPG, PNG and WebP of up to 12 MB. To convert other formats first, use the [image converter](/tools/image-converter)."
+    },
+    {
+      "q": "Are my pictures uploaded?",
+      "a": "No. The picture is read and resized by your browser, and nothing is sent to our servers."
+    }
+  ]
+}

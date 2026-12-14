@@ -1,0 +1,118 @@
+{
+  "kind": "browser",
+  "engine": "flip",
+  "title": "Rotate and Flip Image Online: Free, No Upload",
+  "h1": "Rotate and flip image",
+  "group": "edit",
+  "description": "Rotate an image 90° left or right, turn it 180° or flip it horizontally or vertically. Download PNG, JPG or WebP. Free, no sign-up, nothing is uploaded.",
+  "blurb": "Rotate a picture or mirror it, then download it",
+  "summary": "Rotate a picture 90° left or right, turn it upside down or mirror it horizontally or vertically, then download it as PNG, JPG or WebP. It runs in your browser: nothing is uploaded.",
+  "samples": [
+    {
+      "id": "bakery",
+      "label": "Bakery on a corner",
+      "file": "combine-street.webp",
+      "alt": "A bakery on a street corner",
+      "width": 600,
+      "height": 800
+    },
+    {
+      "id": "lake",
+      "label": "Mountain lake",
+      "file": "combine-lake.webp",
+      "alt": "A calm mountain lake with pine trees",
+      "width": 600,
+      "height": 450
+    }
+  ],
+  "prompt": "Drop in a picture to rotate or flip",
+  "related": [
+    "crop-image",
+    "resize-image",
+    "image-converter"
+  ],
+  "published": "2026-12-14",
+  "updated": "2026-12-14",
+  "order": 11,
+  "featuredMakers": [
+    "photo-trend-maker",
+    "photo-to-sketch-maker",
+    "sticker-maker",
+    "vision-board-maker"
+  ],
+  "nextStep": {
+    "maker": "photo-to-sketch-maker",
+    "text": "Straight at last? Turn the photo into a pencil, charcoal or ink drawing with the Photo to Sketch Maker."
+  },
+  "sections": [
+    {
+      "heading": "How to rotate or flip an image",
+      "ordered": true,
+      "paragraphs": [
+        "Rotate and flip image is a free tool that turns a picture a quarter or a half turn, or mirrors it left to right or top to bottom. It runs in your browser, so your picture is never uploaded, and it has no sign-up, no watermark and no limit."
+      ],
+      "items": [
+        "Drop a JPG, PNG or WebP picture of up to 12 MB into the box above, or click it to choose one.",
+        "Tap Rotate left or Rotate right for a quarter turn, Rotate 180° to turn it upside down, or Flip horizontally or Flip vertically to mirror it. The picture above changes at once, and you can tap as many times as you like.",
+        "Tap Undo all to go back to the picture as you chose it.",
+        "Choose PNG, JPG or WebP and download the result."
+      ]
+    },
+    {
+      "heading": "Rotate or flip?",
+      "paragraphs": [
+        "Rotating turns the picture and keeps it the right way round: text still reads correctly. Flipping mirrors it, like looking at it in a mirror, so text in the picture reads backwards.",
+        "Use a rotation to fix a picture that lies on its side, and a flip when you want the mirror image: to face a subject the other way in a layout, to match a left-handed version of a design, or to undo a mirrored selfie."
+      ]
+    },
+    {
+      "heading": "What happens to the size",
+      "paragraphs": [
+        "A quarter turn swaps the width and the height: a 1200 × 800 px picture becomes 800 × 1200 px. A half turn and a flip keep the size. No pixels are lost or made up, because the picture is only turned, so PNG downloads are identical to the original apart from their orientation. Pictures from a phone are shown upright, the way a photo viewer shows them.",
+        "A picture larger than 4096 px on its longest side or more than 16 megapixels is shrunk first, which is the most a browser can reliably handle. To change the size or the shape on purpose, use [resize image](/tools/resize-image) or [crop image](/tools/crop-image)."
+      ]
+    },
+    {
+      "heading": "File format and quality",
+      "paragraphs": [
+        "PNG is lossless and keeps see-through areas, so a PNG stays a PNG here. JPG makes smaller files but cannot be transparent: see-through areas turn white. WebP makes small files and can be transparent, but not every browser can save it; if yours cannot, the tool saves a PNG and says so. To convert a picture without turning it, use the [image converter](/tools/image-converter)."
+      ]
+    },
+    {
+      "heading": "Privacy",
+      "paragraphs": [
+        "Your picture stays on your device. It is turned on a canvas by your browser, nothing is sent to our servers, and there is no limit on how many you turn. Only use pictures you own or may use."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is the rotate and flip tool free?",
+      "a": "Yes. It is free, needs no account, adds no watermark and has no daily limit, because it runs in your browser and costs us nothing per picture."
+    },
+    {
+      "q": "How do I rotate an image 90 degrees?",
+      "a": "Drop the picture in and tap Rotate left or Rotate right. Each tap turns it a quarter turn, so tap twice for 180 degrees or use Rotate 180°. Then download it."
+    },
+    {
+      "q": "How do I mirror an image?",
+      "a": "Tap Flip horizontally to mirror it left to right, or Flip vertically to mirror it top to bottom. Text in the picture will read backwards."
+    },
+    {
+      "q": "Does rotating an image lower its quality?",
+      "a": "No. A turn or a flip only moves the pixels, so none are lost. Save as PNG for an identical copy, or as JPG or WebP, which are compressed again at the quality you choose."
+    },
+    {
+      "q": "Why is my phone photo shown upright?",
+      "a": "Phones often save a photo sideways with a note about how to turn it. The tool reads that note and shows the photo upright, as a photo viewer would, and saves it the same way."
+    },
+    {
+      "q": "Which files can I rotate or flip?",
+      "a": "JPG, PNG and WebP of up to 12 MB. To convert other formats first, use the [image converter](/tools/image-converter)."
+    },
+    {
+      "q": "Are my pictures uploaded?",
+      "a": "No. The picture is read and turned by your browser, and nothing is sent to our servers."
+    }
+  ]
+}

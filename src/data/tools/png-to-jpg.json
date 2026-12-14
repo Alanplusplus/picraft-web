@@ -1,0 +1,125 @@
+{
+  "kind": "browser",
+  "engine": "convert",
+  "title": "PNG to JPG Converter: Free, in Your Browser",
+  "h1": "PNG to JPG converter",
+  "group": "convert",
+  "description": "Convert PNG to JPG online for free. Make files smaller, set the quality and convert up to 20 images at once. No sign-up, nothing is uploaded.",
+  "blurb": "Convert PNG pictures to smaller JPG files",
+  "summary": "Convert PNG pictures to JPG in your browser: make files smaller, set the quality, convert up to 20 at once and download them one by one or as a ZIP. Nothing is uploaded.",
+  "config": {
+    "from": "png",
+    "to": "jpg"
+  },
+  "samples": [
+    {
+      "id": "cutout",
+      "label": "Round cut-out",
+      "file": "convert-macarons.png",
+      "alt": "A round cut-out of a white bowl of pastel macarons, with a see-through background",
+      "width": 480,
+      "height": 480
+    },
+    {
+      "id": "card",
+      "label": "Card with see-through corners",
+      "file": "convert-hills.png",
+      "alt": "An orange sun over red hills on a pale pink rounded card",
+      "width": 480,
+      "height": 320
+    }
+  ],
+  "prompt": "Drop in PNG pictures to convert to JPG",
+  "related": [
+    "jpg-to-png",
+    "webp-to-jpg",
+    "image-converter",
+    "resize-image"
+  ],
+  "published": "2026-12-14",
+  "updated": "2026-12-14",
+  "order": 15,
+  "featuredMakers": [
+    "photo-trend-maker",
+    "sticker-maker",
+    "youtube-thumbnail-maker",
+    "amazon-product-photo"
+  ],
+  "nextStep": {
+    "maker": "youtube-thumbnail-maker",
+    "text": "Making a thumbnail? The YouTube Thumbnail Maker gives you a 1280×720 JPG with bold text, under 2 MB."
+  },
+  "sections": [
+    {
+      "heading": "How to convert PNG to JPG",
+      "ordered": true,
+      "paragraphs": [
+        "PNG to JPG is a free converter that makes a smaller, widely accepted file from a PNG picture. It runs in your browser, so your pictures are never uploaded, and it has no sign-up, no watermark and no limit."
+      ],
+      "items": [
+        "Drop up to 20 PNG files of up to 12 MB each into the box above, or click it to choose them.",
+        "Set the quality. The box starts at 92 percent, which keeps photos looking the same at a much smaller size.",
+        "Click Download JPG next to one picture, or Download all (ZIP) to get every JPG in one archive. The list shows the size of the JPG against the PNG."
+      ]
+    },
+    {
+      "heading": "Why convert PNG to JPG?",
+      "paragraphs": [
+        "PNG is lossless, so a photo saved as PNG is big. JPG compresses photographs by throwing away detail the eye barely notices, and typically reaches about 10 to 1 at a quality that is widely seen as acceptable ([Wikipedia: JPEG](https://en.wikipedia.org/wiki/JPEG)). Upload limits, email attachments and slow pages are the usual reasons to make the switch.",
+        "JPG is also the safe choice for forms and apps that refuse PNG, and it is what most cameras and phones save."
+      ]
+    },
+    {
+      "heading": "When to keep the PNG",
+      "items": [
+        "Transparency: JPG has no see-through areas, so a transparent PNG gets a white background in the JPG.",
+        "Screenshots, logos, text and flat graphics: JPG blurs sharp edges, and the file is often not even smaller. PNG is the better format for them.",
+        "Pictures you will edit again: JPG loses a little each time it is saved ([Wikipedia: JPEG](https://en.wikipedia.org/wiki/JPEG)), so keep the PNG as the original."
+      ]
+    },
+    {
+      "heading": "Choose a quality",
+      "paragraphs": [
+        "A quality of 90 to 95 percent is a good start for photos. Go lower, to 75 or 80 percent, when the file size matters most, and look at the result before you use it. For an even smaller file, reduce the pixels with [resize image](/tools/resize-image) first."
+      ]
+    },
+    {
+      "heading": "Convert many files at once",
+      "paragraphs": [
+        "You can add up to 20 files at a time, one by one or all together. Each file gets its own Download button, and when there is more than one, Download all (ZIP) packs the converted files into a single archive. Files that share a name get a number added, so none is overwritten. A picture larger than 4096 px on its longest side or more than 16 megapixels is shrunk first, which is the most a browser can reliably handle."
+      ]
+    },
+    {
+      "heading": "Privacy",
+      "paragraphs": [
+        "Your files stay on your device. Your browser opens each one, converts it on a canvas and saves the result, nothing is sent to our servers, and there is no limit on how many you convert. Only use pictures you own or may use."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "How do I convert PNG to JPG?",
+      "a": "Drop the PNG files into the box above, set the quality if you like, then click Download JPG for one picture or Download all (ZIP) for several. The conversion happens in your browser."
+    },
+    {
+      "q": "What happens to a transparent PNG?",
+      "a": "The see-through areas turn white, because JPG cannot be transparent. Keep the PNG if you need the transparency."
+    },
+    {
+      "q": "Will the JPG be smaller than the PNG?",
+      "a": "For photos, almost always, often by a large factor. For screenshots, logos and flat graphics the JPG can be about as large and looks worse, so check the sizes in the list."
+    },
+    {
+      "q": "Does converting PNG to JPG lower the quality?",
+      "a": "Yes, a little: JPG is lossy. At 90 to 95 percent the difference is hard to see in a photo, and the original PNG is not changed."
+    },
+    {
+      "q": "How many files can I convert at once?",
+      "a": "Up to 20, each up to 12 MB. Download them one by one or as a ZIP."
+    },
+    {
+      "q": "Is the converter free, and are my files uploaded?",
+      "a": "It is free, with no account and no limit, and nothing is uploaded: your browser does the conversion."
+    }
+  ]
+}

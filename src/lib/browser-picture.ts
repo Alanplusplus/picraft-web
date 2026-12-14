@@ -1,7 +1,7 @@
 "use client";
 
 import { fill, type Tr } from "./i18n";
-import { createCanvas, fitWithinLimits } from "./image-edit";
+import { type ExportFormat, createCanvas, encode, fitWithinLimits } from "./image-edit";
 import { inspectPicture } from "./image-file";
 
 /**
@@ -44,4 +44,19 @@ export function saveBlob(blob: Blob, name: string): void {
 /** `photo.JPG` -> `photo`, for naming what comes out. */
 export function baseName(name: string): string {
   return name.replace(/\.[^.]+$/, "") || "picture";
+}
+
+/**
+ * The picture as a file in `format`, and the format it really is: a browser that cannot save WebP hands back a PNG, and
+ * the caller names and describes the file by the format it got.
+ */
+export async function encodeAs(
+  canvas: HTMLCanvasElement,
+  format: ExportFormat,
+  quality: number,
+  tr: Tr = (text, vars) => fill(text, vars),
+): Promise<{ blob: Blob; format: ExportFormat }> {
+  const blob = await encode(canvas, format, quality, tr);
+  const actual: ExportFormat = blob.type === "image/png" ? "png" : blob.type === "image/jpeg" ? "jpg" : blob.type === "image/webp" ? "webp" : format;
+  return { blob, format: actual };
 }

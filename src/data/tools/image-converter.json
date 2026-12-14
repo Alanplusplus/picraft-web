@@ -1,0 +1,159 @@
+{
+  "kind": "browser",
+  "engine": "convert",
+  "title": "Image Converter: Convert to PNG, JPG or WebP",
+  "h1": "Image converter",
+  "group": "convert",
+  "description": "Convert WebP, AVIF, PNG, JPG, GIF, BMP and SVG images to PNG, JPG or WebP. Convert up to 20 files and download a ZIP. Free, no sign-up, no upload.",
+  "blurb": "Convert images between PNG, JPG and WebP",
+  "summary": "Convert WebP, AVIF, PNG, JPG, GIF, BMP and SVG pictures to PNG, JPG or WebP, up to 20 files at once, and download them one by one or as a ZIP. It runs in your browser: nothing is uploaded.",
+  "config": {
+    "from": "any",
+    "to": "choose"
+  },
+  "samples": [
+    {
+      "id": "dog",
+      "label": "Golden retriever",
+      "file": "combine-dog.webp",
+      "alt": "A golden retriever sitting on a rug",
+      "width": 600,
+      "height": 800
+    },
+    {
+      "id": "cutout",
+      "label": "Round cut-out",
+      "file": "convert-macarons.png",
+      "alt": "A round cut-out of a white bowl of pastel macarons, with a see-through background",
+      "width": 480,
+      "height": 480
+    },
+    {
+      "id": "lake",
+      "label": "Mountain lake",
+      "file": "convert-lake.avif",
+      "alt": "A calm mountain lake with pine trees",
+      "width": 600,
+      "height": 450
+    },
+    {
+      "id": "hills",
+      "label": "Sun over hills",
+      "file": "convert-hills.svg",
+      "alt": "An orange sun over red hills on a pale pink rounded card",
+      "width": 480,
+      "height": 320
+    },
+    {
+      "id": "cat",
+      "label": "Grey tabby",
+      "file": "convert-cat.jpg",
+      "alt": "A grey tabby cat on a windowsill",
+      "width": 600,
+      "height": 800
+    }
+  ],
+  "prompt": "Drop in pictures to convert",
+  "related": [
+    "webp-to-png",
+    "webp-to-jpg",
+    "png-to-jpg",
+    "resize-image"
+  ],
+  "published": "2026-12-14",
+  "updated": "2026-12-14",
+  "order": 12,
+  "featuredMakers": [
+    "photo-trend-maker",
+    "sticker-maker",
+    "youtube-thumbnail-maker",
+    "amazon-product-photo"
+  ],
+  "nextStep": {
+    "maker": "photo-trend-maker",
+    "text": "Converted? Turn a photo into a trend look, such as an 80s snapshot or a claymation scene, with the Photo Trend Maker."
+  },
+  "sections": [
+    {
+      "heading": "How to convert images",
+      "ordered": true,
+      "paragraphs": [
+        "Image converter is a free tool that changes pictures from one file format to another: WebP, AVIF, PNG, JPG, GIF, BMP or SVG in, PNG, JPG or WebP out. It runs in your browser, so your pictures are never uploaded, and it has no sign-up, no watermark and no limit."
+      ],
+      "items": [
+        "Drop up to 20 pictures of up to 12 MB each into the box above, or click it to choose them.",
+        "Choose the format you want: PNG, JPG or WebP. For JPG and WebP, set the quality too.",
+        "If you added an SVG, set the width you want it drawn at.",
+        "Click Download for one picture, or Download all (ZIP) to get every converted file in one archive."
+      ]
+    },
+    {
+      "heading": "PNG, JPG or WebP: which one?",
+      "items": [
+        "PNG is lossless and keeps see-through areas. It suits logos, screenshots, graphics with text and anything you will edit again, and it is designed for the Internet rather than for print ([Wikipedia: PNG](https://en.wikipedia.org/wiki/PNG)). Files of photos are large.",
+        "JPG is lossy, with a quality you can trade for size: typical compression is about 10 to 1 at a quality that is widely seen as acceptable ([Wikipedia: JPEG](https://en.wikipedia.org/wiki/JPEG)). It suits photographs, it is accepted nearly everywhere and it has no transparency.",
+        "WebP, developed by Google, does both lossy and lossless compression and supports transparency, so one format can replace JPG and PNG on the web ([Wikipedia: WebP](https://en.wikipedia.org/wiki/WebP)). Every major browser can show it, but some programs and upload forms still refuse it."
+      ],
+      "after": [
+        "AVIF, a newer format from the Alliance for Open Media, is built on the AV1 video codec. All major browsers have supported it since 2024 ([Wikipedia: AVIF](https://en.wikipedia.org/wiki/AVIF)), but many programs cannot open it yet, which is the usual reason to convert it. This tool opens AVIF and does not save it."
+      ]
+    },
+    {
+      "heading": "What changes when you convert",
+      "paragraphs": [
+        "Converting to JPG makes see-through areas white, because JPG has no transparency. Converting a lossy file such as a JPG or a WebP to PNG does not bring back detail that was already lost: the file only stops losing more, and it usually gets larger. Converting between lossy formats compresses the picture a second time, so keep the original and convert from it, and choose a high quality (90 to 95 percent) when you convert to JPG or WebP.",
+        "The picture keeps its size in pixels. To change that too, use [resize image](/tools/resize-image). A GIF is converted from its first frame, so an animation becomes a still picture."
+      ]
+    },
+    {
+      "heading": "SVG files",
+      "paragraphs": [
+        "An SVG is a vector drawing, not a grid of pixels, so it has no pixel size of its own and can be drawn at any size without losing quality ([Wikipedia: SVG](https://en.wikipedia.org/wiki/SVG)). When you add one, you choose the width it is drawn at, and its background stays see-through in PNG. Browsers can disable scripts and refuse to load linked images and style sheets when they draw an SVG as a picture ([MDN: SVG as an image](https://developer.mozilla.org/en-US/docs/Web/SVG/Guides/SVG_as_an_image)), so put images inside the file as data URLs if it needs them. The page for [SVG to PNG](/tools/svg-to-png) goes into more detail."
+      ]
+    },
+    {
+      "heading": "Convert many files at once",
+      "paragraphs": [
+        "You can add up to 20 files at a time, one by one or all together. Each file gets its own Download button, and when there is more than one, Download all (ZIP) packs the converted files into a single archive. Files that share a name get a number added, so none is overwritten. A picture larger than 4096 px on its longest side or more than 16 megapixels is shrunk first, which is the most a browser can reliably handle."
+      ]
+    },
+    {
+      "heading": "More specific converters",
+      "paragraphs": [
+        "If you know the formats, these pages do the same job with advice for the case: [WebP to PNG](/tools/webp-to-png), [WebP to JPG](/tools/webp-to-jpg), [PNG to JPG](/tools/png-to-jpg), [JPG to PNG](/tools/jpg-to-png), [AVIF to JPG](/tools/avif-to-jpg), [SVG to PNG](/tools/svg-to-png) and [PNG to WebP](/tools/png-to-webp)."
+      ]
+    },
+    {
+      "heading": "Privacy",
+      "paragraphs": [
+        "Your files stay on your device. Your browser opens each one, converts it on a canvas and saves the result, nothing is sent to our servers, and there is no limit on how many you convert. Only use pictures you own or may use."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is the image converter free?",
+      "a": "Yes. It is free, needs no account, adds no watermark and has no daily limit, because it runs in your browser and costs us nothing per picture."
+    },
+    {
+      "q": "Which formats can I convert?",
+      "a": "WebP, AVIF, PNG, JPG, GIF, BMP and SVG go in, and PNG, JPG and WebP come out. Whether a file opens depends on your browser: AVIF needs a recent one."
+    },
+    {
+      "q": "Can I convert many images at once?",
+      "a": "Yes, up to 20 at a time. Download each one on its own or all of them in one ZIP."
+    },
+    {
+      "q": "Does converting keep the transparent background?",
+      "a": "In PNG and WebP, yes. JPG cannot be transparent, so see-through areas turn white."
+    },
+    {
+      "q": "Why can't I convert to AVIF?",
+      "a": "A browser can open AVIF but cannot make it, so the tool reads AVIF and saves PNG, JPG or WebP."
+    },
+    {
+      "q": "Are my pictures uploaded?",
+      "a": "No. Each picture is read and converted by your browser, and nothing is sent to our servers."
+    }
+  ]
+}

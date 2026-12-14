@@ -1,0 +1,120 @@
+{
+  "kind": "browser",
+  "engine": "pixels",
+  "title": "Pixels to Inches Converter: Print Size at Any PPI",
+  "h1": "Pixels to inches converter",
+  "group": "calculate",
+  "description": "Convert pixels to inches, centimeters and millimeters at any PPI, and see how large a picture prints. Common print sizes included. Free, no sign-up.",
+  "blurb": "Convert pixels to inches, cm and mm at any PPI",
+  "summary": "Convert between pixels, inches, centimeters and millimeters at any PPI, and see how large your picture prints at 300, 200, 150 and 100 PPI. It runs in your browser: nothing is uploaded.",
+  "prompt": "Choose a picture to read its size",
+  "related": [
+    "aspect-ratio-calculator",
+    "resize-image",
+    "image-converter"
+  ],
+  "published": "2026-12-14",
+  "updated": "2026-12-14",
+  "order": 20,
+  "featuredMakers": [
+    "ai-poster-maker",
+    "business-card-maker",
+    "birthday-invitation-maker",
+    "book-cover-maker"
+  ],
+  "nextStep": {
+    "maker": "ai-poster-maker",
+    "text": "Know the print size you need? Describe the poster and the AI Poster Maker makes it in 18×24 in, 24×36 in or A3."
+  },
+  "sections": [
+    {
+      "heading": "How to convert pixels to inches",
+      "ordered": true,
+      "paragraphs": [
+        "Pixels to inches is a free calculator that turns the size of a picture in pixels into the size it prints at, and the other way round. It runs in your browser, so nothing is uploaded, and it has no sign-up, no watermark and no limit."
+      ],
+      "items": [
+        "Choose the unit you have: pixels, inches, centimeters or millimeters.",
+        "Type the width and the height, tap a common print size such as 5×7 in or A4, or choose a picture to read its size in pixels.",
+        "Set the pixels per inch (PPI). The box starts at 300, a common choice for prints you hold in your hand.",
+        "Read the same size in every unit, and the size your pixels print at for 300, 200, 150 and 100 PPI."
+      ]
+    },
+    {
+      "heading": "The formula",
+      "paragraphs": [
+        "Inches = pixels ÷ PPI, and pixels = inches × PPI. An inch is exactly 25.4 mm, or 2.54 cm ([Wikipedia: Inch](https://en.wikipedia.org/wiki/Inch)), so millimeters = inches × 25.4.",
+        "A picture of 1500 × 2100 px at 300 PPI is 5 × 7 in. The same pixels at 150 PPI cover 10 × 14 in, because each inch holds half as many pixels. A photo of 4000 × 3000 px (12 megapixels) prints at 13.3 × 10 in at 300 PPI and at 26.7 × 20 in at 150 PPI."
+      ]
+    },
+    {
+      "heading": "PPI and DPI",
+      "paragraphs": [
+        "PPI (pixels per inch) describes a picture, and DPI (dots per inch) describes the dots a printer lays down ([Wikipedia: Dots per inch](https://en.wikipedia.org/wiki/Dots_per_inch)). People use the two words for the same number, and so does this calculator.",
+        "A picture file has no size in inches of its own. A PPI value saved in the file is only a note to the printer: Wikipedia's example is a 1,000 × 1,000 px picture labeled 250 PPI, which prints at 4 × 4 in, and at 10 × 10 in if the label says 100 PPI, while the picture still has 1,000 × 1,000 pixels. That is also why changing a file's PPI never makes it sharper or blurrier.",
+        "You will see 72 and 96 in many guides. Macs have set the default display resolution to 72 PPI and Windows to 96 PPI, which says how a screen draws things, not how well a picture prints."
+      ]
+    },
+    {
+      "heading": "How many pixels do you need to print?",
+      "paragraphs": [
+        "Work backwards from the print size: multiply each side in inches by the PPI. A common rule of thumb is 300 PPI for sharp prints you hold in your hand, and 150 to 200 PPI for large prints seen from farther away. Your print shop knows what its printers need, so check its guidelines. At 300 PPI:"
+      ],
+      "items": [
+        "4×6 in photo: 1200 × 1800 px.",
+        "5×7 in print or invitation: 1500 × 2100 px.",
+        "8×10 in photo: 2400 × 3000 px.",
+        "US Letter, 8.5×11 in: 2550 × 3300 px.",
+        "A4, 210 × 297 mm: 2480 × 3508 px.",
+        "Business card, 3.5×2 in: 1050 × 600 px.",
+        "Poster, 18×24 in: 5400 × 7200 px."
+      ],
+      "after": [
+        "A4 is 210 × 297 mm, and US Letter is about 6 mm wider and 18 mm shorter ([Wikipedia: ISO 216](https://en.wikipedia.org/wiki/ISO_216)). Business cards have no single standard: 3.5 × 2 in is the size in the United States and Canada, and 85 × 55 mm is common in Western Europe ([Wikipedia: Business card](https://en.wikipedia.org/wiki/Business_card)). If your printer asks for bleed, add it to the size before you convert; [what is bleed in printing](/blog/what-is-bleed-in-printing) explains how much."
+      ]
+    },
+    {
+      "heading": "What if the picture is too small?",
+      "paragraphs": [
+        "The second list on the page shows how large your pixels print at each PPI, so you can see where a print stops looking sharp. If the picture is smaller than the print needs, changing the PPI number does not add detail: the same pixels are just stretched over more paper. Print it smaller, or start from a larger original.",
+        "To check a picture against the size and file rules of a platform before you upload it, use the [image size checker](/tools/image-size-checker). To work out a new size that keeps the shape of the picture, use the [aspect ratio calculator](/tools/aspect-ratio-calculator), then [resize the image](/tools/resize-image) to those pixels."
+      ]
+    },
+    {
+      "heading": "Privacy",
+      "paragraphs": [
+        "The calculation happens on your device. When you choose a picture, your browser reads only its width and height; the picture is not uploaded or stored, and there is no limit on how many you check."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "How do I convert pixels to inches?",
+      "a": "Divide the pixels by the PPI. A side of 1500 px at 300 PPI is 5 in, and at 150 PPI it is 10 in. To go the other way, multiply the inches by the PPI."
+    },
+    {
+      "q": "How many pixels are in an inch?",
+      "a": "As many as the PPI says: 300 at 300 PPI, 96 at 96 PPI and 72 at 72 PPI. A picture has no fixed number of pixels per inch until it is printed or shown at a size."
+    },
+    {
+      "q": "How many pixels do I need for an 8.5×11 in print at 300 DPI?",
+      "a": "2550 × 3300 px. Multiply 8.5 in and 11 in by 300. For A4, 210 × 297 mm, the same math gives 2480 × 3508 px."
+    },
+    {
+      "q": "Does the PPI change the quality of my picture?",
+      "a": "No. The PPI only says how large the same pixels are printed. A larger print has fewer pixels per inch and looks softer up close, and a smaller print looks sharper."
+    },
+    {
+      "q": "What PPI should I use for printing?",
+      "a": "300 PPI is a common target for prints you hold in your hand, and 150 to 200 PPI is often enough for large prints viewed from a distance. Check the guidelines of your print shop, because they decide what their printers need."
+    },
+    {
+      "q": "How many millimeters are in an inch?",
+      "a": "Exactly 25.4 mm, which is 2.54 cm. The calculator uses this to convert between inches, centimeters and millimeters."
+    },
+    {
+      "q": "Is my picture uploaded?",
+      "a": "No. The calculator works in your browser, and a picture you choose is only measured on your device."
+    }
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "kind": "browser",
+  "engine": "convert",
+  "title": "SVG to PNG Converter: Free, Choose the Size",
+  "h1": "SVG to PNG converter",
+  "group": "convert",
+  "description": "Convert SVG to PNG online for free at the width you choose. Keep the transparent background and convert up to 20 files. No sign-up, no upload.",
+  "blurb": "Convert SVG drawings to PNG at any width",
+  "summary": "Convert SVG files to PNG in your browser at the width you choose: keep the transparent background, convert up to 20 files at once and download them one by one or as a ZIP. Nothing is uploaded.",
+  "config": {
+    "from": "svg",
+    "to": "png"
+  },
+  "samples": [
+    {
+      "id": "hills",
+      "label": "Sun over hills",
+      "file": "convert-hills.svg",
+      "alt": "An orange sun over red hills on a pale pink rounded card",
+      "width": 480,
+      "height": 320
+    },
+    {
+      "id": "badge",
+      "label": "Check badge",
+      "file": "convert-badge.svg",
+      "alt": "An orange round badge with a white check mark",
+      "width": 120,
+      "height": 120
+    }
+  ],
+  "prompt": "Drop in SVG files to convert to PNG",
+  "related": [
+    "image-converter",
+    "png-to-jpg",
+    "resize-image",
+    "pixels-to-inches"
+  ],
+  "published": "2026-12-14",
+  "updated": "2026-12-14",
+  "order": 18,
+  "featuredMakers": [
+    "photo-trend-maker",
+    "sticker-maker",
+    "youtube-thumbnail-maker",
+    "amazon-product-photo"
+  ],
+  "nextStep": {
+    "maker": "sticker-maker",
+    "text": "Turned a design into a PNG? The Sticker Maker draws die-cut sticker designs with a white border and exports transparent PNGs."
+  },
+  "sections": [
+    {
+      "heading": "How to convert SVG to PNG",
+      "ordered": true,
+      "paragraphs": [
+        "SVG to PNG is a free converter that turns an SVG drawing into a PNG picture at the size you need. It runs in your browser, so your pictures are never uploaded, and it has no sign-up, no watermark and no limit."
+      ],
+      "items": [
+        "Drop up to 20 SVG files of up to 12 MB each into the box above, or click it to choose them.",
+        "Set the width of the picture in pixels. The height follows from the shape of the drawing.",
+        "Click Download PNG next to one picture, or Download all (ZIP) to get every PNG in one archive."
+      ]
+    },
+    {
+      "heading": "Why convert SVG to PNG?",
+      "paragraphs": [
+        "SVG is a vector format: the picture is stored as shapes and text in an XML file, so it can be scaled to any size without loss of quality ([Wikipedia: SVG](https://en.wikipedia.org/wiki/SVG)). That is ideal for logos and icons, but a lot of places only take pixels: social media, email, slide programs, print shops, app stores and marketplaces. PNG is the matching format for a drawing, because it is lossless and keeps a transparent background."
+      ]
+    },
+    {
+      "heading": "Choose the width",
+      "paragraphs": [
+        "An SVG has no pixels of its own, so you decide how many it gets. The box starts at the size the file asks for, and at least 1024 px on the longer side so that the result is sharp, up to 4096 px. A larger PNG is not blurrier, because the drawing is redrawn at the new size, but the file is bigger. For print, work out the width from the size in inches and the pixels per inch with the [pixels to inches converter](/tools/pixels-to-inches); to change the pixels of a PNG afterwards, use [resize image](/tools/resize-image)."
+      ]
+    },
+    {
+      "heading": "What the browser draws",
+      "paragraphs": [
+        "The converter draws your SVG the way a browser draws it as a picture. In that mode, browsers can disable JavaScript and refuse to load external resources such as linked images and style sheets, unless they are embedded as data URLs ([MDN: SVG as an image](https://developer.mozilla.org/en-US/docs/Web/SVG/Guides/SVG_as_an_image)). If part of your drawing is missing, embed what it uses in the file. Text uses the fonts on your device, so convert text to outlines in your drawing program if the font matters.",
+        "A file that gives no width and height, only a viewBox, is drawn in the shape of its viewBox. A file that is not valid SVG is rejected with a message."
+      ]
+    },
+    {
+      "heading": "Convert many files at once",
+      "paragraphs": [
+        "You can add up to 20 files at a time, one by one or all together. Each file gets its own Download button, and when there is more than one, Download all (ZIP) packs the converted files into a single archive. Files that share a name get a number added, so none is overwritten. A picture larger than 4096 px on its longest side or more than 16 megapixels is shrunk first, which is the most a browser can reliably handle."
+      ]
+    },
+    {
+      "heading": "Privacy",
+      "paragraphs": [
+        "Your files stay on your device. Your browser opens each one, converts it on a canvas and saves the result, nothing is sent to our servers, and there is no limit on how many you convert. Only use pictures you own or may use."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "How do I convert SVG to PNG?",
+      "a": "Drop the SVG files into the box above, set the width in pixels, then click Download PNG for one picture or Download all (ZIP) for several. The conversion happens in your browser."
+    },
+    {
+      "q": "Does the PNG keep the transparent background?",
+      "a": "Yes. Areas of the SVG with no fill are transparent in the PNG. If you want a white background, convert to JPG with PNG to JPG afterwards."
+    },
+    {
+      "q": "What size will the PNG be?",
+      "a": "You choose the width, up to 4096 px on the longer side. The height follows the shape of the drawing. It starts at the size the SVG asks for, and at least 1024 px on the longer side."
+    },
+    {
+      "q": "Why is part of my SVG missing in the PNG?",
+      "a": "A browser does not load linked images or style sheets when it draws an SVG as a picture. Embed them in the file as data URLs, and convert text to outlines if the font matters."
+    },
+    {
+      "q": "Can I convert many SVG files at once?",
+      "a": "Yes, up to 20, each up to 12 MB, at the same width. Download them one by one or as a ZIP."
+    },
+    {
+      "q": "Is the converter free, and are my files uploaded?",
+      "a": "It is free, with no account and no limit, and nothing is uploaded: your browser does the conversion."
+    }
+  ]
+}

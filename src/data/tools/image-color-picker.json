@@ -1,0 +1,137 @@
+{
+  "kind": "browser",
+  "engine": "colors",
+  "title": "Image Color Picker: Get HEX, RGB and HSL From a Picture",
+  "h1": "Image color picker",
+  "group": "edit",
+  "description": "Click any pixel of a picture to get its HEX, RGB and HSL color code, and see the main colors as a palette. Free, no sign-up, no upload.",
+  "blurb": "Pick colors and a palette from a picture",
+  "summary": "Click or tap anywhere on a picture to get the color there as a HEX, RGB and HSL code, keep a numbered list of the colors you picked, and copy a palette of the picture's main colors. It runs in your browser: nothing is uploaded.",
+  "samples": [
+    {
+      "id": "breakfast",
+      "label": "Breakfast flat lay",
+      "file": "split-grid.webp",
+      "alt": "A flat lay of pancakes with berries, a latte, orange juice, a croissant and yellow flowers on a pale wooden table",
+      "width": 900,
+      "height": 1200
+    },
+    {
+      "id": "town",
+      "label": "Seaside town",
+      "file": "split-carousel.webp",
+      "alt": "A pastel seaside town at sunset with small boats in the harbor",
+      "width": 1200,
+      "height": 686
+    },
+    {
+      "id": "macarons",
+      "label": "Macarons",
+      "file": "split-puzzle.webp",
+      "alt": "A white bowl of pastel macarons on a marble table",
+      "width": 800,
+      "height": 800
+    }
+  ],
+  "prompt": "Drop in a picture to pick colors from",
+  "related": [
+    "image-converter",
+    "crop-image",
+    "black-and-white-photo",
+    "sepia-filter"
+  ],
+  "published": "2026-12-14",
+  "updated": "2026-12-14",
+  "order": 30,
+  "featuredMakers": [
+    "change-color-in-image",
+    "photo-trend-maker",
+    "ai-poster-maker",
+    "amazon-product-photo"
+  ],
+  "nextStep": {
+    "maker": "change-color-in-image",
+    "text": "Found the color you want? Recolor clothes, a wall, a car or a sofa in your photo with Change Color in Image."
+  },
+  "sections": [
+    {
+      "heading": "How to pick a color from an image",
+      "ordered": true,
+      "paragraphs": [
+        "Image color picker is a free tool that tells you the exact color of any spot in a picture, as a code you can paste into a design, a document or a stylesheet. It runs in your browser, so your picture is never uploaded, and it has no sign-up, no watermark and no limit."
+      ],
+      "items": [
+        "Drop a JPG, PNG or WebP picture of up to 12 MB into the box above, or click it to choose one.",
+        "Move the pointer over the picture to see the color under it, then click to pick it. On a phone or tablet, tap, or press and drag a finger and lift it where you want the color.",
+        "Click a value to copy it: the HEX code, the rgb() value or the hsl() value. Every pick is added to a numbered list, up to 12.",
+        "Under the list, the picture's main colors are shown as a palette of 4, 6, 8 or 10 colors. Click a color to copy it, or copy the whole palette as a list of HEX codes."
+      ]
+    },
+    {
+      "heading": "HEX, RGB and HSL: what the codes mean",
+      "paragraphs": [
+        "CSS, the language that styles web pages, accepts colors as a hexadecimal code such as #FF0099, as rgb() and as hsl(), all in the sRGB color space ([MDN: CSS color values](https://developer.mozilla.org/en-US/docs/Web/CSS/color_value)). They describe the same color in three ways, and the picker shows all three so that you can copy the one your tool wants."
+      ],
+      "items": [
+        "HEX is the red, green and blue amounts as three pairs of hexadecimal digits, from 00 (none) to FF (all). It is the form most design tools and web pages use.",
+        "RGB is the same three amounts as ordinary numbers from 0 to 255, for example rgb(255, 0, 153).",
+        "HSL describes the color the way people do: the hue as an angle from 0 to 360 degrees on the color wheel, then how saturated it is and how light it is, both in percent. It is the easiest form to nudge: raise the lightness for a lighter shade of the same color."
+      ]
+    },
+    {
+      "heading": "Get a palette from a picture",
+      "paragraphs": [
+        "The palette uses a method called median cut. It puts the picture's pixels in one group, finds the color channel (red, green or blue) that varies most, cuts the group in two at the median of that channel, and repeats on the group with the widest spread until there are as many groups as colors you asked for. The average of each group is one color of the palette ([Wikipedia: median cut](https://en.wikipedia.org/wiki/Median_cut)). The tool then fine-tunes the palette: it gives every pixel to the nearest of those colors and moves each color to the average of its pixels, three times.",
+        "The tool reads a reduced copy of your picture, not the whole thing, which makes it quick, and it leaves out see-through pixels. The percentage beside each color is the share of the picture's pixels that are closest to it, and the colors are listed from the biggest share to the smallest. A picture with only one or two real colors gives fewer colors than you asked for, because colors that are nearly the same are not split apart."
+      ]
+    },
+    {
+      "heading": "Getting the color you really want",
+      "paragraphs": [
+        "A photo has a slightly different color in nearly every pixel: light, shadow and noise vary from one point to the next, and a JPG adds small changes of its own when it compresses. To get the color of a wall, a shirt or a product, click a few places in a flat, evenly lit area and compare the codes, or use the palette, which averages whole areas.",
+        "For a logo or a screenshot, click in the middle of a flat area rather than on an edge, where two colors blend. A PNG or a screenshot saved as PNG keeps colors exactly; a JPG of the same logo may be off by a few steps. A picture larger than 4096 px on its longest side or more than 16 megapixels is shrunk first, which is the most a browser can reliably handle. Shrinking averages neighboring pixels, so a color picked from a shrunk picture can differ slightly from the original.",
+        "The picker gives numbers, not how your screen shows them. The same code can look a little different on screens set up differently, so check an important color on the device it is meant for. When the goal is to change a color in the photo itself, such as a shirt, a wall or a car, [Change Color in Image](/create/change-color-in-image) recolors it and keeps the texture and shadows."
+      ]
+    },
+    {
+      "heading": "Privacy",
+      "paragraphs": [
+        "Your picture stays on your device. The colors are read from a copy kept in your browser's memory, nothing is sent to our servers, and there is no limit on how many pictures you use."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "How do I get the HEX code of a color in an image?",
+      "a": "Drop the picture into the box above and click the spot you want. The HEX code appears beside the color, and clicking it copies it, ready to paste into a design tool or a stylesheet. You can pick as many spots as you like."
+    },
+    {
+      "q": "What is the difference between HEX, RGB and HSL?",
+      "a": "They are three ways to write the same color. HEX and RGB both give the amounts of red, green and blue, one in hexadecimal and one as numbers from 0 to 255. HSL gives the hue, the saturation and the lightness, which makes it easy to make a color lighter or less saturated by changing one number."
+    },
+    {
+      "q": "Why is the color different from the one in my design file?",
+      "a": "Photos and compressed pictures vary from pixel to pixel, so a single click may land on a slightly different shade than the one you meant. Click a few places in a flat area or use the palette. A JPG also changes colors a little when it is saved. For exact brand colors, use the code from the brand guide rather than a color picked from a picture."
+    },
+    {
+      "q": "How are the palette colors chosen?",
+      "a": "With median cut: the picture's pixels are split again and again at the middle of the color channel that varies most, and each group is averaged into one color. The palette is then fine-tuned, and the percentage next to a color is the share of the picture's pixels that are closest to it."
+    },
+    {
+      "q": "Can I pick a color from a see-through PNG?",
+      "a": "Yes. The picker ignores pixels that are fully see-through, because they have no color, and shows the color of the pixels that are there. Click on the part of the picture that has color."
+    },
+    {
+      "q": "Does it work on a phone?",
+      "a": "Yes. Tap the picture to pick a color, or press and drag your finger to look around and lift it where you want to pick. The codes appear below the picture, and tapping one copies it."
+    },
+    {
+      "q": "Is it free? Do I need an account?",
+      "a": "It is free and needs no account. It adds no watermark and has no daily limit, because it runs in your browser and costs us nothing per picture."
+    },
+    {
+      "q": "Is my picture uploaded?",
+      "a": "No. Your browser opens the picture, works on it on your device and saves the result. Nothing is sent to our servers. Only use pictures you own or may use."
+    }
+  ]
+}

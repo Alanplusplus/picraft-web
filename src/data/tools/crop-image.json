@@ -1,0 +1,142 @@
+{
+  "kind": "browser",
+  "engine": "crop",
+  "title": "Crop Image Online: Free Crop to Any Ratio or Size",
+  "h1": "Crop image",
+  "group": "edit",
+  "description": "Crop an image to a square, 4:5, 16:9 or any size. Drag the box or type exact pixels, then download PNG, JPG or WebP. Free, no sign-up, no upload.",
+  "blurb": "Crop a picture to any ratio or exact size",
+  "summary": "Crop a picture to a square, 4:5, 16:9 or any size you type, then download it as PNG, JPG or WebP. It runs in your browser: nothing is uploaded.",
+  "samples": [
+    {
+      "id": "square",
+      "label": "Square for a profile",
+      "file": "combine-dog.webp",
+      "alt": "A golden retriever sitting on a rug",
+      "width": 600,
+      "height": 800,
+      "options": { "ratio": "1:1" }
+    },
+    {
+      "id": "wide",
+      "label": "Wide 16:9",
+      "file": "combine-lake.webp",
+      "alt": "A calm mountain lake with pine trees",
+      "width": 600,
+      "height": 450,
+      "options": { "ratio": "16:9" }
+    },
+    {
+      "id": "tall",
+      "label": "Tall 4:5",
+      "file": "split-grid.webp",
+      "alt": "A flat lay of pancakes with berries, a latte, orange juice, a croissant and yellow flowers on a pale wooden table",
+      "width": 900,
+      "height": 1200,
+      "options": { "ratio": "4:5" }
+    }
+  ],
+  "prompt": "Drop in a picture to crop",
+  "related": [
+    "resize-image",
+    "flip-rotate-image",
+    "aspect-ratio-calculator",
+    "image-converter"
+  ],
+  "published": "2026-12-14",
+  "updated": "2026-12-14",
+  "order": 9,
+  "featuredMakers": [
+    "photo-trend-maker",
+    "youtube-thumbnail-maker",
+    "linkedin-banner-maker",
+    "sticker-maker"
+  ],
+  "nextStep": {
+    "maker": "photo-trend-maker",
+    "text": "Cropped and ready? Turn the photo into a trend look, such as an 80s snapshot or a claymation scene, with the Photo Trend Maker."
+  },
+  "sections": [
+    {
+      "heading": "How to crop an image",
+      "ordered": true,
+      "paragraphs": [
+        "Crop image is a free tool that cuts a picture down to the part you want: a square for a profile photo, a tall 4:5 for a post, a wide 16:9 for a video, or any size you type. It runs in your browser, so your picture is never uploaded, and it has no sign-up, no watermark and no limit."
+      ],
+      "items": [
+        "Drop a JPG, PNG or WebP picture of up to 12 MB into the box above, or click it to choose one.",
+        "Pick a shape such as 1:1 or 16:9, or choose Free and drag the box to any shape.",
+        "Drag the box to move it and drag a corner to resize it. For an exact size, type the width or the height in pixels.",
+        "Choose PNG, JPG or WebP and download the crop."
+      ]
+    },
+    {
+      "heading": "Crop to a ratio or to exact pixels",
+      "paragraphs": [
+        "A shape such as 4:5 fixes the proportions, so the box keeps them when you drag a corner. The size in pixels follows from how large you make the box, and the page shows it under the picture. If you need an exact size, type the width or the height: with a shape chosen the other side follows, and with Free it stays as it was.",
+        "Cropping only removes pixels, so the part you keep is exactly as sharp as it was. To change how many pixels a picture has without cutting anything away, use [resize image](/tools/resize-image). To work out the size that fits a shape, use the [aspect ratio calculator](/tools/aspect-ratio-calculator)."
+      ]
+    },
+    {
+      "heading": "Which shape to choose",
+      "items": [
+        "1:1, square: profile pictures and square posts.",
+        "4:5 and 3:4, tall: photos for a feed. Instagram keeps photos with a ratio between 1.91:1 and 3:4 as they are and crops anything outside that range ([Instagram Help Center](https://help.instagram.com/1631821640426723)), and 4:5 sits inside it.",
+        "2:3, tall: the shape of many posters and pins.",
+        "3:2 and 4:3: the shapes of many cameras, and of prints such as 4×6 in.",
+        "16:9, wide: video, slides and thumbnails. The [YouTube thumbnail size guide](/sizes/youtube-thumbnail-size) has the file rules.",
+        "9:16, tall: vertical video and stories.",
+        "1.91:1, wide: the widest shape Instagram keeps in a feed photo."
+      ]
+    },
+    {
+      "heading": "Crop or resize?",
+      "paragraphs": [
+        "Cropping cuts away part of the picture and keeps the pixels of the rest. Resizing keeps the whole picture and changes how many pixels it has. To fit a picture to a shape without losing anything, you have to resize it and add space around it, which this tool does not do. To check a finished picture against the size, shape and file rules of a platform, use the [image size checker](/tools/image-size-checker)."
+      ]
+    },
+    {
+      "heading": "File format and quality",
+      "paragraphs": [
+        "PNG is lossless and keeps see-through areas, so a PNG stays a PNG here. JPG makes smaller files but cannot be transparent: see-through areas turn white. WebP makes small files and can be transparent, but not every browser can save it; if yours cannot, the tool saves a PNG and tells you.",
+        "For JPG and WebP you can set the quality: 90 to 95 percent is a good start for photos, and lower numbers make smaller files. A picture larger than 4096 px on its longest side or more than 16 megapixels is shrunk first, which is the most a browser can reliably handle."
+      ]
+    },
+    {
+      "heading": "Privacy",
+      "paragraphs": [
+        "Your picture stays on your device. It is cropped on a canvas by your browser, nothing is sent to our servers, and there is no limit on how many you crop. Only use pictures you own or may use."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is the crop tool free?",
+      "a": "Yes. It is free, needs no account, adds no watermark and has no daily limit, because it runs in your browser and costs us nothing per picture."
+    },
+    {
+      "q": "How do I crop an image to a square?",
+      "a": "Drop the picture in, choose 1:1, drag the box to the part you want to keep and download it. The square is as large as the picture allows: its side is the shorter side of the picture."
+    },
+    {
+      "q": "How do I crop to an exact size in pixels?",
+      "a": "Type the width or the height in the boxes next to the picture. With a shape such as 16:9 chosen, the other side follows; with Free, it stays as it was, so type both. The crop cannot be larger than the picture."
+    },
+    {
+      "q": "Does cropping lower the quality?",
+      "a": "No. Cropping only removes the pixels outside the box. If you save as PNG the part you keep is identical to the original, and JPG and WebP are compressed again at the quality you choose."
+    },
+    {
+      "q": "Can I crop a PNG and keep the transparent background?",
+      "a": "Yes. Save it as PNG, or as WebP in a browser that can save it. JPG has no transparency, so see-through areas turn white."
+    },
+    {
+      "q": "Which files can I crop?",
+      "a": "JPG, PNG and WebP of up to 12 MB. To convert other formats first, use the [image converter](/tools/image-converter)."
+    },
+    {
+      "q": "Are my pictures uploaded?",
+      "a": "No. The picture is read and cropped by your browser, and nothing is sent to our servers."
+    }
+  ]
+}

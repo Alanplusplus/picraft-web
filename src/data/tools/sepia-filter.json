@@ -1,0 +1,158 @@
+{
+  "kind": "browser",
+  "engine": "filter",
+  "title": "Sepia Filter: Free Vintage Photo Effect Online",
+  "h1": "Sepia filter",
+  "group": "effects",
+  "description": "Give a photo a sepia, faded film, warm 70s or old photo look, and adjust its strength, grain and dark edges. Free, no sign-up, no upload.",
+  "blurb": "Give a photo a sepia or vintage look",
+  "summary": "Give a photo a brown sepia tone or a faded film, warm 70s or old photo look, adjust the strength, the film grain and the dark edges, and download it as PNG, JPG or WebP. It runs in your browser: nothing is uploaded.",
+  "config": {
+    "looks": [
+      "sepia",
+      "faded",
+      "warm",
+      "oldphoto"
+    ]
+  },
+  "samples": [
+    {
+      "id": "couple-sepia",
+      "label": "Sepia",
+      "file": "combine-couple.webp",
+      "alt": "A couple smiling on a sidewalk",
+      "width": 600,
+      "height": 800,
+      "options": {
+        "look": "sepia"
+      }
+    },
+    {
+      "id": "old-lake",
+      "label": "Old photo",
+      "file": "combine-lake.webp",
+      "alt": "A calm mountain lake with pine trees",
+      "width": 600,
+      "height": 450,
+      "options": {
+        "look": "oldphoto"
+      }
+    },
+    {
+      "id": "faded-cat",
+      "label": "Faded film",
+      "file": "combine-cat.webp",
+      "alt": "A grey tabby cat on a windowsill",
+      "width": 600,
+      "height": 800,
+      "options": {
+        "look": "faded"
+      }
+    }
+  ],
+  "prompt": "Drop in a photo to give a vintage look",
+  "related": [
+    "black-and-white-photo",
+    "pixelate-image",
+    "image-converter",
+    "crop-image"
+  ],
+  "published": "2026-12-14",
+  "updated": "2026-12-14",
+  "order": 33,
+  "featuredMakers": [
+    "photo-trend-maker",
+    "photo-to-sketch-maker",
+    "sticker-maker",
+    "amazon-product-photo"
+  ],
+  "nextStep": {
+    "maker": "photo-trend-maker",
+    "text": "A filter only recolors. The Photo Trend Maker rebuilds your photo as an 80s flashback, a 70s slide portrait and 40+ more looks."
+  },
+  "sections": [
+    {
+      "heading": "How to add a sepia or vintage look to a photo",
+      "ordered": true,
+      "paragraphs": [
+        "Sepia filter is a free tool that gives a modern photo the brown, faded look of an old print. It runs in your browser, so your picture is never uploaded, and it has no sign-up, no watermark and no limit."
+      ],
+      "items": [
+        "Drop a JPG, PNG or WebP picture of up to 12 MB into the box above, or click it to choose one.",
+        "Pick a look: Sepia, Faded film, Warm 70s or Old photo. Tick Show the original to compare.",
+        "Adjust Strength, Grain and Dark edges until it looks right. Lower Strength to keep more of your photo's own colors.",
+        "Choose PNG, JPG or WebP and click Download. Your original file is not changed."
+      ]
+    },
+    {
+      "heading": "What sepia is",
+      "paragraphs": [
+        "Sepia is a reddish-brown color, named after a pigment made from the ink of the cuttlefish ([Wikipedia: Sepia (color)](https://en.wikipedia.org/wiki/Sepia_%28color%29)). Sepia toning is a chemical process in photography that changes the look of black-and-white prints to brown, and the color is now often associated with antique photographs. Most photo programs and many digital cameras have a sepia filter that imitates it, and so does this one."
+      ]
+    },
+    {
+      "heading": "The four looks",
+      "items": [
+        "Sepia: the whole picture is toned brown, like an antique print. It is the plain effect, with no grain or dark edges added.",
+        "Faded film: most of the color is kept, but it is a little washed out, with a warm cast, softer contrast, lifted blacks and a touch of grain, as if the print had aged in a drawer.",
+        "Warm 70s: an orange, sunny cast with soft contrast, a little grain and slightly darker corners.",
+        "Old photo: a strong sepia tone with lifted blacks, visible grain and darker edges, the closest to a worn print."
+      ],
+      "after": [
+        "Strength blends the look with your original, so you can start at 100 percent and bring it down until the photo looks right. Grain adds film-like texture and Dark edges darkens the corners. Both start at a setting that suits the look, and you can change them."
+      ]
+    },
+    {
+      "heading": "Tips for a convincing vintage photo",
+      "items": [
+        "Start from a photo with soft light and simple colors, and keep a little grain: a perfectly clean picture is what gives a filtered photo away.",
+        "Do not overdo it: a Strength of 60 to 80 percent often looks more natural than 100.",
+        "Dark edges darken the corners so that the eye goes to the middle of the picture.",
+        "For a black-and-white look with no brown at all, use the [black and white photo converter](/tools/black-and-white-photo)."
+      ],
+      "after": [
+        "A picture larger than 4096 px on its longest side or more than 16 megapixels is shrunk first, which is the most a browser can reliably handle. Save as JPG for a photo you will share, or as PNG to keep every detail. To pick the sepia tone from the result, use the [image color picker](/tools/image-color-picker)."
+      ]
+    },
+    {
+      "heading": "Privacy",
+      "paragraphs": [
+        "Your picture stays on your device. The preview is drawn from a reduced copy so that it moves smoothly, and the download is made from your full-size picture. Nothing is sent to our servers, and there is no limit on how many pictures you use."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "How do I add a sepia filter to a photo?",
+      "a": "Drop the photo into the box above, choose Sepia, and click Download. Drag Strength down if you want to keep some of the original colors."
+    },
+    {
+      "q": "What is the difference between sepia and black and white?",
+      "a": "Black and white has only grays. Sepia is a black-and-white picture toned brown. If you want no brown at all, use the black and white photo converter."
+    },
+    {
+      "q": "How do I make a photo look old?",
+      "a": "Choose Old photo. It combines a sepia tone, lifted blacks, grain and darker edges. For a gentler result, lower Strength, or pick Faded film, which keeps most of the color."
+    },
+    {
+      "q": "Can I make it less brown?",
+      "a": "Yes. Lower Strength to blend the look with your photo's own colors, or choose Faded film or Warm 70s, which tone the picture less."
+    },
+    {
+      "q": "Why does the download look a little different from the preview?",
+      "a": "The preview is drawn from a reduced copy so that the sliders respond at once. The grain is added pixel by pixel, so on a large picture it looks finer in the download than in the preview."
+    },
+    {
+      "q": "Does it change my original file?",
+      "a": "No. Your original is never touched. The result is saved as a new file in the format you choose."
+    },
+    {
+      "q": "Is it free? Do I need an account?",
+      "a": "It is free and needs no account. It adds no watermark and has no daily limit, because it runs in your browser and costs us nothing per picture."
+    },
+    {
+      "q": "Is my picture uploaded?",
+      "a": "No. Your browser opens the picture, works on it on your device and saves the result. Nothing is sent to our servers. Only use pictures you own or may use."
+    }
+  ]
+}

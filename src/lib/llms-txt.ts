@@ -97,8 +97,8 @@ export function buildLlmsTxt(): string {
         items: tools.filter((tool) => tool.kind === "picture"),
       },
       {
-        title: "Combine pictures in your browser",
-        note: "Done on your device: nothing is uploaded and there is no limit.",
+        title: "Convert, edit and combine pictures in your browser",
+        note: "Done on your device: nothing is uploaded and there is no limit. Includes format converters, crop, resize, rotate, color picker, effects, print-size and book-cover calculators.",
         items: tools.filter((tool) => tool.kind === "browser"),
       },
       {

@@ -2,6 +2,8 @@
   "kind": "picture",
   "title": "Summarize Text from an Image: Free AI Image Summarizer",
   "h1": "Summarize text from an image",
+  "group": "ai",
+  "home": true,
   "description": "Upload a screenshot, a photo of a page or a slide and get a summary, key points and the full text. Free, no sign-up. Your picture is deleted after reading.",
   "blurb": "Read the text in a picture and summarize it",
   "summary": "Drop in a screenshot, a photo of a page or a slide. The AI reads the text, writes a short summary or key points and gives you the full text to copy. Free, no sign-up.",

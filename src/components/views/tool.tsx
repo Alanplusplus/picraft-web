@@ -19,10 +19,13 @@ import { formatDate } from "@/lib/site";
 import { pictureClientSamples, toolPath } from "@/lib/tools";
 import { getTr } from "@/lib/tm";
 
+import { TrackedLink } from "@/components/tracked-link";
+
 const H2 = "text-2xl font-bold tracking-tight text-ink-950 sm:text-3xl";
 
 const FAQ_HEADING = msg("Frequently asked questions");
 const MORE_TOOLS = msg("More free tools");
+const NEXT_STEP = msg("Next step");
 const FEATURED_HEADING = msg("Start from a finished design");
 const FEATURED_INTRO = msg(
   "These PiCraft makers create the picture for you, and every result can be cut out or enhanced with the same tools.",
@@ -54,6 +57,7 @@ export function ToolView({ locale, slug }: { locale: Locale; slug: string }) {
   const featured = tool.featuredMakers
     .map((sceneSlug) => getLocalizedScene(sceneSlug, locale))
     .filter((scene) => scene !== undefined);
+  const nextMaker = tool.nextStep ? getLocalizedScene(tool.nextStep.maker, locale) : undefined;
   const related = tool.related.flatMap((relatedSlug) => {
     const other = getLocalizedToolPage(relatedSlug, locale);
     return other && isLocalizedToolIndexable(relatedSlug, locale) ? [other] : [];
@@ -93,7 +97,28 @@ export function ToolView({ locale, slug }: { locale: Locale; slug: string }) {
             <PictureTool slug={tool.slug} ops={tool.ops} prompt={tool.prompt} samples={pictureClientSamples(tool)} />
           )
         ) : (
-          <BrowserTool slug={tool.slug} engine={tool.engine} prompt={tool.prompt} samples={tool.samples} />
+          <BrowserTool slug={tool.slug} engine={tool.engine} prompt={tool.prompt} config={tool.config} samples={tool.samples} />
+        )}
+
+        {nextMaker && tool.nextStep && (
+          <aside
+            aria-label={tr(NEXT_STEP)}
+            className="mt-6 flex flex-wrap items-center justify-between gap-x-6 gap-y-3 rounded-2xl border border-ink-200 bg-ink-50 px-5 py-4"
+          >
+            <p className="min-w-0 max-w-3xl text-sm leading-relaxed text-ink-700">
+              <span className="font-semibold text-ink-950">{tr(NEXT_STEP)}</span>
+              {": "}
+              {tool.nextStep.text}
+            </p>
+            <TrackedLink
+              href={`/create/${nextMaker.slug}`}
+              event="cta_click"
+              eventParams={{ location: "tool_next_step", target: nextMaker.slug, tool: tool.slug }}
+              className="btn-secondary !px-4 !py-2 whitespace-nowrap"
+            >
+              {nextMaker.name} →
+            </TrackedLink>
+          </aside>
         )}
 
         <div className="mx-auto mt-12 max-w-3xl">

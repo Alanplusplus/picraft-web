@@ -1,0 +1,124 @@
+{
+  "kind": "browser",
+  "engine": "convert",
+  "title": "PNG to WebP Converter: Free, in Your Browser",
+  "h1": "PNG to WebP converter",
+  "group": "convert",
+  "description": "Convert PNG to WebP online for free. Make pictures smaller, keep transparency and convert up to 20 at once. No sign-up, nothing is uploaded.",
+  "blurb": "Convert PNG pictures to smaller WebP files",
+  "summary": "Convert PNG pictures to WebP in your browser: make them smaller, keep transparency, convert up to 20 files at once and download them one by one or as a ZIP. Nothing is uploaded.",
+  "config": {
+    "from": "png",
+    "to": "webp"
+  },
+  "samples": [
+    {
+      "id": "cutout",
+      "label": "Round cut-out",
+      "file": "convert-macarons.png",
+      "alt": "A round cut-out of a white bowl of pastel macarons, with a see-through background",
+      "width": 480,
+      "height": 480
+    },
+    {
+      "id": "card",
+      "label": "Card with see-through corners",
+      "file": "convert-hills.png",
+      "alt": "An orange sun over red hills on a pale pink rounded card",
+      "width": 480,
+      "height": 320
+    }
+  ],
+  "prompt": "Drop in PNG pictures to convert to WebP",
+  "related": [
+    "png-to-jpg",
+    "webp-to-png",
+    "image-converter",
+    "resize-image"
+  ],
+  "published": "2026-12-14",
+  "updated": "2026-12-14",
+  "order": 19,
+  "featuredMakers": [
+    "photo-trend-maker",
+    "sticker-maker",
+    "youtube-thumbnail-maker",
+    "amazon-product-photo"
+  ],
+  "nextStep": {
+    "maker": "photo-trend-maker",
+    "text": "Making content for a site or a feed? Turn a photo into a trend look with the Photo Trend Maker."
+  },
+  "sections": [
+    {
+      "heading": "How to convert PNG to WebP",
+      "ordered": true,
+      "paragraphs": [
+        "PNG to WebP is a free converter that makes a smaller WebP file from a PNG picture, for a website, a store or an app. It runs in your browser, so your pictures are never uploaded, and it has no sign-up, no watermark and no limit."
+      ],
+      "items": [
+        "Drop up to 20 PNG files of up to 12 MB each into the box above, or click it to choose them.",
+        "Set the quality. The box starts at 92 percent, which keeps the picture looking the same at a much smaller size.",
+        "Click Download WebP next to one picture, or Download all (ZIP) to get every WebP in one archive. The list shows the size of the WebP against the PNG."
+      ]
+    },
+    {
+      "heading": "Why convert PNG to WebP?",
+      "paragraphs": [
+        "WebP was developed by Google to replace JPEG, PNG and GIF on the web. It does lossy and lossless compression, and it supports transparency and animation ([Wikipedia: WebP](https://en.wikipedia.org/wiki/WebP)). For a picture on a page, the point is a smaller file: a page loads faster when its pictures weigh less. In Google's 2011 measurements, converting PNGs found on the web to WebP cut their size by 45 percent.",
+        "All major browsers can show WebP. Some programs and upload forms still cannot open it, so keep the PNG as your original and publish the WebP."
+      ]
+    },
+    {
+      "heading": "Transparency and quality",
+      "paragraphs": [
+        "WebP keeps the see-through areas of a PNG, with no white background. At a quality below 100 percent the WebP is lossy: files get much smaller, and fine detail and sharp edges can soften a little, so look at screenshots and graphics with small text before you use them. For photos, 85 to 92 percent is a good range.",
+        "If you need an exact copy of the PNG, keep the PNG. If you need a file that works everywhere, use [PNG to JPG](/tools/png-to-jpg)."
+      ]
+    },
+    {
+      "heading": "If your browser cannot save WebP",
+      "paragraphs": [
+        "The converter asks your browser to make the WebP. If your browser cannot save that format, the tool saves a PNG instead and says so; open the page in another recent browser to get a WebP. To go the other way, [WebP to PNG](/tools/webp-to-png) only needs a browser that can show WebP, which all major browsers do."
+      ]
+    },
+    {
+      "heading": "Convert many files at once",
+      "paragraphs": [
+        "You can add up to 20 files at a time, one by one or all together. Each file gets its own Download button, and when there is more than one, Download all (ZIP) packs the converted files into a single archive. Files that share a name get a number added, so none is overwritten. A picture larger than 4096 px on its longest side or more than 16 megapixels is shrunk first, which is the most a browser can reliably handle."
+      ]
+    },
+    {
+      "heading": "Privacy",
+      "paragraphs": [
+        "Your files stay on your device. Your browser opens each one, converts it on a canvas and saves the result, nothing is sent to our servers, and there is no limit on how many you convert. Only use pictures you own or may use."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "How do I convert PNG to WebP?",
+      "a": "Drop the PNG files into the box above, set the quality if you like, then click Download WebP for one picture or Download all (ZIP) for several. The conversion happens in your browser."
+    },
+    {
+      "q": "Does PNG to WebP keep the transparent background?",
+      "a": "Yes. WebP supports transparency, so see-through areas stay see-through."
+    },
+    {
+      "q": "Will the WebP be smaller than the PNG?",
+      "a": "Almost always, and for photos by a large factor. The list shows the size of each converted file next to the original."
+    },
+    {
+      "q": "Does converting PNG to WebP lower the quality?",
+      "a": "Slightly, at the default of 92 percent: it is lossy compression, and the PNG is not changed. Look at pictures with small text or sharp edges before you use them."
+    },
+    {
+      "q": "Why did I get a PNG instead of a WebP?",
+      "a": "Your browser could not save WebP, so the tool saved a PNG and told you. Use another recent browser to make WebP files."
+    },
+    {
+      "q": "Is the converter free, and are my files uploaded?",
+      "a": "It is free, with no account and no limit, and nothing is uploaded: your browser does the conversion."
+    }
+  ]
+}

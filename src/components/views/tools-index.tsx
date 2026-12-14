@@ -13,16 +13,26 @@ import { localizePath, msg, type Locale } from "@/lib/i18n";
 import { getLocalizedGuide, getLocalizedTool, isLocalizedGuideIndexable } from "@/lib/localized";
 import { breadcrumbLd, collectionLd } from "@/lib/schema";
 import { pageMetadata } from "@/lib/seo";
-import { getTools, isToolIndexable, toolPath, type ToolFile } from "@/lib/tools";
+import { getTools, isToolIndexable, toolPath, TOOL_GROUPS, type ToolFile, type ToolGroup } from "@/lib/tools";
 import { getTr } from "@/lib/tm";
-import type { CombineSample, SplitSample } from "@/lib/types";
+import type { CombineSample, FileSample, SplitSample } from "@/lib/types";
 
 import { RichText } from "@/components/rich-text";
 
-const TITLE = msg("Free Image Tools: Remove Background, Enhance Photos, Check Size");
+const TITLE = msg("Free Image Tools: Convert, Crop, Resize, Remove Background");
 const DESCRIPTION = msg(
-  "Free PiCraft tools: remove a background, enhance a photo, combine or split images, summarize text from a picture. No sign-up.",
+  "Free PiCraft tools: convert image formats, crop, resize, pick colors, add effects, work out print sizes, remove a background. No sign-up.",
 );
+
+/** The headings of the sections, in the order of `TOOL_GROUPS`. */
+const GROUP_TITLES: Record<ToolGroup, string> = {
+  ai: msg("Fix a picture with AI"),
+  edit: msg("Crop, resize and flip"),
+  convert: msg("Convert image formats"),
+  calculate: msg("Sizes and print calculators"),
+  effects: msg("Colors and effects"),
+  layout: msg("Combine and split"),
+};
 
 const THUMB_SIZES = "(min-width: 1024px) 360px, (min-width: 640px) 45vw, 90vw";
 
@@ -42,6 +52,38 @@ function indexableTools(locale: Locale): ToolFile[] {
   return getTools()
     .filter(isToolIndexable)
     .map((tool) => getLocalizedTool(tool.slug, locale) ?? tool);
+}
+
+/** What a calculator looks like on its card: drawn, so it has no words to translate. */
+function Glyph({ engine, className }: { engine: string; className: string }) {
+  return (
+    <span className={`${className} flex items-center justify-center bg-ink-50 text-brand-700`}>
+      <svg width="96" height="72" viewBox="0 0 96 72" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" aria-hidden>
+        {engine === "pixels" && (
+          <>
+            <rect x="12" y="10" width="72" height="52" rx="3" />
+            <path d="M12 24h12M12 38h8M12 52h12M36 62v-9M54 62v-6M72 62v-9" />
+            <path d="M34 22h40v24H34z" strokeDasharray="4 4" />
+          </>
+        )}
+        {engine === "ratio" && (
+          <>
+            <rect x="10" y="14" width="76" height="44" rx="3" />
+            <path d="m10 58 76-44" strokeDasharray="4 4" />
+          </>
+        )}
+        {engine === "kdp" && (
+          <>
+            <rect x="8" y="10" width="34" height="52" rx="2" />
+            <rect x="42" y="10" width="12" height="52" />
+            <rect x="54" y="10" width="34" height="52" rx="2" />
+            <path d="M48 22v28" />
+          </>
+        )}
+        {!["pixels", "ratio", "kdp"].includes(engine) && <rect x="14" y="12" width="68" height="48" rx="3" />}
+      </svg>
+    </span>
+  );
 }
 
 /** A picture of what the tool does, so a card says it without words: the result, with the original in its left half. */
@@ -97,13 +139,32 @@ function Thumb({ tool }: { tool: ToolFile }) {
         </span>
       ) : null;
     }
-    const samples = tool.samples as CombineSample[] | undefined;
-    const sample = samples?.[1] ?? samples?.[0];
-    return sample ? (
-      <span className={`${frame} bg-white`}>
-        <Collage sample={sample} decorative />
+    if (tool.engine === "combine") {
+      const samples = tool.samples as CombineSample[] | undefined;
+      const sample = samples?.[1] ?? samples?.[0];
+      return sample ? (
+        <span className={`${frame} bg-white`}>
+          <Collage sample={sample} decorative />
+        </span>
+      ) : null;
+    }
+    // The other in-browser tools: a small picture the tool is shown with, or a drawing of what it works out.
+    const file = (tool.samples as FileSample[] | undefined)?.[0];
+    if (!file) return <Glyph engine={tool.engine} className={frame} />;
+    return (
+      <span className={`${frame} bg-ink-100`}>
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img
+          src={`/tool-samples/${file.file}`}
+          alt=""
+          width={file.width}
+          height={file.height}
+          loading="lazy"
+          decoding="async"
+          className="absolute inset-0 h-full w-full object-cover transition duration-200 group-hover:scale-[1.03]"
+        />
       </span>
-    ) : null;
+    );
   }
   const sample = tool.samples?.[0];
   if (!sample) return null;
@@ -182,21 +243,30 @@ export function ToolsIndexView({ locale }: { locale: Locale }) {
       </h1>
       <p className="mt-2 max-w-3xl text-base leading-relaxed text-ink-700">
         {tr(
-          "Cut out a background, clean up a photo, combine or split pictures, read the text in a screenshot, check a file's size. No sign-up, no credits.",
+          "Convert, crop, resize and recolor pictures, work out print sizes, or cut out a background and clean up a photo with AI. No sign-up, no credits.",
         )}
       </p>
 
       <section className="mt-6">
         <h2 className="sr-only">{tr("All free tools")}</h2>
-        <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-          {tools.map((tool) => (
-            <ToolCard key={tool.slug} tool={tool} locale={locale} />
-          ))}
-        </div>
-        <p className="mt-4 max-w-3xl text-sm leading-relaxed text-ink-500">
+        {TOOL_GROUPS.map((group, index) => {
+          const inGroup = tools.filter((tool) => tool.group === group);
+          if (inGroup.length === 0) return null;
+          return (
+            <div key={group} className={index === 0 ? "" : "mt-10"}>
+              <h3 className="text-lg font-bold text-ink-950">{tr(GROUP_TITLES[group])}</h3>
+              <div className="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+                {inGroup.map((tool) => (
+                  <ToolCard key={tool.slug} tool={tool} locale={locale} />
+                ))}
+              </div>
+            </div>
+          );
+        })}
+        <p className="mt-6 max-w-3xl text-sm leading-relaxed text-ink-500">
           <RichText
             text={tr(
-              "Edits that use AI run on our servers: we delete your picture as soon as it is processed, and each visitor gets a few uses a day (more with credits or a plan, see [pricing](/pricing)). Combining and size checks run in your browser: nothing is uploaded and there is no limit. Every size figure comes from the [PiCraft size guides](/sizes).",
+              "Edits that use AI run on our servers: we delete your picture as soon as it is processed, and each visitor gets a few uses a day (more with credits or a plan, see [pricing](/pricing)). Everything else, such as converting, cropping, resizing, effects, calculators, combining, splitting and size checks, runs in your browser: nothing is uploaded and there is no limit. Every size figure comes from the [PiCraft size guides](/sizes).",
             )}
           />
         </p>

@@ -159,6 +159,7 @@ export const TRANSLATABLE: Record<DataKind, string[]> = {
     "sections[].paragraphs[]",
     "sections[].items[]",
     "sections[].after[]",
+    "nextStep.text",
     "presets[].label",
     "presets[].group",
     "presets[].bytesNote",

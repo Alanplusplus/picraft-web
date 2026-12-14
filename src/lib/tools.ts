@@ -3,13 +3,13 @@ import "server-only";
 import fs from "node:fs";
 import path from "node:path";
 
-import { isBrowserEngine, type BrowserEngine } from "./browser-tools";
+import { isBrowserEngine, type BrowserConfig, type BrowserEngine } from "./browser-tools";
 import { EDITS, type EditOp } from "./edits";
 import { getGuide, type GuideSection } from "./guides";
 import { stripInline } from "./inline";
 import { getScene } from "./scenes";
 import type { SizePreset } from "./size-presets";
-import type { CheckerSample, ClientSample, CombineSample, ReadingSample, SplitSample } from "./types";
+import type { CheckerSample, ClientSample, CombineSample, FileSample, ReadingSample, SplitSample } from "./types";
 
 /**
  * A free tool. Its page text lives as JSON under `src/data/tools/<slug>.json`; the file name is the slug and the page
@@ -21,6 +21,17 @@ import type { CheckerSample, ClientSample, CombineSample, ReadingSample, SplitSa
  *  - "browser": a tool that does its work on the visitor's device (combine images, image splitter): no
  *    upload, no credits, no daily limit. `engine` names the component that runs it (lib/browser-tools.ts).
  */
+/** The sections of the `/tools` page, in the order they are shown. */
+export const TOOL_GROUPS = ["ai", "edit", "convert", "calculate", "effects", "layout"] as const;
+export type ToolGroup = (typeof TOOL_GROUPS)[number];
+
+/** A line under a tool: what to do when the free tool is not enough, and the maker that does it. */
+export interface NextStep {
+  /** The slug of a maker. */
+  maker: string;
+  text: string;
+}
+
 interface ToolBase {
   slug: string;
   title: string;
@@ -33,6 +44,12 @@ interface ToolBase {
   updated: string;
   /** Where the tool comes in lists (lowest first); tools without one follow, by name. */
   order?: number;
+  /** The section of the `/tools` page it is listed under. */
+  group: ToolGroup;
+  /** Shown on the home page (the strip and the hero links). When no tool has it, every tool is shown. */
+  home?: boolean;
+  /** One line under the tool that sends the visitor on to the maker that makes the finished design. */
+  nextStep?: NextStep;
   /** Makers shown as cards under the tool. */
   featuredMakers: string[];
   sections: GuideSection[];
@@ -90,8 +107,10 @@ export interface BrowserTool extends ToolBase {
   prompt: string;
   /** Other tools worth a link under this one (slugs of any kind). */
   related: string[];
-  /** The examples; their shape is the one the `engine` reads (combine: `CombineSample`, splitter: `SplitSample`). */
-  samples?: CombineSample[] | SplitSample[];
+  /** What the page sets its engine up for (convert: the formats it takes and gives). */
+  config?: BrowserConfig;
+  /** The examples; their shape is the one the `engine` reads (combine: `CombineSample`, splitter: `SplitSample`, the others: `FileSample`). */
+  samples?: CombineSample[] | SplitSample[] | FileSample[];
 }
 
 export type ToolFile = CheckerTool | PictureTool | BrowserTool;
@@ -207,6 +226,8 @@ export function toolIssues(tool: ToolFile): string[] {
   for (const slug of tool.featuredMakers) {
     if (!getScene(slug)) issues.push(`unknown featured maker "${slug}"`);
   }
+  if (!(TOOL_GROUPS as readonly string[]).includes(tool.group)) issues.push(`unknown group "${tool.group}"`);
+  if (tool.nextStep && !getScene(tool.nextStep.maker)) issues.push(`next step points at unknown maker "${tool.nextStep.maker}"`);
   return issues;
 }
 

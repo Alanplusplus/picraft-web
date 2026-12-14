@@ -1,0 +1,118 @@
+{
+  "kind": "browser",
+  "engine": "convert",
+  "title": "JPG to PNG Converter: Free, in Your Browser",
+  "h1": "JPG to PNG converter",
+  "group": "convert",
+  "description": "Convert JPG to PNG online for free. Save a lossless copy to edit, convert up to 20 images and download a ZIP. No sign-up, nothing is uploaded.",
+  "blurb": "Convert JPG pictures to PNG",
+  "summary": "Convert JPG pictures to PNG in your browser: save a lossless copy to edit, convert up to 20 files at once and download them one by one or as a ZIP. Nothing is uploaded.",
+  "config": {
+    "from": "jpg",
+    "to": "png"
+  },
+  "samples": [
+    {
+      "id": "cat",
+      "label": "Grey tabby",
+      "file": "convert-cat.jpg",
+      "alt": "A grey tabby cat on a windowsill",
+      "width": 600,
+      "height": 800
+    },
+    {
+      "id": "street",
+      "label": "Bakery on a corner",
+      "file": "convert-street.jpg",
+      "alt": "A bakery on a street corner",
+      "width": 600,
+      "height": 800
+    }
+  ],
+  "prompt": "Drop in JPG pictures to convert to PNG",
+  "related": [
+    "png-to-jpg",
+    "webp-to-png",
+    "image-converter",
+    "resize-image"
+  ],
+  "published": "2026-12-14",
+  "updated": "2026-12-14",
+  "order": 16,
+  "featuredMakers": [
+    "photo-trend-maker",
+    "sticker-maker",
+    "youtube-thumbnail-maker",
+    "amazon-product-photo"
+  ],
+  "nextStep": {
+    "maker": "sticker-maker",
+    "text": "Want a transparent PNG with a design on it? The Sticker Maker draws die-cut stickers with a white border and exports transparent PNGs."
+  },
+  "sections": [
+    {
+      "heading": "How to convert JPG to PNG",
+      "ordered": true,
+      "paragraphs": [
+        "JPG to PNG is a free converter that saves a JPG picture as a PNG file. It runs in your browser, so your pictures are never uploaded, and it has no sign-up, no watermark and no limit."
+      ],
+      "items": [
+        "Drop up to 20 JPG files of up to 12 MB each into the box above, or click it to choose them.",
+        "The pictures appear in a list with their size in pixels and in kilobytes.",
+        "Click Download PNG next to one picture, or Download all (ZIP) to get every PNG in one archive."
+      ]
+    },
+    {
+      "heading": "Why convert JPG to PNG?",
+      "paragraphs": [
+        "PNG is lossless, so once a picture is a PNG, editing and saving it again does not lower its quality, while a JPG loses a little each time it is saved ([Wikipedia: JPEG](https://en.wikipedia.org/wiki/JPEG)). That is the best reason to convert before you edit.",
+        "Other reasons: some programs, forms and print services ask for PNG, and PNG supports transparency, which you need for logos, stickers and cut-outs placed over other pictures ([Wikipedia: PNG](https://en.wikipedia.org/wiki/PNG))."
+      ]
+    },
+    {
+      "heading": "What converting does not do",
+      "paragraphs": [
+        "A JPG has already lost some detail, and converting it to PNG cannot bring that back: the picture looks the same, and the file is usually several times larger. The PNG also has no transparent areas, because the JPG had none; the whole picture is the same opaque rectangle.",
+        "To get a transparent background you have to cut the subject out of the picture. The [background remover](/tools/remove-background) does that, and you can save the result as a PNG. To make the file smaller again, use [PNG to JPG](/tools/png-to-jpg), or reduce the pixels with [resize image](/tools/resize-image)."
+      ]
+    },
+    {
+      "heading": "Convert many files at once",
+      "paragraphs": [
+        "You can add up to 20 files at a time, one by one or all together. Each file gets its own Download button, and when there is more than one, Download all (ZIP) packs the converted files into a single archive. Files that share a name get a number added, so none is overwritten. A picture larger than 4096 px on its longest side or more than 16 megapixels is shrunk first, which is the most a browser can reliably handle."
+      ]
+    },
+    {
+      "heading": "Privacy",
+      "paragraphs": [
+        "Your files stay on your device. Your browser opens each one, converts it on a canvas and saves the result, nothing is sent to our servers, and there is no limit on how many you convert. Only use pictures you own or may use."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "How do I convert JPG to PNG?",
+      "a": "Drop the JPG files into the box above, then click Download PNG for one picture or Download all (ZIP) for several. The conversion happens in your browser."
+    },
+    {
+      "q": "Does converting JPG to PNG improve the quality?",
+      "a": "No. The PNG is a lossless copy of the JPG as it is, so it looks the same. The gain is that saving it again will not make it worse."
+    },
+    {
+      "q": "Does JPG to PNG make the background transparent?",
+      "a": "No. A JPG has no transparent areas, so the PNG is an opaque rectangle. Use the background remover to cut a subject out."
+    },
+    {
+      "q": "Why is the PNG so much bigger than the JPG?",
+      "a": "PNG stores every pixel without loss, while JPG throws detail away to make a small file. For a photo the PNG is often several times larger."
+    },
+    {
+      "q": "How many files can I convert at once?",
+      "a": "Up to 20, each up to 12 MB. Download them one by one or as a ZIP."
+    },
+    {
+      "q": "Is the converter free, and are my files uploaded?",
+      "a": "It is free, with no account and no limit, and nothing is uploaded: your browser does the conversion."
+    }
+  ]
+}

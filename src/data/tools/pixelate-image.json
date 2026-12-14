@@ -1,0 +1,149 @@
+{
+  "kind": "browser",
+  "engine": "pixelate",
+  "title": "Pixelate Image Online: Free Pixel Effect Maker",
+  "h1": "Pixelate image",
+  "group": "effects",
+  "description": "Turn any picture into big pixel blocks. Choose how many blocks and how many colors, then download PNG, JPG or WebP. Free, no sign-up, no upload.",
+  "blurb": "Turn a picture into pixel blocks",
+  "summary": "Turn a picture into big square pixel blocks, choose how many blocks there are and how many colors it may use for a retro look, and save it at full size or as a tiny one-pixel-per-block image. It runs in your browser: nothing is uploaded.",
+  "samples": [
+    {
+      "id": "dog",
+      "label": "Golden retriever",
+      "file": "combine-dog.webp",
+      "alt": "A golden retriever sitting on a rug",
+      "width": 600,
+      "height": 800,
+      "options": {
+        "blocks": 24
+      }
+    },
+    {
+      "id": "retro-town",
+      "label": "Retro, 64 colors",
+      "file": "split-carousel.webp",
+      "alt": "A pastel seaside town at sunset with small boats in the harbor",
+      "width": 1200,
+      "height": 686,
+      "options": {
+        "blocks": 72,
+        "levels": 4
+      }
+    },
+    {
+      "id": "bakery",
+      "label": "Bakery on a corner",
+      "file": "combine-street.webp",
+      "alt": "A bakery on a street corner",
+      "width": 600,
+      "height": 800,
+      "options": {
+        "blocks": 96
+      }
+    }
+  ],
+  "prompt": "Drop in a picture to pixelate",
+  "related": [
+    "resize-image",
+    "image-converter",
+    "black-and-white-photo",
+    "image-color-picker"
+  ],
+  "published": "2026-12-14",
+  "updated": "2026-12-14",
+  "order": 31,
+  "featuredMakers": [
+    "photo-trend-maker",
+    "photo-to-sketch-maker",
+    "sticker-maker",
+    "amazon-product-photo"
+  ],
+  "nextStep": {
+    "maker": "photo-trend-maker",
+    "text": "Like the pixel look? The Photo Trend Maker redraws your photo as a 16-bit arcade fighter and 40+ other looks."
+  },
+  "sections": [
+    {
+      "heading": "How to pixelate an image",
+      "ordered": true,
+      "paragraphs": [
+        "Pixelate image is a free tool that makes a picture look as if it were built from big square pixels, for a retro game look, a pixel-art avatar or a hidden detail. It runs in your browser, so your picture is never uploaded, and it has no sign-up, no watermark and no limit."
+      ],
+      "items": [
+        "Drop a JPG, PNG or WebP picture of up to 12 MB into the box above, or click it to choose one.",
+        "Drag Blocks across the longer side. Fewer blocks make bigger, blockier pixels, and more blocks keep more detail.",
+        "For a retro look, choose how many colors the picture may use: 512, 64 or 8. All colors keeps the picture's own.",
+        "Choose Full size or One pixel per block, pick PNG, JPG or WebP, and click Download."
+      ]
+    },
+    {
+      "heading": "What pixelation is",
+      "paragraphs": [
+        "Pixelation is what you see when a bitmap is shown so large that its individual pixels, the small single-colored squares it is made of, become visible ([Wikipedia: Pixelation](https://en.wikipedia.org/wiki/Pixelation)). Making them easy to see on purpose is the main feature of pixel art, and pixelation is also used for artistic effect.",
+        "To make the effect, the tool shrinks your picture to the number of blocks you chose along its longer side, averaging the colors under each block, then draws it back up to its full size without smoothing, so each block stays a sharp square instead of blurring into its neighbors."
+      ]
+    },
+    {
+      "heading": "Full size or one pixel per block",
+      "paragraphs": [
+        "Full size keeps your picture's width and height and shows each block as a large square. It is the one to use for a post, a poster or a wallpaper.",
+        "One pixel per block saves the small picture before it is drawn back up: if you chose 40 blocks across, you get a picture 40 pixels across. It is the picture a pixel artist works with, for an avatar, a sprite or a favicon, and it makes a very small file. Shown at a bigger size by a program that does not smooth it, it looks the same as the full-size version."
+      ]
+    },
+    {
+      "heading": "Fewer colors for a retro look",
+      "paragraphs": [
+        "Early video games ran at very low resolutions with a small number of colors ([Wikipedia: Pixelation](https://en.wikipedia.org/wiki/Pixelation)). The Colors choice snaps every block to the nearest of a few levels in each of red, green and blue: 8 colors uses two levels per channel, 64 colors four, and 512 colors eight. Fewer colors look more graphic and flat, and photos with smooth skies or skin show visible bands.",
+        "Try 64 colors with about 40 to 80 blocks for a soft retro look, and 8 colors with fewer blocks for a bold, poster-like one. To see which colors a picture ends up with, drop the result into the [image color picker](/tools/image-color-picker)."
+      ]
+    },
+    {
+      "heading": "Pixelating to hide something",
+      "paragraphs": [
+        "Television news uses pixelation to obscure a person's face or to censor nudity, but it can be undone to a degree: Wikipedia notes that depixelization tries to reconstruct the original, and cites a 2020 news report about a tool built to do that to faces ([Wikipedia: Pixelation](https://en.wikipedia.org/wiki/Pixelation)). If hiding something matters, use few, large blocks, so little of the original is left, or cover it completely.",
+        "This tool pixelates the whole picture. It cannot pixelate one face, a number plate or a line of text and leave the rest alone; for that, use an editor that works on a selection."
+      ]
+    },
+    {
+      "heading": "Privacy",
+      "paragraphs": [
+        "Your picture stays on your device. A picture larger than 4096 px on its longest side or more than 16 megapixels is shrunk first, which is the most a browser can reliably handle. There is no limit on how many pictures you pixelate."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "How do I pixelate an image?",
+      "a": "Drop the picture into the box above, drag the Blocks slider until the pixels are as big as you want, and click Download. Fewer blocks make bigger pixels."
+    },
+    {
+      "q": "How do I make pixel art from a photo?",
+      "a": "Use a picture with a clear subject, set about 32 to 64 blocks across, choose 64 or 8 colors, and save it as One pixel per block as a PNG. That gives a small picture with one pixel for each block, which is the starting point for pixel art. A photo gives a rough draft that you may want to touch up by hand."
+    },
+    {
+      "q": "Can I pixelate just one part of the picture, such as a face?",
+      "a": "No. This tool pixelates the whole picture. To pixelate one area, use an editor that can work on a selection."
+    },
+    {
+      "q": "Is pixelation a safe way to hide a face or text?",
+      "a": "Not always. Tools exist that try to reconstruct pixelated faces, and text can stay readable when the blocks are small. If it matters, use very large blocks or cover the area completely."
+    },
+    {
+      "q": "Why does the saved picture have the same size as the original?",
+      "a": "Because Full size draws the small, blocky picture back up to the size of your original. Choose One pixel per block if you want the small picture itself."
+    },
+    {
+      "q": "Which format should I save as?",
+      "a": "PNG, because it keeps every block's edge exact. JPG and WebP shrink the file by changing pixels slightly, which can smudge the hard edges of the blocks."
+    },
+    {
+      "q": "Is it free? Do I need an account?",
+      "a": "It is free and needs no account. It adds no watermark and has no daily limit, because it runs in your browser and costs us nothing per picture."
+    },
+    {
+      "q": "Is my picture uploaded?",
+      "a": "No. Your browser opens the picture, works on it on your device and saves the result. Nothing is sent to our servers. Only use pictures you own or may use."
+    }
+  ]
+}

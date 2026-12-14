@@ -1,0 +1,115 @@
+{
+  "kind": "browser",
+  "engine": "kdp",
+  "title": "KDP Cover Calculator: Spine Width and Full Cover Size",
+  "h1": "KDP paperback cover calculator",
+  "group": "calculate",
+  "description": "Work out the spine width and full cover size of a KDP paperback from the trim size, page count and paper. Bleed and pixels at 300 DPI. Free, no sign-up.",
+  "blurb": "Spine width and full cover size for a KDP paperback",
+  "summary": "Enter the trim size, page count and paper of a KDP paperback to get the spine width, the full wrap cover size with bleed and its pixels at 300 DPI. It runs in your browser: nothing is uploaded.",
+  "prompt": "Enter your book's details",
+  "related": [
+    "pixels-to-inches",
+    "aspect-ratio-calculator",
+    "crop-image"
+  ],
+  "published": "2026-12-14",
+  "updated": "2026-12-14",
+  "order": 22,
+  "featuredMakers": [
+    "book-cover-maker",
+    "ai-poster-maker",
+    "business-card-maker",
+    "sticker-maker"
+  ],
+  "nextStep": {
+    "maker": "book-cover-maker",
+    "text": "Have the numbers? Describe your book and the Book Cover Maker makes the front cover at 6.125×9.25 in, the size of a 6×9 in paperback front with bleed."
+  },
+  "sections": [
+    {
+      "heading": "How to calculate a KDP cover size",
+      "ordered": true,
+      "paragraphs": [
+        "KDP paperback cover calculator is a free tool that works out how wide the cover file of an Amazon KDP paperback has to be. The spine changes with every page you add, so the whole file changes with it. The calculator runs in your browser: nothing is uploaded, and it has no sign-up and no limit."
+      ],
+      "items": [
+        "Choose the trim size of your book, or enter a custom one.",
+        "Choose the ink and the paper you picked in KDP's print options.",
+        "Enter the page count of the manuscript you will upload.",
+        "Read the spine width, the size of the whole cover file, the pixels at 300 DPI and where the two fold lines of the spine fall. The drawing shows the back cover, the spine and the front cover with the bleed around them."
+      ]
+    },
+    {
+      "heading": "The formulas",
+      "paragraphs": [
+        "KDP asks for the back cover, the spine and the front cover as one image in a single PDF, and gives the formulas on its page [Create a paperback cover](https://kdp.amazon.com/help/topic/G201953020). Bleed is 0.125 in (3.2 mm) on the top, bottom and outside edges, so the cover is two bleeds wider and taller than the book."
+      ],
+      "items": [
+        "Spine width = page count × a factor for the paper: 0.002252 in for black ink on white paper, 0.0025 in for cream paper, 0.002347 in for premium color and 0.002252 in for standard color.",
+        "Cover width = bleed + back cover width + spine width + front cover width + bleed.",
+        "Cover height = bleed + trim height + bleed."
+      ],
+      "after": [
+        "Worked example: a 6×9 in paperback with 300 pages on white paper has a spine of 300 × 0.002252 = 0.6756 in. The cover file is 0.125 + 6 + 0.6756 + 6 + 0.125 = 12.9256 in wide and 9 + 0.25 = 9.25 in tall, which is 3878 × 2775 px at 300 DPI."
+      ]
+    },
+    {
+      "heading": "Spine text and margins",
+      "paragraphs": [
+        "Only books with enough pages can carry text on the spine. KDP's page says a book needs at least 79 pages, and the Cover Creator tool needs 80, so the calculator tells you when your page count is below 80 and the spine should stay blank. Keep spine text at least 0.0625 in (1.6 mm) from each fold line, and keep text on the front and back at least 0.125 in (3.2 mm) inside the trim lines.",
+        "Printing varies a little from book to book. KDP treats a spine shift of up to 3.2 mm in either direction as normal, so a spine color that continues onto the back and front covers hides it best."
+      ]
+    },
+    {
+      "heading": "What the calculator does not know",
+      "paragraphs": [
+        "KDP's print options also offer groundwood paper for black-ink paperbacks, and its factor is not in the list above, so use KDP's own cover calculator and template generator for that paper. A custom trim size must be 4 to 8.5 in wide and 6 to 11.69 in tall, and the allowed page count depends on the trim size and the paper: both are listed in KDP's [print options](https://kdp.amazon.com/help/topic/G201834180).",
+        "Treat the result as a check on KDP's template, not a replacement for it. Always compare your numbers with the template KDP generates for your book, and order a proof copy before you launch. The guide to [KDP paperback cover size](/sizes/kdp-paperback-cover-size) has the full rules for barcodes, borders, fonts and file preparation."
+      ]
+    },
+    {
+      "heading": "From the numbers to a finished cover",
+      "paragraphs": [
+        "The size is one half of the job. The [Book Cover Maker](/create/book-cover-maker) designs the front of the cover and exports a paperback front of 6.125×9.25 in at 300 DPI, which is the front panel of a 6×9 in wrap: 6 in of trim plus 0.125 in of bleed on the outer edge. It does not draw the back cover, the spine or the barcode area, so build those in KDP's template and carry the colors across.",
+        "The [book cover size guide](/sizes/book-cover-size) covers the Kindle eBook cover, which is a separate file. To work out how large a print file is in inches at another resolution, use the [pixels to inches converter](/tools/pixels-to-inches), and to check a finished picture against the rules of a platform, use the [image size checker](/tools/image-size-checker)."
+      ]
+    },
+    {
+      "heading": "Privacy",
+      "paragraphs": [
+        "The calculator does simple arithmetic on the numbers you type, on your device. Nothing you enter is sent to our servers or stored."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "How do I calculate the spine width of a KDP paperback?",
+      "a": "Multiply the page count by the factor for your paper: 0.002252 in for black ink on white paper, 0.0025 in for cream paper, 0.002347 in for premium color and 0.002252 in for standard color. For 300 pages on white paper, that is 0.6756 in."
+    },
+    {
+      "q": "What is the full cover size of a 6×9 in KDP paperback?",
+      "a": "It depends on the page count. With 300 pages on white paper, the cover is 12.9256 × 9.25 in. The width is two trim widths plus the spine plus 0.25 in of bleed, and the height is the trim height plus 0.25 in."
+    },
+    {
+      "q": "How much bleed does a KDP paperback cover need?",
+      "a": "0.125 in (3.2 mm) on the top, bottom and outside edges. The spine sides of the front and back panels get no bleed, because the panels meet there."
+    },
+    {
+      "q": "How many pages do I need for text on the spine?",
+      "a": "KDP says at least 79 pages, and its Cover Creator tool needs 80. The calculator uses 80 to be safe. Below that, leave the spine blank, because KDP rejects covers that have spine text on a book with too few pages."
+    },
+    {
+      "q": "Does the calculator work for groundwood paper?",
+      "a": "No. KDP offers groundwood paper for black-ink paperbacks with a different spine factor, so use KDP's cover calculator and template generator for that paper."
+    },
+    {
+      "q": "Why is my cover size different from the KDP template?",
+      "a": "Check the page count, the paper and the trim size first, because each one changes the spine. If they match and the numbers still differ, follow the KDP template, because KDP generates it for your exact settings."
+    },
+    {
+      "q": "Is my data uploaded?",
+      "a": "No. The numbers you type are used in your browser and are never sent to us."
+    }
+  ]
+}

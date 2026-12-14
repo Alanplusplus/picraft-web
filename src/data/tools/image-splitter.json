@@ -3,6 +3,8 @@
   "engine": "splitter",
   "title": "Image Splitter: Split a Photo into a Grid for Instagram",
   "h1": "Image splitter",
+  "group": "layout",
+  "home": true,
   "description": "Split an image into equal pieces for an Instagram grid, a panorama carousel or a puzzle. Download every piece or one ZIP. Free, no sign-up, no upload.",
   "blurb": "Cut a picture into a grid of equal pieces",
   "summary": "Cut a picture into a grid of equal pieces: a 3×3 Instagram profile, carousel slides or a puzzle. It runs in your browser: nothing is uploaded.",
@@ -41,7 +43,8 @@
   "prompt": "Drop in a picture to split into pieces",
   "related": [
     "combine-images",
-    "photo-enhancer"
+    "photo-enhancer",
+    "crop-image"
   ],
   "published": "2026-12-12",
   "updated": "2026-12-14",
