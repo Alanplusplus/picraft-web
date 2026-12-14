@@ -5,7 +5,7 @@
   "summary": "The cleanest way to edit text in an image is to open the original design file and retype the text layer. If you only have the flat JPG or PNG, an AI image editor can redraw just those words in the same style while the rest of the picture stays put. Give it the exact old text and the exact new text, then compare the result with the original, because a redraw can shift small details.",
   "topic": "Editing images",
   "published": "2026-12-09",
-  "updated": "2026-12-09",
+  "updated": "2026-12-14",
   "scene": "edit-text-in-image",
   "relatedScenes": [
     "translate-text-in-image",
@@ -15,7 +15,8 @@
   "relatedGuides": [
     "blog:how-to-translate-text-in-an-image",
     "blog:how-to-remove-text-from-an-image",
-    "blog:youtube-thumbnail-best-practices"
+    "blog:youtube-thumbnail-best-practices",
+    "blog:how-to-make-a-poster-with-ai"
   ],
   "sections": [
     {
@@ -226,7 +227,8 @@
       "heading": "Edit only what is yours",
       "paragraphs": [
         "Change the words on pictures you made or have permission to change: your own poster, menu, label, sign or post. Do not use it on receipts, invoices, bank statements, tickets, IDs, certificates or a screenshot of a conversation or payment. The [Acceptable Use Policy](/aup) forbids altering documents that someone will rely on.",
-        "Keep the original file next to the edit, and read the new text aloud once before you print or post it. To change every line into another language, see [how to translate text in an image](/blog/how-to-translate-text-in-an-image). To delete text instead of replacing it, see [how to remove text from an image](/blog/how-to-remove-text-from-an-image)."
+        "Keep the original file next to the edit, and read the new text aloud once before you print or post it. To change every line into another language, see [how to translate text in an image](/blog/how-to-translate-text-in-an-image). To delete text instead of replacing it, see [how to remove text from an image](/blog/how-to-remove-text-from-an-image).",
+        "A typo on a poster is a common case: the title, the tagline or the bottom line of a poster from the [AI Poster Maker](/create/ai-poster-maker) can be fixed this way. The guide to [making a poster with AI](/blog/how-to-make-a-poster-with-ai) shows what to write in each line."
       ]
     }
   ],

@@ -13,6 +13,7 @@ import { describeRefusal } from "@/lib/refusal";
 import type { ClientSample, ClientScene, SceneField, TaskView } from "@/lib/types";
 
 import { CreditsDialog, type PendingTask } from "./credits-dialog";
+import { ColorInput } from "./color-input";
 import { CreditsNudge } from "./credits-nudge";
 import { useT } from "./locale-provider";
 import { RefusalHelp } from "./refusal-help";
@@ -449,6 +450,16 @@ export function SceneGenerator({
                       required={field.required}
                       value={values[field.key]}
                       onChange={(e) => setValues((v) => ({ ...v, [field.key]: e.target.value }))}
+                    />
+                  ) : field.picker === "color" ? (
+                    <ColorInput
+                      id={`f-${field.key}`}
+                      pickLabel={t("gen.pickColor")}
+                      maxLength={field.maxLength}
+                      placeholder={field.placeholder}
+                      required={field.required}
+                      value={values[field.key]}
+                      onChange={(value) => setValues((v) => ({ ...v, [field.key]: value }))}
                     />
                   ) : (
                     <input

@@ -5,14 +5,15 @@
   "summary": "A vision board works best with three to five areas of your life, a mix of pictures of the result and pictures of the ordinary action that leads to it, and one short word that sets the tone. Below are ideas by area, five board styles with real examples, and a way to make a finished board from eight goals you type, as a phone wallpaper or a Pinterest pin.",
   "topic": "Vision boards",
   "published": "2026-12-06",
-  "updated": "2026-12-06",
+  "updated": "2026-12-14",
   "scene": "vision-board-maker",
   "relatedScenes": [
     "photo-trend-maker"
   ],
   "relatedGuides": [
     "blog:new-year-photo-ideas",
-    "blog:ai-photo-trends-right-now"
+    "blog:ai-photo-trends-right-now",
+    "blog:how-to-split-an-image-for-an-instagram-grid"
   ],
   "hero": {
     "src": "/examples/blog-vision-board-ideas-1_1796567021000.webp",
@@ -129,7 +130,8 @@
       "heading": "Where to keep it and how to use it",
       "paragraphs": [
         "Keep the board where you will see it without trying: the lock screen of your phone, the desktop of your laptop or a printed copy by the desk. Pinterest recommends a 2:3 aspect ratio, or 1000 × 1500 pixels, for image Pins and says taller images might get cut off in feeds, so use 2:3 if you plan to pin it.",
-        "Then use it. Once a week, look at the process pictures and name one small action for the week ahead. When a goal changes, make a new board, which takes minutes. If you are making New Year pictures too, the [New Year photo ideas](/blog/new-year-photo-ideas) cover cards, party flash and January portraits."
+        "Then use it. Once a week, look at the process pictures and name one small action for the week ahead. When a goal changes, make a new board, which takes minutes. If you are making New Year pictures too, the [New Year photo ideas](/blog/new-year-photo-ideas) cover cards, party flash and January portraits.",
+        "A finished board can also become a profile grid or a swipe-through post. The free [image splitter](/tools/image-splitter) cuts it into equal pieces in your browser, and the guide to [splitting a photo into an Instagram grid](/blog/how-to-split-an-image-for-an-instagram-grid) shows the sizes and the order to post the pieces in."
       ]
     }
   ],

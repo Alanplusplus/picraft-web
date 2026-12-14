@@ -38,6 +38,14 @@ export function ToolPills({ location, locale = DEFAULT_LOCALE }: { location: str
   );
 }
 
+/** Columns of the home page's cards on a wide screen, by how many tools there are: six make two even rows of three. */
+const COLUMNS: Record<number, string> = {
+  3: "lg:grid-cols-3",
+  4: "lg:grid-cols-4",
+  5: "lg:grid-cols-5",
+  6: "lg:grid-cols-3",
+};
+
 /** A row of cards for every free tool, for the home page. */
 export function ToolStrip({ location, locale = DEFAULT_LOCALE }: { location: string; locale?: Locale }) {
   const tr = getTr(locale);
@@ -58,7 +66,7 @@ export function ToolStrip({ location, locale = DEFAULT_LOCALE }: { location: str
           {tr("All free tools →")}
         </Link>
       </div>
-      <ul className="mt-6 grid gap-3 sm:grid-cols-2 lg:grid-cols-5">
+      <ul className={`mt-6 grid gap-3 sm:grid-cols-2 ${COLUMNS[tools.length] ?? "lg:grid-cols-4"}`}>
         {tools.map((tool) => (
           <li key={tool.slug}>
             <TrackedLink
@@ -87,7 +95,10 @@ const TOOLS_FOR_SCENE: Record<string, string[]> = {
   "amazon-product-photo": ["remove-background", "image-size-checker", "photo-enhancer"],
   "real-estate-listing-photo": ["image-size-checker", "photo-enhancer", "combine-images"],
   "youtube-thumbnail-maker": ["image-size-checker", "photo-enhancer", "combine-images"],
-  "photo-trend-maker": ["photo-enhancer", "remove-background", "combine-images"],
+  "photo-trend-maker": ["photo-enhancer", "image-splitter", "combine-images"],
+  "translate-text-in-image": ["summarize-text-from-image", "photo-enhancer", "image-size-checker"],
+  "edit-text-in-image": ["summarize-text-from-image", "photo-enhancer", "remove-background"],
+  "remove-text-from-image": ["photo-enhancer", "remove-background", "summarize-text-from-image"],
   "business-card-maker": PRINT,
   "wedding-invitation-maker": PRINT,
   "birthday-invitation-maker": PRINT,

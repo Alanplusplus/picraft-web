@@ -1,0 +1,250 @@
+{
+  "title": "How to Change the Color of Anything in a Photo",
+  "h1": "How to Change the Color of Clothes, a Wall or a Car in a Photo",
+  "description": "Change the color of clothes, walls, a car, cabinets or eyes in a photo and keep the texture and shadows. Compare Hue/Saturation with AI and name colors well.",
+  "summary": "To change the color of an object in a photo, either select it in a photo editor and shift its hue with a Hue/Saturation layer, or let an AI recolor it from a description. PiCraft's Change Color in Image maker does the second: choose the thing, type a color name or a hex code such as #2E7D5B, and get a JPG and a lossless PNG for 1 credit. Check the edges, and test real paint or fabric before you buy.",
+  "topic": "Editing images",
+  "published": "2026-12-14",
+  "updated": "2026-12-14",
+  "scene": "change-color-in-image",
+  "relatedScenes": [
+    "hairstyle-try-on-maker",
+    "photo-trend-maker",
+    "edit-text-in-image"
+  ],
+  "relatedGuides": [
+    "blog:how-to-edit-text-in-an-image",
+    "blog:how-to-turn-a-sketch-into-a-realistic-photo",
+    "blog:virtual-staging-disclosure-for-listing-photos"
+  ],
+  "sections": [
+    {
+      "heading": "Which method should you use?",
+      "paragraphs": [
+        "There are three common ways to change a color in a photo. The right one depends on how much control you want and how much time you have. Generative fill in Photoshop, for example, works from a selection and a text prompt ([Adobe](https://helpx.adobe.com/photoshop/desktop/create-open-import-images/create-images/edit-images-with-generative-fill.html))."
+      ],
+      "table": {
+        "columns": [
+          "Method",
+          "How it works",
+          "Strength",
+          "Catch"
+        ],
+        "rows": [
+          [
+            "Hue/Saturation layer",
+            "Select the object in an editor and shift its hue, saturation and lightness",
+            "Keeps every other pixel as it was, and the color stays adjustable",
+            "Needs a clean selection, and big jumps such as black to white need extra work"
+          ],
+          [
+            "Generative fill",
+            "Select the object, then describe the new look in a prompt",
+            "Fast, with no manual color work",
+            "Each result is a new generation, so you check it and try again if needed"
+          ],
+          [
+            "AI recolor by description",
+            "Name the object and the color, and the AI redraws the whole picture",
+            "No selection to make, and the object's shading is kept",
+            "The whole picture is redrawn, so compare it with the original"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Method 1: a Hue/Saturation layer in a photo editor",
+      "paragraphs": [
+        "In Photoshop you add a Hue/Saturation adjustment layer, then use the Hue slider to change the color tones, Saturation for the intensity and Lightness for the brightness ([Adobe](https://helpx.adobe.com/photoshop/using/adjusting-hue-saturation.html)). The Colorize option applies one uniform color. To change only a jacket, a wall or a car, make a selection or a layer mask first, so the adjustment reaches only that object.",
+        "This method leaves the rest of the photo untouched, and you can change your mind later. It is the best choice for a small move, such as a deeper green or a warmer red. It is slower for a large jump, such as navy to white, where hue alone cannot do it and you also need to work on the lightness."
+      ]
+    },
+    {
+      "heading": "Method 2: let AI recolor it from a description",
+      "paragraphs": [
+        "Google says its Nano Banana 3 model can isolate and edit a single object while the rest of the scene stays untouched, and that it can recolor an object with a specific hex code ([Google](https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/)). PiCraft's [Change Color in Image](/create/change-color-in-image) maker puts that into a form."
+      ],
+      "items": [
+        "Upload a clear photo of your own.",
+        "Choose what to recolor: clothes, a dress, eyes, room walls, a house exterior, cabinets, a car, a sofa or other furniture, or something else.",
+        "Type the new color, or click the swatch next to the box to pick one.",
+        "If the photo has look-alikes, add a note such as “only the jacket, not the t-shirt”.",
+        "Create. You get a JPG and a lossless PNG, in the shape of your picture and up to 2560 px on the long side."
+      ],
+      "ordered": true,
+      "images": [
+        {
+          "src": "/examples/change-color-in-image_before_e_dress1_1797170558658.webp",
+          "alt": "Woman on a cobblestone street in a red satin dress, before it is recolored",
+          "width": 832,
+          "height": 1248,
+          "caption": "Before: a red satin dress"
+        },
+        {
+          "src": "/examples/change-color-in-image_dress_e1_1797170558559.webp",
+          "alt": "The same woman in a satin dress recolored emerald green, with the sheen, bag and heels unchanged",
+          "width": 832,
+          "height": 1248,
+          "caption": "After: emerald green, with the sheen kept"
+        }
+      ],
+      "after": [
+        "Each recolor costs 1 credit, and a failed run returns the credit. A picture made before any purchase carries a tiled picraft.ai watermark, and buying credits removes it. The people in the examples are AI-made stand-ins."
+      ]
+    },
+    {
+      "heading": "How to name the color you want",
+      "paragraphs": [
+        "A color name or a hex code both work, up to 40 characters. A hex code is the six digits of a web color: #RRGGBB, where each pair is the red, green or blue part, and capital or small letters mean the same ([MDN](https://developer.mozilla.org/en-US/docs/Web/CSS/hex-color)). Use one when you have it from a swatch, a brand guide or a design file, and check the result next to your swatch on the same screen: a color is matched closely, not to the exact pixel."
+      ],
+      "table": {
+        "columns": [
+          "Instead of",
+          "Write",
+          "Why"
+        ],
+        "rows": [
+          [
+            "green",
+            "forest green",
+            "A familiar name pins down the shade"
+          ],
+          [
+            "pink",
+            "dusty rose",
+            "The more specific the name, the less the AI has to guess"
+          ],
+          [
+            "blue",
+            "matte blue or metallic blue",
+            "A finish word (matte, satin, metallic, glossy) changes how the color catches the light"
+          ],
+          [
+            "the color on a swatch",
+            "its hex code, such as #E6007E",
+            "A code is the most exact way to say it, and it is matched closely"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Recolor one thing and keep the rest",
+      "paragraphs": [
+        "One run recolors one kind of thing, everywhere it appears. When the photo has look-alikes, such as two garments, several walls or a row of cabinets, say which one in the optional note. In our tests the note kept the other garment and the other walls as they were, though not every picture will follow it. A second thing is a second run, using the recolored picture as the new upload."
+      ],
+      "images": [
+        {
+          "src": "/examples/change-color-in-image_before_e_cab2_1797170558663.webp",
+          "alt": "Kitchen with oak lower cabinets, before the lower cabinets are recolored",
+          "width": 1152,
+          "height": 864,
+          "caption": "Before: oak cabinets, upper and lower"
+        },
+        {
+          "src": "/examples/change-color-in-image_cabinets_e6_1797170558564.webp",
+          "alt": "Kitchen with only the lower oak cabinets recolored navy blue, and the upper cabinets, granite countertop and fridge unchanged",
+          "width": 1152,
+          "height": 864,
+          "caption": "After: only the lower cabinets, navy blue"
+        }
+      ]
+    },
+    {
+      "heading": "Hard cases and what to do",
+      "table": {
+        "columns": [
+          "Problem",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "A trace of the old color is left after a big jump, such as black to white",
+            "Create again: each run is a new attempt."
+          ],
+          [
+            "The color spilled onto the trim, glass or skin",
+            "Choose the closest target and add a note saying what to keep, then create again."
+          ],
+          [
+            "A printed fabric turns flat",
+            "Check the print at full size. In our examples a floral dress kept its small flower print in navy blue."
+          ],
+          [
+            "Eyes look unnatural",
+            "Use a real eye color name, and start from a close, sharp, well-lit portrait."
+          ],
+          [
+            "Fine texture or background text shifted slightly",
+            "The whole picture is redrawn, so compare it with your original and use the original wherever it must be exact."
+          ]
+        ]
+      },
+      "after": [
+        "The maker does not change hair color: use the [Hairstyle Try-On Maker](/create/hairstyle-try-on-maker) for that, and a graphics editor for flat logos and icons."
+      ]
+    },
+    {
+      "heading": "Before you paint, wrap or buy: test a real sample",
+      "paragraphs": [
+        "A recolored photo is a preview, not a match. Paint makers say the same about any color chip: Benjamin Moore advises brushing at least two coats of a sample and moving it around the room to see it in different light ([Benjamin Moore](https://www.benjaminmoore.com/en-us/interior-exterior-paints-stains/how-to-advice/painting-101/choosing-paint-samples)), and Sherwin-Williams notes that daylight, incandescent and fluorescent light each change how a color looks ([Sherwin-Williams](https://www.sherwin-williams.com/homeowners/inspiration/sw-video-clr-light-simp-clr)). Screens vary too.",
+        "Use the picture to choose between two or three ideas, then test a real sample of paint, fabric or a car wrap in your own light. Do not use a recolored picture to show a product, a car or a room as something it is not, for example in a listing or an ad: the [guide to virtual staging disclosure](/blog/virtual-staging-disclosure-for-listing-photos) explains why honest labeling matters for property photos."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "How do I change the color of clothes in a photo?",
+      "a": "Upload the photo to the [Change Color in Image](/create/change-color-in-image) maker, choose Clothes or Dress, type the new color or pick it with the swatch, and create. If two garments are in the picture, add a note such as “only the jacket”."
+    },
+    {
+      "q": "Can I change a color to an exact hex code?",
+      "a": "You can type a hex code such as #2E7D5B and the color is matched closely, though not to the exact pixel. Compare the result with your swatch on the same screen."
+    },
+    {
+      "q": "Can AI change the color of one object and leave the rest alone?",
+      "a": "Yes. Choose the closest target and name the one you mean in the note, such as “only the wall behind the sofa”. The rest of the scene is kept as far as possible, but the whole picture is redrawn, so compare it with the original."
+    },
+    {
+      "q": "Can I preview a new wall or cabinet color before painting?",
+      "a": "Yes, as a first idea. Choose Room walls or Cabinets and try two or three colors. Then test a real paint sample in your own light before you buy, because a photo does not measure color."
+    },
+    {
+      "q": "Can I change eye color in a photo?",
+      "a": "Yes. Choose Eyes and name a natural color such as amber or emerald green. The catchlights, lashes and freckles are kept. Start from a close, sharp, well-lit portrait of an adult."
+    },
+    {
+      "q": "Does it change hair color?",
+      "a": "No. Use the [Hairstyle Try-On Maker](/create/hairstyle-try-on-maker) to try a different hair color."
+    },
+    {
+      "q": "How much does it cost to change a color in a photo?",
+      "a": "One credit for each recolor, and a failed run returns the credit. A free example on the maker page shows the result without using credits."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Adobe: Adjust hue and saturation in Photoshop",
+      "url": "https://helpx.adobe.com/photoshop/using/adjusting-hue-saturation.html"
+    },
+    {
+      "label": "Adobe: Use Generative Fill in Photoshop on desktop",
+      "url": "https://helpx.adobe.com/photoshop/desktop/create-open-import-images/create-images/edit-images-with-generative-fill.html"
+    },
+    {
+      "label": "Google: Nano Banana 3 brings precise creative control to your images (Dec 8, 2026)",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
+    },
+    {
+      "label": "MDN Web Docs: hex-color",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/hex-color"
+    },
+    {
+      "label": "Benjamin Moore: How to use paint color samples",
+      "url": "https://www.benjaminmoore.com/en-us/interior-exterior-paints-stains/how-to-advice/painting-101/choosing-paint-samples"
+    },
+    {
+      "label": "Sherwin-Williams: Color and light",
+      "url": "https://www.sherwin-williams.com/homeowners/inspiration/sw-video-clr-light-simp-clr"
+    }
+  ]
+}

@@ -16,6 +16,8 @@ const RESOURCES: { href: string; label: MessageKey }[] = [
   { href: "/tools/remove-background", label: "footer.removeBg" },
   { href: "/tools/photo-enhancer", label: "footer.enhancer" },
   { href: "/tools/combine-images", label: "footer.combine" },
+  { href: "/tools/image-splitter", label: "footer.splitter" },
+  { href: "/tools/summarize-text-from-image", label: "footer.summarizer" },
   { href: "/tools/image-size-checker", label: "footer.sizeChecker" },
   { href: "/blog", label: "nav.blog" },
   { href: "/gallery", label: "footer.gallery" },

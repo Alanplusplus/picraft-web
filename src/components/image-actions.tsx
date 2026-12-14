@@ -6,7 +6,7 @@ import { useEffect, useRef, useState } from "react";
 import { api } from "@/lib/api-client";
 import { trackEvent } from "@/lib/analytics";
 import { usePacks } from "@/lib/checkout";
-import { FIX_COST, FIX_LANGUAGES, type EditOp, type FixKind, fixKinds, primaryImage, whyNot } from "@/lib/edits";
+import { FIX_COST, FIX_LANGUAGES, type DesignEditOp, type FixKind, fixKinds, primaryImage, whyNot } from "@/lib/edits";
 import type { Translate } from "@/lib/i18n";
 import { pollTask } from "@/lib/poll-task";
 import { TOOL_ALLOWANCE } from "@/lib/pricing";
@@ -20,7 +20,7 @@ import { useT } from "./locale-provider";
 import { RefusalHelp } from "./refusal-help";
 import { useSession } from "./session-provider";
 
-const OPS: EditOp[] = ["enhance", "cutout"];
+const OPS: DesignEditOp[] = ["enhance", "cutout"];
 
 const button =
   "inline-flex items-center gap-1.5 rounded-lg border border-ink-300 bg-white px-3 py-1.5 text-sm font-medium text-ink-900 shadow-sm transition hover:border-ink-400 hover:bg-ink-50 disabled:cursor-not-allowed disabled:opacity-50 disabled:hover:border-ink-300 disabled:hover:bg-white";
@@ -102,7 +102,7 @@ export function ImageActions({
   const fixes = fixKinds(task);
   const outOfCredits = ready && account !== null && account.credits < FIX_COST;
 
-  async function run(op: EditOp) {
+  async function run(op: DesignEditOp) {
     setError(null);
     setAppeal(null);
     setElapsed(0);

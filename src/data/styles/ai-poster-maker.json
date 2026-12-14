@@ -1,0 +1,84 @@
+{
+  "scene": "ai-poster-maker",
+  "field": "style",
+  "noun": "style",
+  "collection": "Poster styles",
+  "updated": "2026-12-13",
+  "styles": [
+    {
+      "value": "movie",
+      "slug": "movie-poster",
+      "label": "Movie poster",
+      "seo": {
+        "title": "AI Movie Poster Maker – Make a Film Poster With Your Title",
+        "description": "Make a movie poster with your own title and tagline, or a fake movie poster starring a friend. Cinematic one-sheet look and a print PDF for 18×24, 24×36 or A3.",
+        "h1": "AI Movie Poster Maker"
+      },
+      "summary": "Make a cinematic one-sheet with your own title, tagline and photo, for a film that is yours or a film that does not exist.",
+      "intro": [
+        "A movie poster is one dramatic picture, lit like a still from the film, with a big title and a single line that sells the story. Type your title and tagline, say what the picture should show, and PiCraft designs the whole one-sheet: the scene, the color grading and the lettering together.",
+        "It fits a short film, a student project or a school play, and it fits a fake movie poster, such as a gift that puts a friend or a partner in the lead. In our tests, a poster for a storm at a lighthouse, a space thriller and a family comedy with a 48-character title all came out with every word spelled as typed."
+      ],
+      "bestFor": [
+        {
+          "title": "Your own film or series",
+          "description": "A short film, a web series, a podcast or a school production gets a poster with its real title and tagline, for a screening, a feed or a festival entry form."
+        },
+        {
+          "title": "A fake movie poster as a gift or a joke",
+          "description": "Upload a photo of a friend or a partner who agrees to it, and write a title only the two of you understand. The poster is built around the person and their face is kept as it is."
+        },
+        {
+          "title": "A movie night or a party",
+          "description": "Print an A3 poster for the hall, or send the screen JPG as the invitation image, with the film, the date or the snacks as the bottom line."
+        }
+      ],
+      "designNotes": [
+        {
+          "title": "Use the three lines for three jobs",
+          "description": "The title is the largest text. The tagline is one short line of story or mood, such as \"One night. One signal. No way back.\" The bottom line is small and suits a release line, for example \"In theaters this fall\" or \"Coming soon\". Leave a line empty and it is left out."
+        },
+        {
+          "title": "Name the genre in the picture box",
+          "description": "Write one sentence about the image: who or what, where and what the light is like. \"An astronaut drifting beside a damaged space station above Earth\" and \"A cheerful ship captain with a parrot on the deck of a tall ship\" give a thriller and a comedy, and the color grading follows."
+        },
+        {
+          "title": "With a photo, the person is the main subject",
+          "description": "Add one clear photo of one adult facing the camera. The poster is built around them, and their face and clothes can carry into the scene. The two example posters made from photos used AI-made stand-in portraits, not real people."
+        },
+        {
+          "title": "No real names, studios or logos",
+          "description": "The design is told to add no credits block, no rating badge, no studio mark and no logo, and not to copy any real film or actor. Use an original title. A poster that passes for the official one of a real film is not allowed."
+        }
+      ],
+      "tryThese": [
+        "Title: The Last Lighthouse. Tagline: One night. One signal. No way back. Bottom line: In theaters this fall. Picture: A lone lighthouse on a cliff in a storm, a small boat below.",
+        "Title: SIGNAL LOST. Tagline: Day 212. Still no reply. Bottom line: Only in cinemas. Picture: An astronaut drifting beside a damaged space station above Earth.",
+        "Title: The Extraordinary Adventures of Captain Marigold. Tagline: A family comedy on the high seas. Bottom line: Summer 2027. Picture: A cheerful ship captain with a parrot on the deck of a tall ship.",
+        "Your photo, with consent. Title: Ember Street. Tagline: Every light on this road remembers her. Picture: She walks alone down an empty cobblestone street at dusk, warm street lamps glowing."
+      ],
+      "faq": [
+        {
+          "q": "How do I make a movie poster online?",
+          "a": "Keep the style on Movie poster, type the title, and add a tagline and a bottom line if you want them. Describe the picture in one sentence, add a photo if you like, choose 18×24 in, 24×36 in or A3, and create. You download a screen JPG, a print PDF and a print JPG."
+        },
+        {
+          "q": "Can I make a fake movie poster with a photo of a friend?",
+          "a": "Yes. Upload one clear photo of one adult who agrees to it, and the poster is built around them with their face kept as it is. Check the likeness before you share it. Do not use a photo of someone who has not agreed, or of a child. A poster meant to mislead people about a real person is not allowed under the [Acceptable Use Policy](/aup)."
+        },
+        {
+          "q": "Will it add credits, a rating or a studio logo?",
+          "a": "No. The only text is the title, the tagline and the bottom line you typed. The design is told not to add a billing block, a rating badge, a studio mark or any other words. If you want a credits line, put it in the bottom line or add it in an image editor."
+        },
+        {
+          "q": "Can I use the title of a real movie or the name of an actor?",
+          "a": "Use an original title. The design is told not to copy any real film, character or actor, and a poster that looks like the official one for a real film is not allowed. A parody that is clearly yours, with your own title and your own people, is the safe way to have fun."
+        },
+        {
+          "q": "What size is a movie poster?",
+          "a": "The standard US one-sheet is 27×40 in. PiCraft makes 18×24 in, 24×36 in and A3. For a one-sheet, create at 24×36 in, which has almost the same shape, and ask the printer to scale it to 27×40 in. The file is enlarged from a design of about 1000×1500 px, so it is meant for viewing from a distance."
+        }
+      ]
+    }
+  ]
+}

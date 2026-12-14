@@ -9,6 +9,7 @@ import { JsonLd } from "@/components/json-ld";
 import { PictureTool } from "@/components/picture-tool";
 import { RichText } from "@/components/rich-text";
 import { SceneCard } from "@/components/scene-card";
+import { SummarizeTool } from "@/components/summarize-tool";
 import { sectionId } from "@/lib/guides";
 import { localizePath, msg, type Locale } from "@/lib/i18n";
 import { getLocalizedScene, getLocalizedToolPage, isLocalizedToolIndexable } from "@/lib/localized";
@@ -86,7 +87,11 @@ export function ToolView({ locale, slug }: { locale: Locale; slug: string }) {
         </header>
 
         {tool.kind === "picture" ? (
-          <PictureTool slug={tool.slug} ops={tool.ops} prompt={tool.prompt} samples={pictureClientSamples(tool)} />
+          tool.ops.includes("summarize") ? (
+            <SummarizeTool slug={tool.slug} prompt={tool.prompt} samples={tool.readings} />
+          ) : (
+            <PictureTool slug={tool.slug} ops={tool.ops} prompt={tool.prompt} samples={pictureClientSamples(tool)} />
+          )
         ) : (
           <BrowserTool slug={tool.slug} engine={tool.engine} prompt={tool.prompt} samples={tool.samples} />
         )}

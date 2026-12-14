@@ -5,7 +5,7 @@
   "summary": "Bleed is extra artwork past the final cut line so a small shift at the trimmer does not leave a white edge. PiCraft print files add 0.125 in (3 mm) bleed on cards and invitations, keep invitation text 0.25 in inside the trim line, and export at 300 DPI as PDF or JPG.",
   "topic": "Print",
   "published": "2026-10-09",
-  "updated": "2026-10-17",
+  "updated": "2026-12-14",
   "scene": "business-card-maker",
   "relatedScenes": [
     "wedding-invitation-maker",
@@ -18,7 +18,8 @@
     "wedding-invitation-size",
     "flyer-size",
     "menu-size",
-    "kdp-paperback-cover-size"
+    "kdp-paperback-cover-size",
+    "blog:how-to-make-a-poster-with-ai"
   ],
   "sections": [
     {
@@ -79,7 +80,8 @@
         "Two more details trip people up. First, color: PiCraft's print PDF and JPG are RGB, and the maker does not convert them to CMYK. VistaPrint and WePrint.ie both ask for CMYK, so ask your printer whether it converts RGB files and order a proof if a brand color matters. Second, crop marks: PiCraft files are the artwork at trim plus bleed and carry no crop marks. VistaPrint says crop marks are not required for every order and tells customers to follow the uploader's instructions, so check before adding your own."
       ],
       "after": [
-        "The [Business Card Maker](/create/business-card-maker) downloads a US or European card with bleed plus a smaller web JPG that is not meant for trim-to-edge printing."
+        "The [Business Card Maker](/create/business-card-maker) downloads a US or European card with bleed plus a smaller web JPG that is not meant for trim-to-edge printing.",
+        "The [AI Poster Maker](/create/ai-poster-maker) works differently: its files have no bleed, because the picture simply runs to the edge, so a frame or a mat can hide a few millimeters. The guide to [making a poster with AI](/blog/how-to-make-a-poster-with-ai) has the sizes and a check to do before you print."
       ]
     },
     {

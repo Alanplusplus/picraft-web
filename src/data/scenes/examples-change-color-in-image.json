@@ -1,0 +1,446 @@
+{
+  "items": [
+    {
+      "url": "/examples/change-color-in-image_dress_e1_1797170558559.webp",
+      "before": "/examples/change-color-in-image_before_e_dress1_1797170558658.webp",
+      "alt": "Woman on a cobblestone street in a satin dress recolored from red to emerald green, with the sheen, bag and heels unchanged",
+      "width": 832,
+      "height": 1248,
+      "approved": true,
+      "beforeAlt": "Original woman in a red satin midi dress with a black handbag on a European street",
+      "style": "dress",
+      "sample": {
+        "target": "dress",
+        "color": "emerald green"
+      }
+    },
+    {
+      "url": "/examples/change-color-in-image_car_e2_1797170558560.webp",
+      "before": "/examples/change-color-in-image_before_e_car1_1797170558659.webp",
+      "alt": "Compact hatchback recolored from red to matte blue, with the windows, wheels, grille and tree-lined street unchanged",
+      "width": 1248,
+      "height": 832,
+      "approved": true,
+      "beforeAlt": "Original red compact hatchback parked on a quiet tree-lined street",
+      "style": "car",
+      "sample": {
+        "target": "car",
+        "color": "matte blue"
+      }
+    },
+    {
+      "url": "/examples/change-color-in-image_clothes_e3_1797170558561.webp",
+      "before": "/examples/change-color-in-image_before_e_clothes1_1797170558660.webp",
+      "alt": "Man in a hoodie that changed from gray to forest green, with his jeans, skin and the red brick wall unchanged",
+      "width": 864,
+      "height": 1152,
+      "approved": true,
+      "beforeAlt": "Original smiling man in a gray hooded sweatshirt and jeans in front of a red brick wall",
+      "style": "clothes",
+      "sample": {
+        "target": "clothes",
+        "color": "forest green"
+      }
+    },
+    {
+      "url": "/examples/change-color-in-image_wall_e4_1797170558562.webp",
+      "before": "/examples/change-color-in-image_before_e_wall2_1797170558661.webp",
+      "alt": "Bedroom with the beige wall behind the bed recolored navy blue, and the ceiling, baseboards, bedding and art print unchanged",
+      "width": 1248,
+      "height": 832,
+      "approved": true,
+      "beforeAlt": "Original bedroom with a warm beige wall, a double bed with white linen and a framed print above it",
+      "style": "wall",
+      "sample": {
+        "target": "wall",
+        "color": "navy blue"
+      }
+    },
+    {
+      "url": "/examples/change-color-in-image_eyes_e5_1797170558563.webp",
+      "before": "/examples/change-color-in-image_before_e_eyes1_1797170558662.webp",
+      "alt": "Close portrait of a young woman whose brown eyes are now bright blue, with the freckles, lashes and catchlights unchanged",
+      "width": 864,
+      "height": 1152,
+      "approved": true,
+      "beforeAlt": "Original close portrait of a young woman with brown eyes and freckles in soft window light",
+      "style": "eyes",
+      "sample": {
+        "target": "eyes",
+        "color": "bright blue"
+      }
+    },
+    {
+      "url": "/examples/change-color-in-image_cabinets_e6_1797170558564.webp",
+      "before": "/examples/change-color-in-image_before_e_cab2_1797170558663.webp",
+      "alt": "Kitchen with only the lower oak cabinets recolored navy blue, and the upper cabinets, granite countertop and fridge unchanged",
+      "width": 1152,
+      "height": 864,
+      "approved": true,
+      "beforeAlt": "Original kitchen with honey oak cabinets, a granite countertop and a stainless steel refrigerator",
+      "style": "cabinets",
+      "sample": {
+        "target": "cabinets",
+        "color": "navy blue",
+        "detail": "only the lower cabinets"
+      }
+    },
+    {
+      "url": "/examples/change-color-in-image_house_e7_1797170558565.webp",
+      "before": "/examples/change-color-in-image_before_e_house3_1797170558664.webp",
+      "alt": "Craftsman house recolored from beige to navy blue, with the white trim, porch columns, gray roof and garden unchanged",
+      "width": 1152,
+      "height": 864,
+      "approved": true,
+      "beforeAlt": "Original beige craftsman house with a wide front porch and white trim in golden hour light",
+      "style": "house",
+      "sample": {
+        "target": "house",
+        "color": "navy blue"
+      }
+    },
+    {
+      "url": "/examples/change-color-in-image_furniture_e8_1797170558566.webp",
+      "before": "/examples/change-color-in-image_before_e_sofa2_1797170558665.webp",
+      "alt": "Velvet armchair recolored from gray to emerald green, with the pile and sheen kept and the throw and side table unchanged",
+      "width": 1152,
+      "height": 864,
+      "approved": true,
+      "beforeAlt": "Original gray velvet armchair with a beige throw in a light corner with a floor lamp",
+      "style": "furniture",
+      "sample": {
+        "target": "furniture",
+        "color": "emerald green velvet"
+      }
+    },
+    {
+      "url": "/examples/change-color-in-image_object_e9_1797170558567.webp",
+      "before": "/examples/change-color-in-image_before_e_obj1_1797170558666.webp",
+      "alt": "City bicycle recolored from red to bright yellow, with the basket, the blue door, the flowers and the cobblestones unchanged",
+      "width": 1248,
+      "height": 832,
+      "approved": true,
+      "beforeAlt": "Original red city bicycle with a front basket leaning against a whitewashed wall",
+      "style": "object",
+      "sample": {
+        "target": "object",
+        "color": "bright yellow",
+        "detail": "the bicycle"
+      }
+    },
+    {
+      "url": "/examples/change-color-in-image_clothes_e10_1797170558568.webp",
+      "before": "/examples/change-color-in-image_before_e_clothes2_1797170558667.webp",
+      "alt": "Woman walking in a denim jacket recolored burgundy, with her white t-shirt, black jeans and the street unchanged",
+      "width": 864,
+      "height": 1152,
+      "approved": true,
+      "beforeAlt": "Original woman in a blue denim jacket over a white t-shirt walking on a city sidewalk",
+      "style": "clothes",
+      "sample": {
+        "target": "clothes",
+        "color": "burgundy",
+        "detail": "only the jacket, not the t-shirt"
+      }
+    },
+    {
+      "url": "/examples/change-color-in-image_clothes_e11_1797170558569.webp",
+      "before": "/examples/change-color-in-image_before_e_clothes3_1797170558668.webp",
+      "alt": "Man in a puffer jacket that changed from black to mustard yellow, with the gray t-shirt, jeans and snowy street unchanged",
+      "width": 864,
+      "height": 1152,
+      "approved": true,
+      "beforeAlt": "Original man in a black puffer jacket on a snowy city street",
+      "style": "clothes",
+      "sample": {
+        "target": "clothes",
+        "color": "mustard yellow"
+      }
+    },
+    {
+      "url": "/examples/change-color-in-image_clothes_e12_1797170558570.webp",
+      "before": "/examples/change-color-in-image_before_e_hex1_1797170558669.webp",
+      "alt": "Woman by a river in a trench coat recolored from beige to hot pink (#E6007E), with her trousers and the promenade unchanged",
+      "width": 864,
+      "height": 1152,
+      "approved": true,
+      "beforeAlt": "Original woman in a beige trench coat on a river promenade",
+      "style": "clothes",
+      "sample": {
+        "target": "clothes",
+        "color": "#E6007E",
+        "detail": "the trench coat"
+      }
+    },
+    {
+      "url": "/examples/change-color-in-image_clothes_e13_1797170558571.webp",
+      "before": "/examples/change-color-in-image_before_e_two1_1797170558670.webp",
+      "alt": "Couple at a cafe table where only the man's white shirt is now light blue, and the woman's white blouse is unchanged",
+      "width": 1152,
+      "height": 864,
+      "approved": true,
+      "beforeAlt": "Original couple at a cafe table, he in a white shirt and she in a white blouse",
+      "style": "clothes",
+      "sample": {
+        "target": "clothes",
+        "color": "light blue",
+        "detail": "only the man's shirt"
+      }
+    },
+    {
+      "url": "/examples/change-color-in-image_dress_e14_1797170558572.webp",
+      "before": "/examples/change-color-in-image_before_e_dress2_1797170558671.webp",
+      "alt": "Woman at a garden party in a cotton summer dress recolored from white to lavender, with the lemonade and garden unchanged",
+      "width": 864,
+      "height": 1152,
+      "approved": true,
+      "beforeAlt": "Original woman in a white cotton summer dress holding a glass of lemonade in a garden",
+      "style": "dress",
+      "sample": {
+        "target": "dress",
+        "color": "lavender"
+      }
+    },
+    {
+      "url": "/examples/change-color-in-image_dress_e15_1797170558573.webp",
+      "before": "/examples/change-color-in-image_before_e_dress3_1797170558672.webp",
+      "alt": "Woman on a marble staircase in a satin gown recolored from royal blue to burgundy, with the railing and hall unchanged",
+      "width": 832,
+      "height": 1248,
+      "approved": true,
+      "beforeAlt": "Original woman in a royal blue satin evening gown on a marble staircase",
+      "style": "dress",
+      "sample": {
+        "target": "dress",
+        "color": "burgundy"
+      }
+    },
+    {
+      "url": "/examples/change-color-in-image_dress_e16_1797170558574.webp",
+      "before": "/examples/change-color-in-image_before_e_patt1_1797170558673.webp",
+      "alt": "Woman in a park wearing a floral dress recolored navy blue, with the small flower print still visible",
+      "width": 864,
+      "height": 1152,
+      "approved": true,
+      "beforeAlt": "Original woman in a white and pink floral print summer dress in a sunny park",
+      "style": "dress",
+      "sample": {
+        "target": "dress",
+        "color": "navy blue"
+      }
+    },
+    {
+      "url": "/examples/change-color-in-image_eyes_e17_1797170558575.webp",
+      "before": "/examples/change-color-in-image_before_e_eyes2_1797170558674.webp",
+      "alt": "Man in his thirties with his dark brown eyes changed to emerald green, and the stubble and blurred trees unchanged",
+      "width": 895,
+      "height": 1120,
+      "approved": true,
+      "beforeAlt": "Original portrait of a man with short dark hair and dark brown eyes outdoors",
+      "style": "eyes",
+      "sample": {
+        "target": "eyes",
+        "color": "emerald green"
+      }
+    },
+    {
+      "url": "/examples/change-color-in-image_eyes_e18_1797170558576.webp",
+      "before": "/examples/change-color-in-image_before_e_eyes3_1797170558675.webp",
+      "alt": "Woman in round glasses whose light green eyes are now amber, with the glasses frames and cream sweater unchanged",
+      "width": 895,
+      "height": 1120,
+      "approved": true,
+      "beforeAlt": "Original portrait of a woman with light green eyes, round glasses and a cream knit sweater",
+      "style": "eyes",
+      "sample": {
+        "target": "eyes",
+        "color": "amber"
+      }
+    },
+    {
+      "url": "/examples/change-color-in-image_wall_e19_1797170558577.webp",
+      "before": "/examples/change-color-in-image_before_e_wall1_1797170558676.webp",
+      "alt": "Bright living room with the walls recolored sage green, and the white baseboards, curtains, sofa and framed print unchanged",
+      "width": 1152,
+      "height": 864,
+      "approved": true,
+      "beforeAlt": "Original living room with white walls, a gray sofa, a wooden coffee table and a large window",
+      "style": "wall",
+      "sample": {
+        "target": "wall",
+        "color": "sage green"
+      }
+    },
+    {
+      "url": "/examples/change-color-in-image_wall_e20_1797170558578.webp",
+      "before": "/examples/change-color-in-image_before_e_wall3_1797170558677.webp",
+      "alt": "Kitchen corner with light gray walls recolored terracotta, and the cabinets, window trim, table and lemons unchanged",
+      "width": 1152,
+      "height": 864,
+      "approved": true,
+      "beforeAlt": "Original kitchen corner with light gray walls, white cabinets, a wooden table and a bowl of lemons",
+      "style": "wall",
+      "sample": {
+        "target": "wall",
+        "color": "terracotta"
+      }
+    },
+    {
+      "url": "/examples/change-color-in-image_wall_e21_1797170558579.webp",
+      "before": "/examples/change-color-in-image_before_e_wall1_1797170558676.webp",
+      "alt": "Living room where only the wall behind the sofa is now deep teal, with the side walls, curtains, sofa and rug unchanged",
+      "width": 1152,
+      "height": 864,
+      "approved": true,
+      "beforeAlt": "Original living room with white walls, a gray sofa, a wooden coffee table and sheer curtains",
+      "style": "wall",
+      "sample": {
+        "target": "wall",
+        "color": "deep teal",
+        "detail": "only the wall behind the sofa"
+      }
+    },
+    {
+      "url": "/examples/change-color-in-image_house_e22_1797170558580.webp",
+      "before": "/examples/change-color-in-image_before_e_house1_1797170558678.webp",
+      "alt": "White clapboard house recolored sage green, with the black shutters, gray roof, windows and lawn unchanged",
+      "width": 1152,
+      "height": 864,
+      "approved": true,
+      "beforeAlt": "Original white clapboard two-story house with black shutters and a gray roof",
+      "style": "house",
+      "sample": {
+        "target": "house",
+        "color": "sage green"
+      }
+    },
+    {
+      "url": "/examples/change-color-in-image_house_e23_1797170558581.webp",
+      "before": "/examples/change-color-in-image_before_e_house2_1797170558679.webp",
+      "alt": "Red brick ranch house painted off-white, with the brick texture still visible and the black door, roof and windows unchanged",
+      "width": 1248,
+      "height": 832,
+      "approved": true,
+      "beforeAlt": "Original red brick ranch house with a gray roof, white window frames and a black front door",
+      "style": "house",
+      "sample": {
+        "target": "house",
+        "color": "off-white"
+      }
+    },
+    {
+      "url": "/examples/change-color-in-image_car_e24_1797170558582.webp",
+      "before": "/examples/change-color-in-image_before_e_car2_1797170558680.webp",
+      "alt": "SUV by a coastal road recolored from white to metallic green, with the tires, windows, sea and sky unchanged",
+      "width": 1344,
+      "height": 756,
+      "approved": true,
+      "beforeAlt": "Original white SUV parked by a coastal road with the sea behind it",
+      "style": "car",
+      "sample": {
+        "target": "car",
+        "color": "metallic green"
+      }
+    },
+    {
+      "url": "/examples/change-color-in-image_car_e25_1797170558583.webp",
+      "before": "/examples/change-color-in-image_before_e_car3_1797170558681.webp",
+      "alt": "Sedan at dusk recolored from black to silver, with the wet street reflections, lights and the glass building unchanged",
+      "width": 1248,
+      "height": 832,
+      "approved": true,
+      "beforeAlt": "Original black sedan parked in front of a glass office building at dusk",
+      "style": "car",
+      "sample": {
+        "target": "car",
+        "color": "silver"
+      }
+    },
+    {
+      "url": "/examples/change-color-in-image_cabinets_e26_1797170558584.webp",
+      "before": "/examples/change-color-in-image_before_e_cab1_1797170558682.webp",
+      "alt": "Kitchen with the white cabinets recolored sage green, and the countertops, backsplash, appliances and handles unchanged",
+      "width": 1152,
+      "height": 864,
+      "approved": true,
+      "beforeAlt": "Original kitchen with white shaker cabinets, a white countertop and a window above the sink",
+      "style": "cabinets",
+      "sample": {
+        "target": "cabinets",
+        "color": "sage green"
+      }
+    },
+    {
+      "url": "/examples/change-color-in-image_cabinets_e27_1797170558585.webp",
+      "before": "/examples/change-color-in-image_before_e_cab3_1797170558683.webp",
+      "alt": "Kitchen where the dark espresso cabinets are now white, with the quartz countertop, range hood, stools and floor unchanged",
+      "width": 1248,
+      "height": 832,
+      "approved": true,
+      "beforeAlt": "Original kitchen with dark espresso brown cabinets, a white island and pendant lights",
+      "style": "cabinets",
+      "sample": {
+        "target": "cabinets",
+        "color": "white"
+      }
+    },
+    {
+      "url": "/examples/change-color-in-image_furniture_e28_1797170558586.webp",
+      "before": "/examples/change-color-in-image_before_e_sofa1_1797170558684.webp",
+      "alt": "Sofa recolored from beige to mustard yellow, cushions included, with the rug, plant, side table and walls unchanged",
+      "width": 1152,
+      "height": 864,
+      "approved": true,
+      "beforeAlt": "Original beige linen sofa with cushions in a bright living room with a plant and a side table",
+      "style": "furniture",
+      "sample": {
+        "target": "furniture",
+        "color": "mustard yellow"
+      }
+    },
+    {
+      "url": "/examples/change-color-in-image_furniture_e29_1797170558587.webp",
+      "before": "/examples/change-color-in-image_before_e_sofa1_1797170558684.webp",
+      "alt": "Linen sofa recolored dusty blue while its beige cushions keep their color, with the rug, plant and side table unchanged",
+      "width": 1152,
+      "height": 864,
+      "approved": true,
+      "beforeAlt": "Original beige linen sofa with cushions in a bright living room with a plant and a side table",
+      "style": "furniture",
+      "sample": {
+        "target": "furniture",
+        "color": "dusty blue",
+        "detail": "the sofa only, not the cushions"
+      }
+    },
+    {
+      "url": "/examples/change-color-in-image_furniture_e30_1797170558588.webp",
+      "before": "/examples/change-color-in-image_before_e_furn3_1797170558685.webp",
+      "alt": "Leather armchair recolored from brown to forest green, with the creases and highlights kept and the bookshelf unchanged",
+      "width": 1152,
+      "height": 864,
+      "approved": true,
+      "beforeAlt": "Original brown leather armchair in a reading corner with a bookshelf and a floor lamp",
+      "style": "furniture",
+      "sample": {
+        "target": "furniture",
+        "color": "forest green"
+      }
+    },
+    {
+      "url": "/examples/change-color-in-image_object_e31_1797170558589.webp",
+      "before": "/examples/change-color-in-image_before_e_obj2_1797170558686.webp",
+      "alt": "Brick townhouse with the front door recolored from dark brown to teal, with the white frame, brick and planters unchanged",
+      "width": 864,
+      "height": 1152,
+      "approved": true,
+      "beforeAlt": "Original brick townhouse with a dark brown wooden front door and two planters",
+      "style": "object",
+      "sample": {
+        "target": "object",
+        "color": "teal",
+        "detail": "the front door"
+      }
+    }
+  ]
+}

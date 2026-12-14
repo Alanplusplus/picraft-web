@@ -1,0 +1,235 @@
+{
+  "title": "How to Make a Poster With AI: Size, Text and Print Tips",
+  "h1": "How to Make a Poster With AI (Movie, Concert and Travel Examples)",
+  "description": "Make a movie, concert or travel poster with AI: pick a style, write a short title and tagline, choose 18×24, 24×36 or A3, and check the edges before you print.",
+  "summary": "To make a poster with AI, choose a style, type a short title and a one-line tagline, describe the picture in one sentence and pick a size: 18×24 in, 24×36 in or A3. PiCraft's AI Poster Maker returns a screen JPG and a print PDF and JPG for 1 credit. The print files are enlarged from a design of about 1000 × 1500 px, so bold, simple posters print best, and a movie poster's credits block is not included.",
+  "topic": "Posters",
+  "published": "2026-12-14",
+  "updated": "2026-12-14",
+  "scene": "ai-poster-maker",
+  "relatedScenes": [
+    "event-flyer-maker",
+    "edit-text-in-image",
+    "book-cover-maker"
+  ],
+  "relatedGuides": [
+    "blog:what-is-bleed-in-printing",
+    "size:flyer-size",
+    "blog:how-to-edit-text-in-an-image"
+  ],
+  "sections": [
+    {
+      "heading": "How to make a poster with AI in five steps",
+      "paragraphs": [
+        "The [AI Poster Maker](/create/ai-poster-maker) turns a few words into a finished poster, with the text drawn into the picture."
+      ],
+      "items": [
+        "Choose the poster style: movie, concert, travel, retro, quote, sports or minimal.",
+        "Type the title, and if you like a tagline and a bottom line. Leave the optional lines empty rather than filling them with filler.",
+        "Describe what the poster should show in one sentence, or add a photo. Leave it empty and the style chooses a picture for you.",
+        "Choose the size: 18×24 in, 24×36 in or A3.",
+        "Create it, look at the edges and the spelling, and download the screen JPG, the print JPG or the print PDF."
+      ],
+      "ordered": true,
+      "after": [
+        "A poster costs 1 credit, and a failed run returns the credit. A poster made before any purchase carries a tiled picraft.ai watermark, and buying credits removes it. A free example on the maker page shows what a style looks like without using credits."
+      ]
+    },
+    {
+      "heading": "Pick the style that fits the job",
+      "table": {
+        "columns": [
+          "Style",
+          "Good for",
+          "What to give it"
+        ],
+        "rows": [
+          [
+            "Movie",
+            "Your own film, or a fake movie poster as a gift or a joke",
+            "A short title, a one-line tagline and one strong image"
+          ],
+          [
+            "Concert",
+            "Gigs, open mics and band nights",
+            "The name of the night, with the date and place on the bottom line"
+          ],
+          [
+            "Travel",
+            "A place you love",
+            "The place as the title and a landmark or a street as the picture"
+          ],
+          [
+            "Retro",
+            "Party themes and nostalgia nights",
+            "An object or a scene, such as roller skates and a sunset"
+          ],
+          [
+            "Quote",
+            "A line you want on the wall",
+            "The quote as the title and little else, with plenty of space"
+          ],
+          [
+            "Sports",
+            "Game day, clubs and school teams",
+            "The match or the team, and a scene with action"
+          ],
+          [
+            "Minimal",
+            "Studio openings and gallery walls",
+            "A short title and a simple shape or two"
+          ]
+        ]
+      },
+      "after": [
+        "Movie and sports posters want a strong central image. Quote and minimal posters want few words and a lot of room. For the movie look in particular, see the [AI Movie Poster Maker](/create/ai-poster-maker/movie-poster)."
+      ]
+    },
+    {
+      "heading": "Write the title, tagline and picture idea",
+      "paragraphs": [
+        "Short wins. A title of two to five words is the easiest to read from across a room and the most reliably spelled, though up to 50 characters are allowed and are set on two or three lines. A tagline works as one short line: “One night. One signal. No way back.” does more than a paragraph, because long lines turn into small lines. For the picture, say who or what is in it, where, and what the light is like.",
+        "These three were made with exactly these words:"
+      ],
+      "prompts": [
+        "Style: Movie poster\nTitle: The Last Lighthouse\nTagline: One night. One signal. No way back.\nBottom line: In theaters this fall\nWhat should it show: A lone lighthouse on a cliff in a storm, a small boat below\nSize: 24×36 in",
+        "Style: Concert poster\nTitle: NEON ECHOES\nTagline: Live at Harbor Hall\nBottom line: Saturday, October 18 · Doors 8 PM\nWhat should it show: An electric guitar and the silhouettes of a crowd under neon lights\nSize: 24×36 in",
+        "Style: Travel poster\nTitle: LISBON\nTagline: Yellow trams and golden light\nBottom line: Portugal\nWhat should it show: A yellow tram climbing a steep street above red rooftops and the river\nSize: A3"
+      ],
+      "images": [
+        {
+          "src": "/examples/ai-poster-maker_movie_e1_1797176332365.webp",
+          "alt": "Movie poster “The Last Lighthouse” with a lit lighthouse on a cliff in a storm and a small boat in heavy waves",
+          "width": 800,
+          "height": 1200,
+          "caption": "Movie style, 24×36 in"
+        },
+        {
+          "src": "/examples/ai-poster-maker_concert_e12_1797176332376.webp",
+          "alt": "Concert poster “NEON ECHOES” with an electric guitar, stage lights and a cheering crowd in yellow and magenta",
+          "width": 800,
+          "height": 1200,
+          "caption": "Concert style, 24×36 in"
+        },
+        {
+          "src": "/examples/ai-poster-maker_travel_e2_1797176332366.webp",
+          "alt": "Vintage travel poster “LISBON” with a yellow tram, red rooftops and a river bridge in golden light",
+          "width": 800,
+          "height": 1200,
+          "caption": "Travel style, A3"
+        }
+      ]
+    },
+    {
+      "heading": "Poster sizes: 18×24 in, 24×36 in or A3?",
+      "paragraphs": [
+        "The size sets the shape of the design, so creating again for another size gives a new poster. The maker offers three sizes. A3 is 297 × 420 mm in the international paper standard ([ISO 216](https://www.iso.org/standard/36631.html))."
+      ],
+      "table": {
+        "columns": [
+          "Poster size",
+          "Shape",
+          "Print file",
+          "Real detail",
+          "Screen JPG"
+        ],
+        "rows": [
+          [
+            "18×24 in",
+            "3:4",
+            "2700 × 3600 px at 150 DPI",
+            "About 60 px per inch",
+            "1080 × 1440 px"
+          ],
+          [
+            "24×36 in",
+            "2:3",
+            "2400 × 3600 px at 100 DPI",
+            "About 43 px per inch",
+            "1024 × 1536 px"
+          ],
+          [
+            "A3 (297 × 420 mm)",
+            "Trimmed from 2:3",
+            "1754 × 2480 px at 150 DPI",
+            "About 88 px per inch",
+            "1024 × 1448 px"
+          ]
+        ]
+      },
+      "after": [
+        "The “real detail” column is the honest one. The design is generated at about 1000 × 1500 px and enlarged for the print file, so a bigger print is not sharper. It looks fine from across a room and softer up close, which is why bold, simple posters hold up best.",
+        "The standard US theater poster, the one sheet, is 27 × 40 inches ([Wikipedia](https://en.wikipedia.org/wiki/Film_poster)). The maker does not offer that size. The 24×36 in poster is close in shape (24 ÷ 36 is 0.667, and 27 ÷ 40 is 0.675), but check with your printer before you order a different size."
+      ]
+    },
+    {
+      "heading": "What a movie poster has that the maker does not add",
+      "paragraphs": [
+        "A real movie poster ends with a billing block: the list of names at the bottom, set in a highly condensed typeface so the long list fits across the sheet ([Wikipedia](https://en.wikipedia.org/wiki/Film_poster)). The AI Poster Maker puts only the title, the tagline and the bottom line on the poster. It does not add a cast list, a credits block, a QR code or a logo.",
+        "For a poster that is mostly information, such as a date, a place and a ticket price, use the [Event Flyer Maker](/create/event-flyer-maker) instead, or add the details in an image editor after you download the poster. The [flyer size guide](/sizes/flyer-size) lists the sizes."
+      ]
+    },
+    {
+      "heading": "Use your own photo on a poster",
+      "paragraphs": [
+        "Add a photo and the poster is built around the person in it. A sharp photo of one adult facing the camera, with the face large enough to see clearly, gives the best likeness. Groups, sunglasses and very small faces are harder to keep, and a face can drift a little from the original, because every poster is a new picture.",
+        "Use only photos of yourself or of people who agree, and do not upload photos of children. Posters of real films, studio logos, brands, characters or famous people are not allowed under the [Acceptable Use Policy](/aup)."
+      ]
+    },
+    {
+      "heading": "Fix a word without starting over",
+      "paragraphs": [
+        "The text is part of the picture, so changing a word means creating again, or fixing that one word. [Edit Text in Image](/create/edit-text-in-image) changes the text and keeps the design, and the guide to [editing text in an image](/blog/how-to-edit-text-in-an-image) shows how. Because no two posters are the same, keep the version you like before you try again."
+      ]
+    },
+    {
+      "heading": "Check the poster before you print",
+      "items": [
+        "There is no bleed: the picture runs to the very edge, so a frame or a mat can hide a few millimeters all around. The [bleed guide](/blog/what-is-bleed-in-printing) explains what that means for a print shop.",
+        "The A3 poster is trimmed slightly at the top and bottom from a 2:3 design, and the design is told to keep text clear of those edges. Look at the edges before you print.",
+        "Zoom in on the title and the small lines and check every letter and number. The text is drawn into the picture, so a slip means creating again or fixing that word.",
+        "Print one copy first and look at it from the distance people will see it from."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "What size is a movie poster?",
+      "a": "The standard US theater poster, the one sheet, is 27 × 40 inches, in portrait format. The AI Poster Maker makes 18×24 in, 24×36 in and A3 (297 × 420 mm) posters."
+    },
+    {
+      "q": "How do I make a movie poster with AI?",
+      "a": "Open the [AI Movie Poster Maker](/create/ai-poster-maker/movie-poster), type a short title and a one-line tagline, describe the picture in one sentence, choose a size and create. You get a screen JPG and a print JPG and PDF."
+    },
+    {
+      "q": "Can I put my own photo on an AI poster?",
+      "a": "Yes. Add a sharp photo of one adult facing the camera and the poster is built around that person. Do not upload photos of children or of people who have not agreed."
+    },
+    {
+      "q": "What resolution do I need to print a poster?",
+      "a": "The print files are 150 DPI for 18×24 in and A3 and 100 DPI for 24×36 in, but the design is made at about 1000 × 1500 px and enlarged, so the real detail is roughly 43 to 88 pixels per inch. That is fine from across a room and soft up close."
+    },
+    {
+      "q": "Does the AI Poster Maker add credits or a cast list?",
+      "a": "No. It sets only the title, the tagline and the bottom line. For a billing block, add the credits in an image editor, and for a date and place use the [Event Flyer Maker](/create/event-flyer-maker)."
+    },
+    {
+      "q": "Can I make a poster for a real film or a famous character?",
+      "a": "No. Posters that copy real films, studio logos, brands, characters or famous people are not allowed under the [Acceptable Use Policy](/aup). Posters for your own film, event or idea are what it is for."
+    },
+    {
+      "q": "How much does an AI poster cost?",
+      "a": "One credit for each poster, and a failed run returns the credit. A free example on the maker page shows a style without using credits."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia: Film poster",
+      "url": "https://en.wikipedia.org/wiki/Film_poster"
+    },
+    {
+      "label": "ISO 216:2007: Writing paper and certain classes of printed matter, trimmed sizes, A and B series",
+      "url": "https://www.iso.org/standard/36631.html"
+    }
+  ]
+}

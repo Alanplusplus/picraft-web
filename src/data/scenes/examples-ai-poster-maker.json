@@ -1,0 +1,194 @@
+{
+  "items": [
+    {
+      "url": "/examples/ai-poster-maker_movie_e1_1797176332365.webp",
+      "alt": "Movie poster “The Last Lighthouse” with a lit lighthouse on a cliff in a storm and a small boat in heavy waves",
+      "width": 800,
+      "height": 1200,
+      "approved": true,
+      "style": "movie",
+      "sample": {
+        "style": "movie",
+        "title": "The Last Lighthouse",
+        "subtitle": "One night. One signal. No way back.",
+        "footer": "In theaters this fall",
+        "idea": "A lone lighthouse on a cliff in a storm, a small boat below",
+        "size": "24x36"
+      }
+    },
+    {
+      "url": "/examples/ai-poster-maker_travel_e2_1797176332366.webp",
+      "alt": "Vintage travel poster “LISBON” with a yellow tram, red rooftops and a river bridge in golden light",
+      "width": 800,
+      "height": 1200,
+      "approved": true,
+      "style": "travel",
+      "sample": {
+        "style": "travel",
+        "title": "LISBON",
+        "subtitle": "Yellow trams and golden light",
+        "footer": "Portugal",
+        "idea": "A yellow tram climbing a steep street above red rooftops and the river",
+        "size": "a3"
+      }
+    },
+    {
+      "url": "/examples/ai-poster-maker_retro_e3_1797176332367.webp",
+      "alt": "Retro roller disco poster with a disco ball, palm trees, a pair of roller skates and a big orange sunset",
+      "width": 800,
+      "height": 1059,
+      "approved": true,
+      "style": "retro",
+      "sample": {
+        "style": "retro",
+        "title": "SUMMER ROLLER DISCO",
+        "subtitle": "Friday nights · All ages",
+        "footer": "Skate rental included",
+        "idea": "Roller skates, a disco ball and a big sunset",
+        "size": "18x24"
+      }
+    },
+    {
+      "url": "/examples/ai-poster-maker_quote_e4_1797176332368.webp",
+      "alt": "Quote poster “Make something people keep.” in large black serif type with a gold line on a cream background",
+      "width": 800,
+      "height": 1059,
+      "approved": true,
+      "style": "quote",
+      "sample": {
+        "style": "quote",
+        "title": "Make something people keep.",
+        "footer": "a note to self",
+        "size": "18x24"
+      }
+    },
+    {
+      "url": "/examples/ai-poster-maker_sports_e5_1797176332369.webp",
+      "alt": "Game-day poster “CITY DERBY 2027” with two soccer players in blue and red under stadium floodlights",
+      "width": 800,
+      "height": 1200,
+      "approved": true,
+      "style": "sports",
+      "sample": {
+        "style": "sports",
+        "title": "CITY DERBY 2027",
+        "subtitle": "Eastside vs. Westside",
+        "footer": "Saturday · 3 PM · Riverfront Stadium",
+        "idea": "Two soccer players mid-action under floodlights",
+        "size": "24x36"
+      }
+    },
+    {
+      "url": "/examples/ai-poster-maker_minimal_e6_1797176332370.webp",
+      "alt": "Minimal poster “Open Studio” in cream sans-serif type over three overlapping orange and red circles",
+      "width": 800,
+      "height": 1200,
+      "approved": true,
+      "style": "minimal",
+      "sample": {
+        "style": "minimal",
+        "title": "Open Studio",
+        "subtitle": "Autumn 2027",
+        "footer": "Maple Street Arts Collective",
+        "idea": "Three overlapping circles in warm tones",
+        "size": "a3"
+      }
+    },
+    {
+      "url": "/examples/ai-poster-maker_movie_e7_1797176332371.webp",
+      "alt": "Space thriller poster “SIGNAL LOST” with an astronaut drifting beside a damaged space station above Earth",
+      "width": 800,
+      "height": 1200,
+      "approved": true,
+      "style": "movie",
+      "sample": {
+        "style": "movie",
+        "title": "SIGNAL LOST",
+        "subtitle": "Day 212. Still no reply.",
+        "footer": "Only in cinemas",
+        "idea": "An astronaut drifting beside a damaged space station above Earth",
+        "size": "24x36"
+      }
+    },
+    {
+      "url": "/examples/ai-poster-maker_movie_e8_1797176332372.webp",
+      "alt": "Family comedy poster with a three-line title, a smiling ship captain and a red parrot on a tall ship",
+      "width": 800,
+      "height": 1059,
+      "approved": true,
+      "style": "movie",
+      "sample": {
+        "style": "movie",
+        "title": "The Extraordinary Adventures of Captain Marigold",
+        "subtitle": "A family comedy on the high seas",
+        "footer": "Summer 2027",
+        "idea": "A cheerful ship captain with a parrot on the deck of a tall ship",
+        "size": "18x24"
+      }
+    },
+    {
+      "url": "/examples/ai-poster-maker_movie_e9_1797176332373.webp",
+      "alt": "Movie poster “Ember Street” with a woman in a red dress on a cobblestone street at dusk, from a stand-in portrait",
+      "width": 800,
+      "height": 1059,
+      "approved": true,
+      "style": "movie",
+      "sample": {
+        "style": "movie",
+        "title": "Ember Street",
+        "subtitle": "Every light on this road remembers her.",
+        "footer": "Coming soon",
+        "idea": "She walks alone down an empty cobblestone street at dusk, warm street lamps glowing",
+        "size": "18x24"
+      }
+    },
+    {
+      "url": "/examples/ai-poster-maker_movie_e10_1797176332374.webp",
+      "alt": "Movie poster “The Long Way Back” with a man in a winter jacket in a snowy field at sunrise, from a stand-in portrait",
+      "width": 800,
+      "height": 1059,
+      "approved": true,
+      "style": "movie",
+      "sample": {
+        "style": "movie",
+        "title": "The Long Way Back",
+        "subtitle": "He promised he would be home by winter.",
+        "footer": "Coming soon",
+        "idea": "He stands alone in a snowy field at dawn, breath visible in the cold air",
+        "size": "18x24"
+      }
+    },
+    {
+      "url": "/examples/ai-poster-maker_concert_e11_1797176332375.webp",
+      "alt": "Jazz night poster “Café Müller Nights” with a saxophone, a café chair and a microphone on a red-curtained stage",
+      "width": 800,
+      "height": 1059,
+      "approved": true,
+      "style": "concert",
+      "sample": {
+        "style": "concert",
+        "title": "Café Müller Nights",
+        "subtitle": "Jazz & Chanson · Entrée libre",
+        "footer": "Jeudi · 20 h",
+        "idea": "A small café stage with a saxophone",
+        "size": "18x24"
+      }
+    },
+    {
+      "url": "/examples/ai-poster-maker_concert_e12_1797176332376.webp",
+      "alt": "Concert poster “NEON ECHOES” with an electric guitar, stage lights and a cheering crowd in yellow and magenta",
+      "width": 800,
+      "height": 1200,
+      "approved": true,
+      "style": "concert",
+      "sample": {
+        "style": "concert",
+        "title": "NEON ECHOES",
+        "subtitle": "Live at Harbor Hall",
+        "footer": "Saturday, October 18 · Doors 8 PM",
+        "idea": "An electric guitar and the silhouettes of a crowd under neon lights",
+        "size": "24x36"
+      }
+    }
+  ]
+}

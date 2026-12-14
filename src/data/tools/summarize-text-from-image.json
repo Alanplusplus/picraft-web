@@ -1,0 +1,223 @@
+{
+  "kind": "picture",
+  "title": "Summarize Text from an Image: Free AI Image Summarizer",
+  "h1": "Summarize text from an image",
+  "description": "Upload a screenshot, a photo of a page or a slide and get a summary, key points and the full text. Free, no sign-up. Your picture is deleted after reading.",
+  "blurb": "Read the text in a picture and summarize it",
+  "summary": "Drop in a screenshot, a photo of a page or a slide. The AI reads the text, writes a short summary or key points and gives you the full text to copy. Free, no sign-up.",
+  "readings": [
+    {
+      "id": "article",
+      "label": "News article",
+      "picture": "/examples/tool-summarize-text-from-image_article_picture_1797219612783.webp",
+      "thumb": "/examples/tool-summarize-text-from-image_article_thumb_1797219612783.webp",
+      "alt": "A tilted photo of a news website article titled Why more cities are planting street trees",
+      "width": 760,
+      "height": 861,
+      "style": "short",
+      "result": {
+        "language": "en",
+        "summary": "The city of Medford has launched a ten-year initiative to plant forty thousand trees to combat heat, reduce flooding, and improve air quality. While the city manages the planting, it also employs local residents to help maintain the young trees during their critical early years.",
+        "points": [],
+        "text": "THE MEDFORD GAZETTE | Local Business Weather Sports\nWhy more cities are planting street trees\nBy Priya Raman • March 4, 2024 • 6 min read\nStreet trees do more than make a road look pleasant. A mature tree can lower the temperature of the pavement beneath it by up to ten degrees on a hot afternoon, and a row of them can cut the cost of cooling the buildings next to the road.\nIn 2023 the city of Medford began a ten year plan to plant forty thousand trees, starting with the neighborhoods that have the least shade. The first year's survey found that the hottest blocks had one tree for every sixty residents, while the cooler hills had one for every eight.\nThe plan is not only about heat. Trees take up rainwater that would otherwise run into the drains, which lowers the risk of flooding after a storm, and the leaves catch fine dust from traffic. Residents who live on a tree-lined street also report walking more often.\nPlanting is the easy part, according to the city forester, Dana Whitfield. Young trees need water for three summers, and about one in five does not survive without it. Medford now pays a small group of neighbors on each block to look after the new trees and\nSubscribe to our morning newsletter\nMost read today\n1. Bridge closed until May\n2. New library hours\n3. High school finals"
+      }
+    },
+    {
+      "id": "slide",
+      "label": "Presentation slide",
+      "picture": "/examples/tool-summarize-text-from-image_slide_picture_1797219612783.webp",
+      "thumb": "/examples/tool-summarize-text-from-image_slide_thumb_1797219612783.webp",
+      "alt": "A dark blue presentation slide titled Q3 Product Review with five bullet points about growth and next steps",
+      "width": 960,
+      "height": 540,
+      "style": "points",
+      "result": {
+        "language": "en",
+        "summary": "This document provides a summary of the Q3 product review, highlighting key performance metrics and future plans.",
+        "points": [
+          "Active users increased by 18 percent to reach 2.4 million.",
+          "The redesign successfully reduced checkout time from 41 to 27 seconds.",
+          "Billing-related support tickets decreased by one-third.",
+          "The mobile app rating improved from 4.1 to 4.5 stars.",
+          "Upcoming plans for the next quarter include launching team plans and a shared workspace."
+        ],
+        "text": "Q3 Product Review: What changed and what is next\nActive users grew 18 percent to 2.4 million\nCheckout time fell from 41 to 27 seconds after the redesign\nSupport tickets about billing dropped by a third\nMobile app rating rose from 4.1 to 4.5 stars\nNext quarter: launch team plans and a shared workspace\nConfidential - Product team - October review"
+      }
+    },
+    {
+      "id": "notes",
+      "label": "Handwritten notes",
+      "picture": "/examples/tool-summarize-text-from-image_notes_picture_1797219612783.webp",
+      "thumb": "/examples/tool-summarize-text-from-image_notes_thumb_1797219612783.webp",
+      "alt": "A page of handwritten meeting notes on lined paper with a list of tasks and the date of the next meeting",
+      "width": 900,
+      "height": 817,
+      "style": "points",
+      "result": {
+        "language": "en",
+        "summary": "These are meeting notes from a Tuesday session outlining project updates, pending tasks, and the schedule for the next meeting.",
+        "points": [
+          "The project launch date has been rescheduled from October 15 to October 22.",
+          "Sam is responsible for completing the pricing page by Friday.",
+          "The team needs to obtain three quotes for a printing job.",
+          "There is a remaining budget of 4,800 for advertising.",
+          "Lena needs to be contacted regarding new logo files.",
+          "The next meeting is scheduled for October 8 at 10:30 in room B."
+        ],
+        "text": "Meeting notes - Tuesday\n- Launch moved to Oct 22 (was Oct 15)\n- Sam to finish the pricing page by Friday\n- Need 3 quotes for the printing job\n- Budget check: 4,800 left for ads\n- Ask Lena about the new logo files\nNext meeting: Oct 8, 10:30 in room B"
+      }
+    },
+    {
+      "id": "notice",
+      "label": "Notice in Japanese",
+      "picture": "/examples/tool-summarize-text-from-image_notice_picture_1797219612783.webp",
+      "thumb": "/examples/tool-summarize-text-from-image_notice_thumb_1797219612783.webp",
+      "alt": "A cream notice in Japanese from a neighborhood association about a recycling collection day on June 14",
+      "width": 720,
+      "height": 792,
+      "style": "short",
+      "summaryLanguage": "en",
+      "result": {
+        "language": "ja",
+        "summary": "The neighborhood association has announced a resource recycling collection day on June 14th. Residents are asked to bring newspapers, magazines, cardboard, and old clothes to the community center parking lot. In case of rain, the event will be postponed to June 21st.",
+        "points": [],
+        "text": "町内会からのお知らせ\n来月の資源ごみ回収日についてお知らせします。\n日時：6月14日（土）午前8時から10時まで\n場所：公民館前の駐車場\n回収するもの：新聞紙、雑誌、段ボール、古布\nご注意：段ボールはひもで十字にしばってください。汚れた紙や食品の容器は回収できません。\n雨の場合は翌週の6月21日（土）に延期します。お問い合わせは町内会長の山田（電話 0120-555-0148）までお願いします。"
+      }
+    },
+    {
+      "id": "table",
+      "label": "Table",
+      "picture": "/examples/tool-summarize-text-from-image_table_picture_1797219612783.webp",
+      "thumb": "/examples/tool-summarize-text-from-image_table_thumb_1797219612783.webp",
+      "alt": "A table of units sold by region and quarter in 2023 with North, South, East and West rows",
+      "width": 960,
+      "height": 560,
+      "style": "detailed",
+      "result": {
+        "language": "en",
+        "summary": "This table displays the number of units sold by region throughout the four quarters of 2023, with figures provided in thousands. The data is categorized by four regions: North, South, East, and West.\n\nThe East region consistently recorded the highest sales volume across all quarters, peaking at 240,000 units in Q4. A note specifies that the East region figures include sales from the online store. The West region showed the lowest sales figures overall, though it experienced growth throughout the year, ending with 130,000 units in Q4.",
+        "points": [],
+        "text": "Units sold by region, 2023 (thousands)\nRegion | Q1 | Q2 | Q3 | Q4\nNorth | 120 | 134 | 151 | 170\nSouth | 98 | 101 | 95 | 110\nEast | 210 | 198 | 225 | 240\nWest | 75 | 88 | 92 | 130\nNote: East region figures include the online store."
+      }
+    }
+  ],
+  "prompt": "Drop in a picture with text to summarize",
+  "ops": [
+    "summarize"
+  ],
+  "related": [
+    "photo-enhancer",
+    "image-splitter"
+  ],
+  "published": "2026-12-12",
+  "updated": "2026-12-14",
+  "order": 8,
+  "featuredMakers": [
+    "translate-text-in-image",
+    "edit-text-in-image",
+    "remove-text-from-image"
+  ],
+  "sections": [
+    {
+      "heading": "How to summarize text from an image",
+      "ordered": true,
+      "paragraphs": [
+        "The summarizer is a free tool that reads the text in a picture and writes a summary of it. Drop in a screenshot, a photo of a printed page, a slide or a note, and it gives you the summary and the full text to copy. It runs on our servers, needs no sign-up and adds no watermark."
+      ],
+      "items": [
+        "Drop a JPG, PNG or WebP of up to 12 MB into the box above, or click it to choose a file. A screenshot and a phone photo both work.",
+        "Pick the style of the summary (short, key points or detailed) and the language it should be written in.",
+        "Press Summarize. Most pictures take a few seconds.",
+        "Read the summary, then copy it, copy the text of the picture, or download both as a .txt file."
+      ]
+    },
+    {
+      "heading": "Three kinds of summary",
+      "items": [
+        "Short summary: one to three sentences that say what the whole text is about. Use it for an article, an email or a notice when you only need the gist.",
+        "Key points: one sentence on what the text is about, then three to eight short points with the most important first. It suits slides, meeting notes and long messages.",
+        "Detailed summary: two to four short paragraphs that keep the important numbers, names and dates. It suits a report page, or a table you want explained in words."
+      ],
+      "after": [
+        "Every summary is written from the words in the picture only. The tool does not add facts, numbers or advice that the picture does not contain."
+      ]
+    },
+    {
+      "heading": "What it can read",
+      "items": [
+        "Screenshots of articles, chats, emails and web pages.",
+        "Photos of a printed page, a poster, a notice or a whiteboard.",
+        "Presentation slides and PDF pages that were saved as pictures.",
+        "Tables, forms and receipts: each row stays on its own line, with the cells of a row separated by a bar.",
+        "Neat handwriting, such as meeting notes. Fast or very small handwriting is read less reliably.",
+        "Text in English, Spanish, German, French, Japanese and many other languages. The summary can be in the language of the picture, or in English, Spanish, German, French or Japanese."
+      ]
+    },
+    {
+      "heading": "How to get a better summary",
+      "paragraphs": [
+        "The tool can only be as good as the picture, so a clear picture matters more than any setting.",
+        "For more on picking a style, what to check before you rely on a summary and where your picture goes, read the guide to [summarizing text from an image](/blog/how-to-summarize-text-from-an-image)."
+      ],
+      "items": [
+        "Crop to the text. A tight crop of the page beats a wide photo of the whole desk.",
+        "Hold the camera straight above the page, in good light, so that the lines are not slanted or in shadow.",
+        "If a photo is soft or grainy, run it through the [photo enhancer](/tools/photo-enhancer) first.",
+        "A very long screenshot can hold more text than one reading covers: cut it into parts with the [image splitter](/tools/image-splitter) and read them one by one.",
+        "Check names, dates and numbers against the picture. An AI reads the text, and any AI can misread a blurred digit."
+      ]
+    },
+    {
+      "heading": "Need the words in the picture changed instead?",
+      "paragraphs": [
+        "Reading is half of the work with text in pictures. When you want the picture itself to say something else, PiCraft's makers redraw it with new words: [translate the text in a picture](/create/translate-text-in-image) into another language, [edit the text in a picture](/create/edit-text-in-image) to fix a word or a price, or [remove the text from a picture](/create/remove-text-from-image) and keep the background. Those makers use credits; this summarizer does not."
+      ]
+    },
+    {
+      "heading": "Limits, cost and privacy",
+      "paragraphs": [
+        "The summarizer is free and never spends credits. Each visitor gets 5 uses in any 24 hours without signing up, and an account that has bought a credit pack or a plan gets 50 a day; see [pricing](/pricing). A reading that fails is not counted.",
+        "Your picture is sent to Google, whose Gemini model reads the text, and our copy of the upload is deleted as soon as it has been read. The text comes back to this page only: it is not listed in My files, so copy or download what you need before you leave. The [privacy policy](/privacy) has the details. Only upload pictures you own or may use, and read the [acceptable use policy](/aup) before you upload someone else's private message or document.",
+        "The picture must be at least 48 px on its shorter side, at most 40 megapixels, and not more than 40 times longer than it is wide. A picture with no readable text gets a message instead of a summary."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is the image summarizer free?",
+      "a": "Yes. It costs no credits, needs no account and adds no watermark. The limit is the number of uses per day: 5 for everyone, and 50 for accounts that have bought credits or a plan."
+    },
+    {
+      "q": "How do I summarize text from a screenshot?",
+      "a": "Drop the screenshot into the box on this page, pick a style and press Summarize. The tool reads all the text in the picture, writes the summary and shows the full text under it. It works the same way for a photo of a page, a slide or a note."
+    },
+    {
+      "q": "Can it copy the text out of the picture too?",
+      "a": "Yes. Under the summary you get the text as it is written in the picture, in its own language, to copy or to download as a .txt file. It keeps the lines of lists, tables and receipts. It is not a scanner that keeps the layout: columns, fonts and formatting are not kept."
+    },
+    {
+      "q": "Does it work with handwriting?",
+      "a": "With neat handwriting, yes: notes in a notebook, a list or a whiteboard. Fast, small or joined-up handwriting is read less reliably, so compare the text it shows with your page."
+    },
+    {
+      "q": "Which languages does it read?",
+      "a": "Most widely used languages, including English, Spanish, German, French and Japanese, and a picture can mix languages. The summary can be written in the language of the picture or in English, Spanish, German, French or Japanese, so you can summarize a Japanese notice in English."
+    },
+    {
+      "q": "How accurate is it?",
+      "a": "A clear picture of printed text is read almost word for word, but this is an AI, not a scanner: a blurred digit or a badly lit line can be misread, and a summary can leave out a detail. Check names, dates, prices and numbers against the picture before you rely on them."
+    },
+    {
+      "q": "Do you keep my picture or the text?",
+      "a": "Not the picture: it is deleted as soon as it has been read, whether the reading worked or not. The text is kept for about a day so that this page can fetch it and is then emptied; it is never listed in My files, so copy or download it before you leave. The picture is sent to Google's Gemini model to be read, and the [privacy policy](/privacy) says how it is handled."
+    },
+    {
+      "q": "Why does it say there is no text in my picture?",
+      "a": "Either the picture has no text, or the text is too small, blurred or faint to read. Try a closer or sharper picture, crop out everything but the text, or run a soft photo through the [photo enhancer](/tools/photo-enhancer) first."
+    },
+    {
+      "q": "Can it summarize several pages or a long document?",
+      "a": "One picture at a time. A picture is read up to about three thousand words, so a longer one is cut short. For several pages, read each page as its own picture, and cut a very long screenshot into parts with the [image splitter](/tools/image-splitter) first."
+    }
+  ]
+}

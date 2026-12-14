@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09",
+  "updated": "2026-12-14",
   "overview": {
     "heading": "How Translate Text in Image works",
     "paragraphs": [
@@ -50,6 +50,10 @@
     {
       "title": "Read a picture from a chat or a social post",
       "description": "Translate a picture someone sent you that has text embedded in it, where copying the text out is not possible."
+    },
+    {
+      "title": "Get the gist before you translate",
+      "description": "If you only need to know what a picture says, the free [summarize text from image](/tools/summarize-text-from-image) tool reads it and writes a short summary, with the full text, in English, Spanish, German, French or Japanese. Use this maker when the picture itself should say it in another language. The guide to [summarizing text from an image](/blog/how-to-summarize-text-from-an-image) shows how."
     }
   ],
   "tips": [

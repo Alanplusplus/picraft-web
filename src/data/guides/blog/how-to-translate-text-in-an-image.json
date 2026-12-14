@@ -5,7 +5,7 @@
   "summary": "To understand a sign or a menu, point Google Translate's camera at it and read the translation on your screen. To get a new picture with the text replaced by the translation, in the same style and layout, use an AI image editor such as PiCraft's Translate Text in Image. Have a native speaker check the result before you print or publish it.",
   "topic": "Translation",
   "published": "2026-12-09",
-  "updated": "2026-12-09",
+  "updated": "2026-12-14",
   "scene": "translate-text-in-image",
   "relatedScenes": [
     "edit-text-in-image",
@@ -15,13 +15,15 @@
   "relatedGuides": [
     "blog:how-to-edit-text-in-an-image",
     "blog:how-to-remove-text-from-an-image",
-    "blog:youtube-thumbnail-best-practices"
+    "blog:youtube-thumbnail-best-practices",
+    "blog:how-to-summarize-text-from-an-image"
   ],
   "sections": [
     {
       "heading": "Two jobs: understand the text, or make a translated picture",
       "paragraphs": [
-        "Translating the text in an image can mean two different things. You may only want to read it, for example a sign, a menu or a label while traveling. Or you may want a new picture with the words already translated, so you can send it, post it or print it. Different tools do each job."
+        "Translating the text in an image can mean two different things. You may only want to read it, for example a sign, a menu or a label while traveling. Or you may want a new picture with the words already translated, so you can send it, post it or print it. Different tools do each job.",
+        "If you only need the gist of a picture and not a translated copy, the free [summarize text from image](/tools/summarize-text-from-image) tool reads it and writes the summary in English, Spanish, German, French or Japanese. The guide to [summarizing text from an image](/blog/how-to-summarize-text-from-an-image) explains how."
       ],
       "table": {
         "columns": [

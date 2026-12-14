@@ -1,0 +1,151 @@
+{
+  "updated": "2026-12-14",
+  "overview": {
+    "heading": "How Change Color in Image works",
+    "paragraphs": [
+      "You upload one photo, choose what to recolor, type the new color and, if the photo has several similar things, add a short note about which one. PiCraft sends the photo and a written instruction to an AI image model, which draws the photo again with only that thing in a new color. The instruction asks for a recolor the way real dye or paint would behave: the texture, the pattern, the folds, the highlights, the reflections and the shadows stay, so the new color follows the light that was already in the picture.",
+      "This is different from a paint bucket or a hue slider. A flat fill spills over the edges and turns a satin dress or a brick wall into a cartoon, and a hue slider shifts every pixel of a similar tone, including skin and sky. Here the model works out what the thing is, recolors all of it up to its edges and leaves the rest alone. Nine choices are tuned for the common jobs: clothes, a dress, eyes, room walls, a house exterior, cabinets, a car, a sofa or other furniture, and any one object you name.",
+      "In our own tests on 29 AI-made stand-in photos, from close portraits to whole houses, the right thing changed every time and the rest of each picture stayed visually the same. That is a small test on clean photos, not a promise. Real photos with deep shadows, small objects or several look-alike things are harder, and the whole picture is drawn again, so fine detail can shift. That is why the page asks you to compare the result with your original, and why a color you plan to paint, print or buy should be tested on a real sample first."
+    ]
+  },
+  "whatYouGet": [
+    {
+      "title": "The same photo with one thing recolored",
+      "description": "The thing you chose changes color everywhere it appears in the picture, up to its edges, with its texture, folds, highlights and shadows kept. Everything else is left as it was."
+    },
+    {
+      "title": "A JPG and a lossless PNG",
+      "description": "Both files are the same recolor. The JPG is small enough to post or send. The PNG keeps every pixel, which suits further editing or printing."
+    },
+    {
+      "title": "The shape of your own photo",
+      "description": "A tall portrait stays tall and a wide room stays wide. Nothing is cropped to a preset size, and the long side is up to 2560 px."
+    },
+    {
+      "title": "Nine kinds of target with their own care",
+      "description": "Each choice adds a short instruction about what has to stay the same, such as the pupils and the catchlights of an eye, the roof and the trim of a house, or the glass and the wheels of a car."
+    }
+  ],
+  "useCases": [
+    {
+      "title": "Try a paint color before you buy it",
+      "description": "See a wall, a set of cabinets or the outside of a house in a new color on your own photo, then test a real sample in your own light before you open a can. The picture is a preview, not a color match."
+    },
+    {
+      "title": "Compare cabinet and sofa colors",
+      "description": "Look at navy lower cabinets under oak uppers, or a sofa in mustard and in dusty blue, without ordering fabric or paint samples first."
+    },
+    {
+      "title": "Preview a car color or a wrap",
+      "description": "Try silver, matte blue or metallic green on a photo of your own car before you talk to a shop. It shows the idea, not the real finish of a wrap or a paint job."
+    },
+    {
+      "title": "Pick the color of a dress or a jacket",
+      "description": "Show a bridal party, a tailor or a shop how a dress or a coat would look in another color, with the sheen of the fabric and its folds kept."
+    },
+    {
+      "title": "Change the eye color in a portrait",
+      "description": "Try hazel, gray-blue or amber on a portrait, a profile picture or a reference photo for a costume. Natural shades look the most believable."
+    },
+    {
+      "title": "Show a color you have not made yet",
+      "description": "Mock up a second color of a chair, a bag or a bicycle from one photo before the first sample exists, and label it as a rendering. Do not use it to show a color you do not sell as if it were in stock."
+    }
+  ],
+  "tips": [
+    {
+      "title": "Name the color in words people use",
+      "description": "\"Dusty rose\", \"forest green\" and \"warm off-white\" give the AI more to go on than \"pink\", \"green\" or \"white\". Add a finish when it matters: matte, satin, metallic or glossy."
+    },
+    {
+      "title": "Use a hex code when you have one",
+      "description": "A code such as #2E7D5B from a swatch, a brand guide or a design file is matched closely, though not to the exact pixel. Check the result next to your swatch on the same screen."
+    },
+    {
+      "title": "Use the note when the photo has look-alikes",
+      "description": "Two garments, several walls or a row of cabinets: say which one, for example \"only the jacket, not the t-shirt\" or \"only the wall behind the sofa\". In our tests the note kept the other garment and the other walls as they were."
+    },
+    {
+      "title": "Pick the closest target",
+      "description": "The choice tells the model what to keep: the catchlights of an eye, the trim of a room, the glass of a car. Use Something else for anything that is not listed, and name it in the note."
+    },
+    {
+      "title": "Start from a sharp photo in even light",
+      "description": "Deep shadows and strong reflections hide the true color of a thing. A photo in daylight, with the whole thing in view, gives the AI the most to follow."
+    },
+    {
+      "title": "Create again after a big jump",
+      "description": "A move from a very dark color to a very light one, or the other way round, is the hardest change. If the first result still shows traces of the old color, create again: each run is a new attempt."
+    },
+    {
+      "title": "Zoom in before you use the result",
+      "description": "Look at the edges of the thing, at its shadows and at the objects next to it. If a patch of the old color is left or the new color spilled over, create again."
+    },
+    {
+      "title": "How to name a color and handle hard cases",
+      "description": "The guide to [changing the color of an object in a photo](/blog/how-to-change-the-color-of-an-object-in-a-photo) compares a Hue/Saturation layer with an AI recolor, shows how to name a color, and lists the hard cases and what to do about them."
+    }
+  ],
+  "styleGuide": {
+    "heading": "What do you want to recolor?",
+    "intro": "Each choice adds a short instruction about what to keep. Pick the closest one. Most of them have their own page with examples and tips.",
+    "items": [
+      {
+        "title": "Clothes",
+        "description": "A shirt, a sweater, a hoodie, a jacket or a coat. Skin, hair, shoes and other garments keep their colors. See [change clothes color in a photo](/create/change-color-in-image/clothes-color)."
+      },
+      {
+        "title": "Dress",
+        "description": "A dress or a gown with its sleeves and skirt. A print stays visible under the new color. See [change dress color in a photo](/create/change-color-in-image/dress-color)."
+      },
+      {
+        "title": "Eyes",
+        "description": "The irises of both eyes. The pupils, the catchlights and the eyelids stay. See [change eye color in a photo](/create/change-color-in-image/eye-color)."
+      },
+      {
+        "title": "Room walls",
+        "description": "The painted walls of a room. The ceiling, the trim, the doors, the windows and the furniture stay. See [change wall color in a photo](/create/change-color-in-image/wall-color)."
+      },
+      {
+        "title": "House exterior",
+        "description": "Siding, stucco, plaster or painted brick. The roof, the windows, the doors and the trim stay. See [change house color in a photo](/create/change-color-in-image/house-color)."
+      },
+      {
+        "title": "Cabinets",
+        "description": "Kitchen cabinets, a vanity or built-ins, upper and lower. The countertops, the backsplash and the appliances stay. See [change cabinet color in a photo](/create/change-color-in-image/cabinet-color)."
+      },
+      {
+        "title": "Car",
+        "description": "The painted body panels. The glass, the wheels, the trim, the lights and the plate stay. See [change car color in a photo](/create/change-color-in-image/car-color)."
+      },
+      {
+        "title": "Sofa or furniture",
+        "description": "The upholstery or the painted surface of a sofa, a chair, a bed or a table. The floor, the rug and the other furniture stay. See [change sofa and furniture color in a photo](/create/change-color-in-image/sofa-furniture-color)."
+      },
+      {
+        "title": "Something else",
+        "description": "Any one object you name in the note, such as a bicycle or a front door. Everything around it stays."
+      }
+    ]
+  },
+  "checklist": {
+    "heading": "Before you paint, print, post or buy",
+    "items": [
+      "Look at the whole picture next to your original, not only at the thing you recolored.",
+      "Check the edges of the recolored thing for a thin line of the old color, or a stain of the new color on what is next to it.",
+      "Check that everything you meant to keep, such as the trim, the glass, the other garment or the cushions, kept its color.",
+      "Compare the color with your swatch or your hex code on the same screen, and remember that screens and light change how a color looks.",
+      "For paint, fabric or a car wrap, test a real sample in the light of the room or the street before you buy.",
+      "Keep the original file: an AI recolor is a new picture, not a replacement for the source.",
+      "Do not use a recolored picture to show a product, a vehicle or a room as something it is not, for example in a listing, a claim or an ad."
+    ]
+  },
+  "limits": [
+    "The whole picture is drawn again, so it is not a pixel-for-pixel copy of the parts you did not change. Fine texture, small text and faces in the background can shift slightly.",
+    "The color is matched closely, not exactly. A photo is not a measurement of color, and the result depends on the light that was in your picture.",
+    "One thing is recolored per run, everywhere it appears. A second thing is a second run. The note can narrow a run to one garment, one wall or one set of cabinets, though not every picture will follow it.",
+    "Very dark, very small or heavily shadowed things, mirrors and glass are harder, and a big jump such as black to white can leave traces of the old color. Create again if it does.",
+    "It does not change hair color. Use the [Hairstyle Try-On Maker](/create/hairstyle-try-on-maker) for that, and a graphics editor for flat logos and icons.",
+    "It is not for photos of children or IDs, or for any picture meant to mislead. The [Acceptable Use Policy](/aup) forbids that."
+  ]
+}

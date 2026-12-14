@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useId, useRef, useState } from "react";
 
 import { useTr } from "@/components/locale-provider";
 import { trackEvent } from "@/lib/analytics";
@@ -13,6 +13,7 @@ import type { CombineSample } from "@/lib/types";
 import { Collage } from "./collage";
 import { PhotoDrop } from "./photo-drop";
 import { TileStrip } from "./sample-stage";
+import { Select } from "./select";
 import { UploadNotice } from "./upload-notice";
 import { Workbench } from "./workbench";
 
@@ -53,6 +54,7 @@ let nextId = 1;
  */
 export function CombineTool({ slug, prompt, samples = [] }: { slug: string; prompt: string; samples?: CombineSample[] }) {
   const tr = useTr();
+  const columnsId = useId();
   const [items, setItems] = useState<Item[]>([]);
   const [options, setOptions] = useState<CombineOptions>(DEFAULT_COMBINE);
   const [reading, setReading] = useState(false);
@@ -374,21 +376,21 @@ export function CombineTool({ slug, prompt, samples = [] }: { slug: string; prom
 
           {options.layout === "grid" && (
             <>
-              <label className="block">
-                <span className="text-sm font-semibold text-ink-950">{tr("Columns")}</span>
-                <select
-                  value={options.columns}
-                  onChange={(event) => set({ columns: Number(event.target.value) })}
-                  className="mt-2 block w-full rounded-lg border border-ink-300 bg-white px-3 py-2 text-sm text-ink-900"
-                >
-                  <option value={0}>{tr("Automatic ({columns})", { columns })}</option>
-                  {[2, 3, 4].map((n) => (
-                    <option key={n} value={n}>
-                      {n}
-                    </option>
-                  ))}
-                </select>
-              </label>
+              <div>
+                <p id={`${columnsId}-label`} className="mb-2 text-sm font-semibold text-ink-950">
+                  {tr("Columns")}
+                </p>
+                <Select
+                  id={columnsId}
+                  labelledBy={`${columnsId}-label`}
+                  value={String(options.columns)}
+                  options={[
+                    { value: "0", label: tr("Automatic ({columns})", { columns }) },
+                    ...[2, 3, 4].map((n) => ({ value: String(n), label: String(n) })),
+                  ]}
+                  onChange={(value) => set({ columns: Number(value) })}
+                />
+              </div>
               <div>
                 <p className="text-sm font-semibold text-ink-950">{tr("Each picture")}</p>
                 <div role="radiogroup" aria-label={tr("How a picture fills its cell")} className="mt-2 flex flex-wrap gap-2">

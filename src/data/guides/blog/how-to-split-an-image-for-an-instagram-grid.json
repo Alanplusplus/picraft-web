@@ -1,0 +1,253 @@
+{
+  "title": "How to Split a Photo into an Instagram Grid: Size and Order",
+  "h1": "How to Split a Photo into an Instagram Grid (3×3, 3×4 and Carousel)",
+  "description": "Split one photo into a 3×3 Instagram grid or carousel slides: the piece size to use, the order to post them in, and how to fix a wrong order after you post.",
+  "summary": "To split a photo into an Instagram grid, cut it into 3:4 pieces up to 1080 px wide, for example nine pieces of 1024 × 1365 px from a picture of 3072 × 4096 px. Post the pieces from the bottom right to the top left, because Instagram shows the newest post first. Since June 2026 you can also drag posts into place with Reorder grid, so a wrong order no longer means deleting everything and starting again.",
+  "topic": "Instagram",
+  "published": "2026-12-14",
+  "updated": "2026-12-14",
+  "scene": "photo-trend-maker",
+  "relatedScenes": [
+    "vision-board-maker",
+    "photo-to-sketch-maker"
+  ],
+  "relatedGuides": [
+    "blog:ai-photo-trends-right-now",
+    "blog:best-source-photos-for-ai-photo-trends",
+    "blog:vision-board-ideas"
+  ],
+  "sections": [
+    {
+      "heading": "What size should each piece be?",
+      "paragraphs": [
+        "Instagram keeps a photo's shape when its ratio is between 1.91:1 and 3:4, and it works at up to 1080 px of width ([Instagram Help Center](https://help.instagram.com/1631821640426723)). Since January 2025 the profile grid has shown tall rectangles instead of squares, and creator tools measure the tile at 3:4 ([Planoly](https://www.planoly.com/blog/guide-to-instagrams-new-vertical-grid)). Instagram does not publish the tile size itself, so 3:4 is the working shape, and the ideal piece is 1080 × 1440 px. The splitter takes pictures of up to 4096 px on the longest side, so the pieces it makes are a little smaller, and Instagram keeps photos between 320 and 1080 px wide as they are."
+      ],
+      "table": {
+        "caption": "Grid layouts with 3:4 pieces",
+        "columns": [
+          "Grid",
+          "Pieces",
+          "Shape of the whole picture",
+          "Whole picture for 1080 px pieces",
+          "Largest pieces in the splitter"
+        ],
+        "rows": [
+          [
+            "3×1",
+            "3",
+            "9:4",
+            "3240 × 1440 px",
+            "1365 × 1820 px"
+          ],
+          [
+            "3×2",
+            "6",
+            "9:8",
+            "3240 × 2880 px",
+            "1365 × 1820 px"
+          ],
+          [
+            "3×3",
+            "9",
+            "3:4",
+            "3240 × 4320 px",
+            "1024 × 1365 px"
+          ],
+          [
+            "3×4",
+            "12",
+            "9:16",
+            "3240 × 5760 px",
+            "768 × 1024 px"
+          ]
+        ]
+      },
+      "after": [
+        "Pick the layout that matches your picture: 3×1 for a panorama or a banner, 3×2 for a landscape photo, 3×3 for a portrait photo from a phone and 3×4 for a tall, Story-shaped picture. A smaller picture works too, with smaller pieces: a picture of 1080 × 1440 px split 3×3 gives pieces of 360 × 480 px. On your profile each piece is shown at about a third of the screen width, so that is enough for the grid itself, but a piece that someone opens looks softer."
+      ]
+    },
+    {
+      "heading": "How to split the photo in four steps",
+      "paragraphs": [
+        "The free [image splitter](/tools/image-splitter) cuts the picture in your browser, so nothing is uploaded."
+      ],
+      "items": [
+        "Drop in a JPG, PNG or WebP picture of up to 12 MB.",
+        "Choose 3×3, or set the columns and rows yourself, and pick the Portrait 3:4 piece shape.",
+        "If the picture has another shape, Crop to fill trims it around the center, and Fit inside keeps all of it and fills the gap with a color you choose.",
+        "Under Number the pieces choose Instagram posting order, then download all the pieces in one ZIP, as PNG or JPG files."
+      ],
+      "ordered": true,
+      "after": [
+        "The pieces are cut at the picture's own size with no scaling, so the cutting itself does not blur anything. PNG pieces are lossless, and JPG pieces make smaller files."
+      ]
+    },
+    {
+      "heading": "In what order do you post the pieces?",
+      "paragraphs": [
+        "From the bottom right to the top left. Instagram shows the newest post first, so the piece you post last lands in the top left corner. With Instagram posting order chosen, the splitter numbers and names the pieces in the order to post them: piece 1 is the bottom right one and piece 9 is the top left one."
+      ],
+      "table": {
+        "caption": "Which piece to post when, for a 3×3 grid (1 is posted first)",
+        "columns": [
+          "Row",
+          "Left",
+          "Middle",
+          "Right"
+        ],
+        "rows": [
+          [
+            "Top",
+            "9",
+            "8",
+            "7"
+          ],
+          [
+            "Middle",
+            "6",
+            "5",
+            "4"
+          ],
+          [
+            "Bottom",
+            "3",
+            "2",
+            "1"
+          ]
+        ]
+      },
+      "after": [
+        "Post all the pieces in one sitting, one after the other. Anything else you share in between ends up inside the picture.",
+        "Pinned posts stay at the top of the grid ([Instagram Help Center](https://help.instagram.com/318456537074409) allows up to 3), so one or two of them push your picture out of line by that many places. Unpin them until the grid is finished, or pin three so that the picture starts on a full row. The next post you share after the grid sits above it and moves every piece one place along."
+      ]
+    },
+    {
+      "heading": "What if you post the pieces in the wrong order?",
+      "paragraphs": [
+        "Until June 2026 the grid was locked in date order apart from the pinned posts, so a wrong order meant deleting posts and sharing them again. Since June 8, 2026 Instagram has been rolling out Reorder grid in its iPhone and Android apps: long-press a post and drag it where you want it, and pinned posts stay at the top ([The Verge](https://www.theverge.com/tech/946458/instagram-is-finally-letting-everyone-reorganize-their-grid)).",
+        "That makes a mistake fixable, but it is hand work for every piece that is out of place, so posting in order is still the quicker way. It is also the way to move a later post out of the grid's way without breaking the picture."
+      ]
+    },
+    {
+      "heading": "Plan the picture so the cuts do not hurt",
+      "paragraphs": [
+        "A 3×3 grid has two vertical and two horizontal cuts, and each piece is seen on its own as well as part of the whole."
+      ],
+      "items": [
+        "Keep faces, hands and text away from the cut lines. Put them in the middle of a piece.",
+        "Make every piece worth looking at alone. A piece that is only sky or a blank wall looks like a mistake in the feed.",
+        "Use big, simple shapes. Fine detail that runs across a cut is the first thing people notice.",
+        "With Fit inside, pick a background color that matches the edge of the picture.",
+        "Check the numbered preview before you download. Then post the first piece and see how it sits on your profile before you post the rest.",
+        "To check a piece against a platform's size and format rules, use the [image size checker](/tools/image-size-checker)."
+      ]
+    },
+    {
+      "heading": "Split a panorama into carousel slides",
+      "paragraphs": [
+        "A carousel can hold up to 20 photos and videos, and the shape you choose applies to all of them ([Instagram Help Center](https://help.instagram.com/269314186824048)). Instagram added support for 3:4 photos in May 2025, in single posts and in carousels ([The Verge](https://www.theverge.com/news/676549/instagram-3-4-aspect-ratio-photos-phones-square-rectangle)). A wide picture that runs across the slides makes people swipe to see the rest. In the splitter choose one row and one column for each slide."
+      ],
+      "table": {
+        "caption": "Whole-picture size for slides that are 1080 px wide",
+        "columns": [
+          "Slides",
+          "Slide shape",
+          "Whole picture"
+        ],
+        "rows": [
+          [
+            "2",
+            "4:5",
+            "2160 × 1350 px"
+          ],
+          [
+            "3",
+            "4:5",
+            "3240 × 1350 px"
+          ],
+          [
+            "4",
+            "4:5",
+            "4320 × 1350 px"
+          ],
+          [
+            "3",
+            "3:4",
+            "3240 × 1440 px"
+          ],
+          [
+            "4",
+            "3:4",
+            "4320 × 1440 px"
+          ]
+        ]
+      },
+      "after": [
+        "Post the slides in reading order, from left to right, because a carousel is swiped in the order you add the pieces. The order trick for a grid does not apply here."
+      ]
+    },
+    {
+      "heading": "Make the big picture first",
+      "paragraphs": [
+        "A grid is only as good as the picture behind it. The [Photo Trend Maker](/create/photo-trend-maker) gives you a Portrait post of 1080 × 1440 px (3:4) and a Vertical picture of 1080 × 1920 px (9:16), and both can go straight into the splitter: the 3:4 one as a 3×3 grid, the 9:16 one as a 3×4 grid. At that size the pieces are 360 × 480 px, which suits the grid itself. For sharper pieces, start from a camera photo of 3000 px or more across.",
+        "A soft picture can be sharpened first with the free [photo enhancer](/tools/photo-enhancer). To join several pictures into one before you cut, or to put pieces back together, use [combine images](/tools/combine-images)."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "How do I split an image into 9 pieces for Instagram?",
+      "a": "Drop the picture into the [image splitter](/tools/image-splitter), choose 3×3 and the Portrait 3:4 shape, choose Instagram posting order under Number the pieces and download the ZIP. Then post piece 1 first and piece 9, the top left one, last."
+    },
+    {
+      "q": "What size should the pieces of an Instagram grid be?",
+      "a": "Pieces that are 3:4 and up to 1080 px wide, such as 1080 × 1440 px, which is the shape of the profile grid tiles that creator tools report. In the splitter the largest 3×3 pieces are 1024 × 1365 px, cut from a picture of 3072 × 4096 px, and Instagram keeps them as they are. Smaller pictures work, with smaller pieces."
+    },
+    {
+      "q": "In what order do I post a split image on Instagram?",
+      "a": "From the bottom right piece to the top left piece, one after the other. Instagram shows the newest post first, so the last piece you post ends up in the top left corner."
+    },
+    {
+      "q": "Can I rearrange my Instagram grid after posting?",
+      "a": "Yes. Since June 2026, long-pressing a post in the iPhone or Android app offers Reorder grid, and you can drag posts into any order. Pinned posts stay at the top, so unpin one first if you want to move it."
+    },
+    {
+      "q": "Why do my pieces not line up on my profile?",
+      "a": "Usually because of pinned posts, which take the first places in the grid, because something else was posted between the pieces, or because the pieces were posted in the wrong order. Reorder grid can put them right."
+    },
+    {
+      "q": "How do I split a panorama for an Instagram carousel?",
+      "a": "Choose one row and one column for each slide, and the 4:5 or 3:4 shape. Three slides of 1080 × 1350 px need a picture of 3240 × 1350 px. A carousel can have up to 20 photos and videos."
+    },
+    {
+      "q": "Is the splitter free, and is my picture uploaded?",
+      "a": "It is free, with no sign-up, no watermark and no limit. The picture is cut in your browser and is never uploaded."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Instagram Help Center: Image resolution of photos you share on Instagram",
+      "url": "https://help.instagram.com/1631821640426723"
+    },
+    {
+      "label": "Instagram Help Center: Share a post with multiple photos or videos",
+      "url": "https://help.instagram.com/269314186824048"
+    },
+    {
+      "label": "Instagram Help Center: Pin a post to the top of your profile",
+      "url": "https://help.instagram.com/318456537074409"
+    },
+    {
+      "label": "The Verge: Instagram now supports 3:4 photos (May 29, 2025)",
+      "url": "https://www.theverge.com/news/676549/instagram-3-4-aspect-ratio-photos-phones-square-rectangle"
+    },
+    {
+      "label": "The Verge: Instagram is finally letting everyone reorganize their profile grid (June 8, 2026)",
+      "url": "https://www.theverge.com/tech/946458/instagram-is-finally-letting-everyone-reorganize-their-grid"
+    },
+    {
+      "label": "Planoly: A complete guide to Instagram's new vertical grid",
+      "url": "https://www.planoly.com/blog/guide-to-instagrams-new-vertical-grid"
+    }
+  ]
+}

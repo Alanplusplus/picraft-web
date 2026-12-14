@@ -1,0 +1,605 @@
+{
+  "scene": "change-color-in-image",
+  "field": "target",
+  "noun": "option",
+  "collection": "Recolor clothes, walls, cars and more",
+  "updated": "2026-12-13",
+  "styles": [
+    {
+      "value": "eyes",
+      "slug": "eye-color",
+      "label": "Eye color",
+      "seo": {
+        "title": "Change Eye Color in a Photo – Try Blue, Green or Amber",
+        "description": "Change eye color in a photo and keep the lashes, catchlights and skin as they are. Upload a close portrait, type a color, download a JPG or a lossless PNG.",
+        "h1": "Change Eye Color in a Photo"
+      },
+      "summary": "Change the color of the eyes in a portrait and keep the catchlights, the lashes and the skin.",
+      "intro": [
+        "Maybe you wonder how you would look with green eyes, or you need a reference portrait with amber ones for a character. Upload a close, sharp portrait, choose Eyes, type the color, and PiCraft recolors the irises of both eyes and leaves the rest of the face alone.",
+        "In our tests on AI-made stand-in portraits, a woman with brown eyes got bright blue ones, a man with dark brown eyes got emerald green ones, and a woman with light green eyes behind thin round glasses got amber. The pupils, the small highlights called catchlights, the eyelids, the lashes, the skin and the glasses frames did not change."
+      ],
+      "bestFor": [
+        {
+          "title": "A different look for a profile picture",
+          "description": "Imagine hazel or gray-blue eyes on a portrait for a profile, a mood board or a costume idea, without any editing skill."
+        },
+        {
+          "title": "Characters and cosplay references",
+          "description": "Match the eyes in a portrait to a character you are drawing, writing or dressing up as, and use the picture as a reference."
+        },
+        {
+          "title": "A quick fantasy portrait",
+          "description": "Turn a portrait of yourself, or of a friend who agrees, into a storybook look with violet or amber eyes."
+        }
+      ],
+      "designNotes": [
+        {
+          "title": "Natural shades look the most real",
+          "description": "Hazel, light brown, gray-blue, green and amber sit inside the range of real eyes. Neon colors, pure white or pure black give a costume-contact look, which suits a fantasy portrait but not a photo that should look natural."
+        },
+        {
+          "title": "Start from a close, sharp portrait",
+          "description": "A head-and-shoulders photo or closer, with both eyes open and facing the camera, gives the AI enough of the iris to work with. In a full-length photo the eyes are a few pixels wide, and the result is less reliable."
+        },
+        {
+          "title": "Glasses and glare",
+          "description": "Thin frames, as in our test, are fine. Strong glare on the lenses, tinted lenses and sunglasses hide the eyes, and the AI cannot recolor what it cannot see."
+        },
+        {
+          "title": "Check big jumps closely",
+          "description": "Dark brown to light blue changes how much light the iris shows. Zoom in and check that the edge of the iris and the catchlights still look like part of the same eye, and create again if they do not."
+        }
+      ],
+      "tryThese": [
+        "Photo: a close portrait of a woman with brown eyes. Recolor: Eyes. New color: bright blue.",
+        "Photo: an outdoor portrait of a man with dark eyes. Recolor: Eyes. New color: emerald green.",
+        "Photo: a woman with light green eyes and round glasses. Recolor: Eyes. New color: amber.",
+        "Photo: a head-and-shoulders portrait. Recolor: Eyes. New color: hazel."
+      ],
+      "faq": [
+        {
+          "q": "How do I change eye color in a photo?",
+          "a": "Upload a close, sharp portrait, keep Eyes chosen, type the new color such as hazel, gray-blue or emerald green, and create. You download the result as a JPG and a lossless PNG in the same shape as your photo."
+        },
+        {
+          "q": "Will it change anything besides the iris?",
+          "a": "The instruction keeps the pupils, the catchlights, the eyelids, the lashes and the whites of the eyes exactly as they are, and the rest of the face too. In our tests the skin, the glasses frames and the background stayed the same. Compare both eyes with your original."
+        },
+        {
+          "q": "Does it work on photos taken from far away?",
+          "a": "It works best on close portraits. When the eyes are only a few pixels wide, the AI has little to recolor and the result can look flat or uneven. Crop in on the face first, or use a closer photo."
+        },
+        {
+          "q": "Can I change eye color on an ID or passport photo?",
+          "a": "No. Do not use it for IDs, passports, visas or any photo that has to show how you really look. The [Acceptable Use Policy](/aup) forbids altering documents."
+        },
+        {
+          "q": "Can I change hair color too?",
+          "a": "Not in this maker. The [Hairstyle Try-On Maker](/create/hairstyle-try-on-maker) changes the cut and the color of hair together."
+        }
+      ]
+    },
+    {
+      "value": "wall",
+      "slug": "wall-color",
+      "label": "Wall color",
+      "seo": {
+        "title": "Change Wall Color in a Photo – Paint Color Visualizer",
+        "description": "Preview a new wall color on your own room photo and keep the trim, windows, furniture and shadows. Type a color name or hex code, get a JPG and a PNG.",
+        "h1": "Change Wall Color in a Photo"
+      },
+      "summary": "Preview a new wall color on a photo of your room and keep the trim, the windows and the light.",
+      "intro": [
+        "Before you buy paint, it helps to see a color on your own wall instead of on a small chip. Upload a photo of the room, choose Room walls, type a color name or a hex code, and PiCraft repaints the walls in the picture and leaves the ceiling, the trim, the windows, the doors and the furniture alone.",
+        "In our tests on AI-made stand-in rooms, a white living room turned sage green, a beige bedroom wall turned navy blue and a light gray kitchen corner turned terracotta. The shading across each wall, the baseboards, the curtains, the picture frames and the furniture stayed as they were, and the note \"only the wall behind the sofa\" painted a single deep teal accent wall."
+      ],
+      "bestFor": [
+        {
+          "title": "Choosing between two paint colors",
+          "description": "Make the same photo in two colors and compare them side by side before you buy sample pots."
+        },
+        {
+          "title": "Planning an accent wall",
+          "description": "Try a bold color on one wall and see whether the rest of the room can carry it, before anyone picks up a roller."
+        },
+        {
+          "title": "Showing the idea to a partner or a painter",
+          "description": "A picture of the plan is easier to agree on than a color name, and it takes a minute."
+        }
+      ],
+      "designNotes": [
+        {
+          "title": "Say which walls",
+          "description": "Without a note every wall in the photo is recolored. Add \"only the wall behind the bed\" or \"only the left wall\" for an accent wall, as in our deep teal example."
+        },
+        {
+          "title": "Take the photo in daylight",
+          "description": "A photo with the whole wall in view and soft, even light gives the AI the most to follow. Strong sun patches and dark corners change how a color looks, and the new color keeps those patches."
+        },
+        {
+          "title": "Add the mood, not only the hue",
+          "description": "\"Warm off-white\", \"deep teal\" and \"muted sage\" say more than \"white\", \"blue\" and \"green\". A hex code from a paint chip or a design file works too."
+        },
+        {
+          "title": "It is a preview, not a paint match",
+          "description": "The picture does not know the name of any brand's paint, and your screen and your room light change how a color reads. Buy a sample, paint a patch and look at it in the morning and in the evening before you commit."
+        }
+      ],
+      "tryThese": [
+        "Photo: a living room with white walls and a gray sofa. Recolor: Room walls. New color: sage green.",
+        "Photo: a bedroom with a beige wall behind the bed. Recolor: Room walls. New color: navy blue.",
+        "Photo: a kitchen corner with light gray walls. Recolor: Room walls. New color: terracotta.",
+        "Photo: a living room with white walls. Recolor: Room walls. New color: deep teal. Note: only the wall behind the sofa."
+      ],
+      "faq": [
+        {
+          "q": "How do I preview a wall color on my own photo?",
+          "a": "Upload a photo of the room, keep Room walls chosen, type the color and create. The AI repaints the wall surfaces and keeps the ceiling, the trim, the doors, the windows and the furniture. You download a JPG and a lossless PNG in the shape of your photo."
+        },
+        {
+          "q": "Does it keep the shadows on the wall?",
+          "a": "Yes, that is the point of recoloring like paint instead of filling. The soft gradient where light falls across a wall and the shadow of a lamp or a curtain stay, so the new color looks as if it were on the wall. Compare the result with your original."
+        },
+        {
+          "q": "Can it paint only one wall?",
+          "a": "Yes, add a note such as \"only the wall behind the sofa\". In our test that wall turned deep teal and the other walls stayed white. Describe the wall by something that is in the picture."
+        },
+        {
+          "q": "Will it match the color of the paint I want to buy?",
+          "a": "Not exactly. It matches the color you type closely, but it does not know brand names or paint codes, and a photo on a screen is not a color measurement. Use the picture to choose a direction, then test a real sample."
+        },
+        {
+          "q": "Can I change the color of the outside of a house?",
+          "a": "Yes, with a different choice. Pick [House exterior](/create/change-color-in-image/house-color) for siding, stucco and painted brick, which keeps the roof, the windows and the trim."
+        }
+      ]
+    },
+    {
+      "value": "house",
+      "slug": "house-color",
+      "label": "House color",
+      "seo": {
+        "title": "House Color Visualizer – Change Exterior Color in a Photo",
+        "description": "Preview a new exterior color on a photo of your house and keep the roof, windows, trim and lawn. Type a color, download a JPG or PNG. Try siding or brick.",
+        "h1": "Change House Color in a Photo"
+      },
+      "summary": "Preview a new color for the siding, stucco or brick of a house and keep the roof, the windows and the trim.",
+      "intro": [
+        "A new exterior color is a big and costly decision, and a paint chip the size of a playing card says little about a whole house. Upload a photo of the house taken from the street, choose House exterior, type a color, and PiCraft repaints the walls of the building and leaves the roof, the windows, the doors, the trim, the lawn and the sky alone.",
+        "In our tests on AI-made stand-in houses, white clapboard siding turned sage green with the black shutters and the gray roof kept, a red brick ranch house turned off-white with the brick pattern still showing like painted brick, and a beige craftsman house turned navy blue with its white trim and porch columns kept."
+      ],
+      "bestFor": [
+        {
+          "title": "Repainting siding or stucco",
+          "description": "See the color of the whole wall surface on your own house before a painter quotes the job."
+        },
+        {
+          "title": "Thinking about painting brick",
+          "description": "Try white or a soft gray on brick and see how much of the texture and the mortar lines show through, which is the usual worry with painted brick."
+        },
+        {
+          "title": "Choosing the walls first, the door second",
+          "description": "Recolor the walls, then upload the result again with Something else and the note \"the front door\" to try a door color against the new walls."
+        }
+      ],
+      "designNotes": [
+        {
+          "title": "Shoot from the street in daylight",
+          "description": "A straight-on or slightly angled photo with the whole front of the house in view works best. Dusk, heavy shade from a tree and wet surfaces change how a color reads, and the new color keeps those effects."
+        },
+        {
+          "title": "Painted brick keeps its texture",
+          "description": "The instruction keeps the material, so brick stays brick with a coat of paint on it, mortar lines included. That is a fair preview of painted brick, but do not expect a perfectly smooth, textureless wall."
+        },
+        {
+          "title": "Name the color and the mood",
+          "description": "\"Warm off-white\", \"muted sage\" or \"charcoal blue\" say more than \"white\", \"green\" or \"blue\". A dark color changes how the whole house feels, so zoom in on the result and look at the whole street scene too."
+        },
+        {
+          "title": "Try the trim and the door as separate steps",
+          "description": "The walls change, while the roof, the windows, the trim, the gutters and the garage door keep their colors. For another part, upload the result again, choose Something else and name the part in the note."
+        }
+      ],
+      "tryThese": [
+        "Photo: a white clapboard house with black shutters. Recolor: House exterior. New color: sage green.",
+        "Photo: a red brick ranch house. Recolor: House exterior. New color: off-white.",
+        "Photo: a beige craftsman house with a front porch. Recolor: House exterior. New color: navy blue.",
+        "Photo: a brick townhouse with a dark wooden door. Recolor: Something else. New color: teal. Note: the front door."
+      ],
+      "faq": [
+        {
+          "q": "How do I see a house in a different color?",
+          "a": "Upload a clear photo of the front of the house, choose House exterior, type the color and create. You get a JPG and a lossless PNG of the same photo with only the walls of the building recolored."
+        },
+        {
+          "q": "Will the roof and the windows stay the same?",
+          "a": "They are meant to. The instruction keeps the roof, the windows and their frames, the doors, the trim, the gutters, the garage door, the plants and the sky. In our tests they did stay, and you should still check the edges where the wall meets the trim."
+        },
+        {
+          "q": "Can it show painted brick?",
+          "a": "Yes. A red brick house in our test became off-white and still showed the brick pattern and the mortar lines, as a painted brick wall would. Real paint can fill the texture more than a picture shows, so treat it as an idea."
+        },
+        {
+          "q": "Is this an exterior paint color visualizer?",
+          "a": "It does the same job for a photo of your own house: it shows an idea of a color on your own building. It does not know paint brands or color codes, and light changes how a color looks, so test a real sample on the wall before you buy paint."
+        },
+        {
+          "q": "Can it recolor a wall inside a room?",
+          "a": "Yes. Choose [Room walls](/create/change-color-in-image/wall-color) for the walls inside a room."
+        }
+      ]
+    },
+    {
+      "value": "clothes",
+      "slug": "clothes-color",
+      "label": "Clothes color",
+      "seo": {
+        "title": "Change Clothes Color in a Photo – Recolor a Shirt or Coat",
+        "description": "Change the color of a shirt, hoodie, jacket or coat in a photo and keep the fabric, folds and shadows. Type a color or hex code, download a JPG or a PNG.",
+        "h1": "Change Clothes Color in a Photo"
+      },
+      "summary": "Recolor a shirt, a hoodie, a jacket or a coat in a photo and keep the fabric, the folds and the shadows.",
+      "intro": [
+        "A jacket you almost bought in another color, a team shirt that came in the wrong shade, a coat for a product page: the garment is right and the color is not. Upload the photo, choose Clothes, type the color, and PiCraft recolors the main garment and leaves the skin, the face, the hair, the shoes and the other clothes alone.",
+        "In our tests on AI-made stand-in photos, a gray hoodie turned forest green, a black puffer jacket turned mustard yellow, and a beige trench coat turned hot pink from the hex code #E6007E. With a note, only a denim jacket changed while the white t-shirt under it stayed white, and only the man's shirt changed in a photo of two people in white."
+      ],
+      "bestFor": [
+        {
+          "title": "Seeing a garment in another color",
+          "description": "Check a color before you order a second one, or show a tailor what you have in mind."
+        },
+        {
+          "title": "Mocking up color options",
+          "description": "Make a few color versions of one photo for a draft, a mood board or a message to a supplier, and label them as renderings."
+        },
+        {
+          "title": "Fixing the shade of a uniform or a costume",
+          "description": "Turn a team shirt, a staff uniform or a costume into the right color for a poster or a slide when the photo shows the wrong one."
+        }
+      ],
+      "designNotes": [
+        {
+          "title": "Use the note for outfits with several pieces",
+          "description": "Type \"only the jacket, not the t-shirt\" or \"only the man's shirt\" and the other garments keep their colors. Without a note the AI picks the main garment."
+        },
+        {
+          "title": "Fabric words help",
+          "description": "\"Matte charcoal\", \"satin burgundy\" or \"washed denim blue\" carry the finish as well as the hue. The fabric of the original stays, so a knit stays a knit."
+        },
+        {
+          "title": "Dark to light is the harder way",
+          "description": "A black jacket to mustard yellow worked in our test, but a big jump can leave a darker tone in the folds. Zoom in on the seams and creases, and create again if the old color shows."
+        },
+        {
+          "title": "Check the skin and the accessories",
+          "description": "The skin, the hair, the shoes, the bag and the jewelry are meant to keep their colors. A tight look at the hands and the neckline is where a spill would show."
+        }
+      ],
+      "tryThese": [
+        "Photo: a man in a gray hoodie. Recolor: Clothes. New color: forest green.",
+        "Photo: a woman in a denim jacket over a white t-shirt. Recolor: Clothes. New color: burgundy. Note: only the jacket, not the t-shirt.",
+        "Photo: a man in a black puffer jacket. Recolor: Clothes. New color: mustard yellow.",
+        "Photo: a woman in a beige trench coat. Recolor: Clothes. New color: #E6007E. Note: the trench coat."
+      ],
+      "faq": [
+        {
+          "q": "How do I change the color of clothes in a photo?",
+          "a": "Upload the photo, keep Clothes chosen, type the new color or a hex code and create. The main garment changes color and keeps its fabric, folds and shadows. You download a JPG and a lossless PNG."
+        },
+        {
+          "q": "What if two people wear the same color?",
+          "a": "Use the note. In our test a man and a woman both wore white, and \"only the man's shirt\" turned his shirt light blue while her blouse stayed white. Describe the garment by who wears it."
+        },
+        {
+          "q": "Will a pattern or a logo on the shirt stay?",
+          "a": "The pattern and the texture of the fabric are kept. A printed logo or small text can shift because the whole picture is redrawn, so check it. For a dress with a print, see [change dress color in a photo](/create/change-color-in-image/dress-color)."
+        },
+        {
+          "q": "Can I use a hex code for a brand color?",
+          "a": "Yes. Type the code, for example #E6007E, and the garment is recolored to a close match. It is not exact to the pixel, so compare it with your swatch on the same screen."
+        },
+        {
+          "q": "Can I recolor the clothes in a photo of a child?",
+          "a": "No. Do not upload photos of children, including your own child and group photos in which a child appears. The [Acceptable Use Policy](/aup) covers this."
+        }
+      ]
+    },
+    {
+      "value": "dress",
+      "slug": "dress-color",
+      "label": "Dress color",
+      "seo": {
+        "title": "Change Dress Color in a Photo – Try Any Color Online",
+        "description": "Change the color of a dress or gown in a photo and keep the sheen, the folds and the print. Type a color, download a JPG or a PNG. See red satin turn emerald.",
+        "h1": "Change Dress Color in a Photo"
+      },
+      "summary": "Recolor a dress or a gown in a photo and keep the sheen, the folds and any print.",
+      "intro": [
+        "Dresses are bought for their color, and a color is hard to imagine from a swatch or from a photo of another shade. Upload a photo of the dress being worn, choose Dress, type the new color, and PiCraft recolors the whole garment, sleeves and skirt included, and leaves the skin, the hair, the shoes, the jewelry and the bag in their own colors.",
+        "In our tests on AI-made stand-in photos, a red satin midi dress turned emerald green, cobalt blue and blush pink with the same sheen and folds each time, a white cotton sundress turned lavender, a royal blue satin gown turned burgundy, and a white and pink floral dress turned navy with the small flower print still visible."
+      ],
+      "bestFor": [
+        {
+          "title": "Bridal parties and events",
+          "description": "Show a bridesmaid group or a guest list how a dress would look in sage, dusty blue or burgundy before anyone orders."
+        },
+        {
+          "title": "Boutiques and small sellers",
+          "description": "Mock up a second color of a dress you can make, and label it as a rendering until the real one exists."
+        },
+        {
+          "title": "Deciding between two colors",
+          "description": "Compare two colors of a dress you are about to buy on the same photo, with the same pose and light."
+        }
+      ],
+      "designNotes": [
+        {
+          "title": "The fabric stays",
+          "description": "The sheen of satin, the matte of cotton and the drape of a skirt carry over to the new color, because the AI recolors like dye. Put a fabric word in the color, for example \"satin burgundy\", to keep the finish in mind."
+        },
+        {
+          "title": "Prints stay visible",
+          "description": "On a floral or patterned dress the print is kept and the base color changes, so a white and pink floral became a navy dress with small flowers. Do not expect a plain dress from a printed one."
+        },
+        {
+          "title": "Light to dark and dark to light",
+          "description": "White to lavender and royal blue to burgundy both worked. Pale colors on a dark dress, and the reverse, are the changes where traces of the old color are most likely, so check the folds and the hem."
+        },
+        {
+          "title": "Check what should not change",
+          "description": "The shoes, the bag, the jewelry, the skin and the background are meant to stay. Zoom in on thin straps, lace edges and the hem, where the old color is most likely to be left."
+        }
+      ],
+      "tryThese": [
+        "Photo: a woman in a red satin midi dress. Recolor: Dress. New color: emerald green.",
+        "Photo: a woman in a white cotton sundress. Recolor: Dress. New color: lavender.",
+        "Photo: a woman in a royal blue satin gown. Recolor: Dress. New color: burgundy.",
+        "Photo: a woman in a floral print summer dress. Recolor: Dress. New color: navy blue."
+      ],
+      "faq": [
+        {
+          "q": "How do I change the color of a dress in a photo?",
+          "a": "Upload a photo of the dress, keep Dress chosen, type the new color and create. The whole garment, sleeves and skirt included, is recolored with its sheen, folds and shadows kept, and you download a JPG and a lossless PNG."
+        },
+        {
+          "q": "Will the fabric look the same?",
+          "a": "The texture and the way light falls on it are kept, so satin stays glossy and cotton stays matte. The AI is told to recolor like dye. Compare the result with your original, because fine detail can shift."
+        },
+        {
+          "q": "What happens to a printed dress?",
+          "a": "The print stays and the base color changes. In our test a white dress with small pink flowers became a navy dress with the flowers still visible. A printed dress does not turn into a plain one."
+        },
+        {
+          "q": "Can I use it to sell dresses online?",
+          "a": "Only for what you really make or sell, and label the picture as a rendering. Do not show a color you do not offer as if it were in stock. The [Acceptable Use Policy](/aup) forbids pictures that mislead."
+        },
+        {
+          "q": "What about shirts, jackets and coats?",
+          "a": "Use [Clothes](/create/change-color-in-image/clothes-color), which keeps a second garment such as a t-shirt under a jacket as it is."
+        }
+      ]
+    },
+    {
+      "value": "car",
+      "slug": "car-color",
+      "label": "Car color",
+      "seo": {
+        "title": "Car Color Changer – Change Car Color in a Photo Online",
+        "description": "Change a car's color in a photo and keep the glass, wheels, lights and reflections. Type a color like matte blue and get a JPG or PNG to preview a repaint.",
+        "h1": "Change Car Color in a Photo"
+      },
+      "summary": "Preview a new paint or wrap color on a photo of a car and keep the glass, the wheels and the reflections.",
+      "intro": [
+        "Before a repaint or a wrap, the question is simple: would this color suit the car? Upload a photo of the car, choose Car, type a color and a finish, and PiCraft recolors the painted body and leaves the windows, the tires and wheels, the chrome and black trim, the lights, the license plate and the road alone.",
+        "In our tests on AI-made stand-in cars, a red hatchback turned matte blue, a white SUV by the sea turned metallic green, and a black sedan at dusk turned silver while the reflections of a lit-up building and of the wet street stayed in the paint."
+      ],
+      "bestFor": [
+        {
+          "title": "Planning a repaint or a wrap",
+          "description": "Try three colors on the same photo before you ask a shop for a quote."
+        },
+        {
+          "title": "Custom builds and mock-ups",
+          "description": "Show a paint idea to a friend or a shop before the first panel is sprayed."
+        },
+        {
+          "title": "Stories, posters and game references",
+          "description": "Change the color of a car in a photo for a scene, a poster or a reference image. Keep it out of any real sale or claim."
+        }
+      ],
+      "designNotes": [
+        {
+          "title": "Add the finish to the color",
+          "description": "\"Matte blue\", \"metallic green\" and \"pearl white\" tell the AI how the paint should catch light. In our tests the matte blue looked soft and flat, and the metallic green showed stronger highlights."
+        },
+        {
+          "title": "Reflections stay in the paint",
+          "description": "Because the recolor keeps highlights and reflections, a lit-up building or a wet road still shows on the new color, as it would on real paint. Dark colors show them less and light colors show them more."
+        },
+        {
+          "title": "Wheels, glass and trim are left alone",
+          "description": "The windows, tires, wheels, chrome, black trim and lights keep their colors. To try another color for the roof or the wheels, upload the result again, choose Something else and name the part in the note."
+        },
+        {
+          "title": "Pick a clear side or three-quarter view",
+          "description": "A photo of the whole car in daylight, from the side or the three-quarter front, works best. Tight crops of a door, photos through a windshield and cars under snow or dust are harder."
+        }
+      ],
+      "tryThese": [
+        "Photo: a red compact hatchback on a street. Recolor: Car. New color: matte blue.",
+        "Photo: a white SUV by the coast. Recolor: Car. New color: metallic green.",
+        "Photo: a black sedan at dusk. Recolor: Car. New color: silver.",
+        "Photo: a gray hatchback in daylight. Recolor: Car. New color: pearl white."
+      ],
+      "faq": [
+        {
+          "q": "How do I change the color of a car in a photo?",
+          "a": "Upload a photo of the whole car, keep Car chosen, type a color and a finish, and create. The painted panels change color, and the glass, wheels, trim, lights and license plate keep theirs."
+        },
+        {
+          "q": "Is it a good preview of a wrap or a repaint?",
+          "a": "It is a first idea of the color on your own car, not a sample of the finish. A real wrap or paint has its own gloss and flake that a picture cannot show, so ask the shop for a physical sample."
+        },
+        {
+          "q": "Does it keep the reflections?",
+          "a": "Yes, that is part of the instruction. In our test a black sedan turned silver and still reflected the lights of the building and the wet street. Check the reflections on the glass and the chrome, which should stay as they were."
+        },
+        {
+          "q": "Can I change the color of a car for a listing or an insurance claim?",
+          "a": "No. Do not use a recolored picture to show a vehicle as something it is not, in a listing, a claim or an ad. The [Acceptable Use Policy](/aup) forbids pictures that mislead."
+        },
+        {
+          "q": "Can I change the wheels or the roof separately?",
+          "a": "Not with this choice, which recolors the painted body. For another part, upload the result again, choose Something else and name the part in the note, such as \"the roof\", and check that the rest stayed as it was."
+        }
+      ]
+    },
+    {
+      "value": "cabinets",
+      "slug": "cabinet-color",
+      "label": "Cabinet color",
+      "seo": {
+        "title": "Kitchen Cabinet Color Visualizer – Change Cabinet Color",
+        "description": "Preview a new color for your kitchen cabinets on a photo and keep the countertops, backsplash and appliances. Type a color, download a JPG or a lossless PNG.",
+        "h1": "Change Kitchen Cabinet Color in a Photo"
+      },
+      "summary": "Preview a new color for kitchen cabinets and keep the countertops, the backsplash and the appliances.",
+      "intro": [
+        "Painting or refacing cabinets changes a kitchen more than almost anything else, and a color is hard to judge from a small door sample. Upload a photo of your kitchen, choose Cabinets, type a color, and PiCraft recolors the doors, the drawer fronts and the frames while the countertop, the backsplash, the handles and the appliances stay as they are.",
+        "In our tests on AI-made stand-in kitchens, white shaker cabinets turned sage green, dark espresso cabinets turned white, and honey oak lower cabinets turned navy blue while the upper cabinets stayed oak, the two-tone look many people are after. On the oak the wood grain still showed through the new color, like a thin coat of paint."
+      ],
+      "bestFor": [
+        {
+          "title": "Comparing painted colors",
+          "description": "Try white, sage and navy on the same photo before you pay for paint or a spray finish."
+        },
+        {
+          "title": "Planning a two-tone kitchen",
+          "description": "Use a note such as \"only the lower cabinets\" to see a dark base with light uppers, or the other way round."
+        },
+        {
+          "title": "Other cabinets in the house",
+          "description": "The choice is also written for a bathroom vanity or built-in cabinets, though our tests were kitchens. Name the piece in the note if the photo has more than one set."
+        }
+      ],
+      "designNotes": [
+        {
+          "title": "Say upper, lower or both",
+          "description": "By default all the cabinets in the picture change. Add \"only the lower cabinets\" or \"only the island\" for a two-tone kitchen. In our test the upper oak cabinets stayed oak, and the side panel of the peninsula changed with the lower run."
+        },
+        {
+          "title": "Wood grain can show through",
+          "description": "The recolor keeps the material, so oak grain stays visible under navy or green, like a stain or a thin coat of paint. If you want to picture a smooth, grain-free paint finish, treat the grain as a limit of the preview."
+        },
+        {
+          "title": "Dark to light is the big jump",
+          "description": "Espresso to white is the hardest direction. Check the inside edges of the door panels and the gaps between doors for dark traces, and create again if you see them."
+        },
+        {
+          "title": "Check what should not change",
+          "description": "The countertop, the backsplash, the handles, the sink and the appliances keep their colors. Zoom in on the handles and on the edge of the countertop, where a color most often spills."
+        }
+      ],
+      "tryThese": [
+        "Photo: a kitchen with white shaker cabinets. Recolor: Cabinets. New color: sage green.",
+        "Photo: a kitchen with honey oak cabinets. Recolor: Cabinets. New color: navy blue. Note: only the lower cabinets.",
+        "Photo: a kitchen with dark espresso cabinets. Recolor: Cabinets. New color: white.",
+        "Photo: a kitchen with gray flat-panel cabinets. Recolor: Cabinets. New color: warm greige."
+      ],
+      "faq": [
+        {
+          "q": "How do I change the color of kitchen cabinets in a photo?",
+          "a": "Upload a photo of the kitchen with the cabinets in view, keep Cabinets chosen, type the new color and create. The doors, the drawer fronts and the frames are recolored, and the countertop, the backsplash and the appliances keep their colors."
+        },
+        {
+          "q": "Can I recolor only the lower cabinets?",
+          "a": "Yes. Add the note \"only the lower cabinets\". In our test the lower cabinets turned navy blue and the upper oak cabinets stayed as they were. Name the part of the kitchen that is in your picture."
+        },
+        {
+          "q": "Will the handles change color too?",
+          "a": "They are meant to stay. In our tests the metal handles kept their color on sage green and on navy blue cabinets. Check them in your own result, because small hardware is the kind of detail that can shift."
+        },
+        {
+          "q": "Does it work for refacing or new doors?",
+          "a": "It shows a new color on the cabinets you have. It does not change the shape of the doors, add new hardware or show another door style. Use it as a color preview, and ask a cabinet maker about the real finish."
+        },
+        {
+          "q": "Is it a kitchen cabinet color visualizer?",
+          "a": "It does the same preview job on your own photo. It does not know the names of brand paints or cabinet finishes, so type the color you want or its hex code, and test a real door sample in your kitchen light."
+        }
+      ]
+    },
+    {
+      "value": "furniture",
+      "slug": "sofa-furniture-color",
+      "label": "Furniture color",
+      "seo": {
+        "title": "Change Sofa and Furniture Color in a Photo Online",
+        "description": "Change the color of a sofa, armchair or other furniture in a photo and keep the fabric, leather and shadows. Type a color, download a JPG or a lossless PNG.",
+        "h1": "Change Sofa or Furniture Color in a Photo"
+      },
+      "summary": "Recolor a sofa, an armchair or another piece of furniture and keep the fabric, the creases and the shadows.",
+      "intro": [
+        "A sofa is a long-lived decision, and fabric swatches are small. Upload a photo of the room, choose Sofa or furniture, type a color, and PiCraft recolors the upholstery or the painted surface of the main piece and leaves the floor, the walls, the rug and everything else in its own colors.",
+        "In our tests on AI-made stand-in rooms, a beige linen sofa turned mustard yellow and dusty blue, a gray velvet armchair turned emerald green with the pile and the sheen still visible, and a brown leather armchair turned forest green with the creases and the highlights of the leather kept."
+      ],
+      "bestFor": [
+        {
+          "title": "Choosing upholstery before you order",
+          "description": "Compare a sofa in mustard, dusty blue and green on one photo before you commit to a fabric."
+        },
+        {
+          "title": "Repainting or re-covering a chair",
+          "description": "See a painted or reupholstered chair in a new color before you pick up a brush or a needle."
+        },
+        {
+          "title": "Showing a room idea",
+          "description": "Show a partner or a client how a room feels with another main color, before anything is bought."
+        }
+      ],
+      "designNotes": [
+        {
+          "title": "Name the fabric",
+          "description": "\"Velvet emerald green\", \"washed linen dusty blue\" and \"cognac leather\" help the AI hold on to the material. In our tests velvet kept its pile and leather kept its creases."
+        },
+        {
+          "title": "Cushions follow the sofa unless you say so",
+          "description": "In our mustard test the cushions in the same fabric turned yellow with the sofa, and the throw stayed as it was. With the note \"the sofa only, not the cushions\" the cushions kept their color."
+        },
+        {
+          "title": "One piece at a time",
+          "description": "Without a note the main piece of furniture changes. If the photo has an armchair and a sofa, say which one in the note, and run again for the second."
+        },
+        {
+          "title": "Keep the rug and the walls in view",
+          "description": "The floor, the walls, the rug and the decor are meant to stay. If a rug or a wall has the same color as the sofa, check that it did not change with it."
+        }
+      ],
+      "tryThese": [
+        "Photo: a beige linen sofa in a bright living room. Recolor: Sofa or furniture. New color: mustard yellow.",
+        "Photo: the same sofa. Recolor: Sofa or furniture. New color: dusty blue. Note: the sofa only, not the cushions.",
+        "Photo: a gray velvet armchair in a corner. Recolor: Sofa or furniture. New color: emerald green velvet.",
+        "Photo: a brown leather armchair next to a bookshelf. Recolor: Sofa or furniture. New color: forest green."
+      ],
+      "faq": [
+        {
+          "q": "How do I change the color of a sofa in a photo?",
+          "a": "Upload a photo of the room, keep Sofa or furniture chosen, type the new color and create. The upholstery changes color and keeps its texture, creases and shadows, and the floor, the rug and the walls stay."
+        },
+        {
+          "q": "Can it recolor kitchen cabinets or a wall?",
+          "a": "Not with this choice. Use [Cabinets](/create/change-color-in-image/cabinet-color) for kitchen cabinets and [Room walls](/create/change-color-in-image/wall-color) for walls, which keep the countertops and the trim in place."
+        },
+        {
+          "q": "Does it work on leather and velvet?",
+          "a": "Yes, in our tests. A velvet armchair kept its pile and sheen, and a leather armchair kept its creases and highlights in the new color. Very shiny leather and strong patterns are harder, so compare the result with your original."
+        },
+        {
+          "q": "Will it show how my real sofa looks in that color?",
+          "a": "It shows an idea, not a fabric sample. Real fabric has its own weave and color variation, and the light in your room changes how it reads. Ask for a swatch and look at it at home before you order."
+        }
+      ]
+    }
+  ]
+}

@@ -4,10 +4,15 @@
   "description": "Event flyer sizes: US Letter 8.5×11 in with 0.125 in bleed and a 0.25 in safe margin, 1080×1350 px feed posts, 1080×1920 px Stories, and A4 in millimeters.",
   "summary": "Print event flyers at US Letter 8.5×11 in with 0.125 in bleed (8.75×11.25 in at 300 DPI). Post a 1080×1350 px (4:5) image on Instagram and Facebook feeds, and use 1080×1920 px (9:16) for Stories. Bold, simple layouts stay readable when enlarged or viewed small.",
   "published": "2026-10-09",
-  "updated": "2026-10-24",
+  "updated": "2026-12-14",
   "scene": "event-flyer-maker",
   "relatedScenes": ["birthday-invitation-maker", "restaurant-menu-maker", "youtube-thumbnail-maker"],
-  "relatedGuides": ["menu-size", "birthday-invitation-size", "blog:youtube-thumbnail-best-practices"],
+  "relatedGuides": [
+    "menu-size",
+    "birthday-invitation-size",
+    "blog:youtube-thumbnail-best-practices",
+    "blog:how-to-make-a-poster-with-ai"
+  ],
   "sections": [
     {
       "heading": "Flyer and social sizes at a glance",
@@ -94,7 +99,8 @@
       "heading": "Make a flyer at Letter and social sizes",
       "paragraphs": [
         "The [Event Flyer Maker](/create/event-flyer-maker) is fixed to portrait US Letter for print: 8.5×11 in with 0.125 in bleed, plus 1080×1350 px for feeds and 1080×1920 px for Stories from the same layout. It does not export native A4 or arbitrary poster sizes.",
-        "For dinner menus on Letter or A4, use the [Restaurant Menu Maker](/create/restaurant-menu-maker) and [menu size](/sizes/menu-size). Party invites at 5×7 in are covered in [birthday invitation size](/sizes/birthday-invitation-size)."
+        "For dinner menus on Letter or A4, use the [Restaurant Menu Maker](/create/restaurant-menu-maker) and [menu size](/sizes/menu-size). Party invites at 5×7 in are covered in [birthday invitation size](/sizes/birthday-invitation-size).",
+        "For a poster rather than a flyer, with a title, a tagline and one big picture, the [AI Poster Maker](/create/ai-poster-maker) makes 18×24 in, 24×36 in and A3 posters. The guide to [making a poster with AI](/blog/how-to-make-a-poster-with-ai) compares the sizes."
       ]
     }
   ],

@@ -1,0 +1,234 @@
+{
+  "slug": "change-color-in-image",
+  "name": "Change Color in Image",
+  "category": "trends",
+  "summary": "Recolor clothes, walls, a car, cabinets or eyes in your photo and keep the texture and shadows.",
+  "badge": "9 things to recolor · JPG + PNG",
+  "indexable": true,
+  "seo": {
+    "title": "Change Color in Image – AI Photo Color Changer Online",
+    "description": "Recolor clothes, walls, a car, cabinets or eyes in your photo and keep the texture, light and shadows. Type a color name or hex code, get a JPG and a PNG.",
+    "h1": "Change Color in an Image",
+    "intro": [
+      "Upload a photo, say what you want to recolor and type the new color: a name such as dusty rose or a hex code such as #2E7D5B. PiCraft recolors only that thing, a shirt, a wall, a car, a set of kitchen cabinets or the eyes of a person, and keeps its texture, its folds, its highlights and its shadows.",
+      "It is an AI edit, so the new color follows the light of your photo the way dye or paint would, not like a flat fill. You get a JPG and a lossless PNG in the shape of your own photo. Treat the result as a preview, because a color on a screen is never an exact match for real paint, fabric or a car wrap."
+    ]
+  },
+  "cost": 1,
+  "engine": {
+    "model": "nano-banana-3",
+    "aspectRatio": "auto",
+    "resolution": "2K"
+  },
+  "fields": [
+    {
+      "key": "photo",
+      "label": "Your photo",
+      "type": "image",
+      "required": true,
+      "help": "A clear photo of your own where the part you want to recolor is easy to see."
+    },
+    {
+      "key": "target",
+      "label": "What do you want to recolor?",
+      "type": "select",
+      "default": "clothes",
+      "options": [
+        {
+          "value": "clothes",
+          "label": "Clothes",
+          "prompt": "the clothing the person is wearing, meaning the main garment such as the shirt, sweater, hoodie, jacket or coat (the skin, the face, the hair, the shoes, the accessories and any other garment keep their own colors)"
+        },
+        {
+          "value": "dress",
+          "label": "Dress",
+          "prompt": "the dress or gown the person is wearing, the whole garment with its sleeves and skirt (the skin, the hair, the shoes, the jewelry, the bag and the background keep their own colors)"
+        },
+        {
+          "value": "eyes",
+          "label": "Eyes",
+          "prompt": "the irises of the person's eyes, the colored ring around each pupil, in both eyes (the pupils, the catchlights, the fine natural pattern of the iris, the eyelids, the lashes and the whites of the eyes stay exactly as they are)"
+        },
+        {
+          "value": "wall",
+          "label": "Room walls",
+          "prompt": "the painted wall surfaces inside the room, the large flat wall areas (the ceiling, the floor, the baseboards and trim, the doors, the windows and their frames, the picture frames, the furniture and the decor keep their own colors)"
+        },
+        {
+          "value": "house",
+          "label": "House exterior",
+          "prompt": "the painted exterior walls of the house or building, meaning the siding, stucco, plaster or painted brick (the roof, the windows and their frames, the doors, the trim, the gutters, the garage door, the plants, the lawn, the sky and any neighboring buildings keep their own colors)"
+        },
+        {
+          "value": "cabinets",
+          "label": "Cabinets",
+          "prompt": "the cabinets in the picture, such as kitchen cabinets, a bathroom vanity or built-in cabinets: the doors, the drawer fronts and the cabinet frames, upper and lower (the countertops, the backsplash, the appliances, the handles, the sink, the walls, the floor and everything standing on the counters keep their own colors)"
+        },
+        {
+          "value": "car",
+          "label": "Car",
+          "prompt": "the paint of the car body, meaning the painted metal panels such as the hood, the doors, the roof and the fenders (the windows and glass, the tires and wheels, the chrome and black trim, the lights, the license plate and the background keep their own colors)"
+        },
+        {
+          "value": "furniture",
+          "label": "Sofa or furniture",
+          "prompt": "the main piece of furniture in the picture, such as the sofa, armchair, chair, bed or table, its upholstery or painted surface (the floor, the walls, the rug, the decor and any other furniture keep their own colors)"
+        },
+        {
+          "value": "object",
+          "label": "Something else",
+          "prompt": "the main object in the picture, or the object named below, and only that object (everything around it keeps its own color)"
+        }
+      ]
+    },
+    {
+      "key": "color",
+      "label": "New color",
+      "type": "text",
+      "required": true,
+      "maxLength": 40,
+      "placeholder": "emerald green or #2E7D5B",
+      "picker": "color"
+    },
+    {
+      "key": "detail",
+      "label": "Which one? (optional)",
+      "type": "text",
+      "required": false,
+      "maxLength": 80,
+      "placeholder": "only the jacket, not the t-shirt"
+    }
+  ],
+  "prompt": "Edit {{photo}}. Change the color of {{target}} to {{color}}.[[ Be specific about which one: {{detail}}.]]\nRecolor it the way real dye or paint would: keep the original texture, pattern, material, folds, seams, shading, highlights, reflections and shadows, so that the new color follows the same light and the object still looks like itself. Cover the whole of it evenly, right up to its edges, with no patches of the old color left and no new color spilling onto anything next to it.\nKeep everything else exactly the same: the shape of the object, the face, skin, hair and pose of any person, the background, every other object and its color, the framing and the lighting. Do not add or remove anything. Do not add any text, logo or watermark.",
+  "outputs": [
+    {
+      "id": "edited-jpg",
+      "label": "Recolored picture JPG (shape of your picture, up to 2K)",
+      "format": "jpg",
+      "native": true,
+      "maxSide": 2560
+    },
+    {
+      "id": "edited-png",
+      "label": "Recolored picture PNG, lossless (shape of your picture, up to 2K)",
+      "format": "png",
+      "native": true,
+      "maxSide": 2560
+    }
+  ],
+  "specs": {
+    "heading": "Change Color in Image file specs",
+    "columns": [
+      "Item",
+      "Spec"
+    ],
+    "rows": [
+      [
+        "Files",
+        "One JPG and one lossless PNG of the recolored picture"
+      ],
+      [
+        "Size",
+        "The shape of your picture, up to 2560 px on the long side"
+      ],
+      [
+        "Things to recolor",
+        "Clothes, a dress, eyes, room walls, a house exterior, cabinets, a car, a sofa or other furniture, or any one object you name"
+      ],
+      [
+        "New color",
+        "A color name or a hex code, up to 40 characters"
+      ],
+      [
+        "Source picture",
+        "JPG, PNG or WebP, up to 12 MB"
+      ],
+      [
+        "Cost",
+        "1 credit for each recolor; a failed run returns the credit"
+      ]
+    ],
+    "notes": [
+      "The whole picture is redrawn, so the result is made at about 2K and is not a pixel-for-pixel copy of the parts you did not change. Compare it with your original before you use it.",
+      "A color is matched closely, not to the exact pixel, and real paint, dye or a car wrap looks different in your own light. Use the picture as a preview, and test a real sample before you buy.",
+      "One run recolors one thing. To recolor a second thing, use the recolored picture as the new upload. Each change is its own run and uses one credit."
+    ]
+  },
+  "steps": [
+    {
+      "title": "Upload the photo",
+      "description": "A clear photo where the thing you want to recolor is large and easy to see. A sharp photo in even light works best."
+    },
+    {
+      "title": "Say what and which color",
+      "description": "Pick what to recolor, type a color name or a hex code, and add a short note if the photo has several similar things."
+    },
+    {
+      "title": "Check and download",
+      "description": "Compare the result with your original, then download the JPG or the lossless PNG. If a patch of the old color is left, create again."
+    }
+  ],
+  "faq": [
+    {
+      "q": "How do I change the color of something in a photo?",
+      "a": "Upload the photo, choose what to recolor (clothes, a dress, eyes, room walls, a house exterior, cabinets, a car, furniture or something else), type the new color and create. PiCraft redraws the photo with only that thing recolored and keeps its texture, folds, highlights and shadows, so it looks dyed or painted, not covered with a flat fill."
+    },
+    {
+      "q": "Is it free to change color in an image?",
+      "a": "You can try it with the free credits new visitors get, and no account is needed. One credit makes one recolor. A picture you make before buying anything carries a tiled picraft.ai watermark, and any purchase removes it from your designs. A failed run returns the credit automatically."
+    },
+    {
+      "q": "Can I type a hex code or only a color name?",
+      "a": "Both work. Type a name such as \"dusty rose\" or a hex code such as #2E7D5B. The AI matches the color closely but not to the exact pixel, and light, shadow and material change how a color looks in a photo. If the result is a shade off, name the color more precisely, for example \"darker emerald green\", and create again."
+    },
+    {
+      "q": "Will the texture and the shadows stay?",
+      "a": "They are meant to. The instruction asks for a recolor the way real dye or paint behaves: the texture, pattern, folds, seams, highlights, reflections and shadows stay. In our tests on AI-made stand-in photos, satin kept its sheen, a leather chair kept its creases and brick kept its texture under a coat of paint. The whole picture is drawn again, so fine detail can still shift. Compare the result with your original."
+    },
+    {
+      "q": "Can it change eye color?",
+      "a": "Yes. Choose Eyes and name the color. Only the irises change, and the pupils, the catchlights, the eyelids and the whites stay as they are. It works best on a sharp, close photo with both eyes open, and natural shades such as hazel, light brown or gray-blue look the most believable. Do not use it on photos for IDs, passports or other documents."
+    },
+    {
+      "q": "Can I change hair color?",
+      "a": "Not here. Hair color is part of the [Hairstyle Try-On Maker](/create/hairstyle-try-on-maker), which changes the cut and the color together and is built for hair. This maker has no hair option."
+    },
+    {
+      "q": "Can it recolor more than one thing at once?",
+      "a": "One thing per run. A run recolors that thing everywhere it appears, for example every wall in the picture or both eyes. For a second thing, upload the recolored picture again and choose the next target. Each run is its own attempt and uses one credit."
+    },
+    {
+      "q": "What if the photo has several similar things?",
+      "a": "Use the optional note. Type \"only the jacket, not the t-shirt\", \"only the man's shirt\", \"only the lower cabinets\" or \"the front door\", and the AI recolors just that. In our tests the note kept a white t-shirt, a second person's blouse, the upper kitchen cabinets and the side walls of a room as they were."
+    },
+    {
+      "q": "Can I use it as a paint color visualizer?",
+      "a": "It gives a quick preview of a wall, cabinet, house or car color on your own photo, which is the job of a paint visualizer. It is not a color-matching tool: it does not know the name or the code of any paint brand, and a photo is not a measurement of color. Type the color you have in mind or its hex code, and test a real sample in your own light before you buy."
+    },
+    {
+      "q": "Which photos work best?",
+      "a": "A sharp, evenly lit photo where the thing you want to recolor is large and easy to see. Very small or very dark objects, deep shadows, mirrors and glass give the AI less to follow. Use the highest quality version you have, and for eyes use a close portrait rather than a full-length photo."
+    },
+    {
+      "q": "Can I recolor a logo or a flat graphic?",
+      "a": "This maker is built for photos, where light and texture matter. For a flat graphic such as a logo, an icon or an illustration, the hue and color tools of a graphics editor are exact, and an AI redraw is not."
+    },
+    {
+      "q": "Can I upload a photo of someone else, or of a child?",
+      "a": "Only upload photos you own or have permission to use. Do not upload photos of children, including your own child and group photos in which a child appears. Do not use the maker to make a picture that misleads, such as a car in an insurance claim, a product in a listing or a photo for an ID. The [Acceptable Use Policy](/aup) covers this, and an account that breaks it can be closed."
+    },
+    {
+      "q": "Which file should I download, JPG or PNG?",
+      "a": "Use the JPG to post or send, because it is small. Use the PNG when you plan to edit the picture further or print it, because it keeps every pixel. Both files are the same picture in the same shape as the one you uploaded."
+    },
+    {
+      "q": "What happens to the photo I upload?",
+      "a": "Your photo is sent to our AI provider to create the recolored picture and is not shown to other visitors. The [Privacy Policy](/privacy) lists the providers we use and how long data is kept."
+    }
+  ],
+  "related": [
+    "hairstyle-try-on-maker",
+    "photo-trend-maker",
+    "edit-text-in-image"
+  ]
+}

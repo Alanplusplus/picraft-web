@@ -84,9 +84,12 @@ export const api = {
       fields,
       ga: readGaIds(),
     }),
-  /** An edit of a picture the visitor uploaded (the free tools under /tools); `image` is the link `upload` returned. */
-  editUpload: (op: EditOp, image: string) =>
-    request<{ task_id: string; account: Account }>("/api/edit", { op, image, ga: readGaIds() }),
+  /**
+   * An edit of a picture the visitor uploaded (the free tools under /tools); `image` is the link `upload` returned.
+   * `options` are the choices an edit has (the text reader: its style and the language of the summary).
+   */
+  editUpload: (op: EditOp, image: string, options?: Record<string, string>) =>
+    request<{ task_id: string; account: Account }>("/api/edit", { op, image, options, ga: readGaIds() }),
   history: () => request<{ items: TaskView[] }>("/api/history"),
   packs: () => request<ClientPackCatalog>("/api/checkout"),
   checkout: (item: { pack: string } | { plan: string }, returnPath: string, ga: { clientId?: string; sessionId?: string }) =>

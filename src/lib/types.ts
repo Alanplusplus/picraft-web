@@ -1,4 +1,5 @@
 import type { CombineLayout } from "./combine";
+import type { PieceShape } from "./splitter";
 import type { ClientPack, ClientPlan } from "./pricing";
 
 export type FieldType = "text" | "textarea" | "select" | "image";
@@ -20,6 +21,8 @@ export interface SceneField {
   help?: string;
   default?: string;
   options?: SceneOption[];
+  /** A text field that also has a picker next to it: "color" adds a color swatch (components/color-input.tsx). */
+  picker?: "color";
 }
 
 export interface OutputSummary {
@@ -96,6 +99,19 @@ export interface TaskFile {
   bytes: number;
 }
 
+/** The words the summarizer made of a picture (backend/app/services/edits.py TextResult). */
+export interface TaskText {
+  /** How the summary is written: a few sentences, one sentence and a list of key points, or a few paragraphs. */
+  style: "short" | "points" | "detailed";
+  /** The language of the text in the picture as a code such as "en"; empty when the model did not say. */
+  language: string;
+  summary: string;
+  /** The key points, for the style "points" only. */
+  points: string[];
+  /** The text of the picture as it is written, one line to a paragraph, list item or table row. */
+  text: string;
+}
+
 export interface TaskView {
   task_id: string;
   scene: string;
@@ -114,6 +130,8 @@ export interface TaskView {
   fixes?: string[];
   /** Set when this design was made by a fix of another one: which kind. */
   fix?: string | null;
+  /** What a picture reader made (the summarizer, see lib/edits.ts): words instead of files. Null for every other task. */
+  text?: TaskText | null;
   error: string | null;
   /** Why a failed task failed, in a word: blocked, busy, timeout, bad_image, no_image, render, failed, ... */
   error_code?: string | null;
@@ -145,6 +163,42 @@ export interface CombineSample {
   layout: CombineLayout;
   /** Files `public/tool-samples/combine-<file>.webp` (and a small `-s` copy for the tile). */
   images: { file: string; alt: string }[];
+}
+
+/** An example of the image splitter: a picture and the cuts it is made for. */
+export interface SplitSample {
+  id: string;
+  label: string;
+  /** File `public/tool-samples/split-<file>.webp`, on the site's own address because the splitter draws it on a canvas. */
+  file: string;
+  /** The small picture on the tile: a logical `/examples/…` path on the image CDN (it is only shown, never read). */
+  thumb: string;
+  alt: string;
+  columns: number;
+  rows: number;
+  shape: PieceShape;
+}
+
+/**
+ * An example of the text reader: a picture and what the live tool made of it, kept as it came out (the summary, the key
+ * points and the text are the tool's own English output and stay as they are on every language's page).
+ */
+export interface ReadingSample {
+  id: string;
+  /** A few words on the tile: what kind of picture it is. */
+  label: string;
+  /** The picture, and a small copy for the tile: logical `/examples/…` paths on the image CDN (they are only shown). */
+  picture: string;
+  thumb: string;
+  alt: string;
+  width: number;
+  height: number;
+  /** What the example was made with. */
+  style: TaskText["style"];
+  /** The language the summary was asked to be in, when it is not the picture's (a code such as "en"). */
+  summaryLanguage?: string;
+  /** What the tool made of it. */
+  result: Pick<TaskText, "language" | "summary" | "points" | "text">;
 }
 
 export interface CheckerSample {

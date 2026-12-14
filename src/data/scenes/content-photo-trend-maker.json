@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03",
+  "updated": "2026-12-14",
   "overview": {
     "heading": "How the Photo Trend Maker works",
     "paragraphs": [
@@ -62,6 +62,10 @@
     {
       "title": "Invitations and group chats",
       "description": "A [fantasy newspaper](/create/photo-trend-maker/fantasy-newspaper) front page or a [photo booth strip](/create/photo-trend-maker/photo-booth) works as a funny invitation header, a birthday surprise or a gift for a group chat."
+    },
+    {
+      "title": "A profile grid or a swipe-through post",
+      "description": "The Portrait post is 3:4 and the Vertical picture is 9:16, the shapes that cut cleanly into a 3×3 or a 3×4 Instagram grid. Split one with the free [image splitter](/tools/image-splitter), and see the guide to [splitting a photo into an Instagram grid](/blog/how-to-split-an-image-for-an-instagram-grid) for the sizes and the posting order."
     }
   ],
   "tips": [

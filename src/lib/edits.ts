@@ -8,8 +8,14 @@ import type { TaskFile, TaskView } from "./types";
  *
  * Enlarging (2× and 4×, by AI super-resolution) was removed on 2026-12-10 because it needed too much memory on the server.
  * Tasks of the scene "upscale" that were made before that are still in the My files lists; see isEditTask and versionLabel.
+ *
+ * "summarize" is the odd one out: it reads the text of an uploaded picture and gives words, not a file (TaskView.text). It
+ * is only offered by its own tool page (components/summarize-tool.tsx), never on a design.
  */
-export type EditOp = "enhance" | "cutout";
+export type EditOp = "enhance" | "cutout" | "summarize";
+
+/** The edits that work on a finished design and make a picture (the buttons under a design). */
+export type DesignEditOp = Exclude<EditOp, "summarize">;
 
 export interface EditInfo {
   op: EditOp;
@@ -33,6 +39,12 @@ export const EDITS: Record<EditOp, EditInfo> = {
     label: msg("Remove background"),
     doing: msg("Removing the background"),
     hint: msg("A transparent PNG of the subject."),
+  },
+  summarize: {
+    op: "summarize",
+    label: msg("Summarize"),
+    doing: msg("Reading the text"),
+    hint: msg("Reads the text in the picture and writes a summary of it."),
   },
 };
 
@@ -116,6 +128,9 @@ const MAX_CUTOUT_PIXELS = 40_000_000;
 const MIN_ENHANCE_SIDE = 256;
 const MAX_ENHANCE_SHORT_SIDE = 2128;
 const MAX_ENHANCE_LONG_SIDE = 4046;
+const MIN_SUMMARY_SIDE = 48;
+const MAX_SUMMARY_RATIO = 40;
+const MAX_SUMMARY_PIXELS = 40_000_000;
 
 /** The formats an edit can start from. A PDF is not a picture and an animated GIF cannot be edited as one. */
 const EDITABLE_FORMATS = ["png", "jpg", "webp"];
@@ -129,6 +144,12 @@ export function primaryImage(task: TaskView): TaskFile | null {
 export function whyNot(op: EditOp, file: Pick<TaskFile, "width" | "height">, t: Translate = makeT("en")): string | null {
   const short = Math.min(file.width, file.height);
   const long = Math.max(file.width, file.height);
+  if (op === "summarize") {
+    if (short < MIN_SUMMARY_SIDE) return t("whyNot.summarySmall", { min: MIN_SUMMARY_SIDE });
+    if (long > MAX_SUMMARY_RATIO * short) return t("whyNot.summaryNarrow");
+    if (file.width * file.height > MAX_SUMMARY_PIXELS) return t("whyNot.summaryLarge", { max: MAX_SUMMARY_PIXELS / 1_000_000 });
+    return null;
+  }
   if (op === "cutout") {
     if (short < MIN_CUTOUT_SIDE || long > MIN_CUTOUT_SIDE * short) return t("whyNot.cutoutSmall");
     if (file.width * file.height > MAX_CUTOUT_PIXELS) return t("whyNot.cutoutLarge", { max: MAX_CUTOUT_PIXELS / 1_000_000 });
@@ -141,7 +162,8 @@ export function whyNot(op: EditOp, file: Pick<TaskFile, "width" | "height">, t: 
   return null;
 }
 
-/** The scenes of the tasks that edits make (see SCENES in backend/app/services/edits.py; "upscale" is only in old lists). */
+/** The scenes of the tasks that edits make (see SCENES in backend/app/services/edits.py; "upscale" is only in old lists).
+ * A "summarize" task is not listed: it has no file and is kept out of My files. */
 export function isEditTask(task: Pick<TaskView, "scene">): boolean {
   return task.scene === "cutout" || task.scene === "enhance" || task.scene === "upscale";
 }

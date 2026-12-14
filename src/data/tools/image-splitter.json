@@ -1,0 +1,150 @@
+{
+  "kind": "browser",
+  "engine": "splitter",
+  "title": "Image Splitter: Split a Photo into a Grid for Instagram",
+  "h1": "Image splitter",
+  "description": "Split an image into equal pieces for an Instagram grid, a panorama carousel or a puzzle. Download every piece or one ZIP. Free, no sign-up, no upload.",
+  "blurb": "Cut a picture into a grid of equal pieces",
+  "summary": "Cut a picture into a grid of equal pieces: a 3×3 Instagram profile, carousel slides or a puzzle. It runs in your browser: nothing is uploaded.",
+  "samples": [
+    {
+      "id": "grid",
+      "label": "Instagram grid",
+      "file": "grid",
+      "thumb": "/examples/tool-image-splitter_grid_thumb_1797219612783.webp",
+      "alt": "A flat lay of pancakes with berries, a latte, orange juice, a croissant and yellow flowers on a pale wooden table",
+      "columns": 3,
+      "rows": 3,
+      "shape": "3:4"
+    },
+    {
+      "id": "carousel",
+      "label": "Carousel slides",
+      "file": "carousel",
+      "thumb": "/examples/tool-image-splitter_carousel_thumb_1797219612783.webp",
+      "alt": "A pastel seaside town at sunset with small boats in the harbor",
+      "columns": 3,
+      "rows": 1,
+      "shape": "4:5"
+    },
+    {
+      "id": "puzzle",
+      "label": "Puzzle",
+      "file": "puzzle",
+      "thumb": "/examples/tool-image-splitter_puzzle_thumb_1797219612783.webp",
+      "alt": "A white bowl of pastel macarons on a marble table",
+      "columns": 2,
+      "rows": 2,
+      "shape": "1:1"
+    }
+  ],
+  "prompt": "Drop in a picture to split into pieces",
+  "related": [
+    "combine-images",
+    "photo-enhancer"
+  ],
+  "published": "2026-12-12",
+  "updated": "2026-12-14",
+  "order": 7,
+  "featuredMakers": [
+    "photo-trend-maker",
+    "photo-to-sketch-maker",
+    "sticker-maker",
+    "vision-board-maker"
+  ],
+  "sections": [
+    {
+      "heading": "How to split an image",
+      "ordered": true,
+      "paragraphs": [
+        "Image splitter is a free tool that cuts one picture into a grid of equal pieces: a 3×3 grid for an Instagram profile, the slides of a panorama carousel or the parts of a puzzle. It runs in your browser, so your picture is never uploaded, and it has no sign-up, no watermark and no limit."
+      ],
+      "items": [
+        "Drop a JPG, PNG or WebP picture of up to 12 MB into the box above, or click it to choose one.",
+        "Pick a layout such as 2×2, 3×1 or 3×3, or set the number of columns and rows yourself, up to 10 by 10.",
+        "Choose the shape of the pieces: as the picture divides, square, 4:5 or 3:4. The preview shows the cuts and the number of every piece.",
+        "Click a piece to download it alone, or download all of them in one ZIP, as PNG or JPG files."
+      ]
+    },
+    {
+      "heading": "Split an image for an Instagram grid",
+      "paragraphs": [
+        "To make a grid for your profile, split the picture into 3 columns and as many rows as you like (3×3 gives nine posts) and choose the 3:4 shape. Instagram shows photos up to 1080 px wide and keeps shapes between 1.91:1 and 3:4 as they are, and it crops anything outside that range ([Instagram Help Center](https://help.instagram.com/1631821640426723)). In 2025 it added support for 3:4 photos ([The Verge](https://www.theverge.com/news/676549/instagram-3-4-aspect-ratio-photos-phones-square-rectangle)) and moved the profile grid from squares to taller rectangles.",
+        "Instagram does not publish the exact shape of a grid tile, so post one piece first, look at how it sits on your profile and only then post the rest.",
+        "The order matters. Instagram puts the newest post first, so the piece you post last lands at the top left. Under Number the pieces choose Instagram posting order: the pieces are numbered, and named, in the order to post them, so you post number 1 first, which is the bottom right piece, and the top left piece last.",
+        "Since June 2026 Instagram can also move posts after you share them: in the iPhone and Android apps, long-press a post and choose Reorder grid ([The Verge](https://www.theverge.com/tech/946458/instagram-is-finally-letting-everyone-reorganize-their-grid)). That makes a wrong order fixable, but posting in order is still the quicker way. The guide to [splitting a photo into an Instagram grid](/blog/how-to-split-an-image-for-an-instagram-grid) has the piece sizes, a posting-order table and the sizes for carousel slides."
+      ]
+    },
+    {
+      "heading": "Split a panorama into carousel slides",
+      "paragraphs": [
+        "A carousel can hold up to 20 photos and videos ([Instagram Help Center](https://help.instagram.com/269314186824048)), and a wide picture that runs across the slides makes people swipe to see the rest. Choose one row, one column for each slide and the 4:5 shape. Three slides of 4:5 make a picture of 2.4:1, so a panorama of 3240 × 1350 px gives three slides of 1080 × 1350 px.",
+        "If the picture has a different shape, Crop to fill trims it around the center to fit the slides, while Fit inside keeps all of it and fills the rest with the background color you pick."
+      ]
+    },
+    {
+      "heading": "Piece shapes and fit",
+      "items": [
+        "As the picture: the pieces follow the shape of the picture, so a 3×3 split of a 4:3 photo gives 4:3 pieces. Nothing is cropped except a few pixels when the size does not divide evenly; they are trimmed equally from the edges.",
+        "Square 1:1, Portrait 4:5 and Portrait 3:4: every piece has that shape, so a 3×3 grid of 3:4 pieces is a 3:4 picture as a whole.",
+        "Crop to fill cuts away what does not fit around the center of the picture. Fit inside keeps the whole picture and fills the empty space with white, black or any color you pick."
+      ]
+    },
+    {
+      "heading": "Size and quality",
+      "paragraphs": [
+        "The pieces are cut from your picture at its own size, with no scaling, so they are as sharp as the original: PNG pieces are lossless, and JPG pieces make smaller files. A picture larger than 4096 px on its longest side or more than 16 megapixels is shrunk first, which is the most a browser can reliably draw. A picture of 3072 × 4096 px, split 3×3, gives nine pieces of 1024 × 1365 px, and the preview always shows the size of one piece.",
+        "A grid can have up to 10 columns and 10 rows, and each piece must be at least 8 px on a side. To check that a finished piece meets a platform's size and format rules, use the [image size checker](/tools/image-size-checker). To put pieces, or any other pictures, together again, use [combine images](/tools/combine-images)."
+      ]
+    },
+    {
+      "heading": "Other ways to use it",
+      "items": [
+        "A puzzle: split a photo into 2×2 up to 5×5 pieces and print or share them.",
+        "A comic or a storyboard: cut one page into equal panels, in one row or one column.",
+        "A tile or sprite sheet: cut a sheet into equal square tiles for a game or a design tool.",
+        "A long screenshot: one column and several rows cut it into pages that fit a slide or a message."
+      ]
+    },
+    {
+      "heading": "Privacy",
+      "paragraphs": [
+        "Your picture stays on your device. It is cut on a canvas by your browser, nothing is sent to our servers, and there is no limit on how many you make. Only use pictures you own or may use."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is the image splitter free?",
+      "a": "Yes. It is free, needs no account, adds no watermark and has no daily limit, because it runs in your browser and costs us nothing per picture. You can split a picture into up to 100 pieces and download them one by one or as a ZIP."
+    },
+    {
+      "q": "How do I split an image into 9 pieces for Instagram?",
+      "a": "Drop the picture into the box, choose 3×3 and the 3:4 shape, choose Instagram posting order under Number the pieces, then download the ZIP. Post piece 01 first and the last piece, the one at the top left, last, so the grid lines up on your profile."
+    },
+    {
+      "q": "In what order do I post the pieces?",
+      "a": "From the bottom right to the top left, because Instagram shows the newest post first. With Instagram posting order chosen under Number the pieces, the pieces are numbered and named that way, so you post them in the order of their numbers."
+    },
+    {
+      "q": "How big are the pieces?",
+      "a": "As big as the picture allows, because nothing is resized. A picture of 3072 × 4096 px split 3×3 gives pieces of 1024 × 1365 px. Pictures larger than 4096 px on the longest side are shrunk first, and the page shows the exact size of a piece."
+    },
+    {
+      "q": "How do I split a panorama into carousel slides?",
+      "a": "Choose 1 row, one column for each slide and the 4:5 shape. For three slides, a picture of 3240 × 1350 px gives three slides of 1080 × 1350 px. A carousel can have up to 20 photos and videos."
+    },
+    {
+      "q": "Are my pictures uploaded?",
+      "a": "No. The picture is read and cut by your browser, and nothing is sent to our servers."
+    },
+    {
+      "q": "How many pieces can I make?",
+      "a": "Up to 10 columns and 10 rows, so up to 100 pieces, as long as each piece is at least 8 px on a side. The picture can be a JPG, PNG or WebP of up to 12 MB."
+    },
+    {
+      "q": "Do the pieces lose quality?",
+      "a": "No. They are cut straight from the picture without resizing, so they are as sharp as the original. Download PNG for lossless pieces, or JPG for smaller files."
+    }
+  ]
+}

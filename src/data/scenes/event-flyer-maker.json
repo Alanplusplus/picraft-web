@@ -230,7 +230,7 @@
     },
     {
       "q": "Can I make a poster instead of a flyer?",
-      "a": "The design is portrait Letter size. For a larger poster, send the PDF to a shop that can enlarge it, and keep in mind that the print file is upscaled from the generated design."
+      "a": "The flyer is a portrait Letter-size sheet that carries the event details. For a poster in a movie, concert, travel or quote style, in 18×24 in, 24×36 in or A3, use the [AI Poster Maker](/create/ai-poster-maker). To enlarge a flyer, send the PDF to a shop, and keep in mind that the print file is upscaled from the generated design."
     },
     {
       "q": "Which file should I post on Instagram?",
@@ -252,6 +252,6 @@
   "related": [
     "restaurant-menu-maker",
     "birthday-invitation-maker",
-    "youtube-thumbnail-maker"
+    "ai-poster-maker"
   ]
 }

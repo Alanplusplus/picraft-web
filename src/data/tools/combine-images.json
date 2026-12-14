@@ -1,9 +1,9 @@
 {
   "kind": "browser",
   "engine": "combine",
-  "title": "Combine Images: Merge Photos Side by Side or in a Grid",
+  "title": "Combine Images: Merge Two Photos Side by Side or in a Grid",
   "h1": "Combine images",
-  "description": "Combine two to nine pictures into one: side by side, stacked or in a grid, with the gap and background you choose. Free, no sign-up, no upload.",
+  "description": "Combine images and merge two photos into one, side by side, stacked or in a grid. Choose the gap and background. Free, no sign-up, nothing is uploaded.",
   "blurb": "Join pictures side by side, stacked or in a grid",
   "summary": "Put two to nine pictures side by side, stacked or in a grid. It runs in your browser: nothing is uploaded.",
   "samples": [
@@ -63,11 +63,12 @@
   ],
   "prompt": "Drop in two or more pictures to combine",
   "related": [
+    "image-splitter",
     "remove-background",
     "photo-enhancer"
   ],
   "published": "2026-12-01",
-  "updated": "2026-12-10",
+  "updated": "2026-12-14",
   "order": 6,
   "featuredMakers": [
     "photo-trend-maker",
@@ -90,6 +91,13 @@
       ]
     },
     {
+      "heading": "Merge two photos into one",
+      "paragraphs": [
+        "To merge two photos, drop both into the box and choose Side by side to put them in a row, or Stacked to put one above the other. The tool matches their sizes so the edges line up, and you decide the gap between them. Add a third or a fourth photo and the Grid layout arranges them in rows and columns, which is a quick way to make a simple collage without an app.",
+        "The pictures are put together in the order of the thumbnails, so the first one is on the left (or on top). Use the arrows to swap them before you download."
+      ]
+    },
+    {
       "heading": "The three layouts",
       "items": [
         "Side by side puts the pictures in one row, in the order you set. Every picture is scaled to the height of the shortest one, so they line up.",
@@ -104,17 +112,25 @@
       ]
     },
     {
+      "heading": "Put photos side by side for a before and after",
+      "paragraphs": [
+        "A before and after picture shows a change at a glance: the original on the left, the edited photo on the right. Drop the original first and the edited photo second, choose Side by side, and keep a small gap with a white or black background. Both photos are scaled to the same height, and when they have the same shape the same parts of the picture line up across the two halves.",
+        "It suits a retouched portrait, a tidied room, a restored old photo, or a picture you changed with one of the [PiCraft makers](/create). The tool does not write on the picture, so add the words Before and After in your own editor if you want them."
+      ]
+    },
+    {
       "heading": "Tips for a clean result",
       "items": [
         "Use pictures with the same shape. Side by side works best when all of them are landscape or all portrait; in a grid, Crop to fill gives a tidy block, while Fit inside keeps every edge of every picture.",
-        "To compare two versions, such as before and after or an edited photo next to the original, put them side by side with a small gap.",
-        "The result is built at the size of the smallest picture, so nothing is enlarged and nothing turns blurry. If one picture is much smaller than the rest, the others are scaled down to match it, so replace or crop that one first for a sharper result."
+        "The result is built at the size of the smallest picture, so nothing is enlarged and nothing turns blurry. If one picture is much smaller than the rest, the others are scaled down to match it, so replace or crop that one first for a sharper result.",
+        "To go the other way and cut one picture into equal parts, such as a grid for Instagram or the slides of a carousel, use the [image splitter](/tools/image-splitter)."
       ]
     },
     {
       "heading": "Size limits and file formats",
       "paragraphs": [
-        "The combined picture is made at the size of the smallest picture in the set, and it is shrunk if it would be more than 4096 px on its longest side or more than 16 megapixels, which is the most a browser can reliably draw. The [image size checker](/tools/image-size-checker) tells you whether the final file meets a platform's size and format rules."
+        "The combined picture is made at the size of the smallest picture in the set, and it is shrunk if it would be more than 4096 px on its longest side or more than 16 megapixels, which is the most a browser can reliably draw. The [image size checker](/tools/image-size-checker) tells you whether the final file meets a platform's size and format rules.",
+        "To cut a picture into equal parts instead, such as a 3×3 Instagram grid or the slides of a carousel, use the [image splitter](/tools/image-splitter). The guide to [splitting a photo into an Instagram grid](/blog/how-to-split-an-image-for-an-instagram-grid) shows the sizes to use."
       ]
     },
     {
@@ -134,8 +150,20 @@
       "a": "Drop both photos into the box, choose Side by side to put them in a row or Stacked to put one above the other, then download the result. Use the arrows under each thumbnail to swap their order."
     },
     {
+      "q": "How do I put two photos side by side?",
+      "a": "Choose Side by side after you add the photos. They are scaled to the same height and placed in the order of the thumbnails, with the gap and background you set. Download the result as a PNG, or as a JPG for a smaller file."
+    },
+    {
+      "q": "How do I make a before and after picture?",
+      "a": "Add the original photo first and the edited one second, choose Side by side, keep a small gap and download the picture. The first photo is on the left. If you want labels on it, add them in an editor afterwards, because the tool does not write on pictures."
+    },
+    {
       "q": "Are my pictures uploaded?",
       "a": "No. The pictures are read and put together by your browser, and nothing is sent to our servers."
+    },
+    {
+      "q": "Does it work on a phone?",
+      "a": "Yes. It runs in the browser on iPhone and Android: tap the box, choose photos from your library and save the result to your device. There is nothing to install."
     },
     {
       "q": "How many pictures can I combine?",
@@ -148,6 +176,10 @@
     {
       "q": "Can I keep a transparent background?",
       "a": "Yes. Choose Transparent as the background and download a PNG. The gaps and any empty space stay transparent. A JPG cannot hold transparency, so it is filled with white."
+    },
+    {
+      "q": "Can I cut a combined picture into pieces again?",
+      "a": "Yes. Drop it into the [image splitter](/tools/image-splitter) and choose how many columns and rows you want. It is free and runs in your browser too."
     }
   ]
 }

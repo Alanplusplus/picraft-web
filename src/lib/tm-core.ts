@@ -169,6 +169,9 @@ export const TRANSLATABLE: Record<DataKind, string[]> = {
     "samples[].beforeAlt",
     "samples[].afterAlt",
     "samples[].images[].alt",
+    // The text reader's examples: the words of the picture and of the summary are the tool's own output and stay as they are.
+    "readings[].label",
+    "readings[].alt",
     "faq[].q",
     "faq[].a",
   ],

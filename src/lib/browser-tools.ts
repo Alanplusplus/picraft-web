@@ -3,7 +3,7 @@
  * `src/data/tools/<slug>.json`). Each one is an `engine`: the component that `components/browser-tool.tsx` loads for it.
  * This file has no server-only imports so the client component can share the type with `lib/tools.ts`.
  */
-export const BROWSER_ENGINES = ["combine"] as const;
+export const BROWSER_ENGINES = ["combine", "splitter"] as const;
 
 export type BrowserEngine = (typeof BROWSER_ENGINES)[number];
 

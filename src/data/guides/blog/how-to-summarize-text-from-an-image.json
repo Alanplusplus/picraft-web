@@ -1,0 +1,204 @@
+{
+  "title": "How to Summarize Text from an Image or Screenshot",
+  "h1": "How to Summarize Text from an Image, Screenshot or Photo of a Page",
+  "description": "Summarize a screenshot, a slide or a photo of a page: pick a short summary, key points or a detailed one, copy the full text, and check the facts that matter.",
+  "summary": "To summarize text from an image, upload the screenshot or photo to an AI that reads text in pictures, choose a short summary, key points or a detailed summary, and check names, dates and numbers against the picture. PiCraft's free summarizer does this in one step, with no sign-up, and shows the full text under the summary. A sharp, straight, tightly cropped picture helps more than any setting.",
+  "topic": "Text in pictures",
+  "published": "2026-12-14",
+  "updated": "2026-12-14",
+  "scene": "translate-text-in-image",
+  "relatedScenes": [
+    "edit-text-in-image",
+    "remove-text-from-image"
+  ],
+  "relatedGuides": [
+    "blog:how-to-translate-text-in-an-image",
+    "blog:how-to-edit-text-in-an-image",
+    "blog:how-to-remove-text-from-an-image"
+  ],
+  "sections": [
+    {
+      "heading": "Three ways to summarize a picture of text",
+      "paragraphs": [
+        "A picture of text has two jobs to do before it can be summarized: the words have to be read, and then shortened. You can do the two jobs in two steps or in one."
+      ],
+      "table": {
+        "columns": [
+          "Way",
+          "How it works",
+          "Best when"
+        ],
+        "rows": [
+          [
+            "Copy the text, then summarize it",
+            "On an iPhone or iPad, Live Text selects and copies the text in a photo, and you paste it into any summarizer",
+            "You want the exact words, or the picture is a clean screenshot"
+          ],
+          [
+            "Upload the picture to an AI assistant",
+            "You upload the picture and ask for a summary in your own words",
+            "You want to ask follow-up questions about the text"
+          ],
+          [
+            "Use a summarizer built for pictures",
+            "One step: it reads the picture and returns the summary and the full text",
+            "You want the gist of a screenshot, slide or page photo quickly"
+          ]
+        ]
+      },
+      "after": [
+        "Live Text needs an iPhone XS, iPhone XR or later with iOS 15 or later, and it is not available in every region or language ([Apple Support](https://support.apple.com/en-us/120004)). The rest of this guide uses the third way, with PiCraft's free [summarize text from image](/tools/summarize-text-from-image) tool."
+      ]
+    },
+    {
+      "heading": "How to summarize an image, step by step",
+      "items": [
+        "Drop a JPG, PNG or WebP of up to 12 MB into the box on the tool page, or click it to choose a file. A screenshot and a phone photo both work.",
+        "Pick the style of the summary (short, key points or detailed) and the language it should be written in.",
+        "Press Summarize. Most pictures take a few seconds.",
+        "Read the summary, then copy it, copy the text of the picture, or download both as a .txt file."
+      ],
+      "ordered": true,
+      "after": [
+        "The tool is free, needs no account and adds no watermark. Each visitor gets 5 uses in any 24 hours, and an account that has bought a credit pack or a plan gets 50 a day. A reading that fails is not counted."
+      ]
+    },
+    {
+      "heading": "Short summary, key points or detailed: which to pick?",
+      "table": {
+        "columns": [
+          "Style",
+          "What you get",
+          "Use it for"
+        ],
+        "rows": [
+          [
+            "Short summary",
+            "One to three sentences on what the whole text is about",
+            "An article, an email or a notice when you only need the gist"
+          ],
+          [
+            "Key points",
+            "One sentence, then three to eight short points with the most important first",
+            "Slides, meeting notes and long messages"
+          ],
+          [
+            "Detailed summary",
+            "Two to four short paragraphs that keep the important numbers, names and dates",
+            "A report page, or a table you want explained in words"
+          ]
+        ]
+      },
+      "after": [
+        "Every summary is written from the words in the picture only: the tool does not add facts, numbers or advice that the picture does not contain. The summary can be in the language of the picture, or in English, Spanish, German, French or Japanese, so a Japanese notice can be summarized in English."
+      ]
+    },
+    {
+      "heading": "How to take a picture that reads well",
+      "paragraphs": [
+        "Google's developer guide for its Gemini models gives two plain rules for pictures: use clear, non-blurry images, and make sure they are rotated the right way up ([Google AI for Developers](https://ai.google.dev/gemini-api/docs/image-understanding)). The same goes for any reader of text, human or AI."
+      ],
+      "items": [
+        "Crop to the text. A tight crop of the page beats a wide photo of the whole desk.",
+        "Hold the camera straight above the page, in good light, so the lines are not slanted or in shadow, and keep glare off glossy paper.",
+        "For a screenshot, capture the page at its normal size rather than zoomed far out, because small text is the first thing to be misread.",
+        "If a photo is soft or grainy, run it through the free [photo enhancer](/tools/photo-enhancer) first.",
+        "One picture is read up to about 3,000 words. For a very long screenshot, cut it into parts with the [image splitter](/tools/image-splitter) and read them one by one."
+      ]
+    },
+    {
+      "heading": "What it can read, and what it cannot",
+      "items": [
+        "It reads screenshots of articles, chats, emails and web pages, photos of printed pages, notices and whiteboards, slides, and pages saved as pictures.",
+        "Tables, forms and receipts keep each row on its own line, with the cells of a row separated by a bar.",
+        "Neat handwriting, such as meeting notes, is read well. Fast or very small handwriting is read less reliably.",
+        "It reads English, Spanish, German, French, Japanese and many other languages, and a picture can mix languages.",
+        "It is not a scanner: columns, fonts and formatting are not kept, only the words and the lines.",
+        "The picture must be at least 48 px on its shorter side, at most 40 megapixels, and not more than 40 times longer than it is wide. A picture with no readable text gets a message instead of a summary."
+      ]
+    },
+    {
+      "heading": "How accurate is it? Check these before you rely on it",
+      "paragraphs": [
+        "A clear picture of printed text is read almost word for word, but this is an AI, not a scanner. Google's own guide to the Gemini API points out that generative models can give inaccurate output, and that human evaluation is essential ([Google AI for Developers](https://ai.google.dev/gemini-api/docs/image-understanding)). The summary is the part to double-check."
+      ],
+      "table": {
+        "columns": [
+          "Check",
+          "Why"
+        ],
+        "rows": [
+          [
+            "Names, dates, prices and other numbers",
+            "A blurred digit or a badly lit line can be misread"
+          ],
+          [
+            "Words such as “unless”, “except” and “only”",
+            "A short summary can drop the condition that changes the meaning"
+          ],
+          [
+            "The full text under the summary",
+            "Compare it with the picture line by line before you quote it"
+          ],
+          [
+            "Contracts, medical results and money documents",
+            "Keep the original in front of you and use the summary only as a guide to it"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Where your picture goes",
+      "paragraphs": [
+        "To read the text, the picture is sent to Google, whose Gemini model reads it and writes the summary. Our copy of the upload is deleted as soon as it has been read, whether the reading worked or not. The text is kept for about a day so the page can fetch it and is then emptied, and it is never listed in My files, so copy or download what you need before you leave. The [privacy policy](/privacy) has the details.",
+        "Only upload pictures you own or may use. Do not upload someone else's private messages, or IDs and bank documents, and read the [acceptable use policy](/aup) first."
+      ]
+    },
+    {
+      "heading": "Need the words changed, not summarized?",
+      "paragraphs": [
+        "Reading is half of the work with text in pictures. When the picture itself should say something else, PiCraft's makers redraw it with new words: [translate the text in a picture](/create/translate-text-in-image) into another language, [edit the text in a picture](/create/edit-text-in-image) to fix a word or a price, or [remove the text from a picture](/create/remove-text-from-image) and keep the background. Those makers use credits, and the summarizer does not. The guide to [translating text in an image](/blog/how-to-translate-text-in-an-image) shows what that looks like."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "How do I summarize text from a screenshot?",
+      "a": "Drop the screenshot into the [summarize text from image](/tools/summarize-text-from-image) tool, pick short, key points or detailed, and press Summarize. It reads all the text in the picture, writes the summary and shows the full text under it. A photo of a page, a slide or a note works the same way."
+    },
+    {
+      "q": "Is there a free way to summarize an image?",
+      "a": "Yes. The summarizer costs no credits, needs no account and adds no watermark. The limit is the number of uses per day: 5 for everyone, and 50 for accounts that have bought credits or a plan."
+    },
+    {
+      "q": "Can AI summarize a photo of a page or handwritten notes?",
+      "a": "Yes, for a sharp, straight photo with good light. Printed pages are read almost word for word. Neat handwriting works, but fast, small or joined-up handwriting is read less reliably, so compare the text it shows with your page."
+    },
+    {
+      "q": "Can I summarize a picture in a different language?",
+      "a": "Yes. The picture can be in English, Spanish, German, French, Japanese or many other languages, and the summary can be written in the language of the picture or in English, Spanish, German, French or Japanese."
+    },
+    {
+      "q": "How accurate is image summarization?",
+      "a": "Good on clear pictures, but not perfect. A blurred digit can be misread and a summary can leave out a detail. Check names, dates, prices and numbers against the picture before you rely on them."
+    },
+    {
+      "q": "Can I copy the text out of the picture as well?",
+      "a": "Yes. Under the summary you get the text as it is written in the picture, to copy or to download as a .txt file. On an iPhone you can also select and copy text in a photo with Live Text."
+    },
+    {
+      "q": "Do you keep my picture?",
+      "a": "No. The picture is deleted as soon as it has been read. It is sent to Google's Gemini model to be read, and the [privacy policy](/privacy) says how that is handled."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Apple Support: Copy and translate text from photos on your iPhone or iPad",
+      "url": "https://support.apple.com/en-us/120004"
+    },
+    {
+      "label": "Google AI for Developers: Image understanding (Gemini API)",
+      "url": "https://ai.google.dev/gemini-api/docs/image-understanding"
+    }
+  ]
+}

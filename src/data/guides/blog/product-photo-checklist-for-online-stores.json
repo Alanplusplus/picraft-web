@@ -5,12 +5,13 @@
   "summary": "Use a pure-white main image that shows only the product for sale, keep secondary shots for lifestyle and detail, and export square files up to 2000×2000 px (plus a 1080×1080 px copy for your storefront). Compare every image to the real item before upload.",
   "topic": "Product photos",
   "published": "2026-10-09",
-  "updated": "2026-10-09",
+  "updated": "2026-12-14",
   "scene": "amazon-product-photo",
   "relatedScenes": ["real-estate-listing-photo", "sticker-maker"],
   "relatedGuides": [
     "amazon-product-image-requirements",
-    "real-estate-photo-size"
+    "real-estate-photo-size",
+    "blog:how-to-change-the-color-of-an-object-in-a-photo"
   ],
   "sections": [
     {
@@ -68,7 +69,8 @@
       "paragraphs": [
         "Rules on Amazon, Etsy and Shopify all assume the buyer receives what the photos show. Color, shape, included accessories and printed text on packaging should match the unit you pack.",
         "PiCraft instructs the model to keep labels, logos and printed text from your source photo, but AI can still change small parts, fine print or textures. Zoom to 200% and compare every output to the physical product before you publish.",
-        "If you edit further in another app, keep the unedited source photo. It documents how the listing image was produced if a buyer or marketplace asks."
+        "If you edit further in another app, keep the unedited source photo. It documents how the listing image was produced if a buyer or marketplace asks.",
+        "That includes color. A recolored picture of your product shows an item you do not sell, so keep recoloring for previewing ideas, such as a colorway you have not made yet. The guide to [changing the color of an object in a photo](/blog/how-to-change-the-color-of-an-object-in-a-photo) explains how it works and why a recolor is a preview, not a match."
       ],
       "items": [
         "Bundle shots: PiCraft generates one product per image; combine items manually only if the listing is truly sold as that bundle.",

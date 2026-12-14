@@ -9,15 +9,16 @@ import { getGuide, type GuideSection } from "./guides";
 import { stripInline } from "./inline";
 import { getScene } from "./scenes";
 import type { SizePreset } from "./size-presets";
-import type { CheckerSample, ClientSample, CombineSample } from "./types";
+import type { CheckerSample, ClientSample, CombineSample, ReadingSample, SplitSample } from "./types";
 
 /**
  * A free tool. Its page text lives as JSON under `src/data/tools/<slug>.json`; the file name is the slug and the page
  * is `/tools/<slug>`. There are three kinds:
  *  - "checker": runs in the browser and never uploads the file (the image size checker); it carries size presets
- *  - "picture": the visitor uploads a picture, the server enhances it or cuts the subject out, and no credits are spent;
- *    each use counts against the daily allowance (backend/app/services/tool_quota.py). `ops` are the edits it offers.
- *  - "browser": a tool that does its work on the visitor's device (combine images): no
+ *  - "picture": the visitor uploads a picture, the server enhances it, cuts the subject out or reads its text, and no
+ *    credits are spent; each use counts against the daily allowance (backend/app/services/tool_quota.py). `ops` are the
+ *    edits it offers.
+ *  - "browser": a tool that does its work on the visitor's device (combine images, image splitter): no
  *    upload, no credits, no daily limit. `engine` names the component that runs it (lib/browser-tools.ts).
  */
 interface ToolBase {
@@ -77,6 +78,8 @@ export interface PictureTool extends ToolBase {
   /** Other picture tools worth a link under this one (slugs). */
   related: string[];
   samples?: PictureSample[];
+  /** The examples of a tool that reads text instead of making a picture (op "summarize"). */
+  readings?: ReadingSample[];
 }
 
 export interface BrowserTool extends ToolBase {
@@ -87,7 +90,8 @@ export interface BrowserTool extends ToolBase {
   prompt: string;
   /** Other tools worth a link under this one (slugs of any kind). */
   related: string[];
-  samples?: CombineSample[];
+  /** The examples; their shape is the one the `engine` reads (combine: `CombineSample`, splitter: `SplitSample`). */
+  samples?: CombineSample[] | SplitSample[];
 }
 
 export type ToolFile = CheckerTool | PictureTool | BrowserTool;
@@ -195,6 +199,7 @@ export function toolIssues(tool: ToolFile): string[] {
     for (const sample of tool.samples ?? []) {
       if (!tool.ops.includes(sample.op)) issues.push(`example "${sample.id}" uses "${sample.op}", which the tool does not offer`);
     }
+    if (tool.readings?.length && !tool.ops.includes("summarize")) issues.push("has text examples but does not offer \"summarize\"");
     for (const slug of tool.related) {
       if (slug === tool.slug || !getToolPage(slug)) issues.push(`related tool "${slug}" is not another tool page`);
     }

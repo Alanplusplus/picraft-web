@@ -4,7 +4,7 @@ import dynamic from "next/dynamic";
 
 import { useTr } from "@/components/locale-provider";
 import type { BrowserEngine } from "@/lib/browser-tools";
-import type { CombineSample } from "@/lib/types";
+import type { CombineSample, SplitSample } from "@/lib/types";
 
 function Loading() {
   const tr = useTr();
@@ -17,6 +17,7 @@ function Loading() {
 
 // Each tool is its own chunk, so a page only downloads the code of the tool it shows.
 const CombineTool = dynamic(() => import("./combine-tool").then((m) => m.CombineTool), { loading: Loading });
+const SplitterTool = dynamic(() => import("./splitter-tool").then((m) => m.SplitterTool), { loading: Loading });
 
 /** The in-browser tool a `kind: "browser"` page shows. None of them uploads a picture. */
 export function BrowserTool({
@@ -28,10 +29,13 @@ export function BrowserTool({
   slug: string;
   engine: BrowserEngine;
   prompt: string;
-  samples?: CombineSample[];
+  /** The examples in the tool's data file; their shape is the one the engine reads. */
+  samples?: CombineSample[] | SplitSample[];
 }) {
   switch (engine) {
     case "combine":
-      return <CombineTool slug={slug} prompt={prompt} samples={samples} />;
+      return <CombineTool slug={slug} prompt={prompt} samples={samples as CombineSample[] | undefined} />;
+    case "splitter":
+      return <SplitterTool slug={slug} prompt={prompt} samples={samples as SplitSample[] | undefined} />;
   }
 }

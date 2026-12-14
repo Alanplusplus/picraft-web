@@ -1,0 +1,146 @@
+{
+  "updated": "2026-12-14",
+  "overview": {
+    "heading": "How the AI Poster Maker works",
+    "paragraphs": [
+      "Type a title. Add a tagline and a bottom line if you want them, say in a sentence what the picture should show, and choose one of seven styles: movie, concert, travel, retro, quote, sports or minimal. PiCraft designs a complete portrait poster with a clear order of importance: the title largest, then the tagline, then the bottom line.",
+      "The words on the poster come from what you typed, and the design is told not to add any others, so there are no invented credits, ratings or logos. If you add a photo of a person who agrees to it, that person becomes the main subject and their face is kept as it is.",
+      "From one design you get a screen JPG, a print PDF and a print JPG, in 18×24 in, 24×36 in or A3. The print files are enlarged from a design of about 1000×1500 px, so they suit a poster that is seen from a few steps away better than a close-up print."
+    ]
+  },
+  "whatYouGet": [
+    {
+      "title": "A finished portrait poster",
+      "description": "The picture, the lettering and the layout are designed together, with the title as the biggest element."
+    },
+    {
+      "title": "Only your words",
+      "description": "The title, tagline and bottom line you typed are the only text. There is no invented credits block, no rating badge and no logo."
+    },
+    {
+      "title": "Seven styles",
+      "description": "Movie, concert, travel, retro, quote, sports and minimal, each with its own lettering, colors and mood."
+    },
+    {
+      "title": "Three poster sizes",
+      "description": "18×24 in, 24×36 in and A3. Each size comes with a print PDF, a print JPG and a screen JPG."
+    },
+    {
+      "title": "Your photo on the poster, if you like",
+      "description": "Add a photo of one adult who agrees to it. The poster is built around them and their face is kept as it is."
+    }
+  ],
+  "useCases": [
+    {
+      "title": "A movie poster for your own film",
+      "description": "A short film, a student project, a podcast series or a school play gets a one-sheet with its own title and tagline."
+    },
+    {
+      "title": "A fake movie poster as a gift or a joke",
+      "description": "Put a friend or a partner on a poster for a film that does not exist, with a title and tagline that only you two understand."
+    },
+    {
+      "title": "Gigs, open mics and band nights",
+      "description": "A concert poster with the band name, the venue and the date as the bottom line, for the door, a feed or a flyer wall."
+    },
+    {
+      "title": "Wall art for a room",
+      "description": "A travel poster for a city you love or a quote poster for a desk or a classroom makes a print for a wall in a frame."
+    },
+    {
+      "title": "Teams, clubs and school events",
+      "description": "A game-day poster with the two team names and the time, or a minimal poster for an open studio or a bake sale."
+    },
+    {
+      "title": "Party themes",
+      "description": "A retro roller disco, a movie night or a quiz night can have its own poster, printed at A3 for the hall or sent as a screen JPG."
+    }
+  ],
+  "tips": [
+    {
+      "title": "Keep the title short",
+      "description": "Two to five words read best from a distance and are the most reliably spelled. Titles up to 50 characters are allowed and are set on two or three lines."
+    },
+    {
+      "title": "Make the tagline one short line",
+      "description": "\"One night. One signal. No way back.\" works better than a paragraph. Long lines become small lines."
+    },
+    {
+      "title": "Describe the picture in one sentence",
+      "description": "Say who or what is in it, where, and what the light is like, for example \"A lone lighthouse on a cliff in a storm, a small boat below.\" Leave it empty and the style chooses a picture for you."
+    },
+    {
+      "title": "Match the style to the use",
+      "description": "Movie and sports posters want a strong central image. Quote and minimal posters want few words and plenty of space. Travel and retro posters work with a place or an object as the subject."
+    },
+    {
+      "title": "Use a clear photo of one adult",
+      "description": "A sharp photo of one adult facing the camera, with the face large enough to see clearly, gives the best likeness. Groups, sunglasses and very small faces are harder to keep."
+    },
+    {
+      "title": "Leave optional lines empty instead of filling them",
+      "description": "An empty tagline or bottom line is simply left out, which often looks cleaner than a filler phrase."
+    },
+    {
+      "title": "Decide the size before you create",
+      "description": "The size sets the shape of the design: 18×24 in is 3:4, 24×36 in is 2:3 and A3 is trimmed from 2:3. Creating again for another size gives a new design."
+    },
+    {
+      "title": "Know what the print file is",
+      "description": "The print files are enlarged from a design of about 1000×1500 px and have no bleed, so bold, simple posters print best. The guide to [making a poster with AI](/blog/how-to-make-a-poster-with-ai) shows the sizes, the real detail per inch and what to check before you print."
+    }
+  ],
+  "styleGuide": {
+    "heading": "Choosing a poster style",
+    "intro": "The style sets the lettering, the colors and the kind of picture. Pick the one that fits where the poster will hang.",
+    "items": [
+      {
+        "title": "Movie poster",
+        "description": "One dramatic picture lit like a film still, moody colors and a big bold title with a short tagline. Fits films, series, fake posters and gifts."
+      },
+      {
+        "title": "Concert poster",
+        "description": "Bold display lettering, screen-print textures and a strong central graphic. Fits gigs, festivals, open mics and club nights."
+      },
+      {
+        "title": "Travel poster",
+        "description": "A flat illustrated scene in warm colors with classic mid-century lettering. Fits cities, trips and wall art."
+      },
+      {
+        "title": "Retro poster",
+        "description": "Sunset gradients, geometric shapes and chunky rounded type from the 1970s and 80s. Fits themed parties and nostalgia."
+      },
+      {
+        "title": "Quote poster",
+        "description": "The words are the artwork, set in elegant type with plenty of white space. Fits classrooms, offices and desks."
+      },
+      {
+        "title": "Sports poster",
+        "description": "A diagonal, high-contrast layout with bold condensed type. Fits game days, tournaments and team events."
+      },
+      {
+        "title": "Minimal poster",
+        "description": "A few simple shapes, one accent color and clean sans-serif type. Fits open studios, exhibitions and modern rooms."
+      }
+    ]
+  },
+  "checklist": {
+    "heading": "Before you print or post",
+    "items": [
+      "Read the title, tagline and bottom line letter by letter. If a word is wrong, create again.",
+      "Zoom in on all four edges and make sure no letter touches them.",
+      "If you used a photo, check that the face looks like the person and that they are happy to be on it.",
+      "Choose the right file: the PDF or the print JPG for a print shop, the screen JPG for sharing online.",
+      "Order one small proof before a large print, and look at it from the distance where the poster will hang.",
+      "If you plan to frame it, remember that a frame or a mat can cover a few millimeters around the edge.",
+      "Do not present the poster as an official poster of a real film, band or brand."
+    ]
+  },
+  "limits": [
+    "Only the title, tagline and bottom line are on the poster. It does not add a cast list, a credits block, a QR code or a logo. For a poster with a date, a place and details use the [Event Flyer Maker](/create/event-flyer-maker), or add them in an image editor.",
+    "The print files are enlarged from a design of about 1000×1500 px, so a larger print is not sharper. Bold, simple posters hold up best, and a close-up look at a 24×36 in print is soft.",
+    "The text is part of the picture, so changing a word means creating again, or fixing it with [Edit Text in Image](/create/edit-text-in-image).",
+    "Every poster is new, so you cannot get exactly the same picture twice, and a face from a photo can drift a little from the original.",
+    "It is not meant for copying real films, studio logos, brands, characters or famous people. Posters like that are not allowed under the [Acceptable Use Policy](/aup)."
+  ]
+}

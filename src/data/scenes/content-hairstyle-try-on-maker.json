@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02",
+  "updated": "2026-12-13",
   "overview": {
     "heading": "How the Hairstyle Try-On Maker works",
     "paragraphs": [
@@ -158,6 +158,7 @@
     "Hair texture is hard for an AI to match. Curls and coils can come out smoother or looser than they would be in real life, especially when you ask for a straight style.",
     "Your face can drift a little, especially with side-facing photos, strong shadows or small faces. AI likeness is never exact, so compare the preview with your original.",
     "The maker changes one haircut and one color per try. It has no way to copy the hair of a named person, and it does not make beards, makeup or other changes.",
-    "The size is fixed before the picture is made. Switching from portrait to square means generating a new preview, which uses another credit."
+    "The size is fixed before the picture is made. Switching from portrait to square means generating a new preview, which uses another credit.",
+    "Hair color is the only color it changes. To recolor a shirt, the eyes, a wall or a car in a photo, use [Change Color in Image](/create/change-color-in-image)."
   ]
 }

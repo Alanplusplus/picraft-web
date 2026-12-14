@@ -5,10 +5,10 @@
   "summary": "Virtual staging adds furniture or décor to a photo; it is not a remodel. Label altered images the way your MLS requires, keep originals, and never hide defects or change permanent features. PiCraft’s [real estate listing photo](/create/real-estate-listing-photo) edits follow the same honesty limits—this is general information, not legal advice.",
   "topic": "Real estate",
   "published": "2026-10-09",
-  "updated": "2026-10-09",
+  "updated": "2026-12-14",
   "scene": "real-estate-listing-photo",
   "relatedScenes": ["amazon-product-photo"],
-  "relatedGuides": ["size:real-estate-photo-size"],
+  "relatedGuides": ["size:real-estate-photo-size", "blog:how-to-change-the-color-of-an-object-in-a-photo"],
   "sections": [
     {
       "heading": "What counts as virtual staging and related edits",
@@ -77,7 +77,8 @@
         "Virtual staging layouts are approximate; they are not floor plans. Sizes and furniture placement are illustrative.",
         "Results depend on the source photo. Dark, blurry, or heavily tilted inputs produce weaker edits—fix capture when you can instead of relying on heavy manipulation.",
         "Each photo is one generation. Plan time to process key rooms individually and label each output.",
-        "Product listing photography for e-commerce follows different honesty rules; see [product and listing photos](/categories/product-and-listing-photos) for non-MLS use cases such as [Amazon product photos](/create/amazon-product-photo), which must show the actual item for sale."
+        "Product listing photography for e-commerce follows different honesty rules; see [product and listing photos](/categories/product-and-listing-photos) for non-MLS use cases such as [Amazon product photos](/create/amazon-product-photo), which must show the actual item for sale.",
+        "A recolor is a different kind of edit again. PiCraft's Change Color in Image maker is meant for previewing a paint or cabinet color, and a recolored picture should not be used in a listing, because the property would not look like that. [How to change the color of an object in a photo](/blog/how-to-change-the-color-of-an-object-in-a-photo) explains how to use it as a preview."
       ]
     },
     {

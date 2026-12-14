@@ -1,6 +1,6 @@
 import type { MessageKey } from "./en";
 
-/** Spanish interface texts (see `en.ts`). */
+/** es interface texts (see `en.ts`); written by hand with `npm run i18n:msg-apply`. */
 export const ES: Record<MessageKey, string> = {
   // Error pages
   "notFound.title": "Página no encontrada",
@@ -77,6 +77,9 @@ export const ES: Record<MessageKey, string> = {
   "whyNot.cutoutLarge": "Esta imagen es demasiado grande para recortar un sujeto (máximo {max} megapíxeles).",
   "whyNot.enhanceSmall": "Esta imagen es demasiado pequeña para mejorarla (al menos {min} px en el lado corto).",
   "whyNot.enhanceLarge": "Esta imagen es demasiado grande para mejorarla (máximo {short} × {long} px).",
+  "whyNot.summarySmall": "Esta imagen es demasiado pequeña para leerla (al menos {min} px en el lado corto).",
+  "whyNot.summaryNarrow": "Esta imagen es demasiado larga y estrecha para leerla. Córtala en partes más cortas y léelas una a una.",
+  "whyNot.summaryLarge": "Esta imagen es demasiado grande para leerla (máximo {max} megapíxeles).",
   "actions.fixTitle": "Arreglar algo",
   "actions.fixCost.one": "La IA lo redibuja con un solo cambio · {n} crédito cada uno",
   "actions.fixCost.other": "La IA lo redibuja con un solo cambio · {n} créditos cada uno",
@@ -178,6 +181,7 @@ export const ES: Record<MessageKey, string> = {
   "gen.sampleTap": "Foto de ejemplo. Toca para usar la tuya",
   "gen.replace": "Toca para cambiarla",
   "gen.upload": "Sube una foto JPG, PNG o WebP",
+  "gen.pickColor": "Elegir un color",
   "gen.starting": "Iniciando…",
   "gen.designing": "Creando… {n}s",
   "gen.create": "Crear",
@@ -228,6 +232,8 @@ export const ES: Record<MessageKey, string> = {
   "footer.removeBg": "Quitar el fondo",
   "footer.enhancer": "Mejorar fotos",
   "footer.combine": "Combinar imágenes",
+  "footer.splitter": "Divisor de imágenes",
+  "footer.summarizer": "Resumir el texto de una imagen",
   "footer.sizeChecker": "Medir el tamaño de una imagen",
   "footer.gallery": "Galería de diseños",
   "footer.company": "Empresa",

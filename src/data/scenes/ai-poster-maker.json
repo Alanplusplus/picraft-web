@@ -1,0 +1,325 @@
+{
+  "slug": "ai-poster-maker",
+  "name": "AI Poster Maker",
+  "category": "print",
+  "summary": "Movie, concert, travel and quote posters with your own title, tagline and photo, for print or screens.",
+  "badge": "18×24 · 24×36 · A3",
+  "indexable": true,
+  "seo": {
+    "title": "AI Poster Maker – Movie, Concert & Travel Posters",
+    "description": "Make a poster from your own title and tagline in a movie, concert, travel, retro, quote or sports style. Add a photo and get a print PDF for 18×24, 24×36 or A3.",
+    "h1": "AI Poster Maker",
+    "intro": [
+      "Type a title, add a tagline and pick a style. PiCraft designs a finished portrait poster in which your words are the only text, spelled the way you typed them.",
+      "Add a photo of a person to put them on the poster, then download a screen version and a print PDF for 18×24 in, 24×36 in or A3."
+    ]
+  },
+  "cost": 1,
+  "engine": {
+    "model": "gpt-image-2.6",
+    "aspectRatio": "3:4",
+    "resolution": "1K"
+  },
+  "fields": [
+    {
+      "key": "style",
+      "label": "Poster style",
+      "type": "select",
+      "default": "movie",
+      "options": [
+        {
+          "value": "movie",
+          "label": "Movie poster",
+          "prompt": "a cinematic movie one-sheet: one dramatic central image lit like a film still, moody color grading, a large bold title and a short tagline"
+        },
+        {
+          "value": "concert",
+          "label": "Concert poster",
+          "prompt": "a live-music concert poster: bold condensed or hand-lettered display type, halftone and screen-print textures, a saturated three-color palette and one striking central graphic"
+        },
+        {
+          "value": "travel",
+          "label": "Travel poster",
+          "prompt": "a vintage travel poster: a flat illustrated landscape made of large simple shapes in a limited warm palette, classic mid-century lettering and a calm, inviting mood"
+        },
+        {
+          "value": "retro",
+          "label": "Retro poster",
+          "prompt": "a retro 1970s-80s poster: sunset gradients, geometric shapes, chunky rounded lettering and a warm nostalgic palette"
+        },
+        {
+          "value": "quote",
+          "label": "Quote poster",
+          "prompt": "a typographic quote poster where the title is the quote and the words are the artwork: elegant type with generous whitespace, one small accent and a calm, balanced layout"
+        },
+        {
+          "value": "sports",
+          "label": "Sports poster",
+          "prompt": "a game-day sports poster: a dynamic diagonal composition, bold condensed type, high contrast and a sense of motion"
+        },
+        {
+          "value": "minimal",
+          "label": "Minimal poster",
+          "prompt": "a minimalist modern poster: a few simple shapes, lots of empty space, one accent color and refined sans-serif type"
+        }
+      ]
+    },
+    {
+      "key": "title",
+      "label": "Title",
+      "type": "text",
+      "required": true,
+      "maxLength": 50,
+      "placeholder": "The Last Lighthouse",
+      "help": "The biggest words on the poster. Shorter titles are spelled most reliably."
+    },
+    {
+      "key": "subtitle",
+      "label": "Tagline (optional)",
+      "type": "text",
+      "required": false,
+      "maxLength": 80,
+      "placeholder": "One night. One signal. No way back."
+    },
+    {
+      "key": "footer",
+      "label": "Bottom line (optional)",
+      "type": "text",
+      "required": false,
+      "maxLength": 80,
+      "placeholder": "In theaters this fall"
+    },
+    {
+      "key": "idea",
+      "label": "What should it show? (optional)",
+      "type": "textarea",
+      "required": false,
+      "maxLength": 200,
+      "rows": 3,
+      "placeholder": "A lighthouse on a cliff in a storm, a small boat below."
+    },
+    {
+      "key": "photo",
+      "label": "Your photo (optional)",
+      "type": "image",
+      "required": false,
+      "help": "One clear photo of one adult, facing the camera. Their face is kept as it is. Leave it empty for a poster without a person."
+    },
+    {
+      "key": "size",
+      "label": "Poster size",
+      "type": "select",
+      "default": "18x24",
+      "options": [
+        {
+          "value": "18x24",
+          "label": "18×24 in",
+          "aspectRatio": "3:4",
+          "prompt": ""
+        },
+        {
+          "value": "24x36",
+          "label": "24×36 in",
+          "aspectRatio": "2:3",
+          "prompt": ""
+        },
+        {
+          "value": "a3",
+          "label": "A3 (297×420 mm)",
+          "aspectRatio": "2:3",
+          "prompt": "This poster is trimmed a little at the top and bottom afterwards, so keep the title, the tagline and the bottom line well inside: at least 14% of the height away from the top edge and from the bottom edge."
+        }
+      ]
+    }
+  ],
+  "prompt": "Design a poster in portrait orientation, shown flat and front-on, filling the entire image edge to edge. It is the artwork itself, not a mockup: no wall, no frame, no hands, no drop shadow.\nStyle: {{style}}.\n[[The poster shows: {{idea}}.]]\n[[Feature the person from {{photo}} as the main subject, keeping their face and identity exactly the same.]]\nThe poster contains exactly the following text and nothing else, spelled exactly as written:\nTitle, largest: \"{{title}}\"\n[[Tagline: \"{{subtitle}}\"]]\n[[Bottom line, small: \"{{footer}}\"]]\nNo other words: no credits or billing block, no rating badge, no logos, no studio marks, no brand names and no watermark. Do not copy any real film, brand, character or actor. Strong visual hierarchy, perfectly legible from a distance. Safe area: every word sits inside the central area, with a clear empty border of about 10% of the poster's width on the left and right and about 8% of its height at the top and bottom, so nothing is cut off when it is printed or framed. The background art may run to the edges, but the text must not.\n[[{{size}}]]\nPrint-quality.",
+  "outputs": [
+    {
+      "id": "screen",
+      "label": "Screen JPG 1080×1440 px",
+      "width": 1080,
+      "height": 1440,
+      "format": "jpg",
+      "dpi": 72,
+      "preview": true,
+      "when": { "size": "18x24" }
+    },
+    {
+      "id": "print-pdf",
+      "label": "Print PDF 18×24 in at 150 DPI",
+      "widthIn": 18,
+      "heightIn": 24,
+      "dpi": 150,
+      "format": "pdf",
+      "when": { "size": "18x24" }
+    },
+    {
+      "id": "print-jpg",
+      "label": "Print JPG 18×24 in at 150 DPI",
+      "widthIn": 18,
+      "heightIn": 24,
+      "dpi": 150,
+      "format": "jpg",
+      "when": { "size": "18x24" }
+    },
+    {
+      "id": "screen",
+      "label": "Screen JPG 1024×1536 px",
+      "width": 1024,
+      "height": 1536,
+      "format": "jpg",
+      "dpi": 72,
+      "preview": true,
+      "when": { "size": "24x36" }
+    },
+    {
+      "id": "print-pdf",
+      "label": "Print PDF 24×36 in at 100 DPI",
+      "widthIn": 24,
+      "heightIn": 36,
+      "dpi": 100,
+      "format": "pdf",
+      "when": { "size": "24x36" }
+    },
+    {
+      "id": "print-jpg",
+      "label": "Print JPG 24×36 in at 100 DPI",
+      "widthIn": 24,
+      "heightIn": 36,
+      "dpi": 100,
+      "format": "jpg",
+      "when": { "size": "24x36" }
+    },
+    {
+      "id": "screen",
+      "label": "Screen JPG 1024×1448 px",
+      "width": 1024,
+      "height": 1448,
+      "format": "jpg",
+      "dpi": 72,
+      "preview": true,
+      "when": { "size": "a3" }
+    },
+    {
+      "id": "print-pdf",
+      "label": "Print PDF A3 at 150 DPI",
+      "widthIn": 11.693,
+      "heightIn": 16.535,
+      "dpi": 150,
+      "format": "pdf",
+      "when": { "size": "a3" }
+    },
+    {
+      "id": "print-jpg",
+      "label": "Print JPG A3 at 150 DPI",
+      "widthIn": 11.693,
+      "heightIn": 16.535,
+      "dpi": 150,
+      "format": "jpg",
+      "when": { "size": "a3" }
+    }
+  ],
+  "specs": {
+    "heading": "Poster sizes and files",
+    "columns": [
+      "Poster size",
+      "Files you get"
+    ],
+    "rows": [
+      [
+        "18×24 in (3:4)",
+        "Print PDF and JPG at 2700×3600 px (150 DPI), screen JPG at 1080×1440 px"
+      ],
+      [
+        "24×36 in (2:3)",
+        "Print PDF and JPG at 2400×3600 px (100 DPI), screen JPG at 1024×1536 px"
+      ],
+      [
+        "A3, 297×420 mm",
+        "Print PDF and JPG at 1754×2480 px (150 DPI), screen JPG at 1024×1448 px"
+      ]
+    ],
+    "notes": [
+      "The design is generated at about 1000×1500 px and enlarged for the print file, so a bigger print is not sharper. That works out to roughly 60 pixels per inch at 18×24 in, 43 at 24×36 in and 88 at A3: fine from across a room, softer up close.",
+      "There is no bleed. The picture runs to the very edge, so a frame or a mat can hide a few millimeters all around.",
+      "The A3 poster is trimmed slightly at the top and bottom from a 2:3 design, and the design is told to keep the text clear of those edges. Look at the edges before you print."
+    ]
+  },
+  "steps": [
+    {
+      "title": "Type your words",
+      "description": "A title, and a tagline and a bottom line if you want them."
+    },
+    {
+      "title": "Pick a style and a size",
+      "description": "Movie, concert, travel, retro, quote, sports or minimal, in 18×24 in, 24×36 in or A3."
+    },
+    {
+      "title": "Download and print",
+      "description": "A screen JPG, a print PDF and a print JPG from one design."
+    }
+  ],
+  "faq": [
+    {
+      "q": "How do I make a poster with AI?",
+      "a": "Type a title, add a tagline and a bottom line if you want them, choose a style and a size, and create. You can describe the picture in one sentence or add a photo of a person. PiCraft designs the whole poster and gives you a screen JPG, a print PDF and a print JPG."
+    },
+    {
+      "q": "Will the words on the poster be spelled correctly?",
+      "a": "In our tests they were. Across 12 test posters, with titles from 6 to 48 characters, every title, tagline and bottom line came out as typed, including the accents in \"Café Müller Nights\". AI lettering can still slip, so read every word before you print, and create again if one is wrong."
+    },
+    {
+      "q": "Which poster sizes can I make?",
+      "a": "18×24 in (3:4), 24×36 in (2:3) and A3 (297×420 mm). Each size comes with a screen JPG, a print PDF and a print JPG. You choose the size before you create, because it sets the shape of the design."
+    },
+    {
+      "q": "How sharp is a 24×36 inch print?",
+      "a": "The design is generated at about 1000×1500 px and enlarged for the print file, so it has roughly 43 pixels per inch at 24×36 in, 60 at 18×24 in and 88 at A3. Bold designs look fine from a few steps away. Close up, a large print is soft. For a poster that people read up close, choose A3 or 18×24 in."
+    },
+    {
+      "q": "Is it free to make a poster?",
+      "a": "You can try it with the free credits new visitors get, and no account is needed. One credit makes one poster. A picture you make before buying anything carries a tiled picraft.ai watermark, and any purchase removes it from your designs. A failed run returns the credit automatically."
+    },
+    {
+      "q": "Can I put my own photo on the poster?",
+      "a": "Yes. Upload one clear photo of one adult who agrees to be on the poster, and the poster is built around them with their face kept as it is. Check the likeness, because a face can drift a little. Do not upload photos of children or of anyone who has not agreed, and do not ask for the likeness of a public figure: the [Acceptable Use Policy](/aup) rules these out. The example posters here that show a person were made from AI-generated stand-in portraits, not from real people."
+    },
+    {
+      "q": "Can I make a poster for a real movie or with a real actor?",
+      "a": "No. The design is told not to copy any real film, brand, character or actor, and a poster that passes for the official one of a real work is not allowed under the [Acceptable Use Policy](/aup). Use an original title: a poster for your own film, a fake poster as a gift, or a parody that is clearly yours."
+    },
+    {
+      "q": "Can I add a cast list, credits, a logo or a QR code?",
+      "a": "No. The only text is the title, the tagline and the bottom line you typed, and the design is told to add nothing else, so there is no invented billing block or rating badge. Add a logo, a QR code or a list in an image editor after you download the poster."
+    },
+    {
+      "q": "Can I sell the posters I make?",
+      "a": "You can use posters you generate commercially. Avoid titles, descriptions and photos that copy trademarked characters, logos or other people's artwork, and get permission from any person who can be recognized in a photo you upload."
+    },
+    {
+      "q": "How do I print the poster?",
+      "a": "Send the print PDF or the print JPG to a print shop or an online poster printer and ask for the size you chose. The files have no bleed, so choose \"fit to paper\" if a shop asks, and look at the proof, because a frame or a mat can cover a few millimeters around the edge. At home, print the A3 file on A3 paper, or ask a copy shop to scale it."
+    },
+    {
+      "q": "How is it different from the Event Flyer Maker?",
+      "a": "The poster puts the picture first: a title, a tagline and one big design, in styles such as movie, concert and travel. The [Event Flyer Maker](/create/event-flyer-maker) puts the information first: it sets the date, the venue and a short list of highlights on a Letter-size sheet. Use the flyer when people need details, and the poster when they need a feeling."
+    },
+    {
+      "q": "Can I change one word after the poster is made?",
+      "a": "The text is part of the picture, so the simplest fix is to create again with the corrected word. To change one word on a poster you already like, try [Edit Text in Image](/create/edit-text-in-image), which changes the word in place."
+    },
+    {
+      "q": "Does it work with accents and other languages?",
+      "a": "Yes for Latin letters with accents. In our tests, \"Café Müller Nights\" and the French tagline \"Jazz & Chanson · Entrée libre\" came out right. For other writing systems we have not tested enough to promise exact characters, so check each character before you print."
+    },
+    {
+      "q": "Why does the same text make a different poster every time?",
+      "a": "Each poster is designed from scratch, so the picture, the layout and the lettering change from one try to the next. If you like the words but not the picture, create again, or describe the picture in the box to steer it."
+    }
+  ],
+  "related": [
+    "event-flyer-maker",
+    "book-cover-maker",
+    "edit-text-in-image"
+  ]
+}
