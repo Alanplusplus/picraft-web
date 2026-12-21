@@ -2,10 +2,10 @@
   "title": "AI Photo Trends Right Now: What People Are Posting in 2026",
   "h1": "AI Photo Trends Right Now: What People Are Posting and How to Try Each",
   "description": "A dated list of the AI photo trends named in roundups this month, who reported each one, which you can try on one photo, and how to tell a trend from a meme.",
-  "summary": "No single AI photo trend is on top this week, and we found no source that ranks them with real numbers. Roundups dated November 20 to 25, 2026 name GTA 6 loading-screen portraits, black-and-white sweater portraits, chibi characters, three-frame snow pictures and Christmas flash and photo booth looks, on top of the boxed action figures and 80s and 2000s camera snapshots that have come back since September. This page lists what named sources report, with dates, and which of them you can try on your own photo.",
+  "summary": "No single AI photo trend is on top this week, and we found no source that ranks them with real numbers. Roundups dated December 14 to 20, 2026 name black-and-white wet look portraits, a black-and-white portrait with your name beside it and a fisheye action shot taken from the ground, on top of Christmas portraits. Roundups from late November named GTA 6 loading-screen portraits, black-and-white sweater portraits, chibi characters and three-frame snow pictures, and boxed action figures and 80s and 2000s camera snapshots have come back since September. This page lists what named sources report, with dates, and which of them you can try on your own photo.",
   "topic": "Photo trends",
   "published": "2026-11-12",
-  "updated": "2026-11-25",
+  "updated": "2026-12-21",
   "scene": "photo-trend-maker",
   "relatedGuides": [
     "blog:ai-christmas-photo-trend",
@@ -17,9 +17,69 @@
   ],
   "sections": [
     {
-      "heading": "New in roundups this week (November 20 to 25, 2026)",
+      "heading": "New in roundups this week (December 14 to 20, 2026)",
       "paragraphs": [
-        "This page was checked on November 25, 2026. Every row below comes from a named page and the date shown on it, newest report first. None of those pages gives counts of how many people posted a trend, so read “popular” here as “covered in roundups”, not as a ranking."
+        "This page was checked on December 21, 2026. Every row below comes from a named page and the date shown on it, newest report first. None of those pages gives counts of how many people posted a trend, so read “popular” here as “covered in roundups”, not as a ranking. HookStudio, citing Google Trends, says searches in the United States for “ai photo trend” and “black and white photo trend” took off on December 13."
+      ],
+      "images": [
+        {
+          "src": "/examples/photo-trend-maker_bw_wet_look_0_1797000000001.webp",
+          "alt": "Black-and-white close-up of a smiling woman with wet wavy hair and water drops on her face against a black background",
+          "width": 941,
+          "height": 1672,
+          "caption": "Made with the Black-and-White Wet Look Portrait look on PiCraft. AI-generated."
+        },
+        {
+          "src": "/examples/photo-trend-maker_fisheye_action_shot_0_1797000000003.webp",
+          "alt": "Fisheye photo from the ground of a man stepping over the camera, a sneaker in front and old buildings around a blue sky",
+          "width": 941,
+          "height": 1672,
+          "caption": "Made with the Fisheye Action Shot look on PiCraft. AI-generated."
+        }
+      ],
+      "table": {
+        "caption": "AI photo trends named in roundups dated December 14 to 20, 2026",
+        "columns": [
+          "Trend",
+          "What it is",
+          "Reported by",
+          "PiCraft look"
+        ],
+        "rows": [
+          [
+            "Black-and-white wet look portrait",
+            "A tight black-and-white close-up with soaked hair, water drops on the skin, one hard light and a pure black background",
+            "Kapwing, Dec 14, 2026; HookStudio, Dec 14, 2026; ainexttop, Dec 19, 2026. Earlier: AI Sisters, Nov 6, 2026, describing TikTok videos; Phototrend, Nov 26, 2026, which says it came back in November after a first wave in June 2025",
+            "[Black-and-White Wet Look Portrait](/create/photo-trend-maker/bw-wet-look). The [Underwater Portrait](/create/photo-trend-maker/underwater-portrait) also has water drops, but in color and in a pool"
+          ],
+          [
+            "Black-and-white portrait with your name",
+            "A black-and-white fashion-magazine portrait on a black background, with your first and last name in white capitals beside it",
+            "The Tab, Dec 15, 2026, which says it is taking over Facebook, Instagram and TikTok; ainexttop, Dec 19, 2026, which lists a name version among three",
+            "No matching look. PiCraft has no field for a name, and the wet look draws no text"
+          ],
+          [
+            "Fisheye action shot",
+            "An 8 mm fisheye photo from the ground: you step over the camera, a sneaker sole fills the foreground, a hand reaches toward the lens and old buildings curve round a blue sky like a tiny planet",
+            "Times of India, Dec 20, 2026, which says these “action photos” are taking over Instagram. Earlier: Hadi Azeez, updated Oct 14, 2026, which tested a worm's-eye fisheye prompt in ChatGPT; MeiGen, which dates the original post to Jun 18, 2026",
+            "[Fisheye Action Shot](/create/photo-trend-maker/fisheye-action-shot)"
+          ],
+          [
+            "Christmas portraits",
+            "Fireplace portraits, a snowy street or a vintage holiday card, plus cozy sweaters, fairy lights and snowy backgrounds. See [the AI Christmas photo trend](/blog/ai-christmas-photo-trend) for the looks in detail",
+            "The Day Current, Dec 16, 2026; ViralFry, Dec 7, 2026",
+            "[Christmas Card Portrait](/create/photo-trend-maker/christmas-card), [Vintage Christmas Snapshot](/create/photo-trend-maker/vintage-christmas) and [Candy Cane Studio Shoot](/create/photo-trend-maker/candy-cane-studio)"
+          ]
+        ]
+      },
+      "after": [
+        "A table like this goes out of date quickly. Check the date on any roundup, including this one: the last update is shown at the top of the page."
+      ]
+    },
+    {
+      "heading": "Reported November 20 to 25, 2026",
+      "paragraphs": [
+        "These rows come from roundups checked on November 25, 2026, and some of the trends have faded since. Every row comes from a named page and the date shown on it, newest report first."
       ],
       "table": {
         "caption": "AI photo trends named in roundups dated November 20 to 25, 2026",
@@ -85,10 +145,7 @@
             "No matching look"
           ]
         ]
-      },
-      "after": [
-        "A table like this goes out of date quickly. Check the date on any roundup, including this one: the last update is shown at the top of the page."
-      ]
+      }
     },
     {
       "heading": "Still in roundups from September to early November",
@@ -141,12 +198,6 @@
             "[Underwater Portrait](/create/photo-trend-maker/underwater-portrait) and [Wanderlust Postcard Collage](/create/photo-trend-maker/wanderlust-postcard)"
           ],
           [
-            "Black-and-white water drop portrait",
-            "A close-up in black and white with water drops on the face",
-            "AI Sisters, Nov 6, 2026, describing TikTok videos",
-            "No matching look"
-          ],
-          [
             "Pet as a person, your face across decades, pixel stretch",
             "Three separate effects from one list",
             "ImgCruncher, updated Nov 25, 2026",
@@ -195,7 +246,8 @@
       "paragraphs": [
         "The sources disagree on how fast trends move. SocialThink wrote on September 14, 2026 that some trends last for weeks and others disappear almost as quickly as they arrive, and Nano Potato wrote on November 24, 2026 that one look fills TikTok for two weeks before the next one takes over. Kenerate AI, in a guide updated on November 25, 2026, still says it found no reliable source showing which single look is peaking this month.",
         "Two looks have a longer record. Quantslant describes the boxed action figure in two waves, the first in April 2025 and the second in September 2025, and says that in 2026 the format became a template people repeat with each new image model. It calls this a steady, seasonally refreshed trend, which is its own assessment and not a measurement. ImgCruncher still lists toy figures as the longest-running trend of the year on November 25, 2026. Chibi shows a similar pattern: Moneycontrol reported it as one of the biggest visual trends on Instagram on May 12, 2026, and three guides were still covering it in November.",
-        "The newest wave is the opposite case. ClipVersus says template sites trace the earliest sweater portrait post with the full prompt to November 9, 2026, and notes that no post had reached a million plays by November 12. Our reading of all the sources is that toy-style figures, cartoon avatars and old-camera looks keep coming back in new forms, while a style tied to one tool, one game launch or one week's prompt tends to fade."
+        "The black-and-white wet look is a comeback. HookStudio dates ChatGPT's own Instagram post about it to June 26, 2025, Phototrend says it returned in November 2026 with TikTok posts around November 12 to 15, and Kapwing and HookStudio were publishing prompt guides for it by December 14. The fisheye action shot is newer as a trend: the Times of India wrote on December 20, 2026 that it is taking over Instagram, while MeiGen dates the prompt it grew from to June 18, 2026. In both cases a prompt that had been around for months was picked up again, which fits the pattern above.",
+        "The November sweater portrait is the opposite case. ClipVersus says template sites trace the earliest sweater portrait post with the full prompt to November 9, 2026, and notes that no post had reached a million plays by November 12. Our reading of all the sources is that toy-style figures, cartoon avatars and old-camera looks keep coming back in new forms, while a style tied to one tool, one game launch or one week's prompt tends to fade."
       ]
     },
     {
@@ -228,14 +280,14 @@
     {
       "heading": "Two ways to try a trend on your own photo",
       "paragraphs": [
-        "In ChatGPT or Gemini, with a prompt. Upload your photo, paste the text and make a few versions. Many look pages on PiCraft carry a prompt you can copy, for example the one on the [80s Flashback page](/create/photo-trend-maker/80s-flashback), the one on the [Y2K Digital Camera page](/create/photo-trend-maker/y2k-digicam) and the one on the [Chibi Character page](/create/photo-trend-maker/chibi-character). A prompt can give a different result in each chat tool, so treat it as a starting point.",
-        "On PiCraft, in one click. The [Photo Trend Maker](/create/photo-trend-maker) has 44 looks. You upload one photo, choose a look and a size, and download a finished JPG at the exact pixel size. There is no prompt to write. New visitors get free credits and do not need an account, and one credit makes one picture."
+        "In ChatGPT or Gemini, with a prompt. Upload your photo, paste the text and make a few versions. Many look pages on PiCraft carry a prompt you can copy, for example the one on the [80s Flashback page](/create/photo-trend-maker/80s-flashback), the one on the [Y2K Digital Camera page](/create/photo-trend-maker/y2k-digicam) and the one on the [Chibi Character page](/create/photo-trend-maker/chibi-character). A prompt can give a different result in each chat tool, so treat it as a starting point. The four parts that every one of these prompts shares are laid out, with eight more to paste, in [Gemini and ChatGPT photo prompts](/blog/gemini-and-chatgpt-photo-prompts).",
+        "On PiCraft, in one click. The [Photo Trend Maker](/create/photo-trend-maker) has 46 looks. You upload one photo, choose a look and a size, and download a finished JPG at the exact pixel size. There is no prompt to write. New visitors get free credits and do not need an account, and one credit makes one picture."
       ]
     },
     {
       "heading": "Trends PiCraft does not make",
       "paragraphs": [
-        "Some trends depend on a named film character, a brand's packaging, a studio's art style or a real public figure. PiCraft has no looks for these. The biggest trend this week, the GTA 6 loading-screen portrait, is the borderline case. The [Neon City Game Poster](/create/photo-trend-maker/neon-city-game-poster) paints the same kind of picture, a neon sunset, palm trees and a sports car, from a generic description, and uses no game artwork, characters, logos or title. It is not affiliated with any game or its publisher. The other looks on the [photo trends page](/categories/photo-trends) copy cameras, materials, objects and generic art styles such as chibi, which anyone can describe without borrowing someone else's work.",
+        "Some trends depend on a named film character, a brand's packaging, a studio's art style or a real public figure. PiCraft has no looks for these. The GTA 6 loading-screen portrait, a big trend in late November, is the borderline case. The [Neon City Game Poster](/create/photo-trend-maker/neon-city-game-poster) paints the same kind of picture, a neon sunset, palm trees and a sports car, from a generic description, and uses no game artwork, characters, logos or title. It is not affiliated with any game or its publisher. The other looks on the [photo trends page](/categories/photo-trends) copy cameras, materials, objects and generic art styles such as chibi, which anyone can describe without borrowing someone else's work.",
         "The Terms say to upload only photos you took or have the right to use, that every recognizable person must have agreed, and not to upload photos of children. Read the text a result draws into the picture, such as a date stamp or a headline, before you post it, because AI can misspell words."
       ]
     }
@@ -243,7 +295,15 @@
   "faq": [
     {
       "q": "What is the AI photo trend right now?",
-      "a": "There is no single one. Roundups dated November 20 to 25, 2026 name GTA 6 loading-screen portraits, black-and-white sweater portraits, chibi characters, three-frame snow pictures and Christmas photo booth and party flash looks, while boxed action figures and 80s and 2000s camera snapshots keep returning. The tables on this page show who reported each one and when."
+      "a": "There is no single one. Roundups dated December 14 to 20, 2026 name black-and-white wet look portraits, a black-and-white portrait with your name beside it and a fisheye action shot taken from the ground, on top of Christmas portraits. Roundups from late November named GTA 6 loading-screen portraits, black-and-white sweater portraits, chibi characters and three-frame snow pictures, while boxed action figures and 80s and 2000s camera snapshots keep returning. The tables on this page show who reported each one and when."
+    },
+    {
+      "q": "What is the black-and-white wet look trend?",
+      "a": "It turns a selfie into a tight black-and-white close-up with wet hair, water drops on the skin, one hard light and a black background. Kapwing and HookStudio both published prompt guides for it on December 14, 2026. On PiCraft, the [Black-and-White Wet Look Portrait](/create/photo-trend-maker/bw-wet-look) makes it from one photo."
+    },
+    {
+      "q": "What is the fisheye action photo trend?",
+      "a": "People turn a photo into a ground-level fisheye shot in which they step over the camera, with a sneaker in the foreground and buildings curving around a blue sky. The Times of India wrote on December 20, 2026 that these “action photos” are taking over Instagram. On PiCraft, the [Fisheye Action Shot](/create/photo-trend-maker/fisheye-action-shot) makes it from one photo."
     },
     {
       "q": "How long do AI photo trends last?",
@@ -370,6 +430,46 @@
     {
       "label": "AI Sisters: black and white AI photo with a water drop effect (Nov 6, 2026)",
       "url": "https://aisisters.ai/en/post/generer-photo-ia-noir-blanc-effet-goutte-eau-chatgpt"
+    },
+    {
+      "label": "Kapwing: How to Do the Viral AI Black and White Photo Trend (Dec 14, 2026)",
+      "url": "https://www.kapwing.com/resources/how-to-do-the-viral-black-and-white-photo-trend-4-ai-prompts/"
+    },
+    {
+      "label": "HookStudio: How to Do the Black and White AI Photo Trend (Dec 14, 2026)",
+      "url": "https://www.hookstudio.ai/blog/black-and-white-ai-photo-trend"
+    },
+    {
+      "label": "ainexttop: Black and White AI Photo Prompt (Dec 19, 2026)",
+      "url": "https://ainexttop.com/black-and-white-ai-photo-prompt/"
+    },
+    {
+      "label": "The Tab: How to do the AI black and white photo trend (Dec 15, 2026)",
+      "url": "https://thetab.com/2026/12/15/how-to-do-the-ai-black-and-white-photo-trend-thats-going-viral-right-now-with-exact-prompt"
+    },
+    {
+      "label": "Phototrend: Wet Look Portrait AI Prompt (Nov 26, 2026)",
+      "url": "https://phototrend.me/trends/black-white-wet-look/"
+    },
+    {
+      "label": "Times of India: AI action photos are taking over Instagram (Dec 20, 2026)",
+      "url": "https://timesofindia.indiatimes.com/technology/tech-news/after-the-1980s-ai-photo-trend-action-photos-are-taking-over-instagram-how-to-create-ultra-realistic-action-photography-for-stories/articleshow/136894203.cms"
+    },
+    {
+      "label": "Hadi Azeez: ChatGPT image codes (updated Oct 14, 2026)",
+      "url": "https://hadibuilds.com/resources/chatgpt-image-codes/"
+    },
+    {
+      "label": "MeiGen: fisheye action photo prompt post (Jun 18, 2026)",
+      "url": "https://www.meigen.ai/prompt/2067484351378690487"
+    },
+    {
+      "label": "The Day Current: ChatGPT Christmas Photo Trend (Dec 16, 2026)",
+      "url": "https://thedaycurrent.com/ai/chatgpt-christmas-photo-trend"
+    },
+    {
+      "label": "ViralFry: Trending AI Photo Prompts (Dec 7, 2026)",
+      "url": "https://viralfry.com/technology/trending-ai-photo-prompt/"
     }
   ]
 }

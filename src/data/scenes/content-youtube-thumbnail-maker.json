@@ -1,17 +1,17 @@
 {
-  "updated": "2026-10-21",
+  "updated": "2026-12-21",
   "overview": {
     "heading": "How the YouTube Thumbnail Maker works",
     "paragraphs": [
       "Enter the words you want on the thumbnail, describe the video in a sentence or two and pick a style. If you upload a photo of yourself or the product, PiCraft makes it the focal point while keeping the face and identity the same. The result is a 16:9 image with large, high-contrast text and one clear subject that still reads on a phone screen.",
       "The layout leaves the bottom-right corner free of text and faces. YouTube places the video length badge there, and anything underneath it is hidden.",
-      "You download a 1280×720 px JPG under 2 MB, which also fits YouTube's mobile upload limit, and a 1920×1080 px version for a sharper source image."
+      "You download a 1280×720 px JPG under 2 MB, far below YouTube's 50 MB limit, and a 1920×1080 px version for a sharper source image."
     ]
   },
   "whatYouGet": [
     {
       "title": "1280×720 px JPG under 2 MB",
-      "description": "A standard 16:9 thumbnail that stays below the 2 MB cap YouTube applies to mobile uploads."
+      "description": "A standard 16:9 thumbnail, small enough to upload from the YouTube app or a computer."
     },
     {
       "title": "1920×1080 px Full HD copy",
@@ -105,7 +105,7 @@
       "Check the thumbnail at about 160 px tall to confirm the text and subject are still clear.",
       "Confirm the bottom-right corner is empty, so the video length badge does not hide anything important.",
       "Make sure the thumbnail honestly reflects the video.",
-      "Keep the file under 2 MB if you upload from the YouTube mobile app, or under the desktop limit shown in YouTube's help.",
+      "Keep the file under YouTube's 50 MB limit for video thumbnails, which applies to both the mobile app and a computer.",
       "Verify your account in YouTube Studio if custom thumbnails are not available to you yet.",
       "Check that the thumbnail follows YouTube's Community Guidelines, which apply to every custom thumbnail."
     ]

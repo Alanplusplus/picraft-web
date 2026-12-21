@@ -151,11 +151,11 @@
       ],
       [
         "Maximum file size",
-        "2 MB when uploading from mobile, 50 MB from a computer"
+        "50 MB for a video thumbnail, from mobile or a computer"
       ]
     ],
     "notes": [
-      "PiCraft's 1280×720 px file stays under 2 MB, so it uploads from mobile and desktop. The 1920×1080 px file can be larger than 2 MB, so upload it from a computer.",
+      "Both PiCraft files, 1280×720 px and 1920×1080 px, are far below YouTube's 50 MB limit, so they upload from mobile and from a computer.",
       "YouTube overlays the video length in the bottom-right corner, so PiCraft keeps text and faces out of that area.",
       "Custom thumbnails require a verified YouTube account."
     ]
@@ -177,7 +177,7 @@
   "faq": [
     {
       "q": "Is the thumbnail the right size?",
-      "a": "The main file is 1280×720 px, 16:9, as a JPG under 2 MB. YouTube recommends uploading the largest 16:9 image you can, with a minimum width of 640 px and a 2 MB limit when you upload from mobile. The 1920×1080 px version gives you more resolution for uploads from a computer."
+      "a": "The main file is 1280×720 px, 16:9, as a JPG under 2 MB. YouTube recommends uploading the largest 16:9 image you can, with a minimum width of 640 px and a 50 MB file limit. The 1920×1080 px version gives you more resolution for large screens."
     },
     {
       "q": "Can I use my own face?",

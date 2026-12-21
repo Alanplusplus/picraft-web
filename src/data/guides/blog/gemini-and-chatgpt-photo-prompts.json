@@ -1,0 +1,286 @@
+{
+  "title": "Gemini AI and ChatGPT Photo Prompts: 8 to Copy and Paste",
+  "h1": "Gemini AI and ChatGPT Photo Prompts: 8 You Can Copy for Your Own Photo",
+  "description": "Eight copy-and-paste photo prompts for Gemini and ChatGPT, each with a keep-my-face line: 80s snapshot, Y2K flash, new hairstyle, recolor, text fix and more.",
+  "summary": "A photo prompt for Gemini or ChatGPT works when it has four parts: a reference line that keeps your face, one change or one look, the light or camera that makes the look, and limits such as “no text” plus the shape. Google’s and OpenAI’s own image guides both tell you to name what must stay the same and to change one thing at a time. Below are eight prompts to paste with one photo, with the usual problems and a one-click version of each.",
+  "topic": "Photo prompts",
+  "published": "2026-12-21",
+  "updated": "2026-12-21",
+  "scene": "photo-trend-maker",
+  "relatedScenes": [
+    "hairstyle-try-on-maker",
+    "change-color-in-image",
+    "edit-text-in-image",
+    "photo-to-sketch-maker"
+  ],
+  "relatedGuides": [
+    "blog:christmas-photo-prompts-for-chatgpt-and-gemini",
+    "blog:ai-photo-trends-right-now",
+    "blog:best-source-photos-for-ai-photo-trends",
+    "blog:how-to-edit-text-in-an-image"
+  ],
+  "sections": [
+    {
+      "heading": "The four parts of a photo prompt that works",
+      "paragraphs": [
+        "Both companies publish prompting guides, and they agree on the main point. Google’s guide for Nano Banana, the model behind Gemini’s image tool, says to end every edit with a keep clause that names what must stay identical. OpenAI’s guide for GPT-Image-2.6 says to separate changes from constraints: say “change only X” and list the details to preserve, such as identity, geometry, layout, lighting or labels. Both also say to make one change at a time."
+      ],
+      "items": [
+        "A reference line that keeps your face: “Use my uploaded photo as the reference and keep me recognizable: same face shape, features, skin tone, age and hair color.” Put it first, because the face is the first thing to drift.",
+        "One change or one look, such as a hairstyle, a color or a decade. Asking for the hair, the clothes and the background together makes it hard to tell which one went wrong.",
+        "What makes the look: the light, the camera or the material, such as direct on-camera flash, film grain or chunky knit wool. Google’s guide calls this a photographer’s brief and lists camera, lens, film stock, light and texture.",
+        "Limits and shape last: “no text”, “no other people”, and the shape, such as “vertical 3:4”."
+      ],
+      "ordered": true,
+      "after": [
+        "The prompts below follow this order. They are adapted from the descriptions PiCraft sends to its own image model for the look or maker named in each section, so each one has a one-click version."
+      ]
+    },
+    {
+      "heading": "How to use these prompts in Gemini and ChatGPT",
+      "paragraphs": [
+        "Both tools take a photo and a written request. OpenAI says you can upload an existing image in ChatGPT and describe the changes you want, and that you can choose an aspect ratio from a menu or describe the shape in your prompt. Google says Gemini can edit an image you upload, that editing is for users 18 and over, and that images preview and download at 1K when you have no Google AI plan."
+      ],
+      "items": [
+        "Pick one clear photo of yourself, a couple or a pet: sharp, front-facing and in daylight. Do not upload photos of children.",
+        "Open ChatGPT or Gemini, add the photo and paste one prompt.",
+        "Add the shape at the end, such as “vertical 3:4”.",
+        "Make two or three versions and keep the one that still looks like you.",
+        "To change something afterwards, send one short follow-up that repeats the keep list, such as “Make the sweater green. Keep everything else the same.”"
+      ],
+      "ordered": true
+    },
+    {
+      "heading": "Prompt for an 80s flashback photo",
+      "paragraphs": [
+        "Ask for the date stamp and the year yourself, because the stamp is the detail people recognize first. To keep your own clothes, delete the sentence about hair, clothes and surroundings. The AI draws the stamp, so read the digits before you post. The pictures below come from PiCraft’s [80s Flashback](/create/photo-trend-maker/80s-flashback) look and an AI-generated sample photo."
+      ],
+      "images": [
+        {
+          "src": "/examples/photo-trend-maker_before_A_1791953427614.webp",
+          "alt": "Sample photo of a smiling woman with wavy auburn hair in a green t-shirt taking a selfie by a window",
+          "width": 800,
+          "height": 1067,
+          "caption": "The sample photo. AI-generated."
+        },
+        {
+          "src": "/examples/photo-trend-maker_80s_flashback_0_1791953427614.webp",
+          "alt": "The sample photo restyled as an 80s snapshot with a patterned sweater, film grain and an orange date stamp",
+          "width": 1000,
+          "height": 1781,
+          "caption": "The 80s Flashback look."
+        }
+      ],
+      "prompts": [
+        "Use my uploaded photo as the reference and keep me recognizable: same face shape, features, skin tone, age and hair color.\nRestyle it as a snapshot from the mid-1980s. Change my hair, clothes and surroundings to unmistakable 1980s fashion and interiors. Shoot it like consumer film with direct on-camera flash, faded warm colors and visible grain. Add a small orange date stamp in a lower corner, set in 1985. No readable posters and no modern objects. Vertical 3:4."
+      ]
+    },
+    {
+      "heading": "Prompt for a Y2K digital camera snapshot",
+      "paragraphs": [
+        "The flaws are the look. Name blown highlights, soft focus and JPEG artifacts, or the result can come back as a clean, flattering portrait. The prompt leaves the date stamp off on purpose, because a stamp belongs to the film look. One click: [Y2K Digital Camera](/create/photo-trend-maker/y2k-digicam)."
+      ],
+      "images": [
+        {
+          "src": "/examples/photo-trend-maker_y2k_digicam_0_1791953427614.webp",
+          "alt": "The sample photo restyled as an early-2000s digicam snapshot in a pink tank top with harsh flash and soft focus",
+          "width": 1000,
+          "height": 1781,
+          "caption": "The Y2K Digital Camera look, from the same sample photo."
+        }
+      ],
+      "prompts": [
+        "Use my uploaded photo as the reference and keep me recognizable: same face shape, features, skin tone, age and hair color.\nMake it a casual snapshot from an early-2000s compact digital camera. Dress me in period clothes and a typical early-2000s hairstyle, and adapt the surroundings. Harsh direct flash, slightly blown highlights on the skin, soft focus, faint digital noise in the shadows and light JPEG artifacts. Casual, slightly awkward framing. No date stamp. Vertical 3:4."
+      ]
+    },
+    {
+      "heading": "Prompt for a black-and-white portrait with one color",
+      "paragraphs": [
+        "This is the sweater portrait from [our roundup of AI photo trends](/blog/ai-photo-trends-right-now). Say “exactly one color” and name it, or some tools leave a little color in the lips or the eyes. One click: [Color-Pop Sweater Portrait](/create/photo-trend-maker/color-pop-sweater)."
+      ],
+      "prompts": [
+        "Use my uploaded photo as the reference and keep my eyes, brows and head shape exactly as in the photo.\nMake a black-and-white studio portrait of me with exactly one color in it. Everything is monochrome, including my skin, hair, lips and the background, in rich greys with deep blacks. The only color is one oversized chunky cable-knit sweater in deep red, with the sleeves pulled over my hands and held against my lower face so the knit covers my mouth and chin. Frame it from the chest up, with soft studio light and sharp focus on the eyes. No text, no logos and no frame."
+      ]
+    },
+    {
+      "heading": "Prompt to try a new hairstyle",
+      "paragraphs": [
+        "Google’s help page says Nano Banana suits seeing yourself with different hairstyles. This prompt is the keep list in its plainest form: one change, then everything else listed. Name the style exactly, such as a chin-length bob with a side part, because “short hair” leaves the length to the tool. One click: [Hairstyle Try-On Maker](/create/hairstyle-try-on-maker)."
+      ],
+      "images": [
+        {
+          "src": "/examples/hairstyle-try-on-maker_bob_cut_A_keep_1796200000000.webp",
+          "alt": "The sample photo with only the hairstyle changed to a chin-length bob, keeping her auburn color, face and green t-shirt",
+          "width": 1086,
+          "height": 1448,
+          "caption": "Only the hair changed, from the same sample photo."
+        }
+      ],
+      "prompts": [
+        "Change only the hairstyle of the person in my uploaded photo to a chin-length bob with a side part. Keep the hair color the same.\nKeep everything else exactly as it is in the photo: the same face, facial features, expression, skin tone, age, clothing, pose, background and lighting. The new hair must look natural and photorealistic, with believable strands and hairline, and it must fit the shape of the head and face. Do not change the face, add makeup, glasses or accessories, or add text. Keep the head and shoulders fully in frame."
+      ]
+    },
+    {
+      "heading": "Prompt to change the color of one object",
+      "paragraphs": [
+        "Name the object and both colors, and say to recolor it the way real dye would, so the texture, folds and shadows stay. If the photo has two similar things, say which one by position, as in “the dress on the left”, which is also Google’s advice. One click: [Change Color in an Image](/create/change-color-in-image). The longer how-to is [how to change the color of an object in a photo](/blog/how-to-change-the-color-of-an-object-in-a-photo)."
+      ],
+      "images": [
+        {
+          "src": "/examples/change-color-in-image_before_e_dress1_1797170558658.webp",
+          "alt": "Woman on a cobblestone street in a red satin dress, before the color change",
+          "width": 832,
+          "height": 1248,
+          "caption": "Before. AI-generated sample photo."
+        },
+        {
+          "src": "/examples/change-color-in-image_dress_e1_1797170558559.webp",
+          "alt": "The same woman and street with the satin dress recolored to emerald green and the folds and shadows kept",
+          "width": 832,
+          "height": 1248,
+          "caption": "After: only the dress changed."
+        }
+      ],
+      "prompts": [
+        "Change the color of the dress in my uploaded photo from red to emerald green. Recolor it the way real dye would: keep the texture, folds, seams, shading, highlights and shadows, so the new color follows the same light. Cover the whole dress evenly, right up to its edges, with no patches of the old color left and no green spilling onto anything next to it.\nKeep everything else exactly the same: the person’s face, skin, hair and pose, the background, the lighting and the framing. Do not add any text, logo or watermark."
+      ]
+    },
+    {
+      "heading": "Prompt to change one word in a picture",
+      "paragraphs": [
+        "Put the old and the new words in quotes. OpenAI’s guide says to put required wording in quotes, ask for no extra text and then check the spelling. Read the new text letter by letter, and keep it about as long as the old text, because it has to fit the same space. One click: [Edit Text in an Image](/create/edit-text-in-image). [How to edit text in an image](/blog/how-to-edit-text-in-an-image) covers the other ways."
+      ],
+      "images": [
+        {
+          "src": "/examples/edit-text-in-image_before_e_poster1_1796787788668.webp",
+          "alt": "Retro summer sale poster in thick orange 3D letters, before the text change",
+          "width": 750,
+          "height": 1000,
+          "caption": "Before. AI-generated sample poster."
+        },
+        {
+          "src": "/examples/edit-text-in-image_poster_e1_1796787788669.webp",
+          "alt": "The same retro poster edited to read WINTER SALE in the same thick orange 3D letters",
+          "width": 1050,
+          "height": 1400,
+          "caption": "After: one phrase changed."
+        }
+      ],
+      "prompts": [
+        "Change only the text “SUMMER SALE” in my uploaded picture to “WINTER SALE”, spelled exactly as written, in capital letters. If that text appears in several places, change each one.\nThe new text must look as if it had always been there: the same font style, weight, size, color, spacing and effects, on the same line and in the same space. Keep everything else exactly the same: all other text, the layout, the illustration, the colors and the background. Do not add any text, logo or watermark."
+      ]
+    },
+    {
+      "heading": "Prompt to translate the text in a picture",
+      "paragraphs": [
+        "Ask for the meaning, not a transliteration, and list what must not change: names, phone numbers, web addresses, prices and numbers. Small print is where AI tools slip, so read every line. One click: [Translate Text in an Image](/create/translate-text-in-image). See also [how to translate text in an image](/blog/how-to-translate-text-in-an-image)."
+      ],
+      "prompts": [
+        "Translate all the text in my uploaded picture into English. Translate the meaning naturally; do not spell the original words out in Latin letters.\nReplace each piece of text where it is, in the same position, size, font style, weight and color as the old text, with the new words fitted into the same space. Keep names, phone numbers, web addresses, prices and numbers as they are.\nKeep everything else exactly the same: the layout, the photo or illustration, the colors and the background. Do not add any text, logo or watermark."
+      ]
+    },
+    {
+      "heading": "Prompt to turn a photo into a pencil sketch",
+      "paragraphs": [
+        "Say it must look like a real drawing made by hand, not a filtered photograph, and name the medium, such as graphite pencil, charcoal or ink. One click: [Photo to Sketch Maker](/create/photo-to-sketch-maker). To go the other way, read [how to turn a sketch into a realistic photo](/blog/how-to-turn-a-sketch-into-a-realistic-photo)."
+      ],
+      "prompts": [
+        "Redraw my uploaded photo as a graphite pencil sketch on cream paper, with fine hatching and soft smudged shading. It must look like a real drawing made by hand, not a filtered photograph: no photographic detail and no glossy or digital look.\nKeep the composition, the pose and the proportions of the photo, and keep the person recognizable: the same face shape, features, hairstyle and expression. Do not add anything that is not in the photo, and add no text, signature, frame or watermark. Vertical 3:4, with the whole subject in the frame."
+      ]
+    },
+    {
+      "heading": "Fixing what goes wrong",
+      "table": {
+        "caption": "Common problems with photo prompts and what to try",
+        "columns": [
+          "Problem",
+          "Likely reason",
+          "What to try"
+        ],
+        "rows": [
+          [
+            "The face looks different",
+            "No keep line, or a small, dark or angled photo gives the tool little to hold on to",
+            "Put the reference line first, use a closer, sharper, front-facing photo and make two or three versions"
+          ],
+          [
+            "More than the one thing changed",
+            "The prompt asked for a change but did not list what to keep",
+            "Say “change only X” and end with “keep everything else exactly the same”. In ChatGPT’s editor, OpenAI notes that edits may extend beyond the area you select, so repeat the keep list there too"
+          ],
+          [
+            "A word is misspelled",
+            "Image tools draw letters and often get them wrong",
+            "Put the exact words in quotes, ask for no other text and read the result letter by letter"
+          ],
+          [
+            "It looks too clean for the look",
+            "The prompt did not name the flash, grain or fade",
+            "Name the flaws: direct on-camera flash, visible grain, soft focus, JPEG artifacts"
+          ],
+          [
+            "The shape is wrong",
+            "No shape was given, so the tool chose one",
+            "Add “vertical 3:4”, “square” or “vertical 9:16” at the end, or pick a ratio from the menu in ChatGPT"
+          ],
+          [
+            "It gets worse after many edits",
+            "Each edit starts from the last, softer result",
+            "Go back to the first good version and branch from it. Google’s guide says to branch from one sharp master in one or two steps instead of long chains"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "If you would rather not write prompts",
+      "paragraphs": [
+        "Every look above has a page on PiCraft with the prompt built in. Open the [Photo Trend Maker](/create/photo-trend-maker), choose a look, upload one photo, pick a size and download the JPG. New visitors get free credits and do not need an account, and one credit makes one picture. Do not upload photos of children.",
+        "For what people are posting this month, see [AI photo trends right now](/blog/ai-photo-trends-right-now). For the holiday versions of these prompts, see [Christmas photo prompts for ChatGPT and Gemini](/blog/christmas-photo-prompts-for-chatgpt-and-gemini), and for choosing the photo to start from, [the best source photos for AI photo trends](/blog/best-source-photos-for-ai-photo-trends)."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "What is the best prompt to keep my face the same in Gemini or ChatGPT?",
+      "a": "Start with a reference line and a keep list: “Use my uploaded photo as the reference and keep me recognizable: same face shape, features, skin tone, age and hair color.” Google calls this a keep clause and OpenAI calls it listing the details to preserve. A close, sharp, front-facing photo helps as much as the wording."
+    },
+    {
+      "q": "Do these Gemini photo prompts also work in ChatGPT?",
+      "a": "They are written as plain descriptions, so both tools can follow them. We have not measured how each one behaves, and every run is different, so expect to make more than one version and to adjust a line or two."
+    },
+    {
+      "q": "How long should a photo prompt be?",
+      "a": "Long enough to name the reference, the one change, the look and the limits, which is usually three to five sentences. OpenAI says short prompts, descriptive paragraphs and other formats can all express the same intent, so choose the one that is easiest to read and update. Google advises a narrative scene over a list of keywords."
+    },
+    {
+      "q": "Can I edit a photo of myself in Gemini or ChatGPT for free?",
+      "a": "OpenAI says all ChatGPT plans include image creation in supported countries and territories, and Google says images preview and download at 1K with no Google AI plan. Limits depend on your plan and can change. Google also says editing an image in Gemini is for users 18 and over. On PiCraft, new visitors get free credits and no account is needed."
+    },
+    {
+      "q": "Why does the text in my picture come out wrong?",
+      "a": "AI image tools draw letters, and they often misspell them. Put the exact words in quotes, ask for no other text and read the result letter by letter. For a headline, short, simple words are safer than long ones."
+    },
+    {
+      "q": "Do I have to write a prompt on PiCraft?",
+      "a": "No. You pick a look or a maker, upload a photo and choose a size, and the wording is already written. The look pages also show a prompt you can paste into another tool."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google Cloud Blog: The ultimate Nano Banana 3 prompting guide (Dec 8, 2026)",
+      "url": "https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana"
+    },
+    {
+      "label": "OpenAI API docs: Image prompting (GPT-Image-2.6 prompting guide)",
+      "url": "https://developers.openai.com/api/docs/guides/image-prompting"
+    },
+    {
+      "label": "OpenAI Help Center: Images in ChatGPT",
+      "url": "https://help.openai.com/en/articles/11084440-images-in-chatgpt"
+    },
+    {
+      "label": "Gemini Apps Help: Generate & edit images with Gemini Apps",
+      "url": "https://support.google.com/gemini/answer/14286560?hl=en"
+    }
+  ]
+}

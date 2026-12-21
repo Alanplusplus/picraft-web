@@ -11,7 +11,8 @@
     "blog:ai-photo-trends-right-now",
     "blog:how-to-do-the-ai-80s-photo-trend",
     "blog:christmas-profile-picture-ideas",
-    "blog:how-to-split-an-image-for-an-instagram-grid"
+    "blog:how-to-split-an-image-for-an-instagram-grid",
+    "blog:gemini-and-chatgpt-photo-prompts"
   ],
   "sections": [
     {
@@ -31,7 +32,7 @@
     {
       "heading": "Which photo each look needs",
       "paragraphs": [
-        "The advice below is the same advice printed on each look page, collected in one place. Open a look page to see its examples and its prompt."
+        "The advice below is the same advice printed on each look page, collected in one place. Open a look page to see its examples and its prompt, or read [Gemini and ChatGPT photo prompts](/blog/gemini-and-chatgpt-photo-prompts) for the wording that goes with each photo."
       ],
       "table": {
         "caption": "Best source photo for 23 PiCraft looks",

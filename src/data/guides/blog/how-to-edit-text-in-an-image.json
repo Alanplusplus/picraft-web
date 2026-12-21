@@ -16,7 +16,8 @@
     "blog:how-to-translate-text-in-an-image",
     "blog:how-to-remove-text-from-an-image",
     "blog:youtube-thumbnail-best-practices",
-    "blog:how-to-make-a-poster-with-ai"
+    "blog:how-to-make-a-poster-with-ai",
+    "blog:gemini-and-chatgpt-photo-prompts"
   ],
   "sections": [
     {
@@ -98,7 +99,7 @@
         "Edit this picture. Change only the text “SUMMER SALE” to “WINTER SALE”, spelled exactly as written, in the same font, size, color and style. Keep everything else exactly as it is: the layout, the artwork, the colors and all other text. If that text appears in more than one place, change each of them."
       ],
       "after": [
-        "Google's Gemini image documentation recommends the same habits: be specific, say what to keep, and refine with short follow-ups such as “keep everything the same, but…”. That is why the prompt above puts both texts in quotation marks and ends with what must not change."
+        "Google's Gemini image documentation recommends the same habits: be specific, say what to keep, and refine with short follow-ups such as “keep everything the same, but…”. That is why the prompt above puts both texts in quotation marks and ends with what must not change. The same habits carry over to other edits in [Gemini and ChatGPT photo prompts](/blog/gemini-and-chatgpt-photo-prompts)."
       ]
     },
     {

@@ -5,7 +5,7 @@
   "summary": "Treat the thumbnail as a small poster: one subject, a few high-contrast words, and empty space in the bottom-right where YouTube shows the video length. Match what the video actually delivers, and export at the sizes in the [YouTube thumbnail size guide](/sizes/youtube-thumbnail-size).",
   "topic": "YouTube",
   "published": "2026-10-09",
-  "updated": "2026-10-14",
+  "updated": "2026-12-21",
   "scene": "youtube-thumbnail-maker",
   "relatedScenes": [
     "linkedin-banner-maker",
@@ -30,6 +30,22 @@
         "Headline text on a thumbnail is not a title rewrite. It is a cue. Two to five concrete words often work better than a full sentence because each letter has to survive compression and a small display.",
         "Place text in the left or right third of the frame, not centered over the whole image. Keep letters thick and high contrast: light text on a dark band, or dark text on a bright area. Avoid low-contrast pairs such as yellow on white or red on orange.",
         "Do not duplicate the video title word for word. Let the title explain the topic while the thumbnail shows the moment or outcome: an expression, a product, or a clear before-and-after split. If you only have the exported thumbnail and need to change a word, [how to edit text in an image](/blog/how-to-edit-text-in-an-image) covers the options."
+      ],
+      "images": [
+        {
+          "src": "/examples/youtube-thumbnail-maker_1791297520829_0.webp",
+          "alt": "YouTube thumbnail with the words I QUIT MY JOB in white and yellow on a black band, next to a woman with a laptop",
+          "width": 1672,
+          "height": 941,
+          "caption": "Three words on a dark band, with the face clear of the bottom-right corner. AI-generated with the YouTube Thumbnail Maker."
+        },
+        {
+          "src": "/examples/youtube-thumbnail-maker_1791297541213_2.webp",
+          "alt": "YouTube thumbnail with BEST BUDGET PHONE in black and blue on the left and three phones on a desk on the right",
+          "width": 1672,
+          "height": 941,
+          "caption": "Dark text on a light wall, with the product on the other side. AI-generated with the YouTube Thumbnail Maker."
+        }
       ],
       "items": [
         "Prefer nouns and verbs over filler words.",
@@ -66,7 +82,8 @@
       "heading": "Test thumbnails without guessing at statistics",
       "paragraphs": [
         "YouTube lets verified channels upload custom thumbnails and change them after publish. When a video underperforms, a clearer subject or shorter headline is a reasonable test—not because a number guarantees success, but because readability problems show up in real traffic.",
-        "Make two or three honest variants: same promise, different expression or wording. Swap the thumbnail, wait until impressions accumulate, and compare watch behavior in YouTube Studio. Changing a thumbnail can change how people interact with the video when it is offered to them; YouTube’s performance FAQ notes that interaction shifts matter more than the edit itself.",
+        "YouTube Studio now has a built-in A/B test for titles and thumbnails. You upload up to three versions, YouTube shows them to viewers at the same time, and when the test ends the version with the highest watch time share goes to everyone. A test can take a few days or up to two weeks. It is available on computers only, it is not available for Shorts, scheduled lives, or videos that are made for kids, for mature audiences or private, and YouTube suggests trying it on older videos first. If any thumbnail in a test is smaller than 1280×720 px, YouTube downscales all of them to 854×480 px, so keep every version at 1280×720 px or larger.",
+        "Make two or three honest variants: same promise, different expression or wording. With the built-in test, YouTube runs them side by side; if you swap the thumbnail by hand instead, wait until impressions accumulate and compare watch behavior in YouTube Studio. Changing a thumbnail can change how people interact with the video when it is offered to them; YouTube’s performance FAQ notes that interaction shifts matter more than the edit itself.",
         "Avoid rapid-fire swaps on every video the same day. Custom uploads are subject to daily limits, and repeated policy issues can affect thumbnail privileges."
       ]
     },
@@ -76,7 +93,7 @@
         "A thumbnail should describe what the viewer will actually see. Curiosity is fine; bait is not. YouTube’s thumbnails policy prohibits images that mislead viewers into thinking they will see something that is not in the video. The spam policy also calls out malicious clickbait—titles, thumbnails, or descriptions that promise content the video does not deliver.",
         "YouTube’s own discovery tips ask for compelling titles and thumbnails that accurately represent content, and warn against deceiving or sensational packaging that can turn viewers away or lead to removal.",
         "Policy issues are separate from taste. A dramatic face is allowed when the video contains that moment. A fake screenshot, unrelated celebrity, or prop that never appears crosses the line. Thumbnails must follow the same Community Guidelines as the video itself, including restrictions on violence, hate, nudity, and harmful content.",
-        "When you need a starting layout that respects safe areas and mobile file limits, use the [YouTube Thumbnail Maker](/create/youtube-thumbnail-maker) and cross-check the export against the [size guide](/sizes/youtube-thumbnail-size)."
+        "When you need a starting layout that respects safe areas and YouTube's file limits, use the [YouTube Thumbnail Maker](/create/youtube-thumbnail-maker) and cross-check the export against the [size guide](/sizes/youtube-thumbnail-size)."
       ]
     }
   ],
@@ -94,6 +111,10 @@
       "a": "Only if the video actually contains that content and it follows YouTube’s Community Guidelines and thumbnails policy. Misleading or purely shock imagery can be removed and may lead to strikes."
     },
     {
+      "q": "Can I A/B test YouTube thumbnails?",
+      "a": "Yes, in YouTube Studio on a computer. Upload up to three thumbnails, titles or both; YouTube shows them to viewers at the same time and, when the test ends, gives everyone the version with the highest watch time share. It is not available for Shorts."
+    },
+    {
       "q": "Should the thumbnail repeat the video title?",
       "a": "No. Let the title carry the full description while the thumbnail shows the hook: a face, object, or short phrase that complements the title."
     }
@@ -102,6 +123,10 @@
     {
       "label": "YouTube Help: Add custom thumbnails on YouTube",
       "url": "https://support.google.com/youtube/answer/72431"
+    },
+    {
+      "label": "YouTube Help: A/B test titles & thumbnails",
+      "url": "https://support.google.com/youtube/answer/13861714"
     },
     {
       "label": "YouTube Help: Thumbnails policy",

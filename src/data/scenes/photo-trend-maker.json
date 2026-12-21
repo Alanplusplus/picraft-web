@@ -3,14 +3,14 @@
   "name": "Photo Trend Maker",
   "category": "trends",
   "summary": "Turn one photo into an 80s snapshot, a claymation scene and 40+ more trending looks.",
-  "badge": "44 looks · 9:16",
+  "badge": "46 looks · 9:16",
   "indexable": true,
   "seo": {
     "title": "AI Photo Trend Maker – 80s, Y2K, Claymation & More",
     "description": "Upload one photo and pick a trending look: 80s flashback, Y2K digicam, claymation, photo booth strip and more. Download it as a 9:16, 2:3, 3:4 or square JPG.",
     "h1": "Photo Trend Maker",
     "intro": [
-      "Upload a photo of yourself, a friend or a pet, pick one of 44 looks and choose a size. PiCraft redraws the photo as a faded 80s snapshot, a handmade clay figure, a black-and-white photo booth strip, a glossy toy head, a chibi character, a caricature, a tarot card, a black-and-white sweater portrait, a travel postcard collage, a collectible figure in its box, a pop-up paper card, a scrapbook page or a seasonal portrait for Halloween, Thanksgiving, Christmas, Valentine's Day and New Year's Eve (a candy cane studio shoot, a photo with Santa, an ugly Christmas sweater, a pet Christmas card and a New Year photo card among them), a vision board collage, and keeps the subject recognizable.",
+      "Upload a photo of yourself, a friend or a pet, pick one of 46 looks and choose a size. PiCraft redraws the photo as a faded 80s snapshot, a handmade clay figure, a black-and-white photo booth strip, a glossy toy head, a chibi character, a caricature, a tarot card, a black-and-white sweater portrait, a black-and-white wet look portrait, a fisheye action shot, a travel postcard collage, a collectible figure in its box, a pop-up paper card, a scrapbook page or a seasonal portrait for Halloween, Thanksgiving, Christmas, Valentine's Day and New Year's Eve (a candy cane studio shoot, a photo with Santa, an ugly Christmas sweater, a pet Christmas card and a New Year photo card among them), a vision board collage, and keeps the subject recognizable.",
       "There is no prompt to write. The default size is a full-screen 9:16 vertical image, and you can switch to 2:3 for Pinterest, 3:4 for feed posts or a 1:1 square before you create."
     ]
   },
@@ -253,6 +253,16 @@
           "value": "new_year_card",
           "label": "New Year Photo Card",
           "prompt": "an elegant New Year greeting card portrait, framed like a printed card with a slim gold border. The subject wears refined black, navy or champagne clothes with one small sparkling accessory, in front of a deep midnight-blue backdrop filled with soft gold firework bokeh, falling gold confetti and a few glittering stars. Warm, flattering key light with a soft gold rim light, shallow depth of field, a natural, happy expression and crisp professional photography. Across the top, the words HAPPY NEW YEAR in clean, elegant gold capital letters, spelled exactly like that and nothing else. Keep the face, hair and skin tone exactly as in the photo; a pet stays recognizable with a small party bow. Do not add any person or pet that is not in the photo. Show no drinks, glasses or bottles, no numbers and no clocks."
+        },
+        {
+          "value": "bw_wet_look",
+          "label": "Black-and-White Wet Look Portrait",
+          "prompt": "a dramatic black-and-white studio close-up in which the subject looks freshly soaked. The face fills most of the frame, framed from the shoulders up in a plain black crew-neck top, turned straight to the lens with a calm, intense gaze. The hair is dark with water: wet strands lie flat across the forehead and cheeks, and clear droplets bead on the skin, a few running down the jaw and neck. One hard light from the side and slightly above gives a bright cheek, a clean shadow side and a glint in every droplet. The background is pure black, with no gradient and no props. Strictly monochrome, with deep blacks, silver highlights, visible skin texture and fine film grain, and no plastic smoothing. Keep the face shape, features, age, skin marks and hair length exactly as in the photo, and keep glasses or a beard if the person wears them. If the photo shows a pet, show its face with damp fur, droplets on the whiskers and the same light. Do not add any person or pet that is not in the photo. Add no text, no lettering and no color."
+        },
+        {
+          "value": "fisheye_action_shot",
+          "label": "Fisheye Action Shot",
+          "prompt": "a high-energy fisheye action photograph shot from the ground with an ultra-wide 8 mm lens. The camera lies on the pavement of a sunlit old-town square and the subject strides right over it: one sneaker sole looms huge in the foreground and one hand reaches toward the lens, with the head and body foreshortened high above. The extreme fisheye distortion bends the stone buildings, lamp posts and rooftops into a circle around the frame, like a tiny planet, with a bright blue sky and a few white clouds in the center. Crisp daylight, punchy colors, sharp detail and a candid in-motion feel, like a sports or street-fashion magazine shot. The person wears the clothes from the photo, or a simple jacket and jeans if only the face shows, with plain white sneakers that show no brand marks. Keep the face, hair, skin tone and age exactly as in the photo, even with the dramatic angle. If the photo shows a pet, the pet bounds over the camera with one paw reaching toward the lens. Do not add any other person or pet. Add no text, no logos and no brand marks."
         }
       ]
     },
@@ -376,7 +386,7 @@
     },
     {
       "title": "Pick a look and a size",
-      "description": "Choose from 44 looks, such as [80s Flashback](/create/photo-trend-maker/80s-flashback), [Claymation World](/create/photo-trend-maker/claymation) or the [Christmas Card Portrait](/create/photo-trend-maker/christmas-card)."
+      "description": "Choose from 46 looks, such as [80s Flashback](/create/photo-trend-maker/80s-flashback), [Claymation World](/create/photo-trend-maker/claymation) or the [Christmas Card Portrait](/create/photo-trend-maker/christmas-card)."
     },
     {
       "title": "Download the JPG",

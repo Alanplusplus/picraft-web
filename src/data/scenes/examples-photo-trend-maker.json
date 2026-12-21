@@ -907,6 +907,46 @@
       "approved": true,
       "style": "new_year_card",
       "beforeAlt": "Original photo: a woman with wavy auburn hair taking a smiling selfie by a window"
+    },
+    {
+      "url": "/examples/photo-trend-maker_bw_wet_look_0_1797000000001.webp",
+      "before": "/examples/photo-trend-maker_before_A_1791953427614.webp",
+      "alt": "Black-and-white close-up of a smiling woman with wet wavy hair, water drops on her freckled face and a black background",
+      "width": 941,
+      "height": 1672,
+      "approved": true,
+      "style": "bw_wet_look",
+      "beforeAlt": "Original photo: a woman with wavy auburn hair taking a smiling selfie by a window"
+    },
+    {
+      "url": "/examples/photo-trend-maker_bw_wet_look_1_1797000000002.webp",
+      "before": "/examples/photo-trend-maker_before_B_1791953427614.webp",
+      "alt": "Black-and-white close-up of a laughing bearded man with wet hair, water running down his neck and a black background",
+      "width": 941,
+      "height": 1672,
+      "approved": true,
+      "style": "bw_wet_look",
+      "beforeAlt": "Original photo: a bearded man in a grey hoodie laughing in a sunny park"
+    },
+    {
+      "url": "/examples/photo-trend-maker_fisheye_action_shot_0_1797000000003.webp",
+      "before": "/examples/photo-trend-maker_before_B_1791953427614.webp",
+      "alt": "Fisheye photo from the ground of a smiling man in a grey hoodie stepping over the camera, with a sneaker sole in front",
+      "width": 941,
+      "height": 1672,
+      "approved": true,
+      "style": "fisheye_action_shot",
+      "beforeAlt": "Original photo: a bearded man in a grey hoodie laughing in a sunny park"
+    },
+    {
+      "url": "/examples/photo-trend-maker_fisheye_action_shot_1_1797000000004.webp",
+      "before": "/examples/photo-trend-maker_before_A_1791953427614.webp",
+      "alt": "Fisheye photo from the ground of a smiling woman with wavy hair, a hand reaching out and a sneaker sole in front",
+      "width": 941,
+      "height": 1672,
+      "approved": true,
+      "style": "fisheye_action_shot",
+      "beforeAlt": "Original photo: a woman with wavy auburn hair taking a smiling selfie by a window"
     }
   ]
 }

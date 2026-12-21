@@ -12,7 +12,8 @@
     "blog:christmas-profile-picture-ideas",
     "blog:dog-and-cat-christmas-photo-ideas",
     "blog:best-source-photos-for-ai-photo-trends",
-    "blog:how-to-do-the-ai-80s-photo-trend"
+    "blog:how-to-do-the-ai-80s-photo-trend",
+    "blog:gemini-and-chatgpt-photo-prompts"
   ],
   "hero": {
     "src": "/examples/blog-christmas-photo-prompts-chatgpt-gemini-1_1796567021000.webp",
@@ -42,7 +43,7 @@
     {
       "heading": "What makes a Christmas prompt work",
       "paragraphs": [
-        "Every prompt below is built from the same four parts. Once you see them you can write your own for any holiday."
+        "Every prompt below is built from the same four parts. Once you see them you can write your own for any holiday, and [Gemini and ChatGPT photo prompts](/blog/gemini-and-chatgpt-photo-prompts) uses the same parts for prompts that are not tied to a season."
       ],
       "items": [
         "The reference line comes first: use my photo as the reference and keep my face, hair and expression. PiCraft’s own looks open with it, because the face is the first thing to drift.",

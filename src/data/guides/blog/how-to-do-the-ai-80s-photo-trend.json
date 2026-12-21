@@ -11,7 +11,8 @@
     "blog:ai-photo-trends-right-now",
     "blog:best-source-photos-for-ai-photo-trends",
     "blog:christmas-photo-prompts-for-chatgpt-and-gemini",
-    "blog:how-to-remove-text-from-an-image"
+    "blog:how-to-remove-text-from-an-image",
+    "blog:gemini-and-chatgpt-photo-prompts"
   ],
   "sections": [
     {
@@ -45,7 +46,7 @@
         "Keep your own clothes: delete the sentence about hair, clothes and accessories. The look then rests on flash, fade and grain.",
         "Get a stronger fade: add “slightly overexposed, washed-out warm colors”. For a cleaner picture, say “light grain” instead of “visible grain”.",
         "Control the stamp: write the exact text you want, such as “SEP 14 ’85”, and say which corner. Quantslant notes that text of one to three words comes out correctly more often than long sentences.",
-        "Make a couple or two friends: say “two people standing close together” and upload one photo in which both faces are clear. PromptLike says the line that keeps your face the same does most of the work, so keep it near the start."
+        "Make a couple or two friends: say “two people standing close together” and upload one photo in which both faces are clear. PromptLike says the line that keeps your face the same does most of the work, so keep it near the start. The same keep line opens the other prompts in [Gemini and ChatGPT photo prompts](/blog/gemini-and-chatgpt-photo-prompts)."
       ]
     },
     {

@@ -52,7 +52,7 @@
       "items": [
         "Pixel size: compares the width and height with the size the platform or printer expects, and flags an image that is below the stated minimum.",
         "Aspect ratio: shows how far the shape is from the one required and how much to crop to fix it.",
-        "File size and file type: for example the 2 MB thumbnail limit in the YouTube mobile app, or the 8 MB limit for a LinkedIn banner.",
+        "File size and file type: for example the 50 MB thumbnail limit on YouTube, or the 8 MB limit for a LinkedIn banner.",
         "Resolution at print size: for print presets the tool divides the pixels by the inches of the file, bleed included, and reports the DPI.",
         "Transparency: for sticker files it looks for transparent pixels and the PNG format.",
         "Amazon main images: it estimates how white the border is and how much of the frame the product fills. Amazon does not say how it measures either, so treat both numbers as estimates."
@@ -141,9 +141,8 @@
         "jpg",
         "png"
       ],
-      "warnBytes": 2097152,
       "maxBytes": 52428800,
-      "bytesNote": "YouTube allows 2 MB from its mobile app and 50 MB from a computer.",
+      "bytesNote": "YouTube allows up to 50 MB for a video thumbnail, from its mobile app or a computer.",
       "zones": [
         {
           "kind": "avoid",
