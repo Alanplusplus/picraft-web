@@ -51,6 +51,8 @@ export interface GuideSection {
   /** Render `items` as a numbered list instead of bullets. */
   ordered?: boolean;
   table?: GuideTable;
+  /** Look pages of the guide's maker (their address, such as `christmas-card`), shown as example cards to try. */
+  looks?: string[];
   /** Paragraphs shown after the list or table. */
   after?: string[];
 }
@@ -75,6 +77,8 @@ export interface Guide {
   locale?: Locale;
   /** The maker this page leads to. */
   scene: string;
+  /** Looks of that maker shown as example cards at the top of the post (see GuideSection.looks). */
+  looks?: string[];
   relatedScenes?: string[];
   /** Slugs of other guides of the same kind or `size:<slug>` / `blog:<slug>` to link across kinds. */
   relatedGuides?: string[];

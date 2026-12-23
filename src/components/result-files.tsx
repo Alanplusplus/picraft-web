@@ -14,6 +14,7 @@ import { ImageActions } from "./image-actions";
 import { useT } from "./locale-provider";
 import { useSession } from "./session-provider";
 import { WatermarkDialog } from "./watermark-dialog";
+import { WatermarkOffer } from "./watermark-offer";
 
 function formatBytes(bytes: number) {
   if (bytes >= 1024 * 1024) return `${(bytes / 1024 / 1024).toFixed(1)} MB`;
@@ -183,26 +184,15 @@ export function ResultFiles({
         </div>
       )}
 
-      {watermarked && (
-        <div className="rounded-xl border border-brand-200 bg-brand-50 p-3 text-sm text-ink-800" role="status">
-          <p className="font-medium text-ink-950">{t("result.watermark.title")}</p>
-          <p className="mt-0.5 text-ink-700">
-            {canBuy ? t("result.watermark.buy") : t("result.watermark.soon")}
-          </p>
-          {canBuy && (
-            <button
-              type="button"
-              onClick={() => {
-                trackEvent("watermark_cta_click", { scene: task.scene, source });
-                setUnlocking(true);
-              }}
-              className="btn-primary mt-2.5 w-full sm:w-auto"
-            >
-              {t("result.watermark.remove")}
-            </button>
-          )}
-        </div>
-      )}
+      {watermarked &&
+        (canBuy ? (
+          <WatermarkOffer scene={task.scene} source={source} onOtherPacks={() => setUnlocking(true)} />
+        ) : (
+          <div className="rounded-xl border border-brand-200 bg-brand-50 p-3 text-sm text-ink-800" role="status">
+            <p className="font-medium text-ink-950">{t("result.watermark.title")}</p>
+            <p className="mt-0.5 text-ink-700">{t("result.watermark.soon")}</p>
+          </div>
+        ))}
 
       <ul className="divide-y divide-ink-100 rounded-xl border border-ink-200">
         {task.files.map((file, index) => (

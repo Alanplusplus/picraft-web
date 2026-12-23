@@ -15,6 +15,7 @@ import type { ClientSample, ClientScene, SceneField, TaskView } from "@/lib/type
 import { CreditsDialog, type PendingTask } from "./credits-dialog";
 import { ColorInput } from "./color-input";
 import { CreditsNudge } from "./credits-nudge";
+import { FreeOffer } from "./free-offer";
 import { useT } from "./locale-provider";
 import { RefusalHelp } from "./refusal-help";
 import { ResultFiles } from "./result-files";
@@ -176,6 +177,11 @@ export function SceneGenerator({
   const uploading = Object.values(images).some((img) => img.uploading);
   const outOfCredits = ready && account !== null && account.credits < scene.cost;
   const busy = phase === "submitting" || phase === "processing";
+  // Someone who has never bought anything only has free credits: the number of designs those still cover.
+  const freeDesigns = ready && account?.tools && !account.tools.buyer ? Math.floor(account.credits / scene.cost) : 0;
+  const photoKey = scene.fields.find((field) => field.type === "image")?.key;
+  // The box a photo is being dragged over, by field.
+  const [dragging, setDragging] = useState<string | null>(null);
 
   // The free credits are used up: the visitor can no longer create anything.
   useEffect(() => {
@@ -187,7 +193,7 @@ export function SceneGenerator({
     return { scene: scene.slug, style: values.style || undefined, ...extra };
   }
 
-  async function onPickImage(field: SceneField, file: File | undefined) {
+  async function onPickImage(field: SceneField, file: File | undefined, method: "choose" | "drop" | "paste") {
     if (!file) return;
     setError(null);
     let dataUrl: string;
@@ -195,7 +201,7 @@ export function SceneGenerator({
       dataUrl = await prepareUpload(file);
     } catch (e) {
       setError((e as Error).message);
-      trackEvent("image_upload", { scene: scene.slug, result: "invalid_file" });
+      trackEvent("image_upload", { scene: scene.slug, result: "invalid_file", method });
       return;
     }
     setImages((prev) => ({ ...prev, [field.key]: { preview: dataUrl, url: null, uploading: true } }));
@@ -207,8 +213,30 @@ export function SceneGenerator({
       [field.key]: { preview: dataUrl, url: res.code === 200 && res.data ? res.data.url : null, uploading: false },
     }));
     if (res.code !== 200) setError(res.message);
-    trackEvent("image_upload", { scene: scene.slug, result: res.code === 200 ? "success" : "error" });
+    trackEvent("image_upload", { scene: scene.slug, result: res.code === 200 ? "success" : "error", method });
   }
+
+  // A picture pasted anywhere on the page goes into the photo field. Pasting text works as usual.
+  const pasteImage = useRef<(file: File) => void>(() => {});
+  useEffect(() => {
+    pasteImage.current = (file) => {
+      const field = scene.fields.find((entry) => entry.key === photoKey);
+      if (field && !busy) void onPickImage(field, file, "paste");
+    };
+  });
+  useEffect(() => {
+    if (!photoKey) return;
+    const onPaste = (event: ClipboardEvent) => {
+      // A window on top of the page (credits, watermark) is not the form.
+      if (document.querySelector("dialog[open]")) return;
+      const file = Array.from(event.clipboardData?.files ?? []).find((item) => item.type.startsWith("image/"));
+      if (!file) return;
+      event.preventDefault();
+      pasteImage.current(file);
+    };
+    window.addEventListener("paste", onPaste);
+    return () => window.removeEventListener("paste", onPaste);
+  }, [photoKey]);
 
   async function poll(taskId: string, startedAt: number) {
     const deadline = Date.now() + POLL_TIMEOUT_MS;
@@ -389,6 +417,9 @@ export function SceneGenerator({
                   onOpen={() => openCredits("scene_nudge")}
                 />
               )}
+              {freeDesigns > 0 && !busy && phase !== "done" && (
+                <FreeOffer scene={scene.slug} designs={freeDesigns} fromPhoto={Boolean(photoKey)} />
+              )}
               {scene.fields.map((field) => (
                 <div key={field.key}>
                   <label
@@ -403,7 +434,19 @@ export function SceneGenerator({
                     <>
                       <label
                         htmlFor={`f-${field.key}`}
-                        className="flex cursor-pointer items-center gap-3 rounded-lg border border-dashed border-ink-300 bg-ink-50 p-3 hover:border-ink-500"
+                        onDragOver={(e) => {
+                          e.preventDefault();
+                          setDragging(field.key);
+                        }}
+                        onDragLeave={() => setDragging(null)}
+                        onDrop={(e) => {
+                          e.preventDefault();
+                          setDragging(null);
+                          if (!busy) void onPickImage(field, e.dataTransfer.files[0], "drop");
+                        }}
+                        className={`flex cursor-pointer items-center gap-3 rounded-lg border border-dashed p-3 ${
+                          dragging === field.key ? "border-brand-500 bg-brand-50" : "border-ink-300 bg-ink-50 hover:border-ink-500"
+                        }`}
                       >
                         {images[field.key] ? (
                           // eslint-disable-next-line @next/next/no-img-element
@@ -421,13 +464,14 @@ export function SceneGenerator({
                               : images[field.key]
                                 ? t("gen.replace")
                                 : t("gen.upload")}
+                          {!images[field.key] && <span className="hidden text-xs text-ink-500 lg:block">{t("gen.dropHint")}</span>}
                         </span>
                         <input
                           id={`f-${field.key}`}
                           type="file"
                           accept="image/jpeg,image/png,image/webp"
                           className="sr-only"
-                          onChange={(e) => onPickImage(field, e.target.files?.[0])}
+                          onChange={(e) => onPickImage(field, e.target.files?.[0], "choose")}
                         />
                       </label>
                       <UploadNotice />
@@ -488,7 +532,7 @@ export function SceneGenerator({
                   ? t("gen.starting")
                   : phase === "processing"
                     ? t("gen.designing", { n: elapsed })
-                    : t("gen.button", {
+                    : t(freeDesigns > 0 ? "gen.buttonFree" : "gen.button", {
                         action: refunded && phase === "failed" ? t("gen.retry") : phase === "done" ? t("gen.another") : t("gen.create"),
                         credits: plural(t, "credits", scene.cost),
                       })}

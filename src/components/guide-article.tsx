@@ -12,6 +12,7 @@ import { Breadcrumb } from "./breadcrumb";
 import { FaqList } from "./faq-list";
 import { GuideTools } from "./free-tools";
 import { GuideCard } from "./guide-card";
+import { LookCards } from "./look-cards";
 import { RichText } from "./rich-text";
 import { SceneCard } from "./scene-card";
 import { SiteImage } from "./site-image";
@@ -126,6 +127,16 @@ export function GuideArticle({ guide, crumbs }: { guide: Guide; crumbs: Crumb[] 
         </p>
       </header>
 
+      {guide.looks && guide.looks.length > 0 && (
+        <section className="mt-5">
+          <p className="mb-2 flex flex-wrap items-baseline justify-between gap-x-3">
+            <span className="text-base font-bold text-ink-950">{t("guide.looksTitle")}</span>
+            <span className="text-xs text-ink-500">{t("guide.freeNote")}</span>
+          </p>
+          <LookCards sceneSlug={guide.scene} looks={guide.looks} position="guide_looks_top" locale={locale} />
+        </section>
+      )}
+
       {guide.hero && (
         <div className="mt-6">
           <Figure image={guide.hero} sizes="(min-width: 768px) 768px, 100vw" eager />
@@ -236,6 +247,10 @@ export function GuideArticle({ guide, crumbs }: { guide: Guide; crumbs: Crumb[] 
                     </tbody>
                   </table>
                 </div>
+              )}
+
+              {section.looks && section.looks.length > 0 && (
+                <LookCards sceneSlug={guide.scene} looks={section.looks} position="guide_looks_section" locale={locale} />
               )}
 
               {section.after?.map((paragraph) => (

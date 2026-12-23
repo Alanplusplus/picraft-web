@@ -11,13 +11,23 @@ declare global {
 }
 
 /**
+ * Google Analytics reads an event parameter called `source` as the traffic source of the visit, which replaced "google"
+ * or "pinterest" with "scene" or "tool" in the reports. It is sent as `entry_point` instead.
+ */
+const RESERVED_PARAMS: Record<string, string> = { source: "entry_point" };
+
+/**
  * Sends a custom event to Google Analytics. It does nothing on the server, in development, when the
  * measurement ID is switched off, or when the tag was blocked, so callers never need to check.
  * Event and parameter names are lowercase snake_case, as Google Analytics expects.
  */
 export function trackEvent(name: string, params: EventParams = {}): void {
   if (typeof window === "undefined" || typeof window.gtag !== "function") return;
-  const cleaned = Object.fromEntries(Object.entries(params).filter(([, value]) => value !== undefined));
+  const cleaned = Object.fromEntries(
+    Object.entries(params)
+      .filter(([, value]) => value !== undefined)
+      .map(([key, value]) => [RESERVED_PARAMS[key] ?? key, value]),
+  );
   try {
     window.gtag("event", name, cleaned);
   } catch {

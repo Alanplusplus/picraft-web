@@ -7,6 +7,7 @@
   "published": "2026-11-12",
   "updated": "2026-12-21",
   "scene": "photo-trend-maker",
+  "looks": ["christmas-card", "bw-wet-look", "vintage-christmas", "fisheye-action-shot", "candy-cane-studio", "underwater-portrait"],
   "relatedGuides": [
     "blog:ai-christmas-photo-trend",
     "blog:how-to-do-the-ai-80s-photo-trend",
@@ -78,6 +79,7 @@
     },
     {
       "heading": "Reported November 20 to 25, 2026",
+      "looks": ["neon-city-game-poster", "night-flash", "photo-booth", "chibi-character", "color-pop-sweater", "snow-triptych", "cinematic-film-stills", "collectible-figure-box"],
       "paragraphs": [
         "These rows come from roundups checked on November 25, 2026, and some of the trends have faded since. Every row comes from a named page and the date shown on it, newest report first."
       ],
@@ -149,6 +151,7 @@
     },
     {
       "heading": "Still in roundups from September to early November",
+      "looks": ["70s-slide", "wanderlust-postcard", "instant-photo-pop-out", "tarot-card-portrait"],
       "paragraphs": [
         "These trends were reported before November 20 and have not dropped out of the lists. Most rest on one or two sources, so read them as families to watch, not as peaks."
       ],
@@ -214,6 +217,7 @@
     },
     {
       "heading": "Earlier in 2026 and still on ChatGPT's list",
+      "looks": ["caricature-portrait", "mouse-drawn-scribble"],
       "paragraphs": [
         "Two trends from the first half of the year have not gone away: ChatGPT's own image styles still include a caricature style and a scribble style. They are older than the rows above, so the dates below are the original reports."
       ],
