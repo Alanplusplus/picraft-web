@@ -20,13 +20,9 @@ export function FreeOffer({ scene, designs, fromPhoto }: { scene: string; design
 
   return (
     <div className="flex items-start gap-3 rounded-xl border-2 border-emerald-500 bg-emerald-50 p-3 text-emerald-950" role="status">
-      <span aria-hidden className="text-2xl leading-none">
-        🎁
-      </span>
       <div>
         <p className="text-base font-bold">{plural(t, "free.title", designs)}</p>
         <p className="mt-0.5 text-sm">{fromPhoto ? t("free.photo") : t("free.form")}</p>
-        <p className="mt-1 text-xs text-emerald-800">{t("free.watermark")}</p>
       </div>
     </div>
   );
