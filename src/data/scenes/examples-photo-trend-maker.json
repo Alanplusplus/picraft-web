@@ -947,6 +947,96 @@
       "approved": true,
       "style": "fisheye_action_shot",
       "beforeAlt": "Original photo: a woman with wavy auburn hair taking a smiling selfie by a window"
+    },
+    {
+      "url": "/examples/photo-trend-maker_animal_lookalike_0_1798300000001.webp",
+      "before": "/examples/photo-trend-maker_before_A_1791953427614.webp",
+      "alt": "Studio portrait of a freckled woman with auburn waves in a rust sweater, leaning her head next to a red fox",
+      "width": 941,
+      "height": 1672,
+      "approved": true,
+      "style": "animal_lookalike",
+      "beforeAlt": "Original photo: a woman with wavy auburn hair taking a smiling selfie by a window"
+    },
+    {
+      "url": "/examples/photo-trend-maker_animal_lookalike_1_1798300000002.webp",
+      "before": "/examples/photo-trend-maker_before_B_1791953427614.webp",
+      "alt": "Studio portrait of a smiling bearded man in a patterned grey sweater sitting beside a grey wolf",
+      "width": 941,
+      "height": 1672,
+      "approved": true,
+      "style": "animal_lookalike",
+      "beforeAlt": "Original photo: a bearded man in a grey hoodie laughing in a sunny park"
+    },
+    {
+      "url": "/examples/photo-trend-maker_animal_lookalike_2_1798300000003.webp",
+      "before": "/examples/photo-trend-maker_before_F_1791953427614.webp",
+      "alt": "Studio portrait of a tabby cat sitting beside a larger spotted wild cat against a warm brown backdrop",
+      "width": 941,
+      "height": 1672,
+      "approved": true,
+      "style": "animal_lookalike",
+      "beforeAlt": "Original photo: a tabby cat with green eyes sitting on a windowsill"
+    },
+    {
+      "url": "/examples/photo-trend-maker_year_handshake_0_1798300000004.webp",
+      "before": "/examples/photo-trend-maker_before_A_1791953427614.webp",
+      "alt": "A woman in a green T-shirt shaking hands with herself between a rainy 2026 street and a golden 2027 sunrise",
+      "width": 941,
+      "height": 1672,
+      "approved": true,
+      "style": "year_handshake",
+      "beforeAlt": "Original photo: a woman with wavy auburn hair taking a smiling selfie by a window"
+    },
+    {
+      "url": "/examples/photo-trend-maker_year_handshake_1_1798300000005.webp",
+      "before": "/examples/photo-trend-maker_before_B_1791953427614.webp",
+      "alt": "A bearded man in a grey hoodie shaking hands with himself between a rainy 2026 city and a golden 2027 sunset",
+      "width": 941,
+      "height": 1672,
+      "approved": true,
+      "style": "year_handshake",
+      "beforeAlt": "Original photo: a bearded man in a grey hoodie laughing in a sunny park"
+    },
+    {
+      "url": "/examples/photo-trend-maker_year_handshake_2_1798300000006.webp",
+      "before": "/examples/photo-trend-maker_before_D_1791953427614.webp",
+      "alt": "Two views of one golden retriever touching paws between a rainy 2026 street and a golden 2027 sunrise",
+      "width": 941,
+      "height": 1672,
+      "approved": true,
+      "style": "year_handshake",
+      "beforeAlt": "Original photo: a golden retriever sitting on a living room rug"
+    },
+    {
+      "url": "/examples/photo-trend-maker_balloons_2027_0_1798300000007.webp",
+      "before": "/examples/photo-trend-maker_before_A_1791953427614.webp",
+      "alt": "A woman in a black sequin dress kneeling under gold foil balloons that spell 2027, with falling confetti",
+      "width": 941,
+      "height": 1672,
+      "approved": true,
+      "style": "balloons_2027",
+      "beforeAlt": "Original photo: a woman with wavy auburn hair taking a smiling selfie by a window"
+    },
+    {
+      "url": "/examples/photo-trend-maker_balloons_2027_1_1798300000008.webp",
+      "before": "/examples/photo-trend-maker_before_C_1791953427614.webp",
+      "alt": "A smiling couple in black party clothes sitting in front of gold 2027 balloons and falling confetti",
+      "width": 941,
+      "height": 1672,
+      "approved": true,
+      "style": "balloons_2027",
+      "beforeAlt": "Original photo: a couple smiling together on a city sidewalk"
+    },
+    {
+      "url": "/examples/photo-trend-maker_balloons_2027_2_1798300000009.webp",
+      "before": "/examples/photo-trend-maker_before_D_1791953427614.webp",
+      "alt": "A golden retriever in a gold bow tie sitting in front of gold foil balloons that spell 2027",
+      "width": 941,
+      "height": 1672,
+      "approved": true,
+      "style": "balloons_2027",
+      "beforeAlt": "Original photo: a golden retriever sitting on a living room rug"
     }
   ]
 }

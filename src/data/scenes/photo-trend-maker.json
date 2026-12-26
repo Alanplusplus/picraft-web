@@ -3,14 +3,14 @@
   "name": "Photo Trend Maker",
   "category": "trends",
   "summary": "Turn one photo into an 80s snapshot, a claymation scene and 40+ more trending looks.",
-  "badge": "46 looks · 9:16",
+  "badge": "49 looks · 9:16",
   "indexable": true,
   "seo": {
     "title": "AI Photo Trend Maker – 80s, Y2K, Claymation & More",
     "description": "Upload one photo and pick a trending look: 80s flashback, Y2K digicam, claymation, photo booth strip and more. Download it as a 9:16, 2:3, 3:4 or square JPG.",
     "h1": "Photo Trend Maker",
     "intro": [
-      "Upload a photo of yourself, a friend or a pet, pick one of 46 looks and choose a size. PiCraft redraws the photo as a faded 80s snapshot, a handmade clay figure, a black-and-white photo booth strip, a glossy toy head, a chibi character, a caricature, a tarot card, a black-and-white sweater portrait, a black-and-white wet look portrait, a fisheye action shot, a travel postcard collage, a collectible figure in its box, a pop-up paper card, a scrapbook page or a seasonal portrait for Halloween, Thanksgiving, Christmas, Valentine's Day and New Year's Eve (a candy cane studio shoot, a photo with Santa, an ugly Christmas sweater, a pet Christmas card and a New Year photo card among them), a vision board collage, and keeps the subject recognizable.",
+      "Upload a photo of yourself, a friend or a pet, pick one of 49 looks and choose a size. PiCraft redraws the photo as a faded 80s snapshot, a handmade clay figure, a black-and-white photo booth strip, a glossy toy head, a chibi character, a caricature, a tarot card, a black-and-white sweater portrait, a black-and-white wet look portrait, a fisheye action shot, a travel postcard collage, a collectible figure in its box, a pop-up paper card, a scrapbook page or a seasonal portrait for Halloween, Thanksgiving, Christmas, Valentine's Day and New Year's Eve (a candy cane studio shoot, a photo with Santa, an ugly Christmas sweater, a pet Christmas card and a New Year photo card among them), a vision board collage, and keeps the subject recognizable.",
       "There is no prompt to write. The default size is a full-screen 9:16 vertical image, and you can switch to 2:3 for Pinterest, 3:4 for feed posts or a 1:1 square before you create."
     ]
   },
@@ -263,6 +263,21 @@
           "value": "fisheye_action_shot",
           "label": "Fisheye Action Shot",
           "prompt": "a high-energy fisheye action photograph shot from the ground with an ultra-wide 8 mm lens. The camera lies on the pavement of a sunlit old-town square and the subject strides right over it: one sneaker sole looms huge in the foreground and one hand reaches toward the lens, with the head and body foreshortened high above. The extreme fisheye distortion bends the stone buildings, lamp posts and rooftops into a circle around the frame, like a tiny planet, with a bright blue sky and a few white clouds in the center. Crisp daylight, punchy colors, sharp detail and a candid in-motion feel, like a sports or street-fashion magazine shot. The person wears the clothes from the photo, or a simple jacket and jeans if only the face shows, with plain white sneakers that show no brand marks. Keep the face, hair, skin tone and age exactly as in the photo, even with the dramatic angle. If the photo shows a pet, the pet bounds over the camera with one paw reaching toward the lens. Do not add any other person or pet. Add no text, no logos and no brand marks."
+        },
+        {
+          "value": "animal_lookalike",
+          "label": "Animal Lookalike Portrait",
+          "prompt": "a high-fashion studio portrait built around an animal likeness. First check who is in the photo, then follow only the matching case. Case one, the photo has no human in it, only a pet: the finished picture holds exactly two animals and zero humans, the pet itself and its closest wild relative, such as a European wildcat for a house cat or a wolf for a dog, sitting side by side. Never invent a person. Case two, the photo has a person: pair them with the one real animal they look most like, judged from the eyes, face outline, hair and expression only, never from body size, weight, skin color, age or gender. Choose a well-liked animal that anyone would be pleased to be compared with, such as a fox, a deer, a cat, a dog, a rabbit, a swan, an owl, an otter, a horse or a snow leopard, and never a primate, a pig, a rodent, a reptile, a fish or an insect. Dress the person in a refined designer outfit with a high, covered neckline, made of fabric whose colors and texture echo the animal's coat or feathers, without real fur, and keep natural skin with no beautifying. If the photo shows a group, use only the main person. In both cases the two sit close together, both facing the camera, with the head tilted the same way, the same mood in the eyes and a mirrored posture. The animals are completely real, anatomically correct and true to their natural size, on a low plinth if that is needed to bring the faces level, with no clothes, jewelry or human features. A seamless studio backdrop in a soft tone that matches the coat colors, soft directional light and both pairs of eyes sharp. Do not name the animal anywhere and add no text."
+        },
+        {
+          "value": "year_handshake",
+          "label": "2026 vs 2027 Handshake",
+          "prompt": "a New Year split picture in which the same subject appears exactly twice and shakes hands with themselves across a clean vertical line down the middle of the frame. The left half is the year that is ending: a rainy blue-grey city street at night under heavy clouds, with the numerals 2026 in large silver dimensional lettering across the top of that half. The right half is the year ahead: the same street at a golden sunrise with soft fireworks, with the numerals 2027 in large gold dimensional lettering across the top of that half. Both figures are shown from the knees up in three-quarter view, turned toward each other, with the identical face, hair, build and outfit taken from the photo. The left figure is lit cool and looks tired but kind; the right figure is lit warm, stands a little taller and smiles. Their right hands clasp exactly on the center line, one natural handshake with five fingers on each hand. The only text in the picture is 2026 and 2027, each four digits, spelled exactly like that. If the photo shows a pet and no person, show the same animal twice, touching paws across the line, and add no person. If the photo shows a group, use only the main person."
+        },
+        {
+          "value": "balloons_2027",
+          "label": "2027 Balloon Portrait",
+          "prompt": "a festive New Year studio portrait with the year 2027 in giant gold foil balloons. Four separate inflated number balloons stand in a row and read 2, 0, 2, 7 from left to right, all four complete and unmistakable, with crinkled metallic seams, short ribbons and bright reflections. The subject sits or kneels on the floor just in front of them, low enough that no digit is hidden, dressed in a tasteful, modest black or ivory party outfit with long sleeves, a high neckline and a little sparkle. A plain warm champagne backdrop, falling gold confetti, a soft key light with a touch of direct flash, a shallow depth of field and a relaxed, happy expression. If the photo shows a pet, it sits in front of the balloons wearing only a small gold bow, with no clothes, and no person is added. The only text in the picture is the number 2027 formed by the balloons. Add no drinks, bottles or clocks."
         }
       ]
     },
@@ -386,7 +401,7 @@
     },
     {
       "title": "Pick a look and a size",
-      "description": "Choose from 46 looks, such as [80s Flashback](/create/photo-trend-maker/80s-flashback), [Claymation World](/create/photo-trend-maker/claymation) or the [Christmas Card Portrait](/create/photo-trend-maker/christmas-card)."
+      "description": "Choose from 49 looks, such as [80s Flashback](/create/photo-trend-maker/80s-flashback), [Claymation World](/create/photo-trend-maker/claymation) or the [Christmas Card Portrait](/create/photo-trend-maker/christmas-card)."
     },
     {
       "title": "Download the JPG",
@@ -424,7 +439,7 @@
     },
     {
       "q": "Why is the text in some looks wrong?",
-      "a": "The [80s flashback](/create/photo-trend-maker/80s-flashback) date stamp, the [arcade fighter](/create/photo-trend-maker/arcade-16bit), [blueprint](/create/photo-trend-maker/blueprint-poster) and [newspaper](/create/photo-trend-maker/fantasy-newspaper) looks can draw short words into the image. The [collectible figure box](/create/photo-trend-maker/collectible-figure-box) prints a short invented name on its card. AI can misspell words and invent small garbled lettering, so read the result and generate again if something is off."
+      "a": "The [80s flashback](/create/photo-trend-maker/80s-flashback) date stamp, the [arcade fighter](/create/photo-trend-maker/arcade-16bit), [blueprint](/create/photo-trend-maker/blueprint-poster) and [newspaper](/create/photo-trend-maker/fantasy-newspaper) looks can draw short words into the image. The [collectible figure box](/create/photo-trend-maker/collectible-figure-box) prints a short invented name on its card. The [2026 vs 2027 handshake](/create/photo-trend-maker/2026-vs-2027-handshake) and [2027 balloon portrait](/create/photo-trend-maker/2027-balloon-portrait) draw the year, so check the digits. AI can misspell words and invent small garbled lettering, so read the result and generate again if something is off."
     },
     {
       "q": "How many credits does a design cost?",

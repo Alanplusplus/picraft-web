@@ -5,7 +5,7 @@
   "summary": "The best New Year photos are a party flash picture for December 31, a Happy New Year card for the message you send at midnight, and a fresh January portrait or vision board for the first week of the year. Below are six ideas with examples, two prompts to paste into ChatGPT or Gemini and what to proofread before you post.",
   "topic": "Photo trends",
   "published": "2026-12-06",
-  "updated": "2026-12-06",
+  "updated": "2026-12-26",
   "scene": "photo-trend-maker",
   "relatedScenes": [
     "vision-board-maker"
@@ -48,6 +48,16 @@
             "[New Year Photo Card](/create/photo-trend-maker/new-year-photo-card)"
           ],
           [
+            "2027 balloons",
+            "December 31 or January 1",
+            "[2027 Balloon Portrait](/create/photo-trend-maker/2027-balloon-portrait)"
+          ],
+          [
+            "Old year meets new year",
+            "December 31",
+            "[2026 vs 2027 Handshake](/create/photo-trend-maker/2026-vs-2027-handshake)"
+          ],
+          [
             "Photo booth strip",
             "After the party",
             "[Photo Booth Strip](/create/photo-trend-maker/photo-booth)"
@@ -64,6 +74,28 @@
           ]
         ]
       }
+    },
+    {
+      "heading": "Two 2027 pictures: balloons and the handshake",
+      "paragraphs": [
+        "Two looks put the year in the picture itself. The [2027 Balloon Portrait](/create/photo-trend-maker/2027-balloon-portrait) sits you, a couple or a pet in front of giant gold balloons that spell 2027. The [2026 vs 2027 Handshake](/create/photo-trend-maker/2026-vs-2027-handshake) shows you twice, saying goodbye to a rainy 2026 and hello to a golden 2027. Both draw digits, so read them before you post."
+      ],
+      "images": [
+        {
+          "src": "/examples/photo-trend-maker_balloons_2027_1_1798300000008.webp",
+          "alt": "A smiling couple in black party clothes sitting in front of gold 2027 balloons and falling confetti",
+          "width": 941,
+          "height": 1672,
+          "caption": "Made with the 2027 Balloon Portrait look from a sample photo of a couple."
+        },
+        {
+          "src": "/examples/photo-trend-maker_year_handshake_0_1798300000004.webp",
+          "alt": "A woman in a green T-shirt shaking hands with herself between a rainy 2026 street and a golden 2027 sunrise",
+          "width": 941,
+          "height": 1672,
+          "caption": "Made with the 2026 vs 2027 Handshake look from a sample photo of a woman."
+        }
+      ]
     },
     {
       "heading": "Party flash for New Year’s Eve",
